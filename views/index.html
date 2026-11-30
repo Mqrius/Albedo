@@ -184,7 +184,8 @@
     outline-offset: 1px;
   }
   .zoomgrp { display: inline-flex; gap: 0.22rem; }
-  .zoomgrp button { width: 1.95rem; height: 1.95rem; padding: 0; font-size: 0.95rem; }
+  .zoomgrp button { width: 1.95rem; height: 1.95rem; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+  .zoomgrp button svg { display: block; }
 
   /* Graph elements */
   .link {
@@ -590,9 +591,9 @@
     <button type="button" id="leave-btn" class="accent" title="Leave a thought, visit, or pushback">+ Thought</button>
     <button type="button" id="lbl-btn" aria-pressed="false" title="Show all labels">Labels</button>
     <div class="zoomgrp">
-      <button type="button" id="zin" title="Zoom in">+</button>
-      <button type="button" id="zout" title="Zoom out">&minus;</button>
-      <button type="button" id="zfit" title="Fit map">&#9711;</button>
+      <button type="button" id="zin" title="Zoom in" aria-label="Zoom in"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button>
+      <button type="button" id="zout" title="Zoom out" aria-label="Zoom out"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10"/></svg></button>
+      <button type="button" id="zfit" title="Fit map" aria-label="Fit map"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/><circle cx="8" cy="8" r="1.4" fill="currentColor" stroke="none"/></svg></button>
     </div>
     <button type="button" id="theme-btn" title="Switch light / dark theme">Light</button>
   </div>
@@ -1100,7 +1101,7 @@ function labelCandidate(n, rec) {
   }
   if (showAllLabels) return LABEL_PRIORITY[n.kind];
   const k = cam.k;
-  const minZoom = { shape: 0, edge: 0, visit: 0.8, stress_test: 0.8, collision: 0.8, branch: 1.3, finding: 1.9 }[n.kind] ?? 1;
+  const minZoom = { shape: 0, edge: 0.55, visit: 0.8, stress_test: 0.8, collision: 0.8, branch: 1.3, finding: 1.9 }[n.kind] ?? 1;
   if (k < minZoom) return -1;
   return LABEL_PRIORITY[n.kind] + (rec.shown ? 5 : 0);   // a little stickiness stops flicker
 }
@@ -1108,6 +1109,8 @@ function labelCandidate(n, rec) {
 function placeLabels() {
   const { W, H, cx, cy } = viewOrigin();
   const k = cam.k;
+  // Captions shrink a little when zoomed far out, so more of them fit
+  const ls = Math.max(0.78, Math.min(1, 0.62 + 0.4 * k));
   const cands = [];
   const blockers = [];
   for (const rec of nodeEls.values()) {
@@ -1120,7 +1123,7 @@ function placeLabels() {
     rec.want = false;
     if (p < 0) continue;
     const top = sy + r + 3;
-    const box = { x0: sx - rec.w / 2 - 3, x1: sx + rec.w / 2 + 3, y0: top, y1: top + rec.h + 2 };
+    const box = { x0: sx - rec.w * ls / 2 - 3, x1: sx + rec.w * ls / 2 + 3, y0: top, y1: top + rec.h * ls + 2 };
     if (box.x1 < 0 || box.x0 > W || box.y1 < 0 || box.y0 > H) continue;
     cands.push({ rec, p, box, top });
   }
@@ -1131,14 +1134,15 @@ function placeLabels() {
     const forced = c.p >= 2000 || (showAllLabels && !labelState.focus);
     if (!forced) {
       if (placed.some(b => overlaps(b, c.box))) continue;
-      if (blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
+      // Core captions only yield to each other; everything else also keeps clear of core and edge dots
+      if (c.rec.data.kind !== "shape" && blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
     }
     placed.push(c.box);
     c.rec.want = true;
     c.rec.top = c.top;
   }
   for (const rec of nodeEls.values()) {
-    if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.sx.toFixed(1)},${rec.top.toFixed(1)})`);
+    if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.sx.toFixed(1)},${rec.top.toFixed(1)}) scale(${ls.toFixed(3)})`);
     if (rec.want !== rec.shown) {
       rec.shown = rec.want;
       rec.lg.classList.toggle("on", rec.want);
@@ -1302,8 +1306,31 @@ function startDragNode(ev, n) {
   svg.setPointerCapture(ev.pointerId);
 }
 
+// Pinch zoom: track every pointer on the map. A second finger cancels any node
+// drag or pan and turns the gesture into zoom-around-the-midpoint plus pan.
+const pointers = new Map();
+let pinch = null;
+function pinchInfo() {
+  const [p, q] = [...pointers.values()];
+  return { d: Math.hypot(q.x - p.x, q.y - p.y) || 1, mx: (p.x + q.x) / 2, my: (p.y + q.y) / 2 };
+}
 svg.addEventListener("pointerdown", (ev) => {
-  if (ev.button !== 0 || dragNode) return;
+  pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+  if (pointers.size === 2) {
+    if (dragNode) { dragNode.fx = null; dragNode.fy = null; dragNode = null; SIM.alphaTarget = 0; }
+    panning = false;
+    svg.classList.remove("panning");
+    dragMoved = true;
+    camGoal = null;
+    pinch = pinchInfo();
+    try { svg.setPointerCapture(ev.pointerId); } catch (_) {}
+    ev.stopPropagation();
+    ev.preventDefault();
+  }
+}, { capture: true });
+
+svg.addEventListener("pointerdown", (ev) => {
+  if (ev.button !== 0 || dragNode || pinch) return;
   panning = true;
   dragMoved = false;
   camGoal = null;
@@ -1313,6 +1340,17 @@ svg.addEventListener("pointerdown", (ev) => {
 });
 
 svg.addEventListener("pointermove", (ev) => {
+  if (pointers.has(ev.pointerId)) pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+  if (pinch) {
+    if (pointers.size < 2) return;
+    const now = pinchInfo();
+    zoomBy(now.d / pinch.d, now.mx, now.my);
+    cam.x += now.mx - pinch.mx;
+    cam.y += now.my - pinch.my;
+    pinch = now;
+    kick();
+    return;
+  }
   if (dragNode) {
     if (!dragMoved && Math.hypot(ev.clientX - dragStart.x, ev.clientY - dragStart.y) > 4) {
       dragMoved = true;
@@ -1334,7 +1372,21 @@ svg.addEventListener("pointermove", (ev) => {
   }
 });
 
-function endPointer() {
+function endPointer(ev) {
+  pointers.delete(ev.pointerId);
+  if (pinch) {
+    if (pointers.size < 2) {
+      pinch = null;
+      if (pointers.size === 1) {
+        // carry on panning with the finger that is still down
+        const [p] = pointers.values();
+        panning = true;
+        panStart = { x: p.x - cam.x, y: p.y - cam.y, sx: p.x, sy: p.y };
+      }
+    }
+    return;
+  }
+  if (pointers.size > 0) return;
   if (dragNode) {
     const clicked = dragNode;
     dragNode.fx = null;
