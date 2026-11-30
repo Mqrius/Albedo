@@ -1,9 +1,7 @@
 # Guards the public repository: no closed raw text, no privacy hold, no long passage copied
 # from a closed source (checked against library/standins/_fingerprints/, so the texts are not
-# needed). Runs on every pull request and every push. In a private repository, which holds the
-# closed texts on purpose until the split, it does nothing. (It used to key on the allow-list in
-# library/source-texts/.gitignore, but vault.py ignore writes that list in the private repo too,
-# and from 28 Nov 17:58 every push failed on the closed texts this repo holds on purpose.)
+# needed). Runs on every pull request and every push.
+# Uses explicit SHA-256 git init + fetch because actions/checkout@v4 initializes SHA-1 locally.
 name: Public check
 
 on:
@@ -18,7 +16,13 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout (SHA-256 compatible)
+        if: github.event.repository.private != true
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://github.com/${{ github.repository }}.git"
+          git fetch --depth=1 origin "${{ github.ref }}"
+          git checkout --detach FETCH_HEAD
       - name: Check nothing closed is committed
         env:
           REPO_PRIVATE: ${{ github.event.repository.private }}

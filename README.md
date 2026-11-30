@@ -72,7 +72,7 @@ Asked in the conversation as "what vision gives a feeling of inspiration?". They
 ## Where to go next
 
 - **The living studio:** [`core/INDEX.md`](core/INDEX.md) (current core shapes, neighboring branches, stress-tests, and open edges)
-- **Visual overview:** [`views/index.html`](views/index.html)
+- **Interactive visual map:** [live on GitHub Pages](https://mqrius.github.io/Albedo/views/) ([`views/index.html`](views/index.html)) — click any node to read or leave a thought
 - **Human visits:** [`visits/`](visits/)
 - **The original shape conversation, verbatim:** [`inbox/mars/2026-11-26-shape-conversation.md`](inbox/mars/2026-11-26-shape-conversation.md)
 - **The verified library:** [`library/synthesis/FLAT.md`](library/synthesis/FLAT.md) (research findings, traditions, and primary voice texts)

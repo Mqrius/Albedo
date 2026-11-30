@@ -706,6 +706,152 @@ HTML = r"""<!doctype html>
     font: 400 0.74rem/1.45 var(--mono);
     color: var(--mute);
   }
+  .node-note-btn {
+    margin-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.42rem 0.85rem;
+    border-radius: 99px;
+    border: 1px solid var(--shape);
+    background: transparent;
+    color: var(--shape);
+    font: 500 0.8rem var(--body);
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+  .node-note-btn:hover {
+    background: var(--shape);
+    color: var(--bg);
+  }
+  .ctl button.accent {
+    border-color: var(--shape);
+    color: var(--shape);
+  }
+  .ctl button.accent:hover {
+    background: var(--shape);
+    color: var(--bg);
+  }
+
+  /* Leave-a-thought modal */
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: rgba(4, 8, 16, 0.65);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    width: min(32rem, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1.2rem 1.35rem 1.35rem;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  }
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.65rem;
+  }
+  .modal-head h2 {
+    font: 400 1.55rem/1.1 var(--display);
+    margin: 0;
+  }
+  .modal-target {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    font: 400 0.76rem var(--mono);
+    color: var(--mute);
+    margin-bottom: 0.8rem;
+  }
+  .modal-target strong { color: var(--ink); font-weight: 500; }
+  .modal-target button {
+    border: 0;
+    background: transparent;
+    color: var(--shape);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+  }
+  .kind-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-bottom: 0.8rem;
+  }
+  .kind-row button {
+    font: 500 0.74rem var(--mono);
+    padding: 0.28rem 0.65rem;
+    border-radius: 99px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--mute);
+    cursor: pointer;
+  }
+  .kind-row button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  .modal textarea, .modal input[type="text"] {
+    width: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0.65rem 0.8rem;
+    font: 400 0.92rem/1.5 var(--body);
+  }
+  .modal textarea { min-height: 7.5rem; resize: vertical; }
+  .modal input[type="text"] { margin-top: 0.6rem; font-size: 0.84rem; }
+  .modal textarea:focus, .modal input[type="text"]:focus {
+    outline: 2px solid var(--shape);
+    outline-offset: 1px;
+  }
+  .modal-note {
+    font: 400 0.74rem/1.45 var(--mono);
+    color: var(--mute);
+    margin: 0.6rem 0 0.9rem;
+  }
+  .modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .modal-actions button {
+    padding: 0.48rem 0.95rem;
+    border-radius: 99px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    font: 500 0.84rem var(--body);
+    cursor: pointer;
+  }
+  .modal-actions button.primary {
+    background: var(--shape);
+    border-color: var(--shape);
+    color: var(--bg);
+    font-weight: 600;
+  }
+  .modal-actions button:hover { filter: brightness(1.08); }
+  .copy-status {
+    font: 400 0.74rem var(--mono);
+    color: var(--shape);
+  }
 
   @media (max-width: 780px) {
     .brand { left: 14px; top: 12px; }
@@ -748,6 +894,7 @@ HTML = r"""<!doctype html>
 
   <div class="ov ctl">
     <input type="search" id="search" placeholder="Search…" aria-label="Search nodes" autocomplete="off" />
+    <button type="button" id="leave-btn" class="accent" title="Leave a thought, visit, or pushback">+ Thought</button>
     <button type="button" id="lbl-btn" aria-pressed="false" title="Show all labels">Labels</button>
     <div class="zoomgrp">
       <button type="button" id="zin" title="Zoom in">+</button>
@@ -760,6 +907,32 @@ HTML = r"""<!doctype html>
   <nav class="ov toggles" id="toggles" aria-label="Filter node types"></nav>
 
   <aside class="drawer" id="drawer" aria-live="polite"></aside>
+
+  <div class="modal-bg" id="thought-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="modal-title">Leave a thought</h2>
+        <button type="button" class="closebtn" id="close-modal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-target" id="modal-target"></div>
+      <div class="kind-row" id="modal-kinds">
+        <button type="button" data-tkind="musing" aria-pressed="true">Musing / spark</button>
+        <button type="button" data-tkind="pushback" aria-pressed="false">Pushback / discrepancy</button>
+        <button type="button" data-tkind="visit" aria-pressed="false">Lived case / visit</button>
+        <button type="button" data-tkind="question" aria-pressed="false">Open question</button>
+      </div>
+      <textarea id="thought-text" placeholder="What sparked, pushed back, didn't fit, or came to mind?"></textarea>
+      <input type="text" id="thought-credit" placeholder="How to credit you in the repo (name, pseudonym, or blank for anonymous)" />
+      <div class="modal-note">
+        Opens a pre-filled public GitHub Issue on <strong>Mqrius/Albedo</strong> (treated as material to think with, not rules). No GitHub account? Use "Copy as Markdown" below.
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="primary" id="thought-github">Open on GitHub &rarr;</button>
+        <button type="button" id="thought-copy">Copy as Markdown</button>
+        <span class="copy-status" id="copy-status"></span>
+      </div>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -1396,7 +1569,7 @@ function openNode(id) {
       }).join("") + `</div></div>`
     : "";
 
-  // Body text comes FIRST, connections sit cleanly below it
+  // Body text comes FIRST, then a direct "Leave a thought" CTA, then connections below
   drawer.innerHTML = `
     <div class="dhead">
       <div>
@@ -1407,16 +1580,106 @@ function openNode(id) {
     </div>
     <div class="path">${esc(n.path)}</div>
     <div class="md">${mdLite(n.body, n.path)}</div>
+    <button type="button" class="node-note-btn" id="node-thought-btn">Leave a thought on this node &rarr;</button>
     ${chipsHtml}
     ${n.meta ? `<div class="meta-foot">${esc(n.meta)}</div>` : ""}
   `;
   drawer.scrollTop = 0;
 
   drawer.querySelector("#close-drawer").onclick = closeDrawer;
+  drawer.querySelector("#node-thought-btn").onclick = () => openThoughtModal(n);
   drawer.querySelectorAll("[data-jump]").forEach(el => {
     el.onclick = () => openNode(el.dataset.jump);
   });
 }
+
+// Visitor thought composer (pre-filled GitHub Issue + Markdown copy)
+const REPO_ISSUES_NEW = "https://github.com/Mqrius/Albedo/issues/new";
+const modalBg = document.getElementById("thought-modal");
+const modalTargetEl = document.getElementById("modal-target");
+const thoughtTextEl = document.getElementById("thought-text");
+const thoughtCreditEl = document.getElementById("thought-credit");
+const copyStatusEl = document.getElementById("copy-status");
+let thoughtTarget = null;
+let thoughtKind = "musing";
+
+function renderModalTarget() {
+  if (thoughtTarget) {
+    modalTargetEl.innerHTML = `About: <strong>${esc(thoughtTarget.title)}</strong> <span>(${esc(thoughtTarget.path)})</span> <button type="button" id="clear-target">make general</button>`;
+    modalTargetEl.querySelector("#clear-target").onclick = () => { thoughtTarget = null; renderModalTarget(); };
+  } else {
+    modalTargetEl.innerHTML = `About: <strong>Albedo (general)</strong>`;
+  }
+}
+
+function openThoughtModal(node = null) {
+  thoughtTarget = node;
+  copyStatusEl.textContent = "";
+  renderModalTarget();
+  modalBg.classList.add("open");
+  setTimeout(() => thoughtTextEl.focus(), 40);
+}
+
+function closeThoughtModal() {
+  modalBg.classList.remove("open");
+}
+
+function buildThoughtPayload() {
+  const kindLabels = {
+    musing: "musing",
+    pushback: "pushback / discrepancy",
+    visit: "lived case / visit",
+    question: "open question",
+  };
+  const text = thoughtTextEl.value.trim();
+  const credit = thoughtCreditEl.value.trim() || "anonymous";
+  const targetStr = thoughtTarget
+    ? `${thoughtTarget.title} (\`${thoughtTarget.path}\`)`
+    : "General / whole map";
+  const titleBase = thoughtTarget
+    ? `[${thoughtKind}] ${thoughtTarget.title}`
+    : `[${thoughtKind}] ${text.split("\n")[0].slice(0, 56) || "Visitor thought"}`;
+  const body = [
+    `**Kind:** ${kindLabels[thoughtKind] || thoughtKind}`,
+    `**Target node:** ${targetStr}`,
+    `**Credit preference:** ${credit}`,
+    "",
+    "---",
+    "",
+    text || "*(write your thought here)*",
+  ].join("\n");
+  return { title: titleBase, body, labels: `visitor-thought,${thoughtKind}` };
+}
+
+document.getElementById("leave-btn").onclick = () => openThoughtModal(selectedId ? nodeById[selectedId] : null);
+document.getElementById("close-modal").onclick = closeThoughtModal;
+modalBg.addEventListener("click", (ev) => { if (ev.target === modalBg) closeThoughtModal(); });
+
+document.querySelectorAll("#modal-kinds button").forEach(btn => {
+  btn.onclick = () => {
+    thoughtKind = btn.dataset.tkind;
+    document.querySelectorAll("#modal-kinds button").forEach(b =>
+      b.setAttribute("aria-pressed", String(b === btn))
+    );
+  };
+});
+
+document.getElementById("thought-github").onclick = () => {
+  const { title, body, labels } = buildThoughtPayload();
+  const url = `${REPO_ISSUES_NEW}?title=${encodeURIComponent(title)}&labels=${encodeURIComponent(labels)}&body=${encodeURIComponent(body)}`;
+  window.open(url, "_blank", "noopener,noreferrer");
+};
+
+document.getElementById("thought-copy").onclick = async () => {
+  const { title, body } = buildThoughtPayload();
+  const md = `# ${title}\n\n${body}\n`;
+  try {
+    await navigator.clipboard.writeText(md);
+    copyStatusEl.textContent = "Copied!";
+  } catch {
+    copyStatusEl.textContent = "Copy failed (select text manually)";
+  }
+};
 
 function closeDrawer() {
   selectedId = null;
@@ -1459,9 +1722,10 @@ themeBtn.onclick = () => {
 
 window.addEventListener("keydown", (ev) => {
   if (ev.key === "Escape") {
-    if (searchQuery) { searchEl.value = ""; searchQuery = ""; updateHighlight(); }
+    if (modalBg.classList.contains("open")) closeThoughtModal();
+    else if (searchQuery) { searchEl.value = ""; searchQuery = ""; updateHighlight(); }
     else closeDrawer();
-  } else if (ev.key === "/" && document.activeElement !== searchEl) {
+  } else if (ev.key === "/" && !modalBg.classList.contains("open") && document.activeElement !== searchEl && document.activeElement.tagName !== "TEXTAREA" && document.activeElement.tagName !== "INPUT") {
     ev.preventDefault();
     searchEl.focus();
   }
