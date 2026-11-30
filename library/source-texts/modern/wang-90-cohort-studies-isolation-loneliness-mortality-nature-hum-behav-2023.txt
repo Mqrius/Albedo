@@ -1,0 +1,888 @@
+SOURCE: A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality (Wang 2023)
+FETCHED-FROM: https://www.researchsquare.com/article/rs-1875757/latest.pdf
+MATCHED-AS: A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality (2023) https://doi.org/10.1038/s41562-023-01617-6
+
+Social isolation and mortality from all causes,
+cardiovascular disease, and cancer: A systematic
+review and meta-analysis of 50 cohort studies
+fan wang
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Yu Gao
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Zhen Han
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Yue Yu
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Zhiping Long
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Xianchen Jiang
+ Department of Chronic Disease Prevention and Control, Quzhou Center for Disease Control and
+Prevention, Quzhou, Zhejiang Province, P. R. China
+Yi Wu
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Bing Pei
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Yukun Cao
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Jingyu Ye
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+Maoqing Wang (  wang_maoqing@126.com )
+
+                                                Page 1/26
+ National Key Disciplines of Nutrition and Food Hygiene, Department of Nutrition and Food Hygiene,
+School of Public Health, Harbin Medical University, Harbin, Heilongjiang Province, P. R. China
+Yashuang Zhao
+ Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang
+Province, P. R. China
+
+
+
+Article
+
+Keywords: Social isolation, mortality risk, cardiovascular disease, cancer, meta-analysis
+
+Posted Date: July 26th, 2022
+
+DOI: https://doi.org/10.21203/rs.3.rs-1875757/v1
+
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.
+Read Full License
+
+
+Version of Record: A version of this preprint was published at Nature Human Behaviour on June 19th,
+2023. See the published version at https://doi.org/10.1038/s41562-023-01617-6.
+
+
+
+
+                                                 Page 2/26
+Abstract
+Background
+We aimed to assess the associations between social isolation (SI) and the risk of mortality from all
+causes, cardiovascular disease, and cancer.
+
+
+
+Methods
+This was a systematic review and meta-analysis of prospective cohort studies.We searched electronic
+databases, including PubMed, Web of Science, and Embase, from inception until October 2021, as well as
+the references of retrieved articles. Prospective studies reporting risk estimates for the association
+between SI and mortality from all causes, cardiovascular diseases, and cancer in adults aged 18 or older
+were included in the analyses. Data were screened and extracted independently by two investigators. The
+fully adjusted effect sizes in the original studies were analyzed, and summary analyses were performed
+using a fixed-effects or random-effects model, according to the heterogeneity among studies. Subgroup
+analyses, meta-regression, and sensitivity analyses were performed to evaluate the heterogeneity and
+robustness of the findings. Simple linear regression was used to analyze the changing trends in social
+network index grade and risk of mortality. The risk of publication bias was tested using funnel plots and
+Egger’s and Begg’s tests (each significant at P < 0.05). The trim-and-fill method was used to adjust for the
+influence of potentially unpublished studies on pooled effect estimates when statistical tests indicated
+publication bias. The study protocol was registered with PROSPERO (reg. NO CRD42022299959)
+
+
+Results
+A total of 50 prospective cohort studies with 1,951,661 individuals were included for analysis. The
+duration of follow-up among included studies ranged from 6 months to 24.4 years. In pooled analyses, SI
+was significantly associated with an increased risk of mortality from all causes (pooled effect size, 1.22;
+95% confidence interval [CI], 1.16 to 1.29; I2 = 77.6%), cardiovascular disease (1.35; 95% CI 1.25 to 1.45, I2
+= 65.5%), and cancer (1.23; 95% CI 1.18 to 1.27, I2 = 44.2%) in the general population. Linear regression
+showed that social network index grade was significantly correlated with the risk of all-cause mortality (P
+< 0.001). Additionally, the pooled effect estimate for all-cause mortality in patients with breast cancer was
+1.51 (95% CI 1.34 to 1.70), and that for cancer-specific mortality was 1.33 (95% CI 1.02 to 1.75). There
+was a 28% increased risk of all-cause mortality in socially isolated patients with cardiovascular disease
+(95% CI 1.10 to 1.48). There was no evidence of a positive association between SI and cancer-specific
+mortality in patients with colorectal cancer (1.07, 95% CI 0.96 to 1.20).
+
+
+
+Conclusions
+                                                   Page 3/26
+SI was associated with at least a 20% increased risk of all-cause mortality, cardiovascular disease
+mortality, and cancer mortality. We highlight that social isolation contributes to chronic disease and
+mortality, with efforts to improve social isolation likely to have benefits in well-being and survival.
+
+
+Introduction
+Social relationships are essential to human well-being and play a vital role in the maintenance of health1.
+The impact of social isolation (SI) is recognized as a global public health concern, and the World Health
+Organization also recognizes the important effect of SI on mortality2. Considerable research attention
+has been devoted to investigating SI and the potential risk of death, especially in high-income countries3–
+6.
+
+
+SI involves a lack of social connections, which manifests itself in the form of lacking a partner, few
+interactions with family and friends, and little participation in religious activities, organizations, and
+clubs7. SI is an objective and quantifiable reflection of a small social network and lack of social contact8
+9
+ . Studies conducted in different countries show that the prevalence of SI varies considerably10. Older
+adults are more likely to experience conditions like transitioning to retirement and an accompanying loss
+of roles, poor health, loss of a spouse or friends, and limited mobility11, which are strongly associated
+with the risk of mortality. Moreover, SI has been suggested to be associated with poorer health
+behaviors12, including smoking and physical inactivity, as well as poorer sleep, suicide, and health-related
+biological processes13 14 such as higher C-reactive protein levels and lipid profiles, and poorer immune
+function. Consequently, SI has been suggested to be an independent predictor of mortality that is on a par
+with conventional risk factors such as hypertension, diabetes, smoking, and excessive alcohol
+consumption15.
+
+Dozens of studies using various measures of SI have examined the associations between SI and the risk
+of mortality; however, the findings remain controversial. Some studies have found a higher risk of
+mortality from all causes, cardiovascular disease (CVD), and cancer associated with SI16–18, whereas
+others have reported non-significant results19–21. In 2015, the only meta-analysis to date examining
+loneliness, SI, and all-cause mortality22 found SI to be an influencing factor, with a 29% increased risk
+(95% confidence interval [CI], 1.06 to 1.56) of mortality from all causes. Many subsequent studies have
+been carried out on the relationship between SI and mortality, but the results have been inconsistent8 18
+19
+  . Additionally, no systematic review of an association between SI and the risk of mortality in patient
+populations (eg, patients with CVD or cancer) has been conducted. Therefore, we conducted an updated
+and more comprehensive systematic review and meta-analysis of prospective cohort studies to
+summarize the associations between SI and risk of mortality from all causes, CVD, and cancer, especially
+in the general population and a subset of patients with cardiovascular diseases or breast/ colorectal
+malignancies.
+
+
+
+                                                    Page 4/26
+Methods
+The findings from this systematic review and meta-analysis were reported based on the Preferred
+Reporting Items for Systematic Reviews and Meta-analyses (PRISMA)23 guideline (Table S1). The
+protocol of the study was registered with PROSPERO (reg. NO CRD42022299959).
+
+
+Data sources and database search
+We searched PubMed, Web of Science, and Embase for studies published in English between database
+inception and October 2021. Appendix 1 provides details of the search terms used. Manual retrieval and a
+review of the reference lists of retrieved studies were also performed to avoid missing eligible studies.
+
+Inclusion and exclusion criteria
+All article titles and abstracts were first reviewed independently by two authors (Y.G. and Z.H.). Study
+inclusion criteria were as follows: 1) studies including adults aged more than 18 years; 2) studies with a
+prospective observational design; 3) studies reporting effect sizes using hazard ratio (HR), relative risk
+(RR), or odds ratio (OR), with the corresponding 95% CI, for the association between SI as the exposure of
+interest and mortality from all causes, CVD, or specific cancers as the outcome. Diagnoses were classified
+according to the World Health Organization International Classification of Diseases (ICD)24 25. If multiple
+studies reported data from the same population, only the study with the largest sample size was
+included. The exclusion criteria were: 1) commentaries, editorials, letters, reviews, or meta-analyses; 2)
+studies in which SI was not considered as an independent variable; 3) studies performed among children,
+adolescents, or patients with HIV; 4) studies reporting effect sizes of mixed risk factors for disease and
+mortality.
+
+We included all studies with SI evaluated using different methods (detailed definitions in Table S2) in the
+original studies. Most studies used the Social Network Index (SNI), a measure of SI created by Berkman
+and Syme7, used to evaluate an individual’s marital or partnership relationships, support from friends or
+family, and religious or other group participation. Interviews are conducted to assess these factors, and
+responses are combined into a social network index metric on a scale of 0 to 4 (0 being the highest level
+of isolation)926. Other studies used a revised version of the SNI (with questions modified according to the
+cohort characteristics) as a measure of SI 1727. Additionally, some studies used surveys to assess SI; for
+example, Sakurai et al.19 assessed SI via a widely used questionnaire2829. In the survey, respondents were
+asked about the frequency of both face-to-face and non-face-to-face interactions (e.g., telephone, e-mail,
+letters) with family members who did not live with them, relatives, friends, and neighbors. SI was defined
+as having contact with anyone less than once a week2829.
+
+Data extraction
+Data were extracted independently by two researchers (Y.G. and Z.H.). Reviewers resolved any
+disagreements by discussion or by a third person if needed. The following data were extracted from each
+
+                                                  Page 5/26
+publication: name of the first author, publication year, study design, location of the study, age range, sex,
+cohort size, duration of follow-up, methods used for the assessment of SI, and effect sizes of comparison
+results (for categorical variables [SI vs. non-SI], or graded analyses with the lowest level as the reference)
+together with 95% CIs and confounding variables adjusted in the statistical analyses. In cases where the
+study population consisted of only male (or female) participants, or when the results of a mixed
+population were analyzed separately by sex, we considered each part as a distinct study. If the included
+studies reported both crude and multivariable-adjusted effect estimates, we extracted the most fully
+adjusted outcomes in the present meta-analysis.
+Risk of bias assessment
+Because all eligible studies had a cohort study design, the Newcastle–Ottawa quality assessment scale
+for cohort studies was used to evaluate methodological quality30 31. Using this scale, each study was
+judged on eight items, categorized into three groups: selection of the study groups; comparability of the
+groups; and how SI was ascertained. A star was awarded for every quality item, with a maximum of 9
+stars for the highest quality studies. A study can be awarded a maximum of four stars for the selection
+category, a maximum of two stars for the comparability category, and a maximum of three stars for the
+outcome/exposure category. Table S3 presents results of the risk of bias assessment.
+
+Statistical methods
+HRs and RRs (along with 95% CIs) for comparisons of SI with non-SI or graded variables in the original
+studies were summarized to calculate the pooled effect estimates for the association between SI and
+mortality outcomes. Heterogeneity was determined with Cochran’s Q test (significant at P < 0.10) and
+quantified with the I2 statistic (range from 0–100%). We considered I2 ≥ 50% to indicate high
+heterogeneity and used a random-effects model (DerSimonian and Laird); we considered I2 < 50% to
+indicate low heterogeneity and used a fixed-effects model. We examined the possibility of publication
+bias using funnel plots and by conducting Egger’s and Begg’s tests (each significant at P < 0.05). When
+there was an indication of publication bias in the statistical tests, we used the trim-and-fill method to
+adjust the influence of potentially unpublished studies. Subgroup and meta-regression analyses were
+conducted using predefined criteria, including study country, duration of follow-up, SI assessment tools,
+and statistically controlling for confounders (education, depression, smoking, drinking, body mass index
+[BMI], and chronic diseases etc.). Simple linear regression was used to analyze the changing trends
+between SNI grading and risk of mortality. Additionally, we conducted a sensitivity analysis, in which each
+prospective cohort study was excluded in turn to examine the influence of that study on the overall
+estimates. All statistical analyses were performed using STATA statistical software (version 14.2,
+StataCorp).
+
+Patient and public involvement
+There was no patient or public involvement in setting the research question or the outcome measures, nor
+in developing the study plans or in interpreting or writing up the results.
+
+
+                                                   Page 6/26
+Results
+Literature search
+
+We identified 9328 records through electronic database searches of PubMed, Web of Science, Embase,
+and the Cochrane Library. After excluding 9210 articles that did not meet the selection criteria, 118
+records remained. Following a full-text review, 68 articles were further excluded for the following reasons:
+27 studies did not consider SI as an independent variable, 14 studies did not include mortality as an
+outcome variable, 17 studies used duplicated data, 2 studies enrolled patients with HIV and uninfected
+older veterans, 1 study was conducted among elderly patients in the intensive care unit who had a history
+of SI, and 7 studies had insufficient data or outcome data could not be extracted (Fig. 1).
+
+Finally, 50 prospective cohort studies with 1,951,661 individuals investigating the association of SI and
+mortality outcomes were included in this systematic review and meta-analysis8915–21262732–70, in which
+31 investigated the risk of all-cause mortality8915–21323437–464850–52545759606263, 11 investigated the risk
+of mortality owing to CVD or circulatory system diseases1720213238404547485459, and 10 investigated the
+risk of cancer mortality20212632353840455967. Moreover, six studies investigated the association between SI
+and all-cause mortality in patients with cancer274955666870, seven studies investigated the association
+between SI and cancer-specific mortality27495355666870, and eight studies investigated the association
+between SI and all-cause mortality in patients with CVD 3336565861646569.
+
+Both Smith SG et al.34 and Saito et al.16 presented the results from the English Longitudinal Study of
+Ageing (ELSA). The results of Smith SG et al.34 were included in the present meta-analysis because that
+study included more complete data. However, the study by Saito et al. 16reported results of the Japan
+Gerontological Evaluation Study (JAGES); for this reason, we also included this study in the analysis.
+
+Characteristics of included studies
+Of the 50 included studies, 23 were conducted in the United States, and 27 were performed in other
+countries including the United Kingdom, Japan, Korea, and Finland, among others. Tables 1–3 and
+Tables S4–S5 present the characteristics of all included studies. In total, 1,951,661 participants were
+included in this systematic review. Sample sizes of the included studies ranged from 119 to 580,182
+participants. All participants were aged 18 years or older, and most were 50 years of age or more.
+Publication dates ranged from 1988 to 2021, and the duration of follow-up among the included studies
+ranged from 4 to 24.4 years in general populations and from 6 month to 10.8 years in patient
+populations. Three articles included only men, and nine included only women. In most cohort studies,
+controlling for confounders of conventional risk factors was carried out, including age, sex, BMI, smoking,
+and alcohol consumption. Other analyses were also conducted to adjust for physical activity, education
+level, depression, cognitive function, diabetes, hypertension, and other factors (Tables 1–3 and Tables
+S4–S5).
+
+
+                                                  Page 7/26
+Based on the Newcastle–Ottawa scale, most studies had a low risk of bias in all components. Most
+studies had a rating of 7–8 and were identified as high-quality studies, with only four studies that had a
+rating of 6 that were considered moderate-quality studies. The overall quality of the included studies was
+high.
+
+Meta-analyses of SI and all-cause mortality in the general
+population
+Thirty-one studies including 1,393,420 participants investigated the association between SI and all-cause
+mortality. The total pooled effect estimate was 1.31 (95% CI 1.23 to 1.38, P < 0.001) (Fig. 2). Substantial
+heterogeneity was observed among the included studies (I2 = 77.6, P < 0.001). Significant publication bias
+was detected using funnel plots (Figure S1A) and in Egger’s (P = 0.037) and Begg’s (P = 0.036) tests
+(Table S6), but the results were not substantially changed when applying the trim-and-fill method in terms
+of the pooled effect size after adjustment (1.22, 95% CI 1.16 to 1.29, P < 0.001). Moreover, the pooled
+effect estimate was not significantly altered by any one study in sensitivity analyses (Figure S2). Six
+studies 9 16 62 71–73 reported serial HRs and 95% CIs of all-cause mortality by SI according to different SNI
+grades (Table S7). Linear regression showed that SNI grade was correlated with the risk of all-cause
+mortality (P < 0.001), that is, the risk of mortality was significantly increased with increased degrees of SI.
+
+As shown in Table S8, significant pooled effect estimates and heterogeneity were evident within
+subgroups, but no statistically significant differences were found among subgroups. There was no
+significant difference in all-cause mortality among the five subgroups for follow-up time according to
+meta-regression (P = 0.191). Similarly, there was no significant influence from other confounding, such as
+education (P = 0.489), depression (P = 0.127), smoking (P = 0.514), drinking (P = 0.684), BMI (P = 0.091),
+ethnicity (P = 0.125), chronic disease (P = 0.501), and SI assessment methods (P = 0.172).
+
+Twenty-two studies from 18 publications reported this association in men. The pooled effect estimate
+was 1.41 (95% CI 1.26 to 1.58; I2 = 79.1%, P < 0.001; Egger’s test P = 0.005; Begg’s test P = 0.159), and 1.35
+(95% CI 1.20 to 1.51) after adjustment using the trim-and-fill method (Figure S3A and S4A). Nineteen
+studies from 15 publications examined the association between SI and all-cause mortality in women. The
+pooled effect estimate was 1.46 (95% CI 1.27 to 1.69, P < 0.001; I2 = 77.4%, P < 0.001) (Figure S3B), with
+no evidence of publication bias according to Egger’s test (P = 0.751) and Begg’s test (P = 0.484) (Figure
+S4B). No significant differences were found among male participants, female participants, and the
+overall population (Table S8).
+
+Meta-analysis of SI and cardiovascular or circulatory
+system disease mortality in the general population
+Eleven studies including 1,250,108 participants investigated the association between SI and the mortality
+risk owing to CVD or circulatory system diseases. The pooled effect estimate was 1.35 (95% CI 1.25 to
+1.45, P < 0.001) (Fig. 3). The heterogeneity among these studies was significant (I2 = 65.5%, P < 0.001). No
+evidence of publication bias was detected according to Egger’s test (P = 0.16) and Begg’s test (P = 0.592)
+                                                   Page 8/26
+(Figure S1B and Table S6). According to the results of subgroup analysis, no significant differences were
+observed for sex, country, follow-up duration, or adjustment for confounding, except for education level
+(P = 0.029; Table S9).
+
+Meta-analysis of SI and all-cause mortality in patients with
+CVD
+Eight studies including a total of 487,722 participants examined the association between SI and all-cause
+mortality in patients with CVD. The pooled effect estimate was 1.28 (95% CI 1.10 to 1.48, P = 0.001; I2 =
+64.9%, P = 0.004) (Fig. 5F). In subgroup analyses and meta-regression, we failed to identify the source of
+heterogeneity (Table S11). There was no evidence of publication bias in Egger’s (P = 0.113) and Begg’s (P
+= 0.076) tests (Table S6).
+
+
+Meta-analysis of SI and cancer mortality in the general
+population
+Ten studies examined the association between SI and risk of cancer mortality. A total of 1,156,644
+participants were analyzed, and a positive association with cancer mortality was observed (1.23, 95% CI
+1.18 to 1.27, P < 0.001) (Fig. 4). Moderate heterogeneity was found among the studies (I2 = 44.2%, P =
+0.038). There was no evidence of publication bias in Egger’s (P = 0.067) and Begg’s (P = 0.443) tests
+(Figure S1C and Table S6). Subgroup analyses did not reveal the sources of heterogeneity (Table S10).
+
+Meta-analysis of SI and all-cause mortality and cancer-specific mortality in patients with breast and
+colorectal cancer
+
+Two types of patients with cancer were included in the selected studies on the relationship between SI
+and mortality, patients with breast cancer and patients with colorectal cancer. Seven studies including
+21,913 individuals investigated the association between SI and all-cause mortality and cancer-specific
+mortality. The pooled effect estimate of all-cause mortality was 1.47 (95% CI 1.33 to 1.63, P < 0.001)
+(Fig. 5A). The pooled effect estimate of cancer-specific mortality was 1.26 (95% CI 1.04 to 1.52, P =
+0.016) (Fig. 5B). No significant heterogeneity or publication bias was found (Table S6).
+
+We further evaluated breast cancer and colorectal cancer separately. Four studies conducted among
+18,955 patients with breast cancer were analyzed. The pooled effect estimate of all-cause mortality was
+1.51 (95% CI 1.34 to 1.70, P < 0.001) with low heterogeneity (I2 = 34.6%, P = 0.190) or publication bias
+(Egger’s test P = 0.540, Begg’s test P = 1.000). The pooled effect estimate was 1.33 (95% CI 1.02 to 1.75, P
+= 0.038) for the association between SI and cancer-specific mortality (I2 = 59.5%, P = 0.042; Egger’s test P
+= 0.836, Begg’s test P = 0.806) in patients with breast cancer (Fig. 5D and Table S6). Two studies
+examined the association between SI and all-cause mortality in patients with colorectal cancer, with one
+study reporting a significant positive association (HR = 1.54, 95% CI 1.09 to 2.17); the other study found
+no association (HR = 1.27, 95% CI 0.97 to 1.66). Three studies including 2,976 patients investigated the
+                                                  Page 9/26
+association between SI and cancer-specific mortality in patients with colorectal cancer, with no significant
+results for the pooled effect estimate (1.07, 95% CI 0.96 to 1.20, P = 0.205; Fig. 5E and Table S6).
+
+
+Discussion
+Principal findings
+This systematic review and meta-analysis summarized existing evidence on the associations between SI
+and mortality from all causes, CVD, and cancer. We found a significant association of SI with increased
+risk of all three types of mortality outcomes in the general population, with the highest risk for
+cardiovascular death. Changes in all-cause mortality risk were significantly associated with SNI grade.
+Socially isolated patients with CVD and breast cancer had worse all-cause mortality, and patients with
+breast cancer and SI had a higher cancer-specific mortality.
+
+Comparisons with other studies
+A recent representative study in 20 high-, middle- and low-income countries on five continents showed
+that SI was associated with a higher risk of all-cause mortality (HR = 1.26, 95% CI 1.17 to 1.36)17. Alcaraz
+et al. also suggested that for the most isolated versus the least isolated study participants, HRs for all-
+cause mortality were 1.43 (95% CI 1.36 to 1.5)32. Those researchers generally held the view that SI is
+correlated with increased risk of mortality on a par with or greater than more traditional risk factors such
+as alcohol use, smoking, and obesity15 74. However, other studies have reported a different viewpoint.
+Emile O et al. stratified the study population according to frailty; SI was not found to be significant (1.06,
+95% CI 0.92 to 1.21) in older adults who were not frail60. Sakurai et al. also reported non-significant
+results for their socially isolated group compared with those for the non-socially isolated group in a non-
+homebound population (1.34, 95% CI 0.64 to 2.81)19. Both frailty75 and homebound status76 have been
+suggested as factors affecting mortality; potential confounding may be the reason for these results.
+Similarly, in a study by Ward et al.21, SI increased the risk of all-cause mortality in women, with HR 1.66
+(95% CI 1.08 to 2.54), but not in men (1.18, 95% CI 0.79 to 1.75). Gronewold et al.37 found a positive
+association of SI with all-cause mortality in men (2.45, 95% CI 1.54 to 3.87) but not in women (1.11, 95%
+CI 0.77 to 1.62). The prevalence of SI between men and women is very different32, and living alone
+appears to be more common in men77. Hence, the impact of SI on mortality is complex, and the variables
+affecting this relationship are mostly interrelated. Different studies may be hindered by limited statistical
+power and discrepant results produced in a single study owing to adjustment for different confounding
+factors. Compared with the above mentioned meta-analysis conducted in 201522, our meta-analysis
+included more (n = 27) recent prospective studies with a larger number of participants from more
+countries and generated pooled effect estimates based on fully adjusted effect sizes in the original
+studies; we further checked the reliability of our results in subgroup analyses and meta-regression. Thus,
+we could confirm that SI was positively correlated with all-cause mortality in the overall population and in
+both men and women.
+
+                                                   Page 10/26
+SI has been reported to have a critical role in the mechanisms of CVD incidence, progression, and
+mortality78. Smith RW et al.79 indicated that the risk of death without hospital admission was
+substantially higher in the most socially isolated group than in the least isolated group for coronary heart
+disease (1.86, 95% CI 1.63 to 2.12) and stroke (1.91, 95% CI 1.48 to 2.46). However, others have reported
+conflicting results on the association between SI and CVD mortality45 80 81. A meta-analysis in 2016 was
+the first to report an increased risk of coronary heart disease and stroke in individuals reporting SI80. In
+the present meta-analysis, our results confirmed that SI can increase cardiovascular or circulatory system
+disease mortality by 35%. The results differed between groups with or without adjustment for education
+level (P = 0.029), possibly because SI is more common among people with lower levels of education and
+those who are unemployed17. Hakulinen et al.36 found a 1.5-fold increased risk associated with SI for all-
+cause mortality after acute myocardial infarction or a stroke event. The summarized results of the
+present meta-analysis also confirmed this conclusion in patients with CVD. Elovainio et al. reported a
+significant association (1.35, 95% CI 1.25 to 1.45) between SI and cancer mortality using data from the
+UK Biobank cohort study81. However, Alcaraz et al. observed a positive association only in female
+participants and White participants in the United States32, whereas no significant association was
+observed in other studies21 45, such as reported by Ward et al. in the Irish Longitudinal Study21. Our study
+findings indicated a significant positive association (1.18, 95% CI 1.11 to 1.26) according to summarized
+data from 10 studies conducted in five countries, representing the first evidence of a relationship of SI
+with cancer mortality based on systematic review and meta-analysis.
+
+Notably, according to our results, mortality owing to cardiovascular or circulatory system diseases
+presented the highest risk associated with SI, in the general population. It is known that death in patients
+with CVD is mostly caused by an acute heart attack or stroke. The absence of immediate help in
+responding to an acute event may result in this increased risk of mortality. By contrast, in socially isolated
+patients with cancer, death is more often owing to inaccessibility of long-term medical services and basic
+care in the late stages of disease. Hence, differences in disease characteristics and requirements should
+be considered when providing social assistance to patients with SI, and the management of CVD should
+be given high priority.
+
+In the Nurses’ Health Study among 2835 postmenopausal women with breast cancer, Kroenke et al.
+found that socially isolated women, i.e., those with small social networks, were twice as likely to die of
+breast cancer than socially integrated women49. However, in the Women’s Health Initiative Study, Kroenke
+et al. found that associations between social networks and mortality outcomes depended on levels of
+social support and the burden in relationships, and a larger social network was related to greater mortality
+among women82. Accordingly, the difference may be explained by the degree of isolation or stress
+experienced by women in their social roles. Regardless of this, we summarized four studies including
+18,955 patients with breast cancer; the results showed that SI increased the risk of all-cause (1.51, 95% CI
+1.34 to 1.70) and cancer-specific mortality (1.33, 95% CI 1.02 to 1.75). However, the different impacts of
+SI and social stress on the risk of mortality in patients with breast cancer must be further analyzed in
+large cohort studies. Few studies have investigated the impact of SI on outcomes in patients with
+                                                  Page 11/26
+colorectal cancer, and these results were also inconsistent83,68. We did not find an association between SI
+and cancer-specific mortality in patients with colorectal cancer, but the validity of our finding is limited by
+the small number of original studies. From the perspective of risk factors, breast cancer is more closely
+related to women’s psychological factors, SI, and social stress84 85 and colorectal cancer is more closely
+related to dietary and physical activity factors86 87.
+Mechanisms
+Several mechanisms of SI may influence the risk of mortality. First, in terms of physiological factors,
+individuals who are socially isolated may show elevated activation of the hypothalamic–pituitary–
+adrenal axis, an increased chronic stress response, elevated blood pressure, and higher levels of serum
+cortisol13. Higher levels of inflammatory markers like C-reactive protein and fibrinogen, are closely
+associated with CVD and mortality88. Second, in terms of psychological factors, studies have shown that
+people who are socially isolated are more likely to be depressed or suicidal89. Third, in terms of
+behavioral factors, harmful behaviors associated with increased mortality are more common among
+socially isolated individuals. People who are socially isolated are more likely to smoke, drink alcohol, and
+make poor dietary choices. These individuals are less likely to exercise regularly12 and are less likely to
+adhere to prescription medications.90. Finally, in terms of social factors, socially isolated individuals are
+less likely to receive emergency and routine medical care owing to their smaller social network if they
+need help and have no means of transportation90. Additionally, Bower et al.91 reported systematic
+upregulation of multiple prometastatic molecular processes in primary breast tumors among socially
+isolated patients with breast cancer. SI was found to be associated with upregulation of large sets of
+genes involved in epithelial–mesenchymal transition and M2 macrophage polarization as well as
+increased density of lymphatic vessels in the primary tumor and its microenvironment. These processes
+are associated with enhanced tumor cell migration, invasion, and metastasis. Their study also reported
+that the quality of medical services provided by health care professionals to socially isolated patients is
+poor. Health care professionals believe that it is difficult and time-consuming to treat this group, which
+may exacerbate their poor health outcomes92.
+
+Strengths and limitations
+To the best of our knowledge, this was the first study to comprehensively evaluate the association
+between SI and mortality from all causes, CVD, and cancer. The strengths of the study include the
+following. 1) Owing to the prospective design of the included studies, the influence of recall bias and
+selection bias were effectively avoided. 2) The summarized analyses included the largest number of
+participants to date. 3) The association between SI and cancer mortality was systematically reviewed for
+the first time, as was the relationship between SI and mortality in patients with CVD and cancer. 4)
+Potential confounding was well controlled because only the effect sizes from fully adjusted models in the
+original studies were included. 5) Most included studies were of high quality, with a low risk of bias,
+which further lends confidence regarding the reliability of the current pooled results.
+
+
+                                                   Page 12/26
+Our meta-analysis has some limitations that also should be mentioned. 1) There was a large number of
+internal adjustment factors in the original studies, and adjustment factors varied greatly among studies.
+The source of heterogeneity is complex and difficult to trace. 2) Although many confounders had been
+adjusted in the original studies, there were still potential unknown confounders. 3) The definition of SI
+was not completely consistent among studies, and the instruments used to evaluate SI differed, which
+may affect the accuracy of the meta-analysis results. 4) Most included studies were from high-income
+countries; additional results from regions not covered in the included studies are required to more
+comprehensively understand this topic. 5) Since early deaths were not excluded in the original study,
+which may confound the relationship between social isolation and mortality in the original study
+
+
+Conclusions, Policy Implications, And Future Research
+We demonstrated that SI is positively associated with mortality from all causes, cardiovascular or
+circulatory diseases, and cancer. The highest mortality risk, that of CVD, requires special attention in
+socially isolated populations. SI may be exacerbated by post-cancer or CVD stress and less social contact
+as well as limited access to care, especially informal care from friends and family. Adding SI to the list of
+public health concerns is realistic and rational. Strategies are urgently needed to address this problem,
+such as raising awareness about the impact of SI on health among health care professionals and the
+general public. Additionally, developing innovative technology-based interventions to mobilize resources
+from family members and community networks to address SI is important, as is developing improved
+methods to identify SI. Further research is needed to provide clearer guidance regarding interventions
+targeting patients with CVD and breast cancer.
+
+
+Declarations
+Acknowledgment
+
+We thank Analisa Avila, MPH, ELS, of Liwen Bianji (Edanz) (www.liwenbianji.cn) for editing the language
+of a draft of this manuscript.
+
+Author contributions. FW and YG contributed equally to this work. MW and YZ are joint corresponding
+authors. FW and MW conceived the idea for the review. MW and FW designed, supervise and coordinated
+the study. YZ gave crucial intellectual input. YG, ZH and YY searched the literature, extracted data, and
+assessed risk of bias. ZL, BP, YC, YW, JY and YG coded the statistical analysis, figures, and appendix in
+collaboration with XJ. YG, FW and MW interpreted the data. YG and FW drafted the manuscript. FW
+obtained funding. All authors have read and approved the final manuscript. The corresponding author
+attests that all listed authors meet authorship criteria and that no others meeting the criteria have been
+omitted. FW and MW are the guarantors of this manuscript.
+
+Competing interests. The authors declare no conflict of interest.
+
+
+
+                                                  Page 13/26
+References
+ 1. House JS, Landis KR, Umberson D. Social relationships and health. Science 1988;241(4865):540–5.
+    doi: 10.1126/science.3399889 [published Online First: 1988/07/29]
+ 2. (WHO) WHO. World Report on Ageing and Health 2015 [Available from:
+    https://apps.who.int/iris/handle/10665/186463.
+ 3. Saito M, Aida J, Cable N, et al. Cross-national comparison of social isolation and mortality among
+    older adults: A 10-year follow-up study in Japan and England. Geriatrics and Gerontology
+   International 2021;21(2):209–14. doi: 10.1111/ggi.14118
+ 4. Kraav SL, Awoyemi O, Junttila N, et al. The effects of loneliness and social isolation on all-cause,
+    injury, cancer, and CVD mortality in a cohort of middle-aged Finnish men. A prospective study. Aging
+   & mental health 2020:1–10. doi: 10.1080/13607863.2020.1830945
+ 5. Smith SG, Jackson SE, Kobayashi LC, et al. Social isolation, health literacy, and mortality risk:
+   Findings from the English Longitudinal Study of Ageing. Health Psychology 2018;37(2):160–69. doi:
+   10.1037/hea0000541
+ 6. Yang YC, McClintock MK, Kozloski M, et al. Social isolation and adult mortality: the role of chronic
+   inflammation and sex differences. Journal of health and social behavior 2013;54(2):183–203. doi:
+   10.1177/0022146513485244
+ 7. Berkman LF, Syme SL. Social networks, host resistance, and mortality: a nine-year follow-up study of
+    Alameda County residents. American journal of epidemiology 1979;109(2):186–204. doi:
+   10.1093/oxfordjournals.aje.a112674 [published Online First: 1979/02/01]
+ 8. Gilmour H, Ramage-Morin PL. Social isolation and mortality among Canadian seniors. Health reports
+   2020;31(3):27–38. doi: 10.25318/82-003-x202000300003-eng [published Online First: 2020/07/10]
+ 9. Laugesen K, Baggesen LM, Schmidt SAJ, et al. Social isolation and all-cause mortality: a population-
+    based cohort study in Denmark. Scientific reports 2018;8(1):4731. doi: 10.1038/s41598-018-22963-w
+   [published Online First: 2018/03/20]
+10. Tsuji T, Saito M, Ikeda T, et al. Change in the prevalence of social isolation among the older
+   population from 2010 to 2016: A repeated cross-sectional comparative study of Japan and England.
+   Archives of gerontology and geriatrics 2020;91:104237. doi: 10.1016/j.archger.2020.104237
+   [published Online First: 2020/08/31]
+11. Andrew MK, Keefe JM. Social vulnerability from a social ecology perspective: a cohort study of older
+    adults from the National Population Health Survey of Canada. BMC Geriatr 2014;14:90. doi:
+   10.1186/1471-2318-14-90 [published Online First: 2014/08/19]
+12. Malcolm M, Frost H, Cowie J. Loneliness and social isolation causal association with health-related
+   lifestyle risk in older adults: a systematic review and meta-analysis protocol. Systematic reviews
+   2019;8(1):48. doi: 10.1186/s13643-019-0968-x [published Online First: 2019/02/09]
+13. Eisenberger NI, Taylor SE, Gable SL, et al. Neural pathways link social support to attenuated
+   neuroendocrine stress responses. NeuroImage 2007;35(4):1601-12. doi:
+
+                                                 Page 14/26
+   10.1016/j.neuroimage.2007.01.038 [published Online First: 2007/03/31]
+14. Hodgson S, Watts I, Fraser S, et al. Loneliness, social isolation, cardiovascular disease and mortality:
+   a synthesis of the literature and conceptual framework. Journal of the Royal Society of Medicine
+   2020;113(5):185–92. doi: 10.1177/0141076820918236 [published Online First: 2020/05/15]
+15. Pantell M, Rehkopf D, Jutte D, et al. Social isolation: a predictor of mortality comparable to traditional
+    clinical risk factors. American journal of public health 2013;103(11):2056–62. doi:
+   10.2105/ajph.2013.301261 [published Online First: 2013/09/14]
+16. Saito M, Aida J, Cable N, et al. Cross-national comparison of social isolation and mortality among
+    older adults: A 10-year follow-up study in Japan and England. Geriatrics & gerontology international
+   2021;21(2):209–14. doi: 10.1111/ggi.14118 [published Online First: 2020/12/23]
+17. Naito R, Leong DP, Bangdiwala SI, et al. Impact of social isolation on mortality and morbidity in 20
+   high-income, middle-income and low-income countries in five continents. BMJ global health
+   2021;6(3) doi: 10.1136/bmjgh-2020-004124 [published Online First: 2021/03/24]
+18. Lennartsson C, Rehnberg J, Dahlberg L. The association between loneliness, social isolation and all-
+   cause mortality in a nationally representative sample of older women and men. Aging & mental
+   health 2021:1–8. doi: 10.1080/13607863.2021.1976723 [published Online First: 2021/09/23]
+19. Sakurai R, Yasunaga M, Nishi M, et al. Co-existence of social isolation and homebound status
+    increase the risk of all-cause mortality. International psychogeriatrics 2019;31(5):703–11. doi:
+   10.1017/s1041610218001047 [published Online First: 2018/07/20]
+20. Berkman LF, Melchior M, Chastang JF, et al. Social integration and mortality: a prospective study of
+   French employees of Electricity of France-Gas of France: the GAZEL Cohort. American journal of
+   epidemiology 2004;159(2):167–74. doi: 10.1093/aje/kwh020 [published Online First: 2004/01/14]
+21. Ward M, May P, Normand C, et al. Mortality risk associated with combinations of loneliness and
+   social isolation. Findings from The Irish Longitudinal Study on Ageing (TILDA). Age and ageing
+   2021;50(4):1329–35. doi: 10.1093/ageing/afab004 [published Online First: 2021/02/12]
+22. Holt-Lunstad J, Smith TB, Baker M, et al. Loneliness and social isolation as risk factors for mortality:
+   a meta-analytic review. Perspectives on psychological science: a journal of the Association for
+   Psychological Science 2015;10(2):227–37. doi: 10.1177/1745691614568352 [published Online
+   First: 2015/04/25]
+23. Moher D, Liberati A, Tetzlaff J, et al. Preferred reporting items for systematic reviews and meta-
+   analyses: the PRISMA statement. PLoS Med 2009;6(7):e1000097. doi:
+   10.1371/journal.pmed.1000097 [published Online First: 2009/07/22]
+24. Innes K, Hooper J, Bramley M, et al. Creation of a clinical classification. International statistical
+   classification of diseases and related health problems–10th revision, Australian modification (ICD-
+   10-AM). Health information management: journal of the Health Information Management
+   Association of Australia 1997;27(1):31–8. [published Online First: 1997/02/06]
+25. ICD-9-CM. International Classification of Diseases, 9th revision, Clinical Modification. 3d edition,
+   volumes 1, 2 and 3. Official authorized addendum effective October 1, 1990–HCFA. Journal
+                                                  Page 15/26
+   (American Medical Record Association) 1990;61(8):suppl 1–35. [published Online First: 1990/07/08]
+26. Koh-Bell A, Chan J, Mann AK, et al. Social isolation, inflammation, and cancer mortality from the
+   National Health and Nutrition Examination Survey - a study of 3,360 women. BMC public health
+   2021;21(1):1289. doi: 10.1186/s12889-021-11352-0 [published Online First: 2021/07/03]
+27. Kroenke CH, Michael YL, Poole EM, et al. Postdiagnosis social networks and breast cancer mortality
+    in the After Breast Cancer Pooling Project. Cancer 2017;123(7):1228–37. doi: 10.1002/cncr.30440
+28. Kobayashi E, Fujiwara Y, Fukaya T, et al. [Social support availability and psychological well-being
+   among the socially isolated elderly. Differences by living arrangement and gender]. [Nihon koshu
+   eisei zasshi] Japanese journal of public health 2011;58(6):446 – 56. [published Online First:
+   2011/10/06]
+29. Saito M, Kondo K, Ojima T, et al. [Criteria for social isolation based on associations with health
+   indicators among older people. A 10-year follow-up of the Aichi Gerontological Evaluation Study].
+   [Nihon koshu eisei zasshi] Japanese journal of public health 2015;62(3):95–105. doi:
+   10.11236/jph.62.3_95 [published Online First: 2015/06/16]
+30. Stang A. Critical evaluation of the Newcastle-Ottawa scale for the assessment of the quality of
+    nonrandomized studies in meta-analyses. Eur J Epidemiol 2010;25(9):603–5. doi: 10.1007/s10654-
+   010-9491-z [published Online First: 2010/07/24]
+31. Wells GA, Shea B, O’Connell D, et al. The Newcastle-Ottawa Scale (NOS) for assessing the quality of
+   nonrandomised studies in meta-analyses: Oxford, 2000.
+32. Alcaraz KI, Eddens KS, Blase JL, et al. Social Isolation and Mortality in US Black and White Men and
+    Women. American journal of epidemiology 2019;188(1):102–09. doi: 10.1093/aje/kwy231
+   [published Online First: 2018/10/17]
+33. Yu B, Steptoe A, Chen LJ, et al. Social Isolation, Loneliness, and All-Cause Mortality in Patients With
+   Cardiovascular Disease: A 10-Year Follow-up Study. Psychosomatic medicine 2020;82(2):208–14.
+   doi: 10.1097/psy.0000000000000777 [published Online First: 2019/12/17]
+34. Smith SG, Jackson SE, Kobayashi LC, et al. Social isolation, health literacy, and mortality risk:
+   Findings from the English Longitudinal Study of Ageing. Health psychology: official journal of the
+   Division of Health Psychology, American Psychological Association 2018;37(2):160–69. doi:
+   10.1037/hea0000541 [published Online First: 2017/11/28]
+35. Fleisch Marcus A, Illescas AH, Hohl BC, et al. Relationships between social isolation, neighborhood
+   poverty, and cancer mortality in a population-based study of US adults. PloS one
+   2017;12(3):e0173370. doi: 10.1371/journal.pone.0173370 [published Online First: 2017/03/09]
+36. Hakulinen C, Pulkki-Råback L, Virtanen M, et al. Social isolation and loneliness as risk factors for
+   myocardial infarction, stroke and mortality: UK Biobank cohort study of 479 054 men and women.
+   Heart (British Cardiac Society) 2018;104(18):1536–42. doi: 10.1136/heartjnl-2017-312663
+   [published Online First: 2018/03/29]
+37. Gronewold J, Kropp R, Lehmann N, et al. Association of social relationships with incident
+   cardiovascular events and all-cause mortality. Heart (British Cardiac Society) 2020;106(17):1317–23.
+                                                 Page 16/26
+   doi: 10.1136/heartjnl-2019-316250 [published Online First: 2020/03/14]
+38. Kraav SL, Awoyemi O, Junttila N, et al. The effects of loneliness and social isolation on all-cause,
+   injury, cancer, and CVD mortality in a cohort of middle-aged Finnish men. A prospective study. Aging
+   & mental health 2021;25(12):2219–28. doi: 10.1080/13607863.2020.1830945 [published Online
+   First: 2021/05/04]
+39. Crowe CL, Domingue BW, Graf GH, et al. Associations of Loneliness and Social Isolation With Health
+    Span and Life Span in the U.S. Health and Retirement Study. J Gerontol A Biol Sci Med Sci
+   2021;76(11):1997–2006. doi: 10.1093/gerona/glab128 [published Online First: 2021/05/09]
+40. Elovainio M, Hakulinen C, Pulkki-Raback L, et al. Contribution of risk factors to excess mortality in
+   isolated and lonely individuals: an analysis of data from the UK Biobank cohort study. Lancet Public
+   Health 2017;2(6):e260-e66. doi: 10.1016/S2468-2667(17)30075-0 [published Online First:
+   2017/06/20]
+41. Keller BK, Magnuson TM, Cernin PA, et al. The significance of social network in a geriatric
+    assessment population. Aging clinical and experimental research 2003;15(6):512–7. doi:
+   10.1007/bf03327375 [published Online First: 2004/02/13]
+42. Tilvis RS, Routasalo P, Karppinen H, et al. Social isolation, social activity and loneliness as survival
+   indicators in old age; A nationwide survey with a 7-year follow-up. European Geriatric Medicine
+   2012;3(1):18–22. doi: 10.1016/j.eurger.2011.08.004
+43. Drageset J, Eide GE, Kirkevold M, et al. Emotional loneliness is associated with mortality among
+   mentally intact nursing home residents with and without cancer: a five-year follow-up study. Journal
+   of clinical nursing 2013;22(1–2):106–14. doi: 10.1111/j.1365-2702.2012.04209.x [published Online
+   First: 2012/08/14]
+44. Maier H, Smith J. Psychological predictors of mortality in old age. The journals of gerontology Series
+   B, Psychological sciences and social sciences 1999;54(1):P44-54. doi: 10.1093/geronb/54b.1.p44
+   [published Online First: 1999/02/06]
+45. Eng PM, Rimm EB, Fitzmaurice G, et al. Social ties and change in social ties in relation to subsequent
+   total and cause-specific mortality and coronary heart disease incidence in men. American journal of
+   epidemiology 2002;155(8):700–9. doi: 10.1093/aje/155.8.700 [published Online First: 2002/04/12]
+46. Greenfield TK, Rehm J, Rogers JD. Effects of depression and social integration on the relationship
+    between alcohol consumption and all-cause mortality. Addiction (Abingdon, England)
+   2002;97(1):29–38. doi: 10.1046/j.1360-0443.2002.00065.x [published Online First: 2002/03/16]
+47. Heffner KL, Waring ME, Roberts MB, et al. Social isolation, C-reactive protein, and coronary heart
+    disease mortality among community-dwelling adults. Social science & medicine (1982)
+   2011;72(9):1482–8. doi: 10.1016/j.socscimed.2011.03.016 [published Online First: 2011/04/16]
+48. Kaplan GA, Salonen JT, Cohen RD, et al. Social connections and mortality from all causes and from
+   cardiovascular disease: prospective evidence from eastern Finland. American journal of
+   epidemiology 1988;128(2):370–80. doi: 10.1093/oxfordjournals.aje.a114977 [published Online First:
+   1988/08/01]
+
+                                                  Page 17/26
+49. Kroenke CH, Kubzansky LD, Schernhammer ES, et al. Social networks, social support, and survival
+    after breast cancer diagnosis. Journal of clinical oncology: official journal of the American Society of
+   Clinical Oncology 2006;24(7):1105–11. doi: 10.1200/jco.2005.04.2846 [published Online First:
+   2006/03/01]
+50. Saito M, Kondo N, Kondo K, et al. Gender differences on the impacts of social exclusion on mortality
+   among older Japanese: AGES cohort study. Social science & medicine (1982) 2012;75(5):940–5. doi:
+   10.1016/j.socscimed.2012.04.006 [published Online First: 2012/06/05]
+51. Schoenbach VJ, Kaplan BH, Fredman L, et al. Social ties and mortality in Evans County, Georgia.
+    American journal of epidemiology 1986;123(4):577–91. doi: 10.1093/oxfordjournals.aje.a114278
+   [published Online First: 1986/04/01]
+52. Seeman TE, Berkman LF, Kohout F, et al. Intercommunity variations in the association between social
+    ties and mortality in the elderly. A comparative analysis of three communities. Annals of
+   epidemiology 1993;3(4):325–35. doi: 10.1016/1047-2797(93)90058-c [published Online First:
+   1993/07/01]
+53. Kraav SL, Lehto SM, Kauhanen J, et al. Loneliness and social isolation increase cancer incidence in a
+    cohort of Finnish middle-aged men. A longitudinal study. Psychiatry research 2021;299:113868. doi:
+   10.1016/j.psychres.2021.113868 [published Online First: 2021/03/29]
+54. Stringhini S, Berkman L, Dugravot A, et al. Socioeconomic status, structural and functional measures
+    of social support, and mortality: The British Whitehall II Cohort Study, 1985–2009. American journal
+   of epidemiology 2012;175(12):1275–83. doi: 10.1093/aje/kwr461 [published Online First:
+   2012/04/27]
+55. Beasley JM, Newcomb PA, Trentham-Dietz A, et al. Social networks and survival after breast cancer
+    diagnosis. Journal of cancer survivorship: research and practice 2010;4(4):372–80. doi:
+   10.1007/s11764-010-0139-5 [published Online First: 2010/07/24]
+56. Murberg TA. Long-term effect of social relationships on mortality in patients with congestive heart
+    failure. International journal of psychiatry in medicine 2004;34(3):207–17. doi: 10.2190/gkj2-p8bd-
+   v59x-mjnq [published Online First: 2005/01/26]
+57. Beller J, Wagner A. Loneliness, social isolation, their synergistic interaction, and mortality. Health
+   psychology: official journal of the Division of Health Psychology, American Psychological
+   Association 2018;37(9):808–13. doi: 10.1037/hea0000605 [published Online First: 2018/08/24]
+58. Manemann SM, Chamberlain AM, Roger VL, et al. Perceived Social Isolation and Outcomes in
+   Patients With Heart Failure. Journal of the American Heart Association 2018;7(11) doi:
+   10.1161/jaha.117.008069 [published Online First: 2018/05/26]
+59. Yang YC, McClintock MK, Kozloski M, et al. Social isolation and adult mortality: the role of chronic
+    inflammation and sex differences. Journal of health and social behavior 2013;54(2):183–203. doi:
+   10.1177/0022146513485244 [published Online First: 2013/05/09]
+60. Hoogendijk EO, Smit AP, van Dam C, et al. Frailty Combined with Loneliness or Social Isolation: An
+    Elevated Risk for Mortality in Later Life. Journal of the American Geriatrics Society
+
+                                                  Page 18/26
+   2020;68(11):2587–93. doi: 10.1111/jgs.16716 [published Online First: 2020/07/24]
+61. Kreibig SD, Whooley MA, Gross JJ. Social integration and mortality in patients with coronary heart
+   disease: findings from the Heart and Soul Study. Psychosomatic medicine 2014;76(8):659–68. doi:
+   10.1097/psy.0000000000000100 [published Online First: 2014/09/30]
+62. Chan A, Raman P, Ma S, et al. Loneliness and all-cause mortality in community-dwelling elderly
+   Singaporeans. Demographic Research 2015;32:1361–82. doi: 10.4054/DemRes.2015.32.49
+63. Youm Y, Baldina E, Baek J. All-cause mortality and three aspects of social relationships: an eight-year
+   follow-up of older adults from one entire Korean village. Scientific reports 2021;11(1):465. doi:
+   10.1038/s41598-020-80684-5 [published Online First: 2021/01/13]
+64. Rutledge T, Kenkre TS, Thompson DV, et al. Psychosocial predictors of long-term mortality among
+    women with suspected myocardial ischemia: the NHLBI-sponsored Women's Ischemia Syndrome
+   Evaluation. Journal of behavioral medicine 2016;39(4):687–93. doi: 10.1007/s10865-016-9737-7
+   [published Online First: 2016/03/28]
+65. Jenkinson CM, Madeley RJ, Mitchell JR, et al. The influence of psychosocial factors on survival after
+   myocardial infarction. Public health 1993;107(5):305–17. doi: 10.1016/s0033-3506(05)80122-2
+   [published Online First: 1993/09/01]
+66. Kroenke CH, Quesenberry C, Kwan ML, et al. Social networks, social support, and burden in
+   relationships, and mortality after breast cancer diagnosis in the Life After Breast Cancer
+   Epidemiology (LACE) study. Breast cancer research and treatment 2013;137(1):261–71. doi:
+   10.1007/s10549-012-2253-8 [published Online First: 2012/11/13]
+67. Pinheiro LC, Reshetnyak E, Akinyemiju T, et al. Social determinants of health and cancer mortality in
+   the Reasons for Geographic and Racial Differences in Stroke (REGARDS) cohort study. Cancer
+   2022;128(1):122–30. doi: 10.1002/cncr.33894 [published Online First: 2021/09/04]
+68. Sarma EA, Kawachi I, Poole EM, et al. Social integration and survival after diagnosis of colorectal
+   cancer. Cancer 2018;124(4):833–40. doi: 10.1002/cncr.31117 [published Online First: 2017/11/22]
+69. Rutledge T, Reis SE, Olson M, et al. Social networks are associated with lower mortality rates among
+   women with suspected coronary disease: the National Heart, Lung, and Blood Institute-Sponsored
+   Women's Ischemia Syndrome Evaluation study. Psychosomatic medicine 2004;66(6):882–8. doi:
+   10.1097/01.psy.0000145819.94041.52 [published Online First: 2004/11/27]
+70. Kroenke CH, Paskett ED, Cené CW, et al. Prediagnosis social support, social integration, living status,
+   and colorectal cancer mortality in postmenopausal women from the women's health initiative.
+   Cancer 2020;126(8):1766–75. doi: 10.1002/cncr.32710 [published Online First: 2020/01/24]
+71. Pantell M, Rehkopf D, Jutte D, et al. Social isolation: a predictor of mortality comparable to traditional
+   clinical risk factors. American journal of public health 2013;103(11):2056–62.
+72. Berkman LF, Melchior M, Chastang JF, et al. Social Integration and Mortality: A Prospective Study of
+   French Employees of Electricity of France-Gas of France: The GAZEL Cohort. American Journal of
+   Epidemiology 2004;159(2):167–74. doi: 10.1093/aje/kwh020
+
+
+                                                 Page 19/26
+73. Eng PM, Rimm EB, Fitzmaurice G, et al. Social ties and change in social ties in relation to subsequent
+    total and cause-specific mortality and coronary heart disease incidence in men. American Journal of
+   Epidemiology 2002;155(8):700–09. doi: 10.1093/aje/155.8.700
+74. Leigh-Hunt N, Bagguley D, Bash K, et al. An overview of systematic reviews on the public health
+    consequences of social isolation and loneliness. Public health 2017;152:157 – 71. doi:
+   10.1016/j.puhe.2017.07.035 [published Online First: 2017/09/16]
+75. Hoogendijk EO, Afilalo J, Ensrud KE, et al. Frailty: implications for clinical practice and public health.
+   Lancet 2019;394(10206):1365–75. doi: 10.1016/s0140-6736(19)31786-6 [published Online First:
+   2019/10/15]
+76. Cohen-Mansfield J, Shmotkin D, Hazan H. The effect of homebound status on older persons. J Am
+   Geriatr Soc 2010;58(12):2358–62. doi: 10.1111/j.1532-5415.2010.03172.x [published Online First:
+   2010/11/23]
+77. Kandler U, Meisinger C, Baumert J, et al. Living alone is a risk factor for mortality in men but not
+    women from the general population: a prospective cohort study. BMC Public Health 2007;7:335. doi:
+   10.1186/1471-2458-7-335 [published Online First: 2008/03/14]
+78. Strike PC, Steptoe A. Psychosocial factors in the development of coronary artery disease. Prog
+   Cardiovasc Dis 2004;46(4):337–47. doi: 10.1016/j.pcad.2003.09.001 [published Online First:
+   2004/02/13]
+79. Smith RW, Barnes I, Green J, et al. Social isolation and risk of heart disease and stroke: analysis of
+   two large UK prospective studies. Lancet Public Health 2021;6(4):e232-e39. doi: 10.1016/s2468-
+   2667(20)30291-7 [published Online First: 2021/03/05]
+80. Valtorta NK, Kanaan M, Gilbody S, et al. Loneliness and social isolation as risk factors for coronary
+   heart disease and stroke: systematic review and meta-analysis of longitudinal observational studies.
+   Heart (British Cardiac Society) 2016;102(13):1009–16. doi: 10.1136/heartjnl-2015-308790
+   [published Online First: 2016/04/20]
+81. Elovainio M, Hakulinen C, Pulkki-Råback L, et al. Contribution of risk factors to excess mortality in
+   isolated and lonely individuals: an analysis of data from the UK Biobank cohort study. Lancet Public
+   Health 2017;2(6):e260-e66. doi: 10.1016/s2468-2667(17)30075-0 [published Online First:
+   2017/06/20]
+82. Kroenke CH, Michael Y, Tindle H, et al. Social networks, social support and burden in relationships,
+    and mortality after breast cancer diagnosis. Breast cancer research and treatment 2012;133(1):375–
+   85. doi: 10.1007/s10549-012-1962-3 [published Online First: 2012/02/15]
+83. Ell K, Nishimoto R, Mediansky L, et al. Social relations, social support and survival among patients
+   with cancer. J Psychosom Res 1992;36(6):531–41. doi: 10.1016/0022-3999(92)90038-4 [published
+   Online First: 1992/09/01]
+84. Social isolation linked to higher mortality rates in breast cancer. Nurs Stand 2017;31(20):16. doi:
+   10.7748/ns.31.20.16.s18 [published Online First: 2017/01/12]
+
+
+                                                  Page 20/26
+85. Ganz PA. Psychological and social aspects of breast cancer. Oncology (Williston Park)
+    2008;22(6):642-6, 50; discussion 50, 53. [published Online First: 2008/06/20]
+86. Baena R, Salinas P. Diet and colorectal cancer. Maturitas 2015;80(3):258–64. doi:
+    10.1016/j.maturitas.2014.12.017 [published Online First: 2015/01/27]
+87. Ho M, Ho JWC, Fong DYT, et al. Effects of dietary and physical activity interventions on generic and
+    cancer-specific health-related quality of life, anxiety, and depression in colorectal cancer survivors: a
+    randomized controlled trial. J Cancer Surviv 2020;14(4):424–33. doi: 10.1007/s11764-020-00864-0
+    [published Online First: 2020/02/20]
+88. Hänsel A, Hong S, Cámara RJ, et al. Inflammation as a psychophysiological biomarker in chronic
+    psychosocial stress. Neuroscience and biobehavioral reviews 2010;35(1):115–21. doi:
+    10.1016/j.neubiorev.2009.12.012 [published Online First: 2009/12/23]
+89. Chang EC, Chang OD, Lucas AG, et al. Depression, Loneliness, and Suicide Risk among Latino
+    College Students: A Test of a Psychosocial Interaction Model. Social work 2019;64(1):51–60. doi:
+    10.1093/sw/swy052 [published Online First: 2018/11/06]
+90. Steptoe A, Shankar A, Demakakos P, et al. Social isolation, loneliness, and all-cause mortality in older
+    men and women. Proceedings of the National Academy of Sciences of the United States of America
+    2013;110(15):5797–801. doi: 10.1073/pnas.1219686110 [published Online First: 2013/03/27]
+91. Bower JE, Shiao SL, Sullivan P, et al. Prometastatic Molecular Profiles in Breast Tumors From
+    Socially Isolated Women. JNCI Cancer Spectr 2018;2(3):pky029. doi: 10.1093/jncics/pky029
+    [published Online First: 2018/07/31]
+92. Cacioppo JT, Hawkley LC, Berntson GGJCdips. The anatomy of loneliness. 2003;12(3):71–74.
+
+
+Tables
+Tables 1-3 are in the supplementary files section.
+
+
+Figures
+
+
+
+
+                                                  Page 21/26
+Figure 1
+
+Flow diagram of study selection.
+
+
+
+
+                                   Page 22/26
+Figure 2
+
+Association between social isolation and risk of all-cause mortality. Diamond represents the pooled effect
+estimates from random effect model.
+
+
+
+
+                                                Page 23/26
+Figure 3
+
+Association between social isolation and risk of cardiovascular or circulatory system diseases mortality.
+
+
+
+
+                                                Page 24/26
+Figure 4
+
+Association between social isolation and risk of cancer mortality.
+
+
+
+
+                                                Page 25/26
+Figure 5
+
+Association between social isolation and all-cause mortality or cancer-specific mortality in patients with
+CVD or cancer. A. Association between social isolation and all-cause mortality in cancer patients; B.
+Association between social isolation and cancer-specific mortality in cancer patients; C. Association
+between social isolation and all-cause mortality in breast cancer patients; D. Association between social
+isolation and cancer-specific mortality in breast cancer patients; E. Association between social isolation
+and cancer-specific mortality in colorectal cancer patients; F. Association between social isolation and all-
+cause mortality in patients with cardiovascular disease.
+
+
+Supplementary Files
+This is a list of supplementary files associated with this preprint. Click to download.
+
+    Tables.pdf
+    SupplementaryFigurelegends.docx
+    SupplementaryMaterials.pdf
+
+
+
+
+                                                  Page 26/26
+

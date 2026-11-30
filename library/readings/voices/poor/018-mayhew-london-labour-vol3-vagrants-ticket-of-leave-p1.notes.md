@@ -1,0 +1,9 @@
+# Footer: Mayhew, London Labour vol. 3, "London Vagrants" (p1)
+
+**Skimmed or not tellable.** I read the whole chunk (lines 1 to 1735). The returned convict's statement stops at "He said:--" on the last line, so his words fall in the next chunk; I recorded only the investigator's framing of him. The Ages of Applicants and occupation tables were skipped as data, except where prose explains them.
+
+**Where the editor's voice shapes the wording.** The narration is Mayhew's throughout, and the statements are written up by his investigators, who address the reader as "you". Dialect spelling ("runned", "sweared") is the writer's rendering, copied as printed. The "_s._" and "_l._" markup is kept, so quotes show it. Hard line-wraps mean a few quotes span two lines; the checker accepted them.
+
+**Where the schema was clumsy.** `people` does not separate who is spoken about from who speaks when the speaker is also the subject, so I used `_voice` tags. `agency` fits a statement poorly when the speaker recalls himself as a child. The carpet-weaver's statement is one unbroken paragraph of about 230 lines, so its `ref` is the paragraph's opening words. One record first used `household` where the vocabulary needs `householder`; the checker caught it and I fixed it.
+
+**Most surprising.** Three of the voices (a carpet-weaver, a farm labourer and a lad of eighteen) argue against the frame in their own terms. The carpet-weaver offers his handwriting as proof he was "not brought up to a bad life", the skill Mayhew calls morally empty. The lad says he and his friends read Jack Sheppard aloud and admired him, where Knapp's report says the youths "never knew them love reading". The frame never sets these against each other. Of 59 records, 43 are first-person speech by poor people or children; 9 more are others' speech reported by them or by the narrator.

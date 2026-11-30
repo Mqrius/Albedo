@@ -1,0 +1,1013 @@
+SOURCE: Sleep and allostatic load: A systematic review and meta-analysis (Christensen 2022)
+FETCHED-FROM: https://opinvisindi.is/bitstreams/8938082e-8493-4c41-b838-75eda76a72ef/download
+MATCHED-AS: Sleep and allostatic load: A systematic review and meta-analysis (2022) https://doi.org/10.1016/j.smrv.2022.101650
+
+                                                                 Sleep Medicine Reviews 64 (2022) 101650
+
+
+
+                                                            Contents lists available at ScienceDirect
+
+
+                                                           Sleep Medicine Reviews
+                                               journal homepage: www.elsevier.com/locate/smrv
+
+
+CLINICAL REVIEW
+
+Sleep and allostatic load: A systematic review and meta-analysis
+Dinne S. Christensen a, b, Robert Zachariae a, b, Ali Amidi a, b, c, Lisa M. Wu a, b, d, *
+a
+  Unit for Psychooncology and Health Psychology, Department of Psychology and Behavioural Sciences, Aarhus University, Aarhus, Denmark
+b
+  Department of Oncology, Aarhus University Hospital, Aarhus, Denmark
+c
+  Department of Psychology and Behavioural Sciences, Aarhus University, Aarhus, Denmark
+d
+  Aarhus Institute of Advanced Studies, Aarhus University, Aarhus, Denmark
+
+
+
+
+a r t i c l e i n f o                                 s u m m a r y
+
+Article history:                                      The detrimental effects of sleep disturbances on health and wellbeing are well-established but not fully
+Received 10 October 2021                              understood. The allostatic load model has been suggested as a framework for understanding the adverse
+Received in revised form                              effects of sleep disturbances. We conducted a systematic review and meta-analysis to examine the as-
+21 April 2022
+                                                      sociations of sleep disturbance and sleep duration with allostatic load. PubMed, PsycINFO, Embase, and
+Accepted 21 May 2022
+Available online 28 May 2022
+                                                      Web of Science were searched for records relating to sleep and allostatic load published from 1993 to
+                                                      January 14th, 2022. Two independent raters screened 395 titles and abstracts and 51 full texts. Data were
+                                                      extracted from 18 studies that were assessed for methodological quality. Of these, 17 studies of 26,924
+Keywords:
+Adult
+                                                      participants were included in the meta-analysis. Sleep disturbance was signiﬁcantly associated with
+Allostatic load                                       higher allostatic load (effect size correlation [ESr] ¼ 0.09, p < 0.001), and the association was weaker in
+Sleep quality                                         samples with a larger proportion of women. When compared to normal sleep, long sleep was signiﬁ-
+Sleep disturbance                                     cantly associated with higher allostatic load (ESr ¼ 0.12, p ¼ 0.003). Results indicated heterogeneity. No
+Sleep duration                                        association was found for short sleep (ESr ¼ 0.05, p ¼ 0.069) or sleep duration (ESr ¼ 0.06, p ¼ 0.36).
+                                                      Future research should identify mechanisms and directionality in longitudinal studies.
+                                                        © 2022 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND
+                                                                                                     license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+
+
+
+Introduction                                                                            encompasses both of these deﬁnitions, and allows for the compu-
+                                                                                        tation of a global score as well as speciﬁc component scores. As this
+    It is well-established that sleep is of fundamental importance to                   is one of the most widely used and well-validated instruments for
+health and well-being, including memory consolidation [1], im-                          sleep quality measurement, sleep quality is most commonly
+mune system regulation [2], and restoring energy levels [3].                            regarded as a multi-faceted construct in accordance with the PSQI.
+Adverse health outcomes such as diabetes and cancer have been                           However, the sleep literature also contains a multitude of measures
+linked with sleep disturbances and poor sleep quality [4e8]. The                        that may serve as sleep quality proxies, e.g., single-item sleep
+association of sleep duration with health is complex, as both short                     quality questions, sleep questionnaires other than the PSQI, or
+(often deﬁned as 5 or <6 h) and long (often deﬁned as 9 h) sleep                      doctor-diagnosed sleep disorders such as insomnia or sleep apnea.
+duration has been shown to be associated with adverse health                            Further, in addition to subjective assessment methods, objective
+outcomes [6]. Whereas measures of sleep duration are relatively                         methods such as actigraphy may also capture aspects of sleep
+straightforward, the concept of sleep quality is more complex, and                      quality, such as sleep onset latency and sleep efﬁciency. In the
+not consistently deﬁned [9,10]. It can refer to the purely subjective                   present review, sleep disturbance will be referred to as an over-
+perception of one's sleep, assessed for example using a single item                     arching concept, encompassing both reduced sleep quality and
+Likert-scale rating of one's previous night's sleep, but also to mul-                   speciﬁc sleep disorders. Since a substantial proportion of the pop-
+tiple aspects of sleep including sleep latency, sleep efﬁciency, sleep                  ulation will experience sleep disturbances with potential conse-
+fragmentation, sleep disturbances, use of sleeping medication, and                      quences for health and quality of life [12], they represent an
+daytime dysfunction. The Pittsburgh sleep quality index (PSQI) [11]                     important public health issue. However, our understanding of sleep
+                                                                                        disturbances, particularly the physiological pathways linking sleep
+                                                                                        disturbances with health, remains unclear.
+ * Corresponding author. Aarhus Institute of Advanced Studies, Høegh-Guldbergs              The allostatic load (AL) model has been suggested as a frame-
+Gade 6B, Building 1632, Aarhus, Denmark.                                                work for understanding the adverse health effects of sleep
+   E-mail address: lisa.wu@aias.au.dk (L.M. Wu).
+
+https://doi.org/10.1016/j.smrv.2022.101650
+1087-0792/© 2022 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                    Sleep Medicine Reviews 64 (2022) 101650
+
+
+
+    Glossary of terms                                                          PRISMA  preferred reporting items for systematic reviews and
+                                                                                       meta-analyses
+    AL             allostatic load                                             PROSPERO the international prospective register of systematic
+    BF             Bayes factor                                                         reviews
+    BMI            body mass index                                             rH0     random-effects null hypothesis
+    BT             bedtime                                                     rH1     random-effects alternative hypothesis
+    ES             effect size                                                 RT      rise time
+    ESr            effect size correlation                                     SE      sleep efﬁciency
+    K              the number of studies                                       SOL     sleep onset latency
+    fH0            ﬁxed-effect null hypothesis                                 TIB     time in bed
+    fH1            ﬁxed-effect alternative hypothesis                          TST     total sleep time
+    PICO           population, intervention, comparison and outcome            WASO    wake after sleep onset
+                                                                               WHR     waist/hip ratio
+
+
+
+disturbances [13]. The AL model was initially developed to                         Numerous studies have examined associations between sleep
+describe the physiological mechanisms underlying the association               and different health conditions [26], as well as with individual AL
+between stress and disease. The process of adapting to stressful               components such as neuroendocrine activity [23] and inﬂamma-
+events and circumstances involves increased ﬂuctuation and                     tion [27]. However, these systems are highly interconnected [28],
+elevated activity across multiple regulatory biological systems.               and examining the association between sleep and whole-body
+The AL model posits that while this process of allostasis (i.e.,               multi-system physiological dysregulation could improve our un-
+stability through change) is adaptive in the short term, it may over           derstanding of the associations between sleep and health, with
+time lead to dysregulation (i.e., allostatic overload), predisposing           implications for treatment.
+the organism to disease [14]. An initial operational deﬁnition of AL               In this, to the best of our knowledge, ﬁrst systematic review and
+was presented in 1997 by Seeman and colleagues [15] as a multi-                meta-analysis on the topic, we summarize available ﬁndings on the
+system composite measure of biomarkers including systolic and                  association between sleep and AL. Our hypothesis was that sleep
+diastolic blood pressure, waist-hip ratio, serum high-density                  disturbance would be associated with higher AL scores. We also
+lipoprotein, total cholesterol, glycosylated hemoglobin, dehydro-              hypothesized a non-linear relationship between sleep duration and
+epiandrosterone sulfate, cortisol, epinephrine, and norepineph-                AL, with both short and long sleep being associated with higher AL.
+rine. This index was found to predict increased risk of                        Finally, if an association was established, we planned to explore
+cardiovascular disease and decline in cognitive and physical                   potential moderators thereof, such as participant characteristics
+functioning. Many studies have examined associations of AL                     (e.g., sex, age, whether it is a clinical sample) and study charac-
+indices with mental and physical health outcomes, including all-               teristics (e.g., whether the sleep AL-association was the primary
+cause mortality, and AL is increasingly used as a model and                    focus of the study, number of biomarkers and physiological systems
+measure to understand and quantify the toll of chronic stress [16].            included in the AL index, covariate adjustment, study quality score).
+Because measures of AL incorporate biomarkers from several
+regulatory systems (e.g., neuroendocrine, immune, cardiovascu-                 Methods
+lar, and metabolic systems), they may be inﬂuenced by not only
+psychological stressors but also behavioral factors such as dietary               This review was registered in the International prospective
+intake, physical activity, and sleep e the focus of the present                register of systematic reviews (PROSPERO) under ID #177881 and
+review.                                                                        conducted in accordance with the Preferred reporting items for
+    Sleep is likely to be associated with AL for several reasons. First,       systematic reviews and meta-analyses (PRISMA) recommendations
+sleep is a biological process that depends on allostatic and ho-               [29].
+meostatic processes [17,18]. Second, stress is central to the AL
+model, and sleep problems are well-known behavioral conse-                     Data sources and searches
+quences of stress [19,20]. Third, sleep difﬁculties may themselves
+represent a stressor, not only psychologically but also physiologi-                Studies were identiﬁed by searching electronic databases
+cally, as sleep is an important mechanism driving hormone release,             PubMed, Embase, PsycInfo, and Web of Science. Search terms were
+cardiovascular activity, and metabolism [13,21]. This link is likely to        selected using the PICO (population, intervention, comparison, and
+be bidirectional in that physiological dysregulation of, for example,          outcome) approach [30]. Sleep-related search terms were ‘sleep’
+the hypothalamicepituitaryeadrenal axis may, in turn, reduce                   and names of speciﬁc sleep-related disorders or conditions that do
+sleep quality [22,23]. Finally, because sleep deprivation has been             not themselves contain the word ‘sleep’. The full search string was
+shown to increase stress reactivity [23,24], it may create a vicious           (sleep* OR insomnia* OR somnipathy OR hypersomnia OR “exces-
+cycle whereby insufﬁcient sleep increases an individual's vulnera-             sive somnolence” OR hypersomnolence OR parasomnia* OR dys-
+bility to the detrimental effects of stress.                                   somnia* OR “pavor nocturnus” OR “night terror” OR narcolepsy OR
+    Stress is just one risk factor shared by sleep and AL [17,25]. Thus,       “restless leg syndrome”) AND (“allostatic load” OR allosta*).
+sleep may represent a pathway from several risk factors, e.g., life-           Searches were conducted for the period from September 1993
+style behaviors, socioeconomic disadvantage, poor social networks,             (when the AL model was ﬁrst introduced [14]) to January 14th
+to AL and vice versa. Similarly, because sleep disruptions perturb             2022. Backward searches (snowballing) of reference lists and for-
+many of the physiological systems subsumed in AL indices, AL could             ward searches (citation tracking) were performed to identify
+act as a core mechanism linking sleep disruption to adverse health             additional records. The search was conducted by two independent
+outcomes.                                                                      researchers (DSC and LMW).
+
+
+                                                                           2
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                       Sleep Medicine Reviews 64 (2022) 101650
+
+
+Selection and data extraction                                                   dyslipidemia, or hypertension; 2) “Were sleep disturbance and other
+                                                                                sleep characteristics assessed with relevant measures, e.g., validated
+    Retrieved studies were evaluated based on predeﬁned inclusion               scales of sleep quality or insomnia and standard sleep diaries?”; 3) “If
+and exclusion criteria. Only English-language reports of studies of             multiple comparisons were made, did the authors adjust results
+human participants published in peer-reviewed sources were                      accordingly?” See Appendix 1 for a complete list of quality assess-
+eligible for inclusion. Studies had to include quantitative data on             ment items. Scores were 0 (“no”), 0.5 (“partly/unclear”), and 1
+the association of relevant sleep measures, e.g., insomnia severity,            (“yes”), resulting in a total quality score range of 0e17. If an item was
+sleep quality, and sleep duration, and the sleep diary variables of             not met or not reported, it was scored 0. In addition, only relevant
+bedtime (BT), rise time (RT), wake after sleep onset (WASO), sleep              items were included, i.e., item 13 regarding loss to follow-up was not
+onset latency (SOL), time in bed (TIB), total sleep time (TST), and             included in the ﬁnal score for cross-sectional studies. Quality
+sleep efﬁciency (SE), with AL. Sleep variables could be self-reported           assessment was performed by two independent reviewers (DSC and
+or objectively assessed (e.g., with actigraphy), whereas AL had to be           LMW) and subjected to interrater reliability analyses [36]. Dis-
+objectively measured. Studies using clinimetric and questionnaire-              agreements were resolved by discussion. A quality score percentage
+based assessments of AL were excluded (e.g., Tomba & Ofﬁdani                    was calculated by summing ratings and dividing the sum by the
+[31]). Measures of AL are sometimes referred to using other terms,              number of applicable items. Lower percentages represent a higher
+e.g., multi-system biological risk or physiological dysregulation. For          risk of bias. In the meta-analysis, associations between effect sizes
+this reason, it was not a criterion that the index measure be termed            (ESs) and quality scores were explored with meta-regression.
+AL, but studies which did not include a composite score of bio-
+markers from at least two regulatory systems were excluded, as                  Statistical analysis
+were studies on other biomarker indices, such as metabolic syn-
+drome. Studies based on healthy populations as well as clinical/                    All studies reporting an association between sleep and AL were
+patient populations were eligible for inclusion. As the link between            eligible for inclusion in the meta-analysis. Studies needed to report
+sleep and AL is likely to be bidirectional, cross-sectional studies             results as either correlations, means and standard deviations, odds
+were also included. Likewise, sleep or AL could operate as the in-              ratios, or provide other data that could be converted into an ES. In
+dependent variable. Finally, publications which did not constitute              case of insufﬁcient data, we attempted to contact the authors.
+primary original empirical research, e.g., reviews, meta-analyses,
+books/book chapters, and conference proceedings were excluded.                  Frequentist meta-analytical strategy
+    Study selection and data extraction were performed by two
+reviewers (DSC and LMW) using Covidence software (Veritas                           The ES correlation (ESr) [37] was used as the standardized ES.
+Health Innovation, Melbourne, Australia; http://www.covidence.                  Pooled ESs and 95% conﬁdence intervals were calculated for each of
+org/). After duplicates were removed, screening by title, abstract,             the analyzed sleep variables using the inverse variance method,
+and then full text was conducted, and reasons for exclusion regis-              taking into account the precision of each study. A random-effects
+tered. If a full text was unavailable, this was requested from the              model was used in all analyses, with positive values indicating
+corresponding author. In cases of disagreement, a third reviewer                ESs in the hypothesized direction. If studies reported results for
+(AA) was consulted.                                                             more than one measure per outcome, the ESs were averaged across
+    Data extraction was performed according to a priori determined              outcomes so that only one result per study was used in each data
+characteristics, including 1) citation details, 2) study characteristics,       synthesis, thereby ensuring the independence of results.
+3) methods, 4) study ﬁndings, 5) study funding source, and 6)                       Heterogeneity was explored using Q and I2 statistics [38].
+possible conﬂicts of interest (see Appendix 1 for more details). To             Because of the generally low statistical power of heterogeneity
+increase comparability of AL indices across studies, we classiﬁed               tests, a more liberal p-value of 0.10 was used [39]. The I2 statistic
+biomarkers into systems according to the method used by Juster                  estimates the variance in a pooled ES accounted for by heteroge-
+et al. [32], irrespective of how the study authors had deﬁned the               neity in the sample of studies and is unaffected by the number of
+systems. This entails a categorization of commonly used bio-                    studies (K) [40]. If the results indicated heterogeneous ESs (I2 > 0.0),
+markers into ﬁve types: neuroendocrine (e.g., cortisol, catechol-               we calculated the 95% prediction interval that quantiﬁes the dis-
+amines), immune (e.g., interleukin-6, tumor necrosis factor-alpha,              tribution of the ESs, indicating that in 95% of cases, the true effect of
+C-reactive protein, ﬁbrinogen), metabolic (e.g., cholesterol, tri-              a new and unique study (from the same family of studies) will fall
+glycerides, glucose, creatinine), cardiovascular and respiratory (e.g.,         within this range [41].
+systolic and diastolic blood pressure, heart rate/pulse), and                       Publication bias was evaluated with funnel plots and Egger's test
+anthropometric (waist/hip ratio, body mass index).                              [42e44]. If the results indicated possible bias, adjusted ESs would
+                                                                                be calculated with the Duval and Tweedie trim-and-ﬁll method
+Study quality assessment                                                        [45].
+                                                                                    If the results indicated heterogeneity (I2 > 0.0), possible sources
+   Quality assessment was based on the guidelines for Observational             of between-study differences were explored with meta-regression
+Cohort and Cross-Sectional Studies and Controlled Intervention                  based on random-effects models and estimated with the Maximum
+Studies from the National Heart, Lung, and Blood Institute of the               Likelihood method when data were available for 8 studies.
+National Institutes of Health [33]. We considered sex, age, race and            Possible moderators of the associations between sleep and AL
+BMI (body mass index) or WHR (waist/hip ratio) to be primary po-                were: 1) study mean sample age, 2) percent women, 3) the number
+tential confounders of the sleep-AL association. Three additional               of biomarkers and 4) the number of physiological systems included
+items were added: 1) “Did the AL index include at least one primary             in the AL outcome, 5) whether the association between sleep and
+mediator and three secondary outcomes?” [34] Indices which                      AL was the primary focus of the study 6) whether the results were
+include both of these are in greater concordance with the original AL           adjusted for covariates, 7) whether the study was based on a clin-
+construct. Primary mediators included stress-related hypothal-                  ical sample, and 8) the study quality score.
+amicepituitaryeadrenal axis hormones, catecholamines, and spe-                      Analyses were conducted with Comprehensive Meta-Analysis,
+ciﬁc cytokines [35], whereas secondary outcomes referred to                     Version 3 [46], and supplementary formulas, such as formulas for
+disturbances in physiological systems, e.g., inﬂammation,                       calculating the prediction interval in Microsoft Excel.
+                                                                            3
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                  Sleep Medicine Reviews 64 (2022) 101650
+
+
+Supplementary Bayesian analyses                                              NHANES dataset ([55,65,66 (study b)]) with a potential overlap of
+                                                                             8412 participants. For the meta-analysis, overlapping samples were
+    To aid interpretation of the results, we also conducted a                not included in the same analysis. Sample sizes ranged from 38 to
+Bayesian Model-Averaged meta-analysis [47] of the associations               10,406, the sample mean age from 19.4 to 67.3 y, and the percentage
+between the sleep variables of sleep disturbance, short sleep, and           of women from 31% to 100%. Studies were conducted in the USA
+long sleep and the outcome variable of AL. The procedure examines            (K ¼ 14), Australia (K ¼ 1), Denmark (K ¼ 1), and Italy (K ¼ 1).
+the results of four models: 1) Fixed-effect null hypothesis (fH0), 2)            The majority of studies were cross-sectional, except a random-
+ﬁxed-effect alternative hypothesis (fH1), 3) random-effects null             ized controlled trial where change in sleep quality from baseline to
+hypothesis (rH0), and 4) random effects alternative hypothesis               4 or 16 mo was compared with the likelihood of remaining in an AL
+(rH1). The Bayesian meta-analysis thus avoids selecting a ﬁxed- or           high-risk group [54]. In 14 studies [50,51,54,56e63,65e67], sleep
+random-effects model and addresses two questions in light of the             was deﬁned as the independent variable in the sleep-AL associa-
+observed data: What is the plausibility that the overall association         tion. The sleep-AL association was the primary focus of eight
+is non-zero, and is there between-study variability in the ESs               studies [50,51,54e56,58,60,64]. In the remaining studies, sleep or
+beyond what can be explained by sampling error? We chose an                  AL was included as a covariate or a mediator, or was not a part of the
+uninformed prior probability, i.e., 25%, of the four models and 2000         study aims.
+iterations. Concerning parameter distributions, we chose previ-                  Table 2 describes the AL and sleep measures and study ﬁndings.
+ously recommended defaults [47]. We thus used a zero-centered                Sleep measures included sleep duration, sleep quality, disturbed
+Cauchy prior with a scale of 0.707 for the ES. For the between-              sleep, SE, BT, RT, TST, SOL, WASO, number of awakenings, insomnia
+study variation, we used an empirically informed prior distribu-             and insomnia components, sleep apnea and sleep apnea symptoms,
+tion of non-zero between-study deviation estimates based on                  diagnosed sleep disorder, and various items on self-reported sleep
+standardized mean difference ESs from 705 meta-analyses pub-                 problems. The most frequently used method of sleep assessment
+lished in Psychological Bulletin between 1990 and 2013 [48]. This            was the Pittsburgh sleep quality index (PSQI) (K ¼ 9). Other
+distribution has been approximated by an Inverse-Gamma (1, 0.15)             assessment methods included actigraphy, clinical interviews, and
+prior to the standard deviation (Tau) [47]. The Bayesian analyses            other questionnaires, e.g., the Karolinska Sleep Questionnaire. The
+were conducted with the computer software JASP (Version 0.12.2)              overlapping studies ([50,51] and [55,65,66 (study b)], respectively)
+[49].                                                                        all reported on different sleep measures.
+                                                                                 The average number of biomarkers included in the AL indices
+Results                                                                      was 12 (range 3e23), representing an average of four (range 2e5)
+                                                                             physiological systems. The most frequently represented systems
+Search results and study selection                                           were metabolic, cardiovascular and respiratory, and anthropo-
+                                                                             metric. A majority of studies based the AL index on biomarker
+    As seen in Fig. 1, the initial search identiﬁed a total of 707 re-       dichotomization using risk cut-offs. Other methods included z-
+cords. After removal of 312 duplicates and screening of 395 titles           score summation and modeling based on factor analysis or prin-
+and abstracts, 51 records were subjected to full-text screening, 31 of       cipal component analysis.
+which were excluded based on prespeciﬁed criteria, and one
+additional duplicate was identiﬁed. Two additional records were              Quality assessment
+excluded: although studies of children were not excluded before-
+hand, one study of children was excluded as all remaining studies                Results of the quality assessment (Table S1) indicated that the
+investigated adults, thereby limiting comparability. Three studies           vast majority of studies were of high quality with respect to out-
+were based on the Midlife in the United States (MIDUS) study                 lining clear objectives, deﬁnition of the study population, applica-
+[50e52]. Two of these reported on the same sleep disturbance                 tion of inclusion and exclusion criteria, and examining different
+outcome [50,52], so to avoid overlap, we only included the study             levels of exposure. However, with respect to study design, all but
+that reported unadjusted results focused on the sleep-AL associa-            one study were limited primarily due to the use of a cross-sectional
+tion [50]. Thirty-four studies were thus excluded at this stage.             design. Hence, the exposure was generally not assessed prior to the
+Initial agreement between the reviewers was 93% (Cohen's k of                outcome, there was insufﬁcient time to see an effect, and the
+0.71) after the title and abstract screening and 86% (Cohen's k of           exposure was not assessed more than once.
+0.69) after full-text screening. Seventeen publications were
+selected for inclusion in the systematic review [50,51,53e67]. Of            Qualitative synthesis
+these, one article reported ﬁndings from two independent studies
+[66], which were treated accordingly. Three studies were based on                Fifteen studies examined the association between sleep quality
+NHANES data [55,65,66 (study b)]. Two of these studies reported on           or disturbance (e.g., insomnia) and AL [50,53e58,60e67], a ma-
+sleep disturbance using different measurement approaches; one                jority of which found poor sleep quality or disturbance to be
+assessed sleep disturbance using extensive information about                 associated with higher AL scores [50,53,55e58,62,65,66 (study a)].
+insomnia symptoms [55], and the other used just a single yes/no              However, two of these studies [55,65] were based on potentially
+item (i.e., self-reported trouble sleeping) [65]. It was therefore           overlapping samples from the NHANES, though reporting on
+decided to exclude the latter [65] from the meta-analysis. Thus, in          different sleep measures. Thus, both self-reported insomnia
+the meta-analysis, 16 publications based on 17 independent sam-              symptoms [55] and self-reported trouble sleeping [65] was asso-
+ples were included [50,51,53e64,66,67].                                      ciated with higher AL in the NHANES.
+                                                                                 Four studies examined the association between sleep duration
+Study characteristics                                                        and AL using categorical sleep variables (e.g., long or short sleep
+                                                                             compared to normal) [50,55,56,59], three of which examined both
+   The included studies are shown in Table 1. The studies were               short and long sleep [50,56,59]. Of these, one study found both
+published between 2011 and 2021 [50,51,53e67] and investigated               short and long sleep duration to be associated with higher AL
+39,061 participants. Two studies used the MIDUS dataset with a               scores [50], whereas another found higher AL in long sleepers only
+potential 436 participant overlap [50,51], and three studies used the        [56]. In the third study [59], participants with very short sleep
+                                                                         4
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                 Sleep Medicine Reviews 64 (2022) 101650
+
+
+
+
+                                                           Fig. 1. PRISMA ﬂow diagram.
+
+
+
+(5 h) were found to have comparable AL scores to those with                Meta-analysis
+normal sleep (7e8 h), whereas those with short sleep (6 h) had
+lower mean AL, and those with long sleep (9 h) had higher mean                Of the 17 studies included in the systematic review, 14 provided
+AL. Finally, one study only examined short compared to normal               data on associations between sleep disturbance (including sleep
+sleep [55], ﬁnding an increased prevalence of high AL scores                quality) and AL [50,53e58,60e64,66,67], three examined long vs.
+among short sleepers.                                                       normal sleep [50,56,59], four investigated short vs. normal sleep
+    Two studies examined the association of continuous sleep                [50,55,56,59], and two examined sleep duration as a continuous
+duration with AL [51,66 (study b)]. One did not ﬁnd self-reported           variable [51,66 (study b)].
+hours of sleep per night to be signiﬁcantly associated [66 (study
+b)], whereas the other, examining actigraphy-derived TST, found             Sleep disturbance and AL
+shorter sleep duration to be associated with higher AL [51]. This               As seen in Table 3, 14 independent studies had investigated
+study also examined sleep intra-individual variability as a predictor       sleep disturbance and associations with AL in a total of 14,423 study
+of AL, and found later mean BT, and more variable SOL and WASO,             participants. The pooled results yielded a small, statistically sig-
+to be associated with higher AL [51].                                       niﬁcant association (ESr ¼ 0.09, p < 0.001) between sleep distur-
+    Two studies examined the joint effects of sleep quality and             bance and higher AL [68]. Results are shown in Fig. 2. The Bayesian
+duration [50,56]. In one study, restricting analyses to long sleepers       Model-Averaged meta-analysis revealed strong evidence for the
+showed only those reporting poor sleep quality to have signiﬁ-              alternative hypothesis, i.e., that the association is non-zero, corre-
+cantly elevated AL scores [50]. In the other, though short sleep in         sponding to a Bayes Factor (BF), i.e., the likelihood ratio of the
+itself was not associated with higher AL, those who suffered from           marginal likelihood of the two competing hypotheses [69], of 14.5.
+both short and disturbed sleep had higher AL scores than those              The statistically signiﬁcant Q-value and the I2 of 70.4 indicated that
+with normal duration and undisturbed sleep [56].                            the associations were heterogeneous, an interpretation supported
+
+
+
+
+                                                                        5
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                        Sleep Medicine Reviews 64 (2022) 101650
+
+Table 1
+Overview of included studies.
+
+  Study                            Year       N               Age (mean; SD)                % Female              Study design       Population/setting
+
+  Alebna P & Maleki M [63]         2021       2105            Migraineurs: 46.88            100%                  Cross-sectionala   Clinical and community: Diagnosed
+                                                              (2.81); Controls: 46.97                                                with migraine headaches (per self-
+                                                              (2.71)                                                                 report) and controls
+  Bei B et al. [51]                2017       436             54.11 (11.7)                  60.3%                 Cross-sectional    Community (MIDUS)
+  Berger M et al. [53]             2019       329             YPC group: 19.39              YPC: 56.6%;           Cross-sectional    Community
+                                                              (3.07);                       WPHC: 55.6%
+                                                              WPHC group: 40.3
+                                                              (16.92)
+  Carroll JE et al. [50]           2015a      1023            54.5 (11.8)                   56%                   Cross-sectional    Community (MIDUS)
+  Carroll JE et al. [54]           2015b      109             CBT: 64.8 (6);                CBT: 78.7%;           Randomized         Clinical: Primary insomnia from
+                                                              Tai Chi: 67.3 (7.5);          Tai Chi 64.1%;        controlled trial   community
+                                                              Sleep seminar: 66 (7.7)       Sleep seminar 69.6%
+  Chen X et al. [55]               2014       3330            Not reported                  47.4%                 Cross-sectional    Community (NHANES)
+  Clark AJ et al. [56]             2014       5226            54 (4)                        31%                   Cross-sectional    Community (CAMB)
+  Cothran FA et al. [64]           2021       142             55 (9.7)                      86%                   Cross-sectional    Dementia caregivers in community
+                                                                                                                                     (Great Village study)
+  Hawkley LC et al. [57]           2011       208             58.4 ()                      53%                   Cross-sectional    Community (CHASRS)
+  Hux VJ et al. [58]               2017       103             29.8 (5)                      100%                  Cross-sectional    Clinical: Pregnant women from
+                                                                                                                                     community (Sleep in Pregnancy Study)
+  Lunyera J et al. [59]            2019       5177            55.3 (12.8)                   63%                   Cross-sectional    Community (Jackson Heart Study)
+  Martucci M et al. [60]           2020       38              61 (5)                        100%                  Cross-sectional    Clinical: Bellaria Hospital, Bologna
+  Memiah P et al. [65]             2021       10,406          Not reported                  51%                   Cross-sectional    Community (NHANES)
+  Rogers JM et al. [66]            2021       Study a: 752;   Study a: 37.7 (11.2)          Study a: 37.2%        Cross-sectional    Study a: Clinical (Individuals seeking
+                                              Study b: 8412   Study b: 42.8                 Study b:                                 treatment for opioid use disorder) and
+                                                                                            Not reported                             community;
+                                                                                                                                     Study b: community (NHANES)
+  Shadlow J et al. [67]            2021       302             Native American: 30.60        54%                   Cross-sectional    Community (OK-SNAP)
+                                                              (12.67); Non-hispanic
+                                                              white: 28.56 (13.53)
+  Sotos-Prieto M et al. [61]       2015       787             56.7 (7.4)                    72.7%                 Cross-sectional    Community (The Boston Puerto Rican
+                                                                                                                                     Health Study)
+  Tomfohr LM et al. [62]           2016       176             35.16 (9.70)                  44.32%                Cross-sectional    Community
+
+Abbreviations: CAMB ¼ Copenhagen aging and midlife biobank; CBT ¼ cognitive behavioral therapy; CHASRS ¼ Chicago health, aging, and social relations study;
+MIDUS ¼ midlife in the United States; NHANES ¼ national health and nutrition examination survey; OK-SNAP ¼ Oklahoma study of Native American pain risk; WPHC ¼ well
+persons health check; YPC ¼ Young persons check.
+  a
+    baseline analysis of a longitudinal study.
+
+
+
+by the supplementary Bayesian analysis yielding extremely strong                              corresponding to a BF of 7.7. Results were heterogeneous with an I2
+evidence for heterogeneity as indicated by the BF of 2280. Sensi-                             of 89.1% and the likelihood of non-heterogeneity less than 1%. The
+tivity analyses examining non-clinical and clinical samples sepa-                             possibility of publication bias was not examined.
+rately did not indicate substantial differences in associations
+(ESr ¼ 0.11, p < 0.001 vs ESr ¼ 0.16, p ¼ 0.011, respectively), though
+restricting the analysis to non-clinical samples did reduce hetero-                           Sleep duration
+                                                                                                 Combining the results of the two studies [51,66 (study b)] which
+geneity. A visual examination of the funnel plot and the statistically
+non-signiﬁcant Egger's test (p ¼ 0.925) suggested that publication                            had examined the association between sleep duration and AL,
+                                                                                              revealed a small, negative, non-signiﬁcant association (ESr ¼ 0.06
+bias was not an issue.
+                                                                                              (N: 8845); p ¼ 0.364).
+
+Long sleep and AL
+   The three studies of long versus short sleep included a total of                           Moderator analyses
+6950 participants. The aggregated results revealed that when                                      Results of the moderator analyses are shown in Table 4. Only the
+compared to normal sleep (7e8 h), long sleep (9 h) was signiﬁ-                               percentage of women in the sample was found to moderate the
+cantly associated with higher AL, with the association corre-                                 effect, with a larger proportion of women being statistically
+sponding to a small ESr (0.12, p ¼ 0.003). This result was not                                signiﬁcantly associated with weaker associations between sleep
+supported by the supplementary Bayesian analysis, which favored                               disturbance and AL (p ¼ 0.015). None of the remaining moderator
+the null-hypothesis. The small BF of 1.8 only corresponds to anec-                            analyses reached statistical signiﬁcance (p > 0.05).
+dotal evidence. Both the frequentist and Bayesian analysis found
+support for heterogeneity with an I2 of 89.7% and a BF of 867 in
+                                                                                              Discussion
+favor of heterogeneity. The small number of studies did not allow
+for the examination of possible publication bias. Results for long
+                                                                                                 The results of the present systematic review and meta-analysis
+and short sleep, respectively, are shown in Supplementary Fig. S1.
+                                                                                              provide tentative support for the AL model's relevance to sleep
+                                                                                              medicine [17]. A frequentist approach found a signiﬁcant associa-
+Short sleep and AL                                                                            tion between sleep disturbance and higher AL and a small but
+   The association found in the four studies with data on short                               signiﬁcant association between long sleep and higher AL. However,
+(5 h or 6 h) vs. normal sleep for a total of 12,367 participants did                        analyses suggest that these ﬁndings are limited by heterogeneity.
+not reach statistical signiﬁcance (p ¼ 0.069), and Bayesian analysis                          No association was found between short sleep or continuous sleep
+offered moderate evidence in favor of the null hypothesis                                     duration and AL.
+                                                                                        6
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                    Sleep Medicine Reviews 64 (2022) 101650
+
+Table 2
+Overview of measures and ﬁndings of included studies.
+
+  Study               Year    Method of AL score     # of physiological # of         List of included            Sleep variables           Findings
+                              construction           systems            biomarkers   biomarkers
+                                                     (range 1e5)
+
+  Alebna P &          2021    Dichotomization of     5                 9             SBP, DBP, CRP, HDL, total   Number of nights in the  Adjusted: neither sleep
+    Maleki M                  biomarkers,                                            cholesterol, WHR, blood     past 14 d with trouble   initiation (OR ¼ 1.009 [0.971;
+    [63]                      distribution-based,                                    glucose, triglycerides,     falling asleep, waking   1.051]), sleep maintenance
+                              then summed across                                     dehydroepiandrosterone.     up several times during  (OR ¼ 1.016 [0.964; 1.070]) or
+                              markers.                                                                           the night, and waking    early awakening (OR ¼ 1.010
+                                                                                                                 up earlier than usual.   [0.959; 1.064]) were
+                                                                                                                                          signiﬁcantly associated with
+                                                                                                                                          risk of high AL.
+  Bei B et al. [51]   2017    Bifactor model.        5                 23            Resting pulse pressure,     Actigraphy (BT, RT, TST, Unadjusted: later mean BT and
+                                                                                     SBP, HOMA-IR, blood         SOL, WASO, SE)           shorter mean TST associated
+                                                                                     glucose, HbA1c, cortisol,                            with higher AL. More variable
+                                                                                     DHEA-S, CRP, IL-6,                                   SOL and WASO associated with
+                                                                                     ﬁbrinogen, soluble E-                                higher AL over and above
+                                                                                     Selectin, soluble ICAM-1,                            intraindividual means.
+                                                                                     triglycerides, HDL, LDL,                             Adjusted: later mean BT
+                                                                                     WHR, resting pulse rate,                             associated with AL.
+                                                                                     measures of HR
+                                                                                     variability (SD of beat-to-
+                                                                                     beat intervals, root mean
+                                                                                     square of successive
+                                                                                     differences, low- and
+                                                                                     high-frequency spectral
+                                                                                     power), epinephrine,
+                                                                                     norepinephrine.
+  Berger M et al.     2019  Dichotomization of      5                  14            HR, SBP, DBP, cortisol, IL- Insomnia item from     Adjusted: insomnia associated
+    [53]                    biomarkers based on                                      6, TNFa, hs-CRP,            Adapted Patient Health with higher AL in YPC subgroup
+                            clinical guidelines                                      triglycerides, HDL, LDL,    Questionnaire 9
+                            where available,                                         total cholesterol, blood
+                            distribution for                                         glucose, HbA1c, BMI.
+                            remaining. Proportion
+                            of high-risk biomarkers
+                            within each system
+                            summed.
+  Carroll JE et al.   2015a Dichotomization of      5                  22            SBP, pulse pressure, HR, PSQI sleep duration and      Adjusted: compared to normal
+    [50]                    biomarkers,                                              triglycerides, HDL, LDL, global sleep quality         sleepers, short sleepers (<5 h
+                            distribution-based.                                      BMI, WHR, blood glucose,                              per night) and long sleepers
+                            Proportion of high-risk                                  HbA1c, HOMA-IR, CRP, IL-                              (8.5 h per night) had higher
+                            biomarkers within each                                   6, e-Selectin, ICAM-1,                                AL. Compared to those with
+                            system then summed.                                      ﬁbrinogen,                                            normal sleep quality, those
+                                                                                     norepinephrine,                                       with poor sleep quality (5 on
+                                                                                     epinephrine, HR                                       the PSQI) had higher AL.
+                                                                                     variability, cortisol,
+                                                                                     DHEA-S.
+  Carroll JE et al.   2015b Dichotomization of        2                8             HDL, LDL, triglycerides, PSQI global score            Improvement in sleep quality
+    [54]                    biomarkers based on                                      ﬁbrinogen, CRP, blood                                 from baseline to 16
+                            clinical guidelines                                      glucose, insulin, HbA1c.                              mo associated with signiﬁcant
+                            where available,                                                                                               shift into lower risk group. In
+                            distribution for                                                                                               baseline data the author
+                            remaining. One                                                                                                 provided, no signiﬁcant
+                            measure constructed as                                                                                         difference in sleep quality
+                            a dichotomous variable                                                                                         between risk groups.
+                            (high AL  4
+                            biomarkers in
+                            abnormal range),
+                            another as a
+                            summation of z-score
+                            distance from cut
+                            points, then averaged
+                            and multiplied by
+                            number of biomarkers.
+  Chen X et al.       2014 Dichotomization of         4                9             SBP, DBP, HR, total     Sleep apnea, sleep            Unadjusted: higher prevalence
+    [55]                    biomarkers based on                                      cholesterol, HDL, BMI,  apnea symptoms,               of high AL among adults with
+                            distributions and                                        HbA1c, CRP and albumin. insomnia, short sleep         diagnosed sleep apnea, snoring,
+                            clinical guidelines, then                                                        duration, sleep disorder      snorting/stop breathing,
+                            summed. Converted                                                                diagnosed by a                insomnia, short sleep duration
+                            into a dichotomous                                                               physician or other            (<6 h), diagnosed sleep
+                            variable (high AL  3).                                                                                        disorder than those without
+                                                                                                                                           sleep disturbances. Adjusted:
+                                                                                                                                           Associations remained for sleep
+                                                                                                                                           apnea, insomnia, and short
+                                                                                                                                           sleep duration.
+                      2014                           4                 8
+                                                                                                                                                  (continued on next page)
+
+                                                                                     7
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                              Sleep Medicine Reviews 64 (2022) 101650
+
+Table 2 (continued )
+
+  Study              Year     Method of AL score        # of physiological # of         List of included                Sleep variables           Findings
+                              construction              systems            biomarkers   biomarkers
+                                                        (range 1e5)
+
+  Clark AJ et al.             Dichotomization of                                        SBP, DBP, HbA1c,                Sleep duration and        Adjusted: long sleep (9 h)
+     [56]                     biomarkers based on                                       triglycerides, ratio of total   disturbed sleep           associated with higher AL
+                              clinical guidelines                                       cholesterol to HDL, hs-         assessed by the           compared to sleeping 7e8 h.
+                              where available,                                          CRP, IL-6, WHR.                 Karolinska sleep          Short sleep (6 h) not
+                              distribution for                                                                          questionnaire             associated with AL. Disturbed
+                              remaining, then                                                                                                     sleep associated with higher AL.
+                              summed.
+  Cothran FA         2021     Dichotomization of        4                 12            IL-6, CRP, SBP, DBP, BMI,       PSQI global score         Adjusted: allostatic load
+    et al. [64]               biomarkers based on                                       WHR, triglycerides,                                       showed only a slight, non-
+                              clinical guidelines, then                                 cholesterol, HDL, LDL,                                    signiﬁcant association with
+                              summed.                                                   blood glucose, insulin.                                   increased sleep problems
+                                                                                                                                                  (r ¼ 0.13, p ¼ 0.14).
+  Hawkley LC         2011     Conversion of           4                   9             Norepinephrine,             PSQI global score             Adjusted: poor sleep quality
+    et al. [57]               biomarkers to z-scores,                                   epinephrine, cortisol, SBP,                               associated with higher AL.
+                              summed across                                             DBP, cholesterol, HDL,
+                              systems.                                                  HbA1c, waist
+                                                                                        circumference
+  Hux VJ et al.      2017     Within-system           4                   9             SBP, DBP, pulse pressure, PSQI global score               Unadjusted: poor sleep quality
+    [58]                      dichotomization of                                        pre-pregnancy BMI, total                                  associated with higher AL.
+                              biomarkers, based on                                      cholesterol, HDL,                                         Adjusted: nonsigniﬁcant.
+                              distributions of a                                        triglycerides, TNFa, IL-6.
+                              nationally
+                              representative sample.
+                              Proportion of high-risk
+                              biomarkers within each
+                              system then summed.
+  Lunyera J et al.   2019     Conversion of           4                   11            Cortisol, HbA1c, total                               Unadjusted: no difference in AL
+                                                                                                                        Habitual sleep duration
+    [59]                      biomarkers to z-scores,                                   cholesterol, LDL, HDL,          and quality assessed between very short sleep (5 h)
+                              averaged ﬁrst within                                      WHR, SBP, DBP, resting          using modiﬁed Berlin and normal sleep (7e8 h) but
+                              and then across                                           heart rate, CRP, white          Sleep Questionnaire  short sleep (6 h) signiﬁcantly
+                              systems.                                                  blood cell count.                                    associated with lower AL, and
+                                                                                                                                             long sleep (9 h) with higher
+                                                                                                                                             AL.
+  Martucci M         2020     Dichotomization of        4                 10           BMI, SBP, DBP, WHR,         Actigraphy (SE, WASO, AL scores did not signiﬁcantly
+    et al. [60]               biomarkers based on                                      HbA1c, triglycerides, total awakenings' number), differ in insomnia patients
+                              clinical guidelines, then                                cholesterol, HDL, LDL, hs- PSQI global score,         compared to normal levels
+                              summed.a                                                 CRP.                        obstructive sleep apnea (unadjusted).
+                                                                                                                   assessed using the
+                                                                                                                   Berlin Questionnaire
+  Memiah P et al. 2021        Dichotomization of        4                 11           SBP, DBP, HDL,              Self-reported sleep       Unadjusted: OR for high AL
+    [65]                      biomarkers, then                                         triglycerides, total        problems (yes/no)         associated with sleep problems:
+                              summed.                                                  cholesterol, serum                                    1.44, p < 0.001. Adjusted: OR for
+                                                                                       albumin, CRP, ﬁbrinogen,                              high AL associated with sleep
+                                                                                       creatinine clearance,                                 problems 1.39, p < 0.001.
+                                                                                       HbA1c, BMI.
+  Rogers JM et al. 2021       Study a: Weighted z-    Study a: 5;         Study a: 12; Study a: SBP, DBP, WHR, Study a: PSQI global          Study a: adjusting for age, poor
+    [66]                      scores summed across Study b: 3             Study b: 10 BMI, creatinine clearance, score                       sleep quality was not
+                              markers. Clinically                                      albumin, HDL, HbA1c,        Study b:                  signiﬁcantly associated with AL
+                              based dichotomized                                       CRP, DHEA-S, total          Self-reported average     (b ¼ 0.06 p ¼ 0.07). Unadjusted
+                              score in sensitivity                                     cholesterol ratio,          hours of sleep per night for age because main predictor
+                              analyses. Study b:                                       triglyceride                                          was years of regular drug use as
+                              Dichotomized, summed                                     Study b: SBP, DBP, resting                            a proportion of age, poor sleep
+                              across markers.                                          heart rate, total                                     quality was signiﬁcantly
+                              Distribution-based cut-                                  cholesterol, HDL, HbA1c,                              associated with higher AL
+                              offs used for albumin                                    urine albumin, urine                                  (b ¼ 0.10, p ¼ 0.01). Study b: AL
+                              and creatinine.                                          creatinine, BMI, waist                                not signiﬁcantly associated
+                                                                                       circumference.                                        with average sleep hours
+                                                                                                                                             (b ¼ 0.01, p ¼ 0.37).
+  Shadlow J et al. 2021       Standardized              2                 3            BMI, blood pressure/        PSQI global score and     Neither PSQI global score
+    [67]                      component scores for                                     mean arterial pressure,     Insomnia severity index (r ¼ 0.038, p ¼ 0.512) or
+                              each participant                                         HR variability                                        Insomnia Severity Index score
+                              generated based on                                                                                             (r ¼ 0.097, p ¼ 0.093) was
+                              principal component                                                                                            signiﬁcantly associated with
+                              analyses.                                                                                                      AL.a
+  Sotos-Prieto M     2015     Dichotomization of        4                 10           Cortisol, norepinephrine, Sleep quantity and          Unadjusted: no signiﬁcant
+    et al. [61]               biomarkers based on                                      epinephrine, DHEA-S,        quality assessed in self- difference in sleep scores for
+                              clinical guidelines                                      HDL, total cholesterol,     report questionnaire      high and low AL groups.
+                              where available,                                         SBP, DBP, HbA1c, waist                                Adjusted: Nonsigniﬁcant odds
+                              distribution for                                         circumference.                                        ratio for high AL resulting from
+                              remaining, then                                                                                                a 5-unit change in sleep score.
+                              summed. Converted
+                              into a dichotomous
+                              variable (high AL  4).
+
+
+                                                                                        8
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                                 Sleep Medicine Reviews 64 (2022) 101650
+
+Table 2 (continued )
+
+  Study              Year     Method of AL score            # of physiological # of              List of included            Sleep variables         Findings
+                              construction                  systems            biomarkers        biomarkers
+                                                            (range 1e5)
+
+  Tomfohr, LM        2016     Conversion of           5                          11              SBP, DBP, WHR, blood       PSQI global score        Adjusted: poor sleep quality
+    et al. [62]               biomarkers to z-scores,                                            glucose, HDL, ratio of HDL                          associated with higher AL.
+                              summed across                                                      to total cholesterol,
+                              systems.                                                           norepinephrine,
+                                                                                                 epinephrine, cortisol,
+                                                                                                 CRP, IL-6.
+
+Abbreviations: AL ¼ allostatic load, BMI ¼ body mass index, BT ¼ bedtime, CRP ¼ C-reactive protein, DBP ¼ diastolic blood pressure, DHEA-S ¼ dehydroepiandrosterone
+sulfate, HbA1c ¼ glycated hemoglobin, HR ¼ heart rate, HDL ¼ high-density lipoprotein, HOMA-IR ¼ the homeostasis model of assessment of insulin resistance, HR ¼ heart
+rate, hs-CRP ¼ high-sensitivity CRP, IL-6 ¼ interleukin 6, ICAM-1 ¼ intracellular adhesion molecule-1, LDL ¼ low-density lipoprotein, PSQI ¼ Pittsburgh Sleep Quality Index,
+RT ¼ rise time, SBP ¼ systolic blood pressure, SD ¼ standard deviation, SE ¼ sleep efﬁciency, SOL ¼ sleep onset latency, TNFa ¼ tumor necrosis factor alpha, TST ¼ total sleep
+time, WASO ¼ wake after sleep onset, WHR ¼ waist-hip ratio, YPC ¼ Young Persons Check.
+  a
+    Via correspondence with author.
+
+
+   Despite indications of heterogeneity, our ﬁndings are in line                                     association between sleep duration and disease and mortality.
+with previous meta-analyses showing sleep disturbance to be                                          While short sleep has been found to increase the odds of adverse
+associated with individual AL-related factors, such as hypertension                                  health outcomes, the detrimental health effects of prolonged
+[70], metabolic syndrome [71], type 2 diabetes [72], and obesity                                     sleep are usually reported to be stronger. Thus, in a regression-
+[73].                                                                                                based meta-analysis of 40 prospective studies on the association
+   Regarding sleep duration, while the included studies are few,                                     between sleep duration and risk of all-cause mortality showing a
+conﬁdence intervals wide, and the evidence thus limited, our re-                                     J-shaped association between sleep duration and all-cause mor-
+sults are generally consistent with existing literature on the                                       tality; the risk was substantially higher for very long sleep
+
+
+
+Table 3
+Pooled associations between sleep characteristics (sleep disturbance, short sleep, long sleep, sleep duration) and allostatic load.
+
+  Independent variable              Heterogeneity                                                                     Pooled effect size
+
+                                    Ka            Nb             Q           p              I2            T2          ESrc          95% CI               pd            95%PIe
+                       f
+  Sleep disturbance                 14            14,423         44.0        <0.001         70.4          0.003       0.09          0.05e0.13            <0.001        0.04 to 0.21
+  - Non-clinical samples            9             11,316         13.1        0.110          38.8          0.001       0.11          0.08e0.14            <0.001        0.03e0.19
+  - Clinical samples                3             250            1.8         0.397          0.0           0.0         0.16          0.04e0.28            0.011         NA
+  Short sleep vs. normalg           4             12,367         27.5        <0.001         89.1          0.003       0.05          0.00 to 0.11        0.069         0.88 to 0.90
+  Long sleep vs. normalh            3             6950           19.4        <0.001         89.7          0.004       0.12          0.04e0.20            0.003         0.69 to 0.80
+  Sleep duration                    2             8845           6.4         0.011          84.4          0.007       0.06         0.18 to 0.07        0.364         NA
+  a
+    K ¼ number of studies.
+  b
+    N ¼ total number of participants.
+  c
+    ESr ¼ effect size correlation.
+  d
+    p-values (two-tailed): Statistically signiﬁcant (p < 0.05) in bold.
+  e
+    95% prediction interval, i.e., the interval in which 95% of future observations from similar studies will fall.
+  f
+    higher values indicate poorer sleep quality/increased sleep disturbance.
+  g
+    Short sleep ¼ 5 h or 6 h; normal sleep ¼ 7e8 h.
+  h
+    Long sleep ¼ 9 h, normal sleep ¼ 7e8 h.
+
+
+
+
+                                                           Fig. 2. Forest plot of the associations between sleep disturbance and AL.
+
+                                                                                                 9
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                    Sleep Medicine Reviews 64 (2022) 101650
+
+Table 4
+Moderators of the association between sleep disturbance and allostatic load. Results of exploratory meta-regression.
+
+  Moderatora                                                              Kb               Slopec               95% CI                         pd                  R2
+
+  Mean sample age                                                         13               0.001               0.004 to 0.003                0.807               0.00
+  Percent women                                                           14               0.001               0.002 to 0.001               0.015               0.75
+  Number of biomarkers                                                    14               0.000                0.008 to 0.009                0.923               0.00
+  Number of systems                                                       13               0.041                0.015 to 0.098                0.153               0.09
+  Sleep-AL association primary focus of study (referent: no)              15               0.013                0.050 to 0.075                0.695               0.06
+  Adjusted for covariates (referent: no)                                  14               0.044               0.113 to 0.002                0.058               0.65
+  Clinical samples (referent: non-clinical)                               12               0.047                0.081 to 0.175                0.471               0.00
+  Study quality score                                                     14               0.014                0.015 to 0.043                0.352               0.10
+  a
+    Analyses only conducted for variables with K/parameter in the model 8.
+  b
+    K ¼ number of studies in the analysis.
+  c
+    maximum likelihood method.
+  d
+    P-values (two-tailed): statistically signiﬁcant (p < 0.05) in bold.
+
+
+
+compared with short sleep. Compared with 7 h of sleep, the                               ﬁndings were similar when analyzing non-clinical and clinical
+relative risk of all-cause mortality was 1.25 for 10 h of sleep in                       samples separately, and the moderator analyses did not indicate
+contrast to only 1.05 for 4 h of sleep [74]. In the present study, the                   moderation by clinical vs. non-clinical sample.
+limited precision of the result for long sleep and the non-                                  Both sleep and AL may be inﬂuenced by psychosocial factors,
+signiﬁcant result for short sleep and continuous sleep duration                          e.g., stress [51,56]. However, because relatively few of the studies
+may reﬂect the few available studies and insufﬁcient statistical                         considered the role of such factors, potential confounding or
+power.                                                                                   moderation could not be examined. In one study [58], sleep was
+    Exactly why prolonged sleep is associated with health risk                           used as a measure of chronic stress, arguably conﬂating two related,
+remains unclear, as is the direction of causality. It has been sug-                      yet distinct factors.
+gested that an increased need for sleep is an indicator of reduced
+physiological reserve increasing vulnerability to serious illness                        Strengths and limitations
+[75]. There is also the possibility that prolonged sleep is a
+consequence of disease or poor health, rather than a risk factor.                            This review has several strengths. All studies were of high
+Subclinical physiological states such as low-grade inﬂammation,                          quality with regard to central methodological parameters,
+may inﬂuence energy levels [76] leaving the question of direc-                           including clarity of objectives, the deﬁnition of the study popula-
+tionality open.                                                                          tion, uniform application of inclusion and exclusion criteria, and
+    The results of moderator analyses indicated that the association                     the levels of exposure examined. The majority of studies also used
+of sleep disturbance with AL was slightly weaker in samples with a                       well-validated measures of sleep, represented four or more physi-
+greater proportion of women. While there is an emerging interest                         ological systems in their AL index, and reported the necessary data
+in sex differences in AL [77], research on this topic remains limited.                   to calculate ESs. Further, this review was conducted in accordance
+Regarding sleep, it is well-established that women have more                             with the PRISMA [29] guidelines, screening, data extraction and
+subjective sleep problems and a higher risk of insomnia, despite                         quality assessment performed by two independent reviewers. In
+having better objective sleep quality [78,79]. Studies on sex dif-                       the meta-analysis it was possible to analyze several outcomes and
+ferences in the association of sleep with outcomes related to AL,                        potential moderators as well as publication bias, and both a fre-
+such as cardiometabolic risk, inﬂammation and mortality [80e82],                         quentist and Bayesian analysis were undertaken.
+do not support the interpretation that the effect of sleep distur-                           A number of limitations should be noted. First, all studies but
+bance on health is weaker in women compared to men. However,                             one were based on cross-sectional data limiting our ability to
+ﬁndings are inconsistent [83,84], indicating a need for further                          make causal inferences. Second, the operational deﬁnitions and
+research in potential sex differences in the association of sleep with                   measurements of sleep and AL varied across studies, possibly
+health.                                                                                  limiting comparability of ﬁndings beyond what it was possible to
+    None of the other moderators reached statistical signiﬁcance,                        test in moderator analyses. Thus, the studies included in the
+despite considerable variation in, for example, the number of bio-                       analysis on sleep disturbance varied with respect to how they
+markers included. While this could suggest that the association                          measured sleep disturbance more broadly and sleep quality
+between sleep and AL is not contingent upon the number of bio-                           speciﬁcally (see Table 2). As noted in the introduction, we
+markers, it might still be inﬂuenced by the systems encompassed in                       adopted a deﬁnition of sleep quality as a multi-faceted construct
+the AL indices, for which the included studies were more                                 in line with the PSQI, but allowed the inclusion of studies using,
+homogeneous.                                                                             e.g., insomnia diagnosis as well, in order to reﬂect sleep distur-
+    While the majority of the studies were based on healthy,                             bance more generally. For AL, heterogeneity of measures across
+community-dwelling populations, three were based on clinical                             studies is frequently noted to be problematic, not least when
+groups, i.e., sufferers of insomnia or pregnant women [54,58,60].                        reviewing and comparing study ﬁndings [86e88]. Third, while
+With insomnia patients, the tendency to subjectively underesti-                          some of the studies were based on large sample sizes, only few
+mate the amount of sleep obtained compared to objective assess-                          reported data on associations with sleep duration, making those
+ment is common [85], but since only one [54] of the two [54,60]                          results less robust. Finally, two of the included studies were
+insomnia patient studies relied on subjective sleep assessment, this                     based on data from the MIDUS and three on the NHANES.
+is unlikely to represent a major source of bias. Regarding the study                     However, they each reported on qualitatively different sleep
+on pregnant women [58], it cannot be ruled out that the association                      parameters, and none were included in the same meta-analysis,
+between sleep and AL may differ in pregnant populations. However,                        ensuring independence.
+
+
+
+
+                                                                                    10
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                    Sleep Medicine Reviews 64 (2022) 101650
+
+
+Future directions
+                                                                                Practice points
+    First, the ﬁeld would beneﬁt from prospective and experimental
+studies that assess sleep and AL over time, thus improving the                  1) The allostatic load (AL) construct e a multi-system
+possibility of identifying directionality, causality and temporality.              composite measure of biomarkers e may be useful for
+Furthermore, while some AL subcomponents (e.g., neuroendocrine                     understanding the adverse health effects of sleep
+markers) may show acute variation in response to sleep disruption,                 disturbances.
+others (e.g., anthropometric markers) may be affected only after                2) Although AL was originally developed to understand and
+prolonged exposure, necessitating studies of a longer duration.                    quantify the toll of chronic stress, sleep is a biological
+    Second, rigorous methods to assess sleep and sleep problems                    process that depends on allostatic and homeostatic
+are important considerations. The strength of association between                  functions. Sleep may be both a behavioral consequence
+subjective and objective measures of sleep can vary substantially                  of stress, but may also be a cause of stress.
+[89], leading some to suggest that they are in fact different con-              3) This meta-analysis indicates a small but significant as-
+structs and that best practice is to include both [90]. Since sleep                sociation between sleep disturbance and higher AL.
+and stress are so closely linked, sole reliance on self-report mea-             4) Findings also indicate long sleep (9 h) to be associated
+sures may be problematic, as those who perceive themselves as                      with higher AL, but no association was found with short
+highly stressed may be more likely to report sleep problems,                       sleep or continuous sleep duration.
+irrespective of objective sleep quality. Further, it has been indi-
+cated that objective measures of sleep duration may help distin-
+guish between different phenotypes of insomnia, with different
+consequences for health outcomes [91]. Thus, the ﬁeld would
+beneﬁt from increased use of more objective methods such as                     Research agenda
+actigraphy.
+    Third, as suggested in some of the reviewed studies [50,58], our            1) Prospective observational and experimental studies
+ﬁndings could indicate that AL is a possible mechanism linking                     could make a substantial contribution and improve the
+disordered sleep with disease risk, but as Bei et al. [51] point out,              possibility of identifying mechanisms and causal direc-
+there is a gap concerning knowledge of the association of sleep                    tion, if any, between sleep and AL.
+with overall physiology. The present review underscores the need                2) Rigorous methods to assess both objective and subjec-
+to better understand physiological mechanisms linking sleep with                   tive sleep and sleep problems are indicated.
+health. In addition, a more in-depth examination of the associations            3) Further work is needed to better understand physiolog-
+of different physiological systems (e.g., Clark et al. [56]), with                 ical mechanisms that link sleep and health.
+different sleep outcomes could help elucidate differences between
+sleep disturbance phenotypes. For example, in addition to the sleep
+variables examined here, circadian misalignment or high intra-
+individual variability in sleep factors such as total sleep time are
+also likely predictors of physiological dysregulation, and it has been        Conﬂicts of interest
+suggested that circadian disruption may result in neurobehavioral
+changes, e.g., decreased neuron complexity in the prefrontal cortex              The authors do not have any conﬂicts of interest to disclose.
+which could lead to a reduction in cognitive ﬂexibility and reduce
+stress resilience [92].                                                       Acknowledgments
+    Finally, both sleep and AL are modiﬁable risk factors. The results
+of this review suggest that future studies could examine whether                 DSC's effort was supported by the Danish Cancer Society (R174-
+interventions that promote sleep quality could potentially be                 A11447-17-S52). LMW's effort was supported by the European
+helpful for reducing AL. Conversely, our results also highlight the           Union Horizon 2020 Research and Innovation Programme under
+potential of AL and its subsystems as treatment targets themselves            the Marie Sklodowska-Curie grant agreement no. 754513 and the
+that could improve sleep. The development of such interventions is            Aarhus University Research Foundation.
+in its infancy with a recent scoping review ﬁnding only six such
+studies and only four of them reported on interventions that                  Appendix 1. Data extraction and quality assessment items
+improved AL signiﬁcantly [93]. The ﬁeld is ripe for the development
+of interventions that could target the many facets of AL.                     Data extraction
+
+                                                                                 Data extraction was performed according to a priori determined
+Conclusions                                                                   characteristics, including 1) citation details (publication year, title,
+                                                                              authors, journal title), 2) study characteristics (participant mean
+   The present review and meta-analysis provides an overview of               age and range, sex distribution, country, sample size, participation
+the existing scientiﬁc literature on the sleep-AL association. The            rate, loss to follow up and population [e.g., clinical, non-clinical or
+meta-analytic results provide tentative evidence that sleep distur-           both]), 3) methods (study aims and design, whether sleep and/or
+bance and prolonged sleep may be associated with higher AL. Short             AL was a primary variable of interest, which of these were
+sleep and continuous sleep duration were not found to be associ-              considered the exposure, whether they were measured simulta-
+ated with AL scores. However, given the limited number of available           neously, sampling strategy, study setting, statistical methodology,
+studies, heterogeneity amongst them, and the lack of longitudinal             sleep measures included, and operational deﬁnition of AL,
+data, central issues regarding the association between sleep and AL           including number and type of biomarker, number and type of
+remain unaddressed in current research.                                       physiological systems represented, covariates, moderators), 4)
+
+
+
+                                                                         11
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                      Sleep Medicine Reviews 64 (2022) 101650
+
+
+study ﬁndings (including association estimate), 5) study funding                          [3] Åkerstedt T, Nilsson PM. Sleep as restitution: an introduction. J Intern Med
+                                                                                              2003;254:6e12. https://doi.org/10.1046/j.1365-2796.2003.01195.x.
+source, and 6) possible conﬂicts of interest.
+                                                                                          [4] Fang H-F, Miao N-F, Chen C-D, Sithole T, Chung M-H. Risk of cancer in pa-
+                                                                                              tients with insomnia, parasomnia, and obstructive sleep apnea: a nationwide
+Quality assessment items                                                                      nested case-control study. J Cancer 2015;6:1140e7. https://doi.org/10.7150/
+                                                                                              jca.12490.
+                                                                                          [5] Mullington JM, Haack M, Toth M, Serrador JM, Meier-Ewert HK. Cardiovas-
+    Items 1e14 were adapted from the Observational Cohort and                                 cular, inﬂammatory, and metabolic consequences of sleep deprivation. Prog
+Cross-Sectional Studies and Controlled Intervention Studies from                              Cardiovasc Dis 2009;51:294e302. https://doi.org/10.1016/j.pcad.2008.10.003.
+                                                                                          [6] Chien K-L, Chen P-C, Hsu H-C, Su T-C, Sung F-C, Chen M-F, et al. Habitual
+the National Heart, Lung, and Blood Institute of the National In-
+                                                                                              sleep duration and insomnia and the risk of cardiovascular events and all-
+stitutes of Health (NIH, 2014). Items 15e17 were additions of                                 cause death: report from a community-based cohort. Sleep 2010;33:
+relevance to this review.                                                                     177e84. https://doi.org/10.1093/sleep/33.2.177.
+                                                                                          [7] Kripke DF, Garﬁnkel L, Wingard DL, Klauber MR, Marler MR. Mortality
+                                                                                              associated with sleep duration and insomnia. Arch Gen Psychiatry 2002;59:
+    1. Was the research question or objective in this paper clearly                           131e6. https://doi.org/10.1001/archpsyc.59.2.131.
+       stated?                                                                            [8] Shan Z, Ma H, Xie M, Yan P, Guo Y, Bao W, et al. Sleep duration and risk of type
+    2. Was the study population clearly speciﬁed and deﬁned?                                  2 diabetes: a meta-analysis of prospective studies. Diabetes Care 2015;38:
+                                                                                              529e37. https://doi.org/10.2337/dc14-2073.
+    3. Was the participation rate of eligible persons at least 50%?                       [9] Krystal AD, Edinger JD. Measuring sleep quality. Sleep Med 2008;9:S10e7.
+    4. Were all the subjects selected or recruited from the same or                           https://doi.org/10.1016/S1389-9457(08)70011-X.
+       similar populations (including the same time period)? Were                        [10] Harvey AG, Stinson K, Whitaker KL, Moskovitz D, Virk H. The subjective
+                                                                                              meaning of sleep quality: a comparison of individuals with and without
+       inclusion and exclusion criteria for being in the study pre-                           insomnia. Sleep 2008;31:383e93.
+       speciﬁed and applied uniformly to all participants?                               [11] Buysse DJ, Reynolds CF, Monk TH, Berman SR, Kupfer DJ. The Pittsburgh Sleep
+    5. Was a sample size justiﬁcation, power description, or vari-                            Quality Index: a new instrument for psychiatric practice and research. Psy-
+                                                                                              chiatry Res 1989;28:193e213. https://doi.org/10.1016/0165-1781(89)90047-
+       ance and effect estimates provided?                                                    4.
+    6. For the analyses in this paper, were the exposure(s) of in-                       [12] Groeger JA, Zijlstra FRH, Dijk D-J. Sleep quantity, sleep difﬁculties and their
+       terest measured prior to the outcome(s) being measured?                                perceived consequences in a representative sample of some 2000 British
+                                                                                              adults. J Sleep Res 2004;13:359e71. https://doi.org/10.1111/j.1365-
+    7. Was the timeframe sufﬁcient so that one could reasonably
+                                                                                              2869.2004.00418.x.
+       expect to see an association between exposure and outcome                         [13] McEwen BS. Sleep deprivation as a neurobiologic and physiologic stressor:
+       if it existed?                                                                         allostasis and allostatic load. Metabolism 2006;55:S20e3. https://doi.org/
+    8. For exposures that can vary in amount or level, did the study                          10.1016/j.metabol.2006.07.008.
+                                                                                         [14] McEwen BS, Stellar E. Stress and the individual: mechanisms leading to
+       examine different levels of the exposure as related to the                             disease. Arch Intern Med 1993;153:2093e101. https://doi.org/10.1001/
+       outcome (e.g., categories of exposure, or exposure measured                            archinte.1993.00410180039004.
+       as continuous variable)?                                                          [15] Seeman TE, Singer BH, Rowe JW, Horwitz RI, McEwen BS. Price of adapta-
+                                                                                              tiondallostatic load and its health consequences: Macarthur studies of
+    9. Were the exposure measures (independent variables) clearly                             successful aging. Arch Intern Med 1997;157:2259e68. https://doi.org/
+       deﬁned, valid, reliable, and implemented consistently across                           10.1001/archinte.1997.00440400111013.
+       all study participants?                                                           [16] Beckie TM. A systematic review of allostatic load, health, and health dis-
+                                                                                              parities.    Biol    Res    Nurs    2012;14:311e46.     https://doi.org/10.1177/
+   10. Was the exposure(s) assessed more than once over time?                                 1099800412455688.
+   11. Were the outcome measures (dependent variables) clearly                           [17] Juster R-P, McEwen BS. Sleep and chronic stress: new directions for allostatic
+       deﬁned, valid, reliable, and implemented consistently across                           load     research.    Sleep    Med     2015;16:7e8.     https://doi.org/10.1016/
+                                                                                              j.sleep.2014.07.029.
+       all study participants?                                                           [18] Kim Y, Chen L, McCarley RW, Strecker RE. Sleep allostasis in chronic sleep
+   12. Were the outcome assessors blinded to the exposure status                              restriction: the role of the norepinephrine system. Brain Res 2013;1531:9e16.
+       of participants?                                                                       https://doi.org/10.1016/j.brainres.2013.07.048.
+                                                                                         [19] Åkerstedt T, Orsini N, Petersen H, Axelsson J, Lekander M, Kecklund G. Pre-
+   13. Was loss to follow-up after baseline 20% or less?
+                                                                                              dicting sleep quality from stress and prior sleep e a study of day-to-day
+   14. Were key potential confounding variables measured and                                  covariation across sixweeks. Sleep Med 2012;13:674e9. https://doi.org/
+       adjusted statistically for their impact on the relationship                            10.1016/j.sleep.2011.12.013.
+       between exposure(s) and outcome(s)?                                               [20] Healey ES, Kales A, Monroe LJ, Bixler EO, Chamberlin K, Soldatos CR. Onset of
+                                                                                              insomnia: role of life-stress events. Psychosom Med 1981;43:439e51.
+   15. Does the AL index includes at least one primary mediator and                           https://doi.org/10.1097/00006842-198110000-00007.
+       three secondary outcomes (Mauss et al., 2015)?                                    [21] Bixler E. Sleep and society: an epidemiological perspective. Sleep Med
+   16. Are the main measures of sleep disturbance and sleep                                   2009;10:S3e6. https://doi.org/10.1016/j.sleep.2009.07.005.
+                                                                                         [22] Buckley TM, Schatzberg AF. On the interactions of the hypothalamic-
+       characteristics assessed with relevant measures, e.g., vali-                           pituitary-adrenal (HPA) axis and sleep: normal HPA axis activity and circa-
+       dated scales of sleep quality or insomnia, and standard sleep                          dian rhythm, exemplary sleep disorders. J Clin Endocrinol Metab 2005;90:
+       diaries?                                                                               3106e14. https://doi.org/10.1210/jc.2004-1056.
+                                                                                         [23] van Dalfsen JH, Markus CR. The inﬂuence of sleep on human hypothal-
+   17. If multiple comparisons were made, was this adjusted for?                              amicepituitaryeadrenal (HPA) axis reactivity: a systematic review. Sleep
+                                                                                              Med Rev 2018;39:187e94. https://doi.org/10.1016/j.smrv.2017.10.002.
+Appendix A. Supplementary data                                                           [24] Liu JCJ, Verhulst S, Massar SAA, Chee MWL. Sleep deprived and sweating it
+                                                                                              out: the effects of total sleep deprivation on skin conductance reactivity to
+                                                                                              psychosocial      stress. Sleep     2015;38:155e9.     https://doi.org/10.5665/
+   Supplementary data to this article can be found online at                                  sleep.4346.
+https://doi.org/10.1016/j.smrv.2022.101650.                                              [25] Medic G, Wille M, Hemels ME. Short- and long-term health consequences of
+                                                                                              sleep disruption. Nat Sci Sleep 2017;9:151e61. https://doi.org/10.2147/
+                                                                                              NSS.S134864.
+References                                                                               [26] Liew SC, Aung T. Sleep deprivation and its association with diseases e a re-
+                                                                                              view.       Sleep      Med       2021;77:192e204.       https://doi.org/10.1016/
+  [1] Gais S, Lucas B, Born J. Sleep after learning aids memory recall. Learn Mem             j.sleep.2020.07.048.
+      2006;13:259e62. https://doi.org/10.1101/lm.132106.                                 [27] Irwin MR, Olmstead R, Carroll JE. Sleep disturbance, sleep duration, and
+  [2] Irwin MR. Why sleep is important for health: a psychoneuroimmunology                    inﬂammation: a systematic review and meta-analysis of cohort studies and
+      perspective. Annu Rev Psychol 2015;66:143e72. https://doi.org/10.1146/                  experimental sleep deprivation. Biol Psychiatry 2016;80:40e52. https://
+      annurev-psych-010213-115205.                                                            doi.org/10.1016/j.biopsych.2015.05.014.
+                                                                                         [28] McEwen BS. Interacting mediators of allostasis and allostatic load: towards
+                                                                                              an understanding of resilience in aging. Metabolism 2003;52:10e6.
+                                                                                         [29] Liberati A, Altman DG, Tetzlaff J, Mulrow C, Gøtzsche PC, Ioannidis JPA, et al.
+ * The most important references are denoted by an asterisk.                                  The PRISMA statement for reporting systematic reviews and meta-analyses
+
+                                                                                    12
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                            Sleep Medicine Reviews 64 (2022) 101650
+
+      of studies that evaluate healthcare interventions: explanation and elabora-                   health, aging, and social relations study (CHASRS). Psychophysiology
+      tion. BMJ 2009;339. https://doi.org/10.1136/bmj.b2700.                                        2011;48:1134. https://doi.org/10.1111/j.1469-8986.2011.01185.x.
+ [30] Sackett DL, Richardson WS, Rosenberg W, Haynes RB. Evidence-based                       *[58] Hux VJ, Roberts JM, Okun ML. Allostatic load in early pregnancy is associated
+      medicine: how to practice and teach EBM. New York: Churchill Livingstone;                     with poor sleep quality. Sleep Med 2017;33:85e90. https://doi.org/10.1016/
+      1997.                                                                                         j.sleep.2016.09.001.
+ [31] Tomba E, Ofﬁdani E. A clinimetric evaluation of allostatic overload in the              *[59] Lunyera J, Davenport CA, Jackson CL, Johnson DA, Bhavsar NA, Sims M, et al.
+      general population. Psychother Psychosom 2012;81:378e9. https://doi.org/                      Evaluation of allostatic load as a mediator of sleep and kidney outcomes in
+      10.1159/000337200.                                                                            Black Americans. Kidney Int Rep 2019;4:425e33. https://doi.org/10.1016/
+ [32] Juster R-P, McEwen BS, Lupien SJ. Allostatic load biomarkers of chronic stress                j.ekir.2018.12.005.
+      and impact on health and cognition. Neurosci Biobehav Rev 2010;35:2e16.                 *[60] Martucci M, Conte M, Ostan R, Chiariello A, Miele F, Franceschi C, et al. Both
+      https://doi.org/10.1016/j.neubiorev.2009.10.002.                                              objective and paradoxical insomnia elicit a stress response involving mito-
+ [33] NIH. Study quality assessment toolsjNational Heart, Lung, and blood Institute                 kine production. Aging-Us 2020;12:10497e505. https://doi.org/10.18632/
+      (NHLBI). 2014 [accessed 29.04.20], https://www.nhlbi.nih.gov/health-topics/                   aging.103274.
+      study-quality-assessment-tools.                                                          [61] Sotos-Prieto M, Bhupathiraju SN, Falco    n LM, Gao X, Tucker KL, Mattei J.
+ [34] Mauss D, Li J, Schmidt B, Angerer P, Jarczok MN. Measuring allostatic load in                 A healthy lifestyle score is associated with cardiometabolic and neuroendo-
+      the workforce: a systematic review. Ind Health 2015;53:5e20. https://                         crine risk factors among Puerto Rican adults. J Nutr 2015;145:1531e40.
+      doi.org/10.2486/indhealth.2014-0122.                                                          https://doi.org/10.3945/jn.114.206391.
+ [35] McEwen BS. Stress: homeostasis, rheostasis, reactive scope, allostasis and               [62] Tomfohr LM, Pung MA, Dimsdale JE. Mediators of the relationship between
+      allostatic load. In: Ref. Module Neurosci. Biobehav. Psychol. Elsevier; 2017.                 race and allostatic load in African and White Americans. Health Psychol Off J
+      https://doi.org/10.1016/B978-0-12-809324-5.02867-4.                                           Div Health Psychol Am Psychol Assoc 2016;35:322e32. https://doi.org/
+ [36] McHugh ML. Interrater reliability: the kappa statistic. Biochem Med 2012;22:                  10.1037/hea0000251.
+      276e82.                                                                                  [63] Alebna P, Maleki N. Allostatic load in perimenopausal women with migraine.
+ [37] Rosenthal R, Rubin DB. Requivalent: a simple effect size indicator. Psychol                   Front Neurol 2021;12:649423. https://doi.org/10.3389/fneur.2021.649423.
+      Methods 2003;8:492e6. https://doi.org/10.1037/1082-989X.8.4.492.                         [64] Cothran FA, Chang E, Beckett L, Bidwell JT, Price CA, Gallagher-Thompson D.
+ [38] Sterne JA, Egger M, Moher D. Addressing reporting biases. In: Cochrane                        A landscape of subjective and objective stress in African American Dementia
+      Handb. Syst. Rev. Interv. John Wiley & Sons; 2008. p. 297e333. https://                       family caregivers. West J Nurs Res 2021. https://doi.org/10.1177/
+      doi.org/10.1002/9780470712184.ch10.                                                           01939459211062956. 1939459211062956.
+ [39] Poole C, Greenland S. Random-effects meta-analyses are not always con-                   [65] Memiah P, Biadgilign S, Kuhlman J, Cook C, Mburia P, Kingori C, et al. Allo-
+      servative. Am J Epidemiol 1999;150:469e75. https://doi.org/10.1093/                           static load, single, and dual chronic conditions: evidence from the national
+      oxfordjournals.aje.a010035.                                                                   health and nutrition examination survey. Metab Syndr Relat Disord 2021.
+ [40] Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in                     https://doi.org/10.1089/met.2021.0008.
+      meta-analyses. BMJ 2003;327:557e60.                                                      [66] Rogers JM, Epstein DH, Phillips K, Strickland JC, Preston KL. Exploring the
+ [41] IntHout J, Ioannidis JPA, Rovers MM, Goeman JJ. Plea for routinely presenting                 relationship between substance use and allostatic load in a treatment/
+      prediction intervals in meta-analysis. BMJ Open 2016;6:e010247. https://                      research cohort and in a US probability sample (NHANES 2009e2016). Front
+      doi.org/10.1136/bmjopen-2015-010247.                                                          Psychiatry 2021:12. https://doi.org/10.3389/fpsyt.2021.630195.
+ [42] Copas J, Shi JQ. Meta-analysis, funnel plots and sensitivity analysis. Biostat           [67] Shadlow JO, Kell PA, Toledo TA, Huber FA, Kuhn BL, Lannon EW, et al. Sleep
+      Oxf Engl 2000;1:247e62. https://doi.org/10.1093/biostatistics/1.3.247.                        buffers the effect of discrimination on cardiometabolic allostatic load in
+ [43] Deeks JJ, Macaskill P, Irwig L. The performance of tests of publication bias and              native Americans: results from the Oklahoma study of Native American pain
+      other sample size effects in systematic reviews of diagnostic test accuracy                   risk. J Racial Ethn Health Disparities 2021. https://doi.org/10.1007/s40615-
+      was assessed. J Clin Epidemiol 2005;58:882e93. https://doi.org/10.1016/                       021-01103-7.
+      j.jclinepi.2005.01.016.                                                                  [68] Cohen J. Statistical power analysis for the behavioral sciences. Academic
+ [44] Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis                          Press; 2013.
+      detected by a simple, graphical test. BMJ 1997;315:629e34.                               [69] Goodman SN. Toward evidence-based medical statistics. 2: the Bayes factor.
+ [45] Duval S, Tweedie R. Trim and ﬁll: a simple funnel-plot-based method of                        Ann Intern Med 1999;130:1005e13. https://doi.org/10.7326/0003-4819-130-
+      testing and adjusting for publication bias in meta-analysis. Biometrics                       12-199906150-00019.
+      2000;56:455e63. https://doi.org/10.1111/j.0006-341x.2000.00455.x.                        [70] Lo K, Woo B, Wong M, Tam W. Subjective sleep quality, blood pressure, and
+ [46] Borenstein M, Hedges L, Higgins J, Rothstein H. Comprehensive meta-analysis                   hypertension: a meta-analysis. J Clin Hypertens Greenwich Conn 2018;20:
+      version 3. Englewood, NJ: Biostat; 2013.                                                      592e605. https://doi.org/10.1111/jch.13220.
+ [47] Gronau QF, Erp SV, Heck DW, Cesario J, Jonas KJ, Wagenmakers E-J.                        [71] Lian Y, Yuan Q, Wang G, Tang F. Association between sleep quality and
+      A Bayesian model-averaged meta-analysis of the power pose effect with                         metabolic syndrome: a systematic review and meta-analysis. Psychiatry Res
+      informed and default priors: the case of felt power. Compr Results Soc Psy-                   2019;274:66e74. https://doi.org/10.1016/j.psychres.2019.01.096.
+      chol 2017;2:123e38. https://doi.org/10.1080/23743603.2017.1326760.                       [72] Cappuccio FP, D'Elia L, Strazzullo P, Miller MA. Quantity and quality of sleep
+ [48] van Erp S, Verhagen J, Grasman RPPP, Wagenmakers E-J. Estimates of between-                   and incidence of type 2 diabetes: a systematic review and meta-analysis.
+      study heterogeneity for 705 meta-analyses reported in Psychological Bulletin                  Diabetes Care 2010;33:414e20. https://doi.org/10.2337/dc09-1124.
+      from 1990e2013. J Open Psychol Data 2017;5. https://doi.org/10.5334/jopd.33.             [73] Fatima Y, Doi SaR, Mamun AA. Sleep quality and obesity in young subjects: a
+ [49] Team. JASP. 2020.                                                                             meta-analysis. Obes Rev 2016;17:1154e66. https://doi.org/10.1111/obr.12444.
+*[50] Carroll JE, Irwin MR, Merkin SS, Seeman TE. Sleep and multisystem biological             [74] Liu T-Z, Xu C, Rota M, Cai H, Zhang C, Shi M-J, et al. Sleep duration and risk of
+      risk: a population-based study. PLoS One 2015;10:e0118467. https://doi.org/                   all-cause mortality: a ﬂexible, non-linear, meta-regression of 40 prospective
+      10.1371/journal.pone.0118467.                                                                 cohort studies. Sleep Med Rev 2017;32:28e36. https://doi.org/10.1016/
+*[51] Bei B, Seeman TE, Carroll JE, Wiley JF. Sleep and physiological dysregulation:                j.smrv.2016.02.005.
+      a closer look at sleep intraindividual variability. Sleep 2017;40. https://              [75] Patel SR, Ayas NT, Malhotra MR, White DP, Schernhammer ES, Speizer FE,
+      doi.org/10.1093/sleep/zsx109.                                                                 et al. A prospective study of sleep duration and mortality risk in women.
+ [52] Ellis EM, Prather AA, Grenen EG, Ferrer RA. Direct and indirect associations                  Sleep 2004;27:440e4. https://doi.org/10.1093/sleep/27.3.440.
+      of cognitive reappraisal and suppression with disease biomarkers. Psychol                [76] Das A. Psychosocial distress and inﬂammation: which way does causality
+      Health 2019;34:336e54. https://doi.org/10.1080/08870446.2018.1529313.                         ﬂow? Soc Sci Med 2016;170:1e8. https://doi.org/10.1016/j.socscimed.2016.10.
+*[53] Berger M, Taylor S, Harriss L, Campbell S, Thompson F, Jones S, et al. Hair                   001.
+      cortisol, allostatic load, and depressive symptoms in Australian Aboriginal              [77] Juster R-P, de Torre MB, Kerr P, Kheloui S, Rossi M, Bourdon O. Sex differences
+      and Torres Strait Islander people. Stress Amst Neth 2019;22:312e20. https://                  and gender diversity in stress responses and allostatic load among workers
+      doi.org/10.1080/10253890.2019.1572745.                                                        and LGBT people. Curr Psychiatry Rep 2019;21:110. https://doi.org/10.1007/
+*[54] Carroll JE, Seeman TE, Olmstead R, Melendez G, Sadakane R, Bootzin R, et al.                  s11920-019-1104-2.
+      Improved sleep quality in older adults with insomnia reduces biomarkers of               [78] van den Berg JF, Miedema HME, Tulen JHM, Hofman A, Neven AK, Tiemeier H.
+      disease risk: pilot results from a randomized controlled comparative efﬁcacy                  Sex differences in subjective and actigraphic sleep measures: a population-
+      trial. Psychoneuroendocrinology 2015;55:184e92. https://doi.org/10.1016/                      based study of elderly persons. Sleep 2009;32:1367e75. https://doi.org/
+      j.psyneuen.2015.02.010.                                                                       10.1093/sleep/32.10.1367.
+*[55] Chen X, Redline S, Shields AE, Williams DR, Williams MA. Associations of                 [79] Vitiello MV, Larsen LH, Moe KE. Age-related sleep change: gender and es-
+      allostatic load with sleep apnea, insomnia, short sleep duration, and other                   trogen effects on the subjectiveeobjective sleep quality relationships of
+      sleep disturbances: ﬁndings from the National Health and Nutrition Exam-                      healthy, noncomplaining older men and women. J Psychosom Res 2004;56:
+      ination Survey 2005 to 2008. Ann Epidemiol 2014;24:612e9. https://doi.org/                    503e10. https://doi.org/10.1016/S0022-3999(04)00023-6.
+      10.1016/j.annepidem.2014.05.014.                                                         [80] Silva-Costa A, Rotenberg L, Nobre AA, Chor D, Aquino EM, Melo EC, et al. Sex
+*[56] Clark AJ, Dich N, Lange T, Jennum P, Hansen AM, Lund R, et al. Impaired sleep                 differences in the association between self-reported sleep duration, insomnia
+      and allostatic load: cross-sectional results from the Danish Copenhagen                       symptoms and cardiometabolic risk factors: cross-sectional ﬁndings from
+      Aging and Midlife Biobank. Sleep Med 2014;15:1571e8. https://doi.org/                         Brazilian longitudinal study of adult health. Arch Public Health 2020;78:48.
+      10.1016/j.sleep.2014.07.013.                                                                  https://doi.org/10.1186/s13690-020-00429-8.
+*[57] Hawkley LC, Lavelle LA, Berntson GG, Cacioppo JT. Mediators of the rela-                 [81] Prather AA, Epel ES, Cohen BE, Neylan TC, Whooley MA. Gender differences
+      tionship between socioeconomic status and allostatic load in the Chicago                      in the prospective associations of self-reported sleep quality with biomarkers
+
+                                                                                         13
+D.S. Christensen, R. Zachariae, A. Amidi et al.                                                                                        Sleep Medicine Reviews 64 (2022) 101650
+
+      of systemic inﬂammation and coagulation: ﬁndings from the Heart and Soul              [88] Li Y, Rosemberg M-AS. The promise of allostatic load rests upon strategic
+      Study. J Psychiatr Res 2013;47:1228e35. https://doi.org/10.1016/j.jpsychires.              operationalization, scoring, and targeted interventions. Psychoneur-
+      2013.05.004.                                                                               oendocrinology 2021;123:104877. https://doi.org/10.1016/j.psyneuen.2020.
+ [82] Suarez EC. Self-reported symptoms of sleep disturbance and inﬂammation,                    104877.
+      coagulation, insulin resistance and psychosocial distress: evidence for gender        [89] Grandner MA, Kripke DF, Yoon I-Y, Youngstedt SD. Criterion validity of the
+      disparity. Brain Behav Immun 2008;22:960e8. https://doi.org/10.1016/                       Pittsburgh sleep quality index: investigation in a non-clinical sample. Sleep
+      j.bbi.2008.01.011.                                                                         Biol Rhythms 2006;4:129e39. https://doi.org/10.1111/j.1479-8425.2006.
+ [83] Rod NH, Vahtera J, Westerlund H, Kivimaki M, Zins M, Goldberg M, et al. Sleep              00207.x.
+      disturbances and cause-speciﬁc mortality: results from the GAZEL cohort               [90] Stout JW, Beidel DC, Alfano CA, Mesa F, Trachik B, Neer SM. Sleep distur-
+      study. Am J Epidemiol 2011;173:300e9. https://doi.org/10.1093/aje/kwq371.                  bances among combat military veterans: a comparative study using sub-
+ [84] Lallukka T, Podlipskyte_ A, Sivertsen B, Andruskiene_ J, Varoneckas G,                    jective and objective sleep assessments. Mil Psychol 2017;29:189e201.
+      Lahelma E, et al. Insomnia symptoms and mortality: a register-linked study                 https://doi.org/10.1037/mil0000161.
+      among women and men from Finland, Norway and Lithuania. J Sleep Res                   [91] Fernandez-Mendoza J, Vgontzas AN, Bixler EO, Singareddy R, Shaffer ML,
+      2016;25:96e103. https://doi.org/10.1111/jsr.12343.                                         Calhoun SL, et al. Clinical and polysomnographic predictors of the natural
+ [85] Edinger JD, Fins AI. The distribution and clinical signiﬁcance of sleep time               history of poor sleep in the general population. Sleep 2012;35:689e97.
+      misperceptions among insomniacs. Sleep 1995;18:232e9. https://doi.org/                     https://doi.org/10.5665/sleep.1832.
+      10.1093/sleep/18.4.232.                                                               [92] McEwen BS, Karatsoreos IN. Sleep deprivation and circadian disruption:
+ [86] Johnson SC, Cavallaro FL, Leon DA. A systematic review of allostatic load in               stress, allostasis, and allostatic load. Sleep Med Clin 2015;10:1e10. https://
+      relation to socioeconomic position: poor ﬁdelity and major inconsistencies in              doi.org/10.1016/j.jsmc.2014.11.007.
+      biomarkers employed. Soc Sci Med 2017;192:66e73. https://doi.org/10.1016/             [93] Rosemberg M-AS, Granner J, Li Y, Seng JS. A scoping review of interventions
+      j.socscimed.2017.09.025.                                                                   targeting allostatic load. Stress Amst Neth 2020;23:519e28. https://doi.org/
+ [87] Read S, Grundy E. Allostatic load e a challenge to measure multisystem                     10.1080/10253890.2020.1784136.
+      physiological dysregulation. In: Pathways node at NCRM. London School of
+      Hygiene & Tropical / University of Cambridge; 2012.
+
+
+
+
+                                                                                       14
+

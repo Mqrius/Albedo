@@ -1,0 +1,740 @@
+SOURCE: alcock-moving-greener-areas-mental-health-2014
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+                                                                                          Article
+                                                                                 pubs.acs.org/est
+                                                                           Terms of Use CC-BY
+
+Longitudinal Eﬀects on Mental Health of Moving to Greener and Less
+Green Urban Areas
+
+Ian Alcock,† Mathew P. White,*,† Benedict W. Wheeler,† Lora E. Fleming,† and Michael H. Depledge†
+
+†European Centre for Environment and Human Health, University of Exeter Medical School, Knowledge Spa, Royal Cornwall
+Hospital, Truro TR1 3HD, U.K.
+
+  *S Supporting Information
+
+ABSTRACT: Despite growing evidence of public health
+beneﬁts from urban green space there has been little
+
+longitudinal analysis. This study used panel data to explore
+three diﬀerent hypotheses about how moving to greener or
+less green areas may aﬀect mental health over time. The
+
+samples were participants in the British Household Panel
+
+Survey with mental health data (General Health Questionnaire
+scores) for ﬁve consecutive years, and who relocated to a
+diﬀerent residential area between the second and third years (n
+= 1064; observations = 5320). Fixed-eﬀects analyses controlled
+
+for time-invariant individual level heterogeneity and other area
+and individual level eﬀects. Compared to premove mental
+
+health scores, individuals who moved to greener areas (n =
+594) had signiﬁcantly better mental health in all three postmove years (P = .015; P = .016; P = .008), supporting a “shifting
+baseline” hypothesis. Individuals who moved to less green areas (n = 470) showed signiﬁcantly worse mental health in the year
+
+preceding the move (P = .031) but returned to baseline in the postmove years. Moving to greener urban areas was associated
+
+with sustained mental health improvements, suggesting that environmental policies to increase urban green space may have
+sustainable public health beneﬁts.
+
+■ INTRODUCTION                                                             possibilities. Urban green space was shown to be positively
+                                                                           associated with better mental health measured by the General
+Unipolar depressive disorders are now the leading cause of                 Health Questionnaire (GHQ), using ﬁxed eﬀects (FE)
+disability in middle to high income countries,1 making mental              regression, which controls for time-invariant factors such as
+health and wellbeing a critical modern public health issue. This           personality.16 Although this ﬁnding is encouraging for the
+trend may be related to increased urbanisation,2 with 77.7% of             hypothesis that living in a greener areas aids mental health, the
+people in the world’s more developed regions now residing in               analysis was unable to comment on the progress of mental
+urban areas, and to reduced access to “natural” spaces which aid           health over time following changes in residential area green
+stress reduction.3,4 Support for this possibility comes from               space. The current paper uses the same longitudinal data set to
+epidemiological studies which ﬁnd that individuals living in the           address this gap.
+greenest urban areas tend to have better mental health than
+those in the least green areas.5,6 Similar patterns are found for a          Take, for example, someone moving from an urban area with
+range of physical health outcomes,7 including mortality.8                  little green space to one with a lot of green space. Although
+Experimental ﬁndings and ﬁeld observations on the eﬀects of                their mental health may be better, on average, across the years
+green space exposure on psychological health are also                      following the move, this average improvement may reﬂect a
+consistent with this epidemiological evidence.9,10                         number of possible temporal processes. First, there may be
+                                                                           initial improvement in mental health, followed by a decrease in
+  However, to date most epidemiological research has used                  beneﬁts as individuals adapt to their new greener surroundings
+cross-sectional data which limits causal inferences.10,11 Are              and the novelty wears oﬀan adaptation hypothesis. Under this
+people happier and healthier due to the proximity of green                 possibility the higher overall average is due only to an increase
+space to their homes, or do healthier people move to greener               in the ﬁrst couple of years. Alternatively, there may be little
+areas? Such selective migration might result from people who               initial beneﬁt from moving because, for instance, it takes time
+are already more physically active moving to areas that provide
+exercise opportunities,13 or the higher incomes of people with             Received: August 20, 2013
+good mental health14 enabling them to pay higher housing                   Revised: December 3, 2013
+costs in greener areas.15                                                  Accepted: December 9, 2013
+                                                                           Published: December 9, 2013
+  Recent analysis of repeated measures data from the British
+Household Panel Survey (BHPS) has begun to address these
+
+© 2013 American Chemical Society                                     1247  dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                           Article
+
+to get to know where local parks are and to begin to use them.               mental interventions. Support for the adaptation hypothesis, for
+Only as these new opportunities are taken up does mental                     instance, would suggest that beneﬁts from introducing new
+health improve graduallya sensitization hypothesis. In this case            urban parks may be short-lived, whereas support for the
+the higher overall average is only due to later years. Finally,              alternative hypotheses would suggest more sustainable beneﬁts.
+mental health may improve directly following a move to a                     To investigate which of these theoretical temporal patterns in
+greener area and remain at a similar heightened level                        mental health is associated with moving to greener/less green
+thereafteran immediately shifting baseline hypothesis. Figure               urban areas, we used GHQ data from ﬁve consecutive annual
+1 presents graphical representations of these three theoretical              survey waves of the BHPS, including two years before, and
+                                                                             three years after, residential area relocation.
+Figure 1. Three hypothetical temporal patterns in mental health
+improvement following moves to greener urban areas. Note: T−1 and            ■ MATERIALS AND METHODS
+T+1 are annual data collection time points immediately prior to and
+succeeding the time of the move to a greener area. T−2 is the annual            Samples. Adult samples were drawn from the BHPS, a
+data collection time point preceding T−1, and T+2 and T+3 are the            nationally representative longitudinal survey of over 5000 UK
+annual data collection time points succeeding T+1.                           households that ran annually from 1991 to 2008.28 The
+                                                                             analyses investigated GHQ scores of two subsets of
+possibilities. Of note, the 3 year mean level of well-being                  respondents: those who moved to greener urban areas, and
+postmove is equivalent in each scenario despite the diﬀerent                 those who moved to less green urban areas. Estimation samples
+underlying processes.                                                        were limited to English residents, and BHPS respondents from
+                                                                             Wales, Scotland, and Northern Ireland were excluded, as data
+  Investigating these possibilities is relevant because mental               on local area green space was from a database which covered
+wellbeing trajectories matching all three processes have been                only English residential areas. Relocations were also restricted
+identiﬁed following other life events using longitudinal data                to those within urban areas to avoid confounding green space
+sets.17,18 For instance, adaptation, (i.e., full or partial return to        with urbanity.29 Analyses used balanced panels with full data for
+baseline quality of mental health), has been found following                 six consecutive data waves, where the ﬁrst three waves were in
+both positive life events such as getting married19 and achieving            one location, and the last three were in the other. The six waves
+promotion,20 and negative events such as needing regular                     may come from any six-year period in the panel, ranging from
+medical treatment,21 or becoming divorced.22 The frequency                   1991−1996 to 2003−2008. Where a panel member had data
+with which this phenomenon is observed has led some                          from more than one series of six waves, only the earliest was
+researchers to suggest that people have a “set point” level of               included in our samples. Observations from only ﬁve of these
+mental well-being which they tend to return to fairly quickly                six years were analyzed in our models (see below).
+after either a positive or negative perturbation (see ref 17 for
+discussion). Sensitization, (i.e., gradual change in mental health             The analyses used balanced panels, as this gave continuous
+over time in reaction to a stimulus), has also been found                    data for testing hypotheses about stability over time and a high
+following positive events, including windfalls from small lottery            degree of certainty that all relocation events within these
+wins,23 and negative circumstances such as environmental                     periods were accounted for. Although it is conceivable that
+noise.24 Finally, a shif ting baseline, (i.e., a relatively swift but        relocations both away from, and immediately back to, an area
+stable alteration to a new state of mental health), has also been            might have occurred between two data collection wave points,
+found following both negatives events such as unemploy-                      bias from such rare events is likely to be negligible. We
+ment,25 and positive interventions such as cognitive-behavioral              restricted the time range to six years because further extensions
+therapy for people with moderate-to-mild depression.26                       resulted in substantial reduction in sample size due to item
+                                                                             nonresponse on predictors and panel attrition. These inclusion
+  Knowing which of these three processes is at work is                       criteria resulted in samples of 594 movers from areas of less to
+important for at least two reasons. First, around 10% of                     more urban green space (2970 observations), and 470 movers
+households in most OECD countries, and 20% in the U.S. and                   from more to less green space (2350 observations).
+Nordic countries have relocated within the last two years, and
+thus issues of home relocation are pertinent to millions of                    We used ‘T’ to denote the time of the relocation, and “T−1”
+people annually.27 Second, the theoretical patterns of how                   and “T+1” to denote the annual data collection waves
+mental health may be aﬀected by moves to greener/less green                  immediately before and after relocation. The second wave in
+urban areas have diﬀerent implications for planning policies                 the series of six (“T−2”) was deﬁned as the baseline (reference)
+interested in improving population well-being through environ-               year against which GHQ scores at subsequent annual data
+                                                                             collection waves (“T−1”, “T+1”, “T+2”, “T+3”) were
+                                                                             compared. There is approximately one calendar year between
+                                                                             T−1 and T+1, and home relocation might have occurred at any
+                                                                             time during this period. The ﬁrst wave (“T−3”) served to
+                                                                             establish a consistency of location prior to T−2, ensuring that
+                                                                             mental health in the baseline year is not itself a direct reaction
+                                                                             to a relocation immediately before the baseline wave. We did
+                                                                             not, however, include results from this ﬁrst wave in our analysis.
+
+                                                                                Measures. Mental Health. Mental health was measured
+                                                                             with the short-form twelve item General Health Questionnaire
+                                                                             (GHQ), a self-report instrument used to aid diagnosis of
+                                                                             disorders such as anxiety and depression.30 Respondents report
+                                                                             how they have felt in the “past few weeks” compared to “usual”
+                                                                             for six positive mood states, such as being able to concentrate
+                                                                             and make decisions, and six negative mood states, such as
+
+                                                                       1248  dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                                                                             Article
+
+Table 1. Descriptives for the Sample of 594 Individuals Who Moved to Greener Urban Areasa
+
+                                                                  Time (year) relative to move time (T)
+
+                                   T−2            T−1                   T+1                              T+2           T+3
+
+                                   mean (SD) or   mean (SD) or          mean (SD) or   mean (SD) or                    mean (SD) or
+                                     percentage     percentage            percentage     percentage                      percentage
+
+GHQ (inverse)                      9.78 (3.21)    9.88 (3.03)           10.10 (3.00)                     10.09 (3.09)  10.10 (2.92)
+
+Area Level Variables
+
+% green space                      58.01 (16.06)                        74.08 (13.34)
+
+% water                            1.77 (6.58)                          1.07 (3.07)
+
+income deprivation                 0.18 (0.13)                          0.14 (0.11)
+
+employment deprivation             11.92 (7.96)                         9.71 (6.80)
+
+education deprivation              25.28 (19.37)                        20.29 (19.11)
+crime deprivation                  0.32 (0.75)                          −0.02 (0.74)
+
+Individual Level Variables
+
+age, years                         38.87 (15.16)
+
+age category
+
+age under 36                       56.06%         54.04%                50.51%                           45.79%        42.09%
+age 36−55                          26.60%         28.11%                30.30%                           33.84%        36.36%
+
+age over 55                        17.34%         17.85%                19.19%                           20.37%        21.55%
+
+diploma/degree level qualiﬁcation  41.08%         41.75%                42.93%                           44.61%        45.79%
+
+married/living with partner        74.07%         75.08%                77.78%                           78.62%        77.95%
+
+living with children               38.22%         41.41%                45.45%                           47.64%        48.65%
+
+log of indexed net adjusted        10.00 (0.60)   10.05 (0.56)          10.05 (0.66)                     10.07 (0.56)  10.08 (0.53)
+  income
+
+with work limiting health          10.27%         10.77%                10.77%                           11.28%        14.14%
+
+Labor Market Status
+
+employed/self-employed             72.90%         73.40%                70.03%                           69.70%        70.37%
+
+unemployed/long-term sick          5.72%          5.89%                 6.40%                            5.72%         4.88%
+
+retired                            10.61%         10.10%                12.46%                           14.48%        14.81%
+
+in education/training              1.52%          0.84%                 0.67%                            0.84%         0.67%
+
+family carer                       9.26%          9.76%                 10.44%                           9.26%         9.26%
+
+Household Residence Type
+
+detached house                     10.77%         11.62%                26.77%                           28.11%        26.77%
+
+semidetached                       32.32%         32.49%                37.54%                           37.71%        38.55%
+
+terraced                           36.36%         35.86%                21.04%                           19.53%        20.03%
+
+ﬂat                                19.70%         19.53%                13.30%                           11.95%        11.95%
+
+other, e.g., bedsit, sheltered     0.84%          0.51%                 1.35%                            2.69%         2.69%
+
+Household Space
+
+<1 room/person                     6.06%          7.24%                 3.70%                            4.71%         5.72%
+
+1-<3 rooms/person                  81.31%         81.65%                80.64%                           81.31%        80.98%
+3→3 rooms/person                   12.63%         11.11%                15.66%                           13.97%        13.30%
+
+Commuting Time
+
+noncommuters                       29.97%         29.29%                31.65%                           32.83%        32.49%
+
+15 min and less                    31.99%         32.15%                31.99%                           29.97%        30.47%
+                                   22.56%         23.40%                19.70%                           20.88%        21.72%
+>15−30 min                         9.09%          8.75%                 9.26%                            9.43%         8.08%
+>30−50 min
+
+over 50 min                        6.40%          6.40%                 7.41%                            6.90%         7.24%
+
+aNote: T−1 and T+1 are annual data collection time points immediately prior to and succeeding the time of the move to a greener area. T−2 is the
+annual data collection time point preceding T−1, and T+2 and T+3 are the annual data collection time points succeeding T+1.
+
+feeling under strain and lacking conﬁdence. The dependent               The level of greenness around their pre- and postmove homes
+variable is GHQ Score, where item responses indicative of
+distress score 1, and responses indicative of limited or no             was derived from the Generalized Land Use Database for
+distress score 0, and these are summed to give a scale score            England (GLUD),31 as in earlier research in the UK.8,16,32,33
+between 0 and 12. Scale scores were reverse coded in the                GLUD classiﬁcation of high resolution land parcels was
+analysis (i.e., Inverse GHQ) so that higher scores represented
+better mental health.                                                   distributed to 32 482 lower-layer super output areas (LSOAs)
+
+   Green Space. We identiﬁed two categories of individual: (a)          across England, each encompassing approximately 1500
+those who relocated to greener areas, and (b) those who                 residents (mean area c.4 km2). Land use is divided into nine
+relocated to less green areas, and examined the mental health of
+these groups before and after their moves; (individuals moving          categories: green space; domestic gardens; water; domestic
+only within a residential area are excluded from both samples).
+                                                                        buildings; nondomestic buildings; roads; paths; railways; and
+
+                                                                        other (largely hard standing) and area cover was accurate to
+                                                                        approximately 10 m2 at the time the data were collected
+                                                                        (2005). For current purposes we deﬁned “green space” as the
+
+                                                                  1249          dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                                                                            Article
+Table 2. Descriptives for the Sample of 470 Individuals Who Moved to Less Green Urban Areasa
+
+                                                                    time (year) relative to move time (T)
+
+                                   T−2            T−1                     T+1                              T+2           T+3
+
+                                   mean (SD) or   mean (SD) or            mean (SD) or   mean (SD) or                    mean (SD) or
+                                     percentage     percentage              percentage     percentage                      percentage
+
+GHQ (inverse)                      10.15 (2.93)   9.84 (2.96)             9.99 (3.07)                      10.13 (3.02)  10.24 (2.80)
+
+Area Level Variables
+
+% green space                      74.13 (13.67)                          59.21 (15.01)
+
+% water                            1.45 (3.40)                            2.11 (9.54)
+
+income deprivation                 0.15 (0.11)                            0.16 (0.12)
+
+employment deprivation             10.15 (6.20)                           10.68 (7.13)
+
+education deprivation              21.47 (18.33)                          21.74 (19.22)
+
+crime deprivation                  0.08 (0.76)                            0.12 (0.79)
+
+Individual Level Variables
+
+age, years                         37.28 (15.15)
+
+Age Category
+
+age under 36                       58.30%         54.47%                  50.64%                           46.81%        43.62
+age 36−55                          28.51%         31.28%                  33.83%                           37.02%        38.72
+
+age over 55                        13.19%         14.26%                  15.53%                           16.17%        17.66
+
+diploma/degree level qualiﬁcation  42.98%         44.89%                  46.60%                           49.79%        51.91%
+
+married/living with partner        62.55%         62.55%                  70.64%                           69.36%        69.36%
+
+living with children               34.26%         33.40%                  38.51%                           40.21%        42.98%
+
+log of indexed net adjusted        10.03 (0.58)   10.00 (0.89)            10.09 (0.53)                     10.09 (0.61)  10.09 (0.61)
+  income
+
+with work limiting health          9.79%          9.36%                   9.36%                            9.36%         10.43%
+
+Labor Market Status
+
+employed/self-employed             73.40%         75.53%                  75.32%                           75.96%        75.11%
+
+unemployed/long-term sick          6.81%          5.53%                   6.38%                            6.17%         5.74%
+
+retired                            8.51%          9.36%                   9.57%                            10.21%        11.06%
+
+in education/training              3.62%          2.13%                   0.85%                            0.85%         1.06%
+
+family carer                       7.66%          7.45%                   7.87%                            6.81%         7.02%
+
+Household Residence Type
+
+detached house                     22.77%         23.83%                  22.34%                           22.77%        22.55%
+
+semidetached                       34.68%         32.77%                  34.04%                           32.77%        32.98%
+
+terraced                           24.04%         23.83%                  26.81%                           28.72%        30.21%
+
+ﬂat                                17.66%         17.87%                  13.83%                           13.83%        12.55%
+
+other, e.g., bedsit, sheltered     0.85%          1.70%                   2.98%                            1.91%         1.70%
+
+Household Space
+
+<1 room/person                     9.36%          8.51%                   3.40%                            3.40%         4.26%
+
+1-<3 rooms/person                  77.02%         75.96%                  80.21%                           79.79%        79.79%
+3→3 rooms/person                   13.62%         15.53%                  16.38%                           16.81%        15.96%
+
+Commuting Time
+
+noncommuters                       25.74%         25.96%                  25.96%                           26.17%        27.23%
+
+15 min and less                    35.32%         34.04%                  31.70%                           33.40%        31.06%
+                                   22.55%         22.55%                  25.32%                           23.40%        24.04%
+>15−30 min                         8.94%          8.72%                   9.57%                            10.64%        10.64%
+>30−50 min
+
+over 50 min                        7.45%          8.72%                   7.45%                            6.38%         7.02%
+
+aNote: T−1 and T+1 are annual data collection time points immediately prior to and succeeding the time of the move to a less green area. T−2 is
+the annual data collection time point preceding T−1, and T+2 and T+3 are the annual data collection time points succeeding T+1.
+
+percentage of land cover accounted for by “green space” and               analysis does not estimate the eﬀect of a percentage point
+“gardens” combined. Excluding gardens produced nearly                     diﬀerence in urban residential green space on GHQ.
+identical categorization of individuals.
+                                                                             Independent Control Variables. Area level covariates
+  On average, LSOA green space rose from 58.01% (SD =                     included four LSOA socio-economic deprivation statistics
+16.06) to 74.08% (SD = 13.34) for individuals moving to                   derived from the English Indices of Deprivation: income
+greener areas, and fell from 74.13% (SD = 13.67) to 59.21%                deprivation, based on social beneﬁt data (higher scores indicate
+(SD = 15.01) for those moving to less green areas. The almost             less deprivation); employment deprivation, based on unem-
+perfectly inverse nature of the average change in the groups is           ployment data (higher scores indicate less deprivation);
+important when comparing the two patterns. The independent                education deprivation, based on school performance, partic-
+variable of interest in our analyses was time in relation to green        ipation in higher education and working age adult qualiﬁcations
+space change event (home relocation). In contrast to previous             (higher scores indicate less deprivation); and ﬁnally the crime
+work on green space and GHQ using the BHPS,16 the current                 rate index, based on the number of reported crimes (higher
+
+                                                                    1250          dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                                                                                            Article
+
+Table 3. Fixed Eﬀects Analyses Predicting Inverse GHQ for Urban Residents Moving to Another Urban Area with Higher or
+Lower Amounts of Greenspace, From Time Relative to Move and Key Area and Individual Level Socio-Demographic Variables
+
+                      movers to greener urban  movers to less green urban                          movers to greener urban    movers to less green urban
+                                 areas                      areas                                             areas                       areas
+
+                      coef.  SE     p          coef.    SE     p                                   coef.     SE     p         coef.    SE     p
+
+Year Relative to Move: Reference 2                                               Labor Status: Reference Employed/
+  Years Premove (T−2)                                                              Self-Employed
+
+1 year premove        0.119 0.141    .399      −0.341 0.158 .031                 in education/       0.300   0.731  0.681       0.456  0.568  0.423
+  (T−1)                              .015      −0.123 0.165 .456                   training        −0.556    0.389  0.153     −0.430   0.516  0.405
+                                     .016
+1 year postmove       0.369  0.152               0.027 0.169 .871                family carer
+  (T+1)                              .008
+                                                 0.163 0.175 .354                Household Residence Type:
+2 years               0.378 0.158   0.679                                          Reference Detached House
+  postmove (T                       0.880
+  +2)                               0.036                                        semidetached        0.035   0.193  0.854       0.027  0.205  0.897
+                                    0.357                                        terraced          −0.159    0.230  0.489     −0.198   0.240  0.410
+3 years               0.431 0.162                                                                                                      0.282  0.280
+  postmove (T                       0.321                                        flat              0.079 0.273 0.772            0.305  0.544  0.262
+  +3)                               0.365
+                                    0.891                                        other, e.g., bedsit, −0.011 0.497 0.983        0.611
+                                    0.770
+Area Level Variables                0.245                                        sheltered
+                                    0.298
+income                0.764 1.847   0.000        0.968  2.104  0.646             Household Spaced: Reference 1-<3 Rooms/
+                                               −0.050   0.034  0.142
+employment            0.004  0.025  0.014               0.009  0.441             Person
+education           −0.016   0.008  0.487        0.007  0.148  0.527
+                                                                                 <1 rooms/           0.137   0.286  0.633       0.253  0.337  0.452
+crime                 0.120 0.131                0.094                             person          −0.034    0.223  0.879     −0.115   0.236  0.626
+
+Individual Level Variables                                                       3→3rooms/
+                                                                                   person
+
+Age: Reference 16−35 yrs                                                         Commuting: Reference
+                                                                                   Noncommuters
+36−55 yrs           −0.275   0.277               0.398  0.307  0.195
+                             0.573                      0.644  0.372
+55+ yrs             −0.519   0.465               0.574  0.389  0.098             15 min and less   0.147     0.331  0.656     0.522    0.413  0.206
+                                               −0.644                                              0.100     0.338  0.768     0.205    0.413  0.620
+diploma/degree −0.064                                          0.703             >15−30 min        0.179     0.373  0.631     0.410    0.453  0.366
+                                                                                 >30−50 min                                   0.475    0.480  0.323
+level qualified                                                0.126
+
+married/living        0.074  0.252               0.091  0.238  0.417             over 50 min       0.018 0.396 0.964
+  with partner      −0.288   0.247             −0.454   0.296
+                                                               0.004             constant          8.754 1.616                9.376 1.407
+living with
+  childrena                                                                      no. individuals/                   594/2970                  470/2350
+                                                                                   observations
+household             0.163  0.156               0.105  0.130
+  incomeb           −1.051   0.271             −0.988   0.339                    model R2                    0.05                      0.04
+
+with work-                                                                       aLimited to respondents own children under 16 years old. bLog of
+  limiting healthc                                                               indexed net household income, adjusted for household composition.
+                                                                                 cHealth self-rated as limiting type/duration of work, including in the
+Labor Status: Reference Employed/                                                home; imputed from adjacent wave values for two waves lacking this
+                                                                                 variable. dExcludes kitchens and bathrooms.
+Self-Employed
+
+unemployed/         −1.075 0.438               −1.793 0.483    0.000
+                                                 0.204 0.726   0.778
+long-term sick
+
+retired             −0.329 0.474
+
+scores indicate more deprivation).34 As with the area green                      approach, modeling people with diﬀerent reasons separately,
+space measure used to deﬁne the samples, area level control                      was infeasible because there were 43 separate codes (e.g.,
+data were collected in 2004/2005 and distributed to                              “moved in with friends”; “wanted better accommodations”) and
+observations in all panel waves.                                                 each individual could select more than one, rendering both very
+                                                                                 small samples and a lack of clarity about the relative role of
+  Individual level control variables were included to account                    diﬀerent motives. Nevertheless, given the obvious importance
+for time-varying factors related to wellbeing:35 age category;                   of this issue data on move motive are discussed in the Results
+education (being diploma/degree level qualiﬁed); marital status                  section to provide some indication as to whether they diﬀered
+(married/living with partner); living with children; household                   across our two samples.
+income (log of net household income in the preceding 12
+months adjusted for household composition and indexed to                            Analytic Approach. FE regressions were conducted using
+January 2010 prices36); work-limiting illness (including work in                 the xt suite of functions in STATA 12 software. Due to the
+the home); labor market status (employed/self-employed,                          longitudinal nature of the data, we were able to estimate the
+unemployed, retired, in education/training, family carer);                       eﬀects of time relative to move events while controlling for
+residence type (detached, semidetached, terraced, ﬂat, other);                   changes in other circumstances such as income, employment
+household space (rooms/person ratio); and commuting time                         and marital status that may occur at the same time as the move
+(minutes).                                                                       or at other points during the period, and for time-invariant
+                                                                                 factors such as personality. The basic models can be expressed
+  Although the BHPS did collect data on an individual’s stated                   as:
+motivations for a home relocation, of obvious relevance here,
+there are several reasons why we do not include this variable in                    GHQ it = αi + β yearit +γ χit +γ Zit + εit
+our models. First, the reason given for the “move” between T−
+1 and T+1 would be the same at all time points and thus, as                        Where GHQit is a measure of individual i ’s GHQ score at
+with gender and ethnicity, there is no heterogeneity within                      time t, αi is the unobserved individual level component, yearit is
+individuals over time and thus move motive cannot be modeled                     the year relative to move for individual i, and χ, and Z are sets
+in a ﬁxed eﬀects analysis. Second, an alternative stratiﬁcation                  of individual and area level control variables respectively.
+
+                                                                           1251                    dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                       Article
+
+Figure 2. Changes in (inverse) GHQ scores compared to baseline (T−2) following relocations to (a) greener urban areas and (b) less green urban
+areas (error bars = 95% CIs). Note: T−1 and T+1 are annual data collection time points immediately prior to and succeeding the time of the move
+to a greener/less green area (T0). T−2 is the annual data collection time point preceding T−1, and T+2 and T+3 are the annual data collection time
+points succeeding T+1.
+
+Coeﬃcients thus represent the scale point diﬀerence in the               only, with work-limiting health. House type also shows change
+dependent variable given a scale point increase, or a category           over time in both samples. These descriptive trends underline
+change from the reference, in the independent variable, when             the importance of controlling on these factors in the estimation
+other independent variables are held constant, controlling for           of the eﬀects of time relative to relocation.
+ﬁxed individual diﬀerences.
+                                                                           Importantly, move motives were highly similar across the two
+  Monitoring mental health for two waves before relocation               samples (Supporting Information Table S1). By far the most
+allowed us to examine potential anticipation eﬀects whereby              frequent motive was “larger accommodation” (n = 254), stated
+changes in mental health occur in anticipation of a change (e.g.,        by 25.6% of those who moved to a greener area and 21.7% of
+excitement at moving to a greener area, or sadness at the                those who moved to a less green area. Among movers to
+thought of moving to a more built up area). Such eﬀects have             greener areas, only 4 respondents indicated that area greenness
+been shown for marriage and divorce, for instance.17                     was a reason for the relocation though a few did include factors
+Monitoring mental health for three waves after relocation                such as noise (n = 11) and traﬃc (n = 4), both of which may be
+enabled us to determine whether changes in mental health                 related to local area green space. Again, though, these motives
+reﬂected processes of adaptation, sensitization or shifting              were present in similarly low frequencies among movers to less
+baselines.                                                               green areas (ns =4, 4, and 2 respectively). Thus not being able
+                                                                         to include motives in our regression estimations does not seem
+■ RESULTS                                                                to have been an important problem in terms of accounting for
+                                                                         the diﬀerent temporal relationships seen below.
+   Descriptives. There were some diﬀerences in the two
+groups of movers (Tables 1 and 2). For instance, on average,                Regression Results. Results of the regressions for both
+movers to greener areas were slightly older at T−2 (M = 38.87;           groups of mover are presented in Table 3 and the coeﬃcients
+SD = 15.16) than movers to less green areas (M = 37.28, SD =             for our main variable of interest (i.e., year before and after
+15.15), more likely to be married (74.07% vs 62.55%), more               home relocations) are presented in Figures 2a (movers to
+likely to be retired (10.61% vs 8.51%), less likely to live in a         greener urban areas) and 2b (movers to less green urban areas).
+detached house (10.77% vs 22.77%), and more likely to be                 The coeﬃcients for the control variables show that for both
+noncommuters (29.97% vs 25.74%). Movers to greener areas,                samples mental health was lower when individuals had work-
+who were currently living in less green areas, also had lower            limiting health problems and were unemployed. For movers to
+mean (inverse) GHQ scores at T−2 (9.78) than movers to less              more green space, mental health was also lower when they lived
+green areas, who were currently living in more green areas,              in areas where the mean level of education was higher.
+(10.15). This baseline diﬀerence reﬂects previous ﬁndings of
+better mental health in greener urban areas. Intriguingly, mean            Movers to greener areas showed no diﬀerence in GHQ at
+GHQ for movers to greener areas at T+3 was 10.10, that is,               T−1 compared to T−2, but then a signiﬁcant improvement in
+almost identical to mean GHQ at T−2 for movers to less green             mental health for each of the three years postmove (Figure 2a).
+areas (10.15). Notably, at these points in time both groups              Although the largest improvement was at T+3, (b = 0.43, P =
+were living in areas with near identical mean green space cover          0.008), which might support a sensitization hypothesis, the
+(74.08% postmove for the group moving to greener areas, and              improvement in mental health stabilized quickly postmove for
+74.13% premove for the group moving to less green areas).                the following three years. The data thus best support the
+                                                                         immediate shifting baseline hypothesis.
+  There was little change in the means and proportions of
+some of the control variables over time for both groups (Tables            Movers to less green areas showed a signiﬁcant decrease in
+1 and 2). For example, income, labor market status, household            mental health at T−1 compared to T−2, (b = −0.34, P =
+space and commuting time are relatively stable. Other factors            0.031), but no signiﬁcant diﬀerences for the three years
+did vary over the period. Both groups show increases in the              postmove. That is, people have apparently adapted fairly rapidly
+proportions married, highly qualiﬁed, living with children and           to living in a less green area (Figure 2b).
+in older age categories, and, among movers to greener areas
+
+                                                                   1252  dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                                                                                                        Article
+
+■ DISCUSSION                                                              status, but this is highly speculative at this stage. The relatively
+                                                                          small samples of observations used in the regressions possibly
+This study aimed to explore the longitudinal eﬀects of changes            accounts for why some control variables shown in previous
+in environmental green space on mental health through                     work with the BHPS data set to be signiﬁcantly related to
+examination of the impact of home relocation to a greener                 GHQ, such as marital status,16 were not signiﬁcant in these
+(or less green) urban area. Previous cross-sectional work                 estimations.
+suggested mental health is better in greener urban areas,5,6 and
+previous estimates from within-individual diﬀerences showed                  Study Limitations. First, the constraints of maintaining
+that ‘on average’ mental health improved during years of                  balanced panels and useable sample sizes restricted analyses to
+residence in greener areas.16 However, this average could reﬂect          individuals with six years of consecutive data, limiting our
+a range of diﬀerent temporal patterns following changes in                ability to follow people’s mental health for longer periods of
+residential area green space which have diﬀerent implications             time. Second, relatively small samples made stratiﬁcation on
+for environmental urban design and land use policy. Take the              other variables such as age or income problematic, which leaves
+case of relocation to a greener urban area. There may be an               open the question of whether diﬀerent groups vary in their
+initial peak in mental health following the move to a greener             temporal responses to green space change. This issue is
+area before adaptation takes place and people return to                   particularly pertinent to analysis of move motivations.
+premove levels (i.e., the adaptation hypothesis). Such a process          Although, as noted above, we were unable to include
+implies time-limited beneﬁts from urban green space develop-              motivations in our models, we did at least control for the
+ment. Alternatively, it may take time to accrue the mental                main move motivation (accommodation size). Importantly,
+health beneﬁts from moving to a greener area and thus the                 neither accommodation size nor type was signiﬁcant in either
+initial years will show little immediate impact (i.e., the                model, and motivations were broadly similar across the two
+sensitization hypothesis). This implies that initial beneﬁts to           samples anyway suggesting that diﬀerential move motivations
+mental health from urban greening might be maximized when                 are not a simple explanation for the ﬁndings. Nonetheless,
+developments are accompanied by information campaigns, and                future research, using the far larger sample from UK’s recently
+health or lifestyle promotion work. Finally, the impact might be          initiated Understanding Society panel,37 will be able to
+immediate and sustained, and result in a relatively rapid shift in        overcome the issue of limited sampling and more fully explore
+baseline mental health after a move (i.e., the shifting baseline          the importance of mover motivations using stratiﬁed models.
+hypothesis). This scenario implies immediate and potentially
+long-lasting beneﬁts to local residents from urban green space              It is also important to note that FE analysis does not permit
+development. As noted earlier, all three processes have been              inference to a sampled population. Furthermore, while the
+witnessed following other life changes17−26 and thus we were              BHPS sample is representative of adults in the UK, no similar
+unable to predict, a priori, which pattern might explain previous         claim can be made about the estimation subsamples used in this
+green space related ﬁndings.16                                            research. Of particular interest is the possibility that the
+                                                                          representativeness of the samples of movers may be aﬀected by
+  Our test of these diﬀerent possibilities suggested that for             diﬀerential attrition. Such diﬀerential attrition may be relevant
+movers to greener areas, the shifting baseline hypothesis best ﬁt         as a possible explanation for the observed absence of sustained
+the data (Figure 2a): Mental health improved within a year and            declines in mental health among movers to less green space.
+stayed approximately the same for the following two years.                For instance, it is possible that individuals whose mental health
+Results for movers to less green areas were less straightforward          did not recover after T−1 may have been more likely to
+(Figure 2b): The predicted decline in mental health for this              become nonrespondents during T+1 to T+3. Of course, it is
+group occurred before the move and was followed by rapid                  also possible that some individuals experienced declines rather
+adaptation to the new circumstances. There are at least two               than improvements in mental health following moves to greater
+possible interpretations.                                                 green space and were excluded from the estimation sample on
+                                                                          the same grounds. Our ﬁndings are thus limited to our samples,
+  First, the anticipation of moving to a less green area may              that is, those individuals for whom we could monitor mental
+have negatively impacted mental health. Such negative                     health over six consecutive years. Again, the much larger
+anticipation eﬀects are observed preceding divorce, for                   Understanding Society panel will enable more detailed
+instance.19 Second, declines in mental wellbeing may have                 exploration of these possibilities in the coming years, where
+precipitated the moves themselves. For instance, it could be              diﬀerent time periods can be explored with more reliability.
+that individuals who were becoming increasingly unhappy in
+greener areas, perhaps due to fewer facilities or job                       Finally, although FE estimation controls for time-invariant
+opportunities, decided to move to less green urban areas and              individual level heterogeneity (thus reducing estimation bias
+once they had done so their mental health improved again.                 due to correlation between factors such as heredity and
+Although possible, move motivations were broadly similar                  personality, and the predictor variables), the models do not
+across the two samples and employment related reasons, for                control for all potentially confounding time-varying factors, and
+instance, were rare among movers to less green space. Thus, at            thus causality cannot be assumed. Moreover, the available
+least with the current data, it is diﬃcult to oﬀer move                   covariates and their operationalization were limited by the
+motivation as an explanation for the ﬁndings.                             available data. For example, while labor market status
+                                                                          distinguished employment from unemployment and the other
+  Conﬁdence in our results comes from the negative eﬀects on              categories, the impact of changes in employment which might
+mental health of other life changes included in the analyses              occur as a result of redundancy are not accounted for. There are
+such as unemployment and ill-health which have also been                  many other potentially stressful and stress reducing life events
+demonstrated in previous research.16,34 The negative relation-            which are not included in the model and further research is
+ship observed between area level education and mental health              needed to explore these issues directly.
+among movers to greener areas may reﬂect increased stress
+from living among a new peer group of higher socio-economic                 An important example of the limitations of how constructs
+                                                                          are operationalized in this work is the fact that cross-sectional
+
+                                                                    1253  dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                        Article
+
+estimates of area level factors (at 2005) were distributed to all         their insightful suggestions on a previous version of this
+waves of data (1991−2008), with no correction for changes                 manuscript.
+within areas over time. We assume this to have very limited
+impact on our estimations, since comparative diﬀerences in                ■ REFERENCES
+environmental and socio-demographic aspects of a residential
+area at diﬀerent times are assumed to be slight in comparison to           (1) World Health Organization. The Global Burden of Disease: 2004
+those between diﬀerent residential areas at the same, or                  Update. Geneva, 2008; p 37. http://www.who.int/healthinfo/global_
+diﬀerent, times.                                                          burden_disease/2004_report_update /en/ index.html (accessed
+                                                                          March 16, 2013).
+  We were also unable to examine mechanisms that might                     (2) Peen, J.; Schoevers, R. A.; Beekman, A. T.; Dekker, J. The current
+explain how green space could improve mental well-being by,               status of urban-rural differences in psychiatric disorders. Acta
+for instance, encouraging greater levels of physical activity or          Psychiatr. Scand. 2010, 121 (2), 84−93.
+promoting better neighborhood relations. Furthermore, it was               (3) Grahn, P.; Stigsdotter, U. A. Landscape planning and stress.
+assumed that area level green space is related to individual              Urban For. Urban Green. 2003, 2 (1), 1−18.
+exposure: we distributed the community level variable to the               (4) Ward Thompson, C.; Roe, J.; Aspinall, P.; Mitchell, R.; Clow, A.;
+individuals in the sample. Thus, again, further work is needed to         Miller, D. More green space is linked to less stress in deprived
+look at longitudinal trends in potential mechanisms and to                communities: Evidence from salivary cortisol patterns. Landscape
+better quantify individual level green space exposure among               Urban Plann. 2012, 105 (3), 221−229.
+large samples. One possibility would be to compare our                     (5) de Vries, S.; Verheij, R. A.; Groenewegen, P. P.; Spreeuwenberg,
+ﬁndings with those from large-scale “natural experiments”38               P. Natural environments−healthy environments? An exploratory
+where the mental health and physical activity, for instance, of           analysis of the relationship between greenspace and health. Environ.
+local populations is monitored before and after changes in local          Plann. A 2003, 35 (10), 1717−1731.
+green space (e.g., creation of new parks). Such an approach                (6) van den Berg, A. E.; Maas, J.; Verheij, R. A.; Groenewegen, P. P.
+would also be better able to operationalize individual level              Green space as a buffer between stressful life events and health. Soc.
+green space exposure in terms of both plot size (e.g., comparing          Sci. Med. 2010, 70 (8), 1203−1210.
+one large park vs several smaller parks within a local area) and           (7) Maas, J.; Verheij, R. A.; de Vries, S.; Spreeuwenberg, P.;
+quality (e.g., design attributes, habitat type, and biodiversity).        Schellevis, F. G.; Groenewegen, P. P. Morbidity is related to a green
+                                                                          living environment. J. Epidemiol. Community Health 2009, 63 (12),
+   Implications. While acknowledging these limitations, our               967−973.
+results may nevertheless aid policy makers and urban planners              (8) Mitchell, R.; Popham, F. Effect of exposure to natural
+interested in exploring whether “green infrastructure”,39 such as         environment on health inequalities: An observational population
+parks and green corridors, produces mental health beneﬁts to              study. Lancet 2008, 372 (9650), 1655−1660.
+local populations. Unlike many other changes in life circum-               (9) Thompson Coon, J.; Boddy, K.; Stein, K.; Whear, R.; Barton, J.;
+stances, where eﬀects on mental health can be short-lived,                Depledge, M. H. Does participating in physical activity in outdoor
+moving to a greener urban area was associated with sustained              natural environments have a greater effect on physical and mental
+mental health gains. Further work is needed to examine why                wellbeing than physical activity indoors? A systematic review. Environ.
+these eﬀects occur and just how long they may last, and also              Sci. Technol. 2010, 45 (5), 1761−1772.
+why the reverse situation was not observed, that is, people who            (10) Barton, J.; Pretty, J. What is the best dose of nature and green
+moved to less green areas did not show enduring negative                  exercise for improving mental health? A multi-study analysis. Environ.
+impacts.                                                                  Sci. Technol. 2010, 44 (10), 3947−3955.
+                                                                           (11) Park, J. J.; O’Brien, L.; Roe, J.; Ward Thompson, C.; Mitchell, R.
+■ ASSOCIATED CONTENT                                                      The natural outdoors and health: Assessing the value and potential
+                                                                          contribution of secondary public data sets in the UK to current and
+*S Supporting Information                                                 future knowledge. Health Place 2011, 17 (1), 269−279.
+                                                                           (12) Heath, G. W.; Brownson, R. C.; Kruger, J.; Miles, R.; Powell, K.
+Additional information as noted in the text. This material is             E.; Ramsey, L. T. Task force on community preventive services. The
+available free of charge via the Internet at http://pubs.acs.org.         effectiveness of urban design and land use and transport policies and
+                                                                          practices to increase physical activity: A systematic review. J. Phys. Act.
+■ AUTHOR INFORMATION                                                      Health 2006, 3 (Suppl S1), S55−S76.
+                                                                           (13) Coombes, E.; Jones, A. P.; Hillsdon, M. The relationship of
+Corresponding Author                                                      physical activity and overweight to objectively measured green space
+*Phone: 0044 (0)1872 258144; e-mail: mathew.white@exeter.                 accessibility and use. Soc Sci Med. 2010, 70 (6), 816−822.
+ac.uk.                                                                     (14) de Neve, J. E.; Oswald, A. J. Estimating the influence of life
+                                                                          satisfaction and positive affect on later income using sibling fixed
+Notes                                                                     effects. Proc. Natl. Acad. Sci. U. S. A. 2012, 109 (49), 19953−19958.
+                                                                           (15) Bateman, I. J. et al. Economic values from ecosystems. In The
+The authors declare no competing ﬁnancial interest.                       UK National Ecosystem Assessment Technical Report; UNEP-WCMC:
+                                                                          Cambridge, 2011; pp 1067−1152.
+■ ACKNOWLEDGMENTS                                                          (16) White, M. P.; Alcock, I.; Wheeler, B. W.; Depledge, M. H.
+                                                                          Would you be happier living in a greener urban area? A fixed effects
+The European Centre for Environment and Human Health,                     analysis of longitudinal panel data. Psychol. Sci. 2013, 24 (6), 920−928.
+part of University of Exeter Medical School, is supported by               (17) Diener, E.; Lucas, R. E.; Scollon, C. N. Beyond the hedonic
+investment from the European Regional Development Fund                    treadmill: Revising the adaptation theory of well-being. Am. Psychol.
+2007-2013 and the European Social Fund Convergence                        2006, 61 (4), 305−314.
+Programme for Cornwall and the Isles of Scilly. This work                  (18) Frederick, S.; Loewenstein, G. Hedonic adaptation. In Hedonic
+was supported by the Economic and Social Research Council                 Psychology: Scientiﬁc Approaches to Enjoyment, Suﬀering, and Wellbeing;
+(grant number ES/K002872/1). Neither the BHPS data                        Diener, E., Schwarz, N., Kahneman, D., Eds.; Russell Sage Foundation:
+collectors nor the UK Data Archive bear any responsibility                New York, 1999, pp 302−329.
+for the analyses or interpretations presented here. We would
+also like to thank the Editor and three anonymous reviewers for
+
+                                                                    1254  dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255
+Environmental Science & Technology                                                Article
+
+ (19) Lucas, R. E.; Clark, A. E.; Georgellis, Y.; Diener, E. Reexamining          human health in urban areas using Green Infrastructure: A literature
+adaptation and the set point model of happiness: Reactions to changes             review. Landscape Urban Plann. 2007, 81 (3), 167−178.
+in marital status. J. Pers. Soc. Psychol. 2003, 84 (3), 527−539.
+ (20) Gilbert, D. T.; Pinel, E. C.; Wilson, T. D.; Blumberg, S. J.;
+Wheatley, T. P. Immune neglect: A source of durability bias in
+affective forecasting. J. Pers. Soc. Psychol. 1998, 75 (3), 617−638.
+ (21) Riis, J.; Loewenstein, G.; Baron, J.; Jepson, C.; Fagerlin, C.;
+Ubel, P. A. Ignorance of hedonic adaptation to hemodialysis: A study
+using ecological momentary assessment. J. Exp. Psychol. Gen. 2005, 134
+(1), 3−9.
+ (22) Lucas, R. E. Time does not heal all wounds: A longitudinal study
+of reaction and adaptation to divorce. Psychol. Sci. 2005, 16 (12), 945−
+950.
+ (23) Gardner, J.; Oswald, A. J. Money and mental wellbeing: A
+longitudinal study of medium-sized lottery wins. J. Health Econ. 2007,
+26 (1), 49−60.
+ (24) Weinstein, N. D. Community noise problems: Evidence against
+adaptation. J. Environ. Psychol. 1982, 2 (2), 87−97.
+ (25) Lucas, R. E.; Clark, A. E.; Georgellis, Y.; Diener, E.
+Unemployment alters the set point for life satisfaction. Psychol. Sci.
+2004, 15 (1), 8−13.
+ (26) Butler, A. C.; Chapman, J. E.; Forman, E. M.; Beck, A. T. The
+empirical status of cognitive-behavioral therapy: A review of meta-
+analyses. Clin. Psychol. Rev. 2006, 26 (1), 17−31.
+ (27) Caldera Sánchez, A.; Andrews, D. Residential Mobility and
+Public Policy in OECD Countries. OECD Journal: Economic Studies,
+Vol. 2011/1. http://dx.doi.org/10.1787/eco_studies-2011-
+5kg0vswqt240
+ (28) Taylor, M. F.; Brice, J.; Buck, N.; Prentice-Lane, E. British
+Household Panel Survey User Manual Vol. A: Introduction, Technical
+Report and Appendices; University of Essex: Colchester, UK, 2010.
+ (29) Mitchell, R.; Popham, F. Greenspace, urbanity and health:
+Relationships in England. J. Epidemiol. Commun. Health. 2007, 61 (8),
+681−683.
+ (30) Goldberg, D. P.; Gater, R.; Sartorius, N.; Ustun, T. B.; Piccinelli,
+M.; Gureje, O.; Rutter, C. The validity of two versions of the GHQ in
+the WHO study of mental illness in general health care. Psychol Med.
+1997, 27 (1), 191−197.
+ (31) Department for Communities and Local Government.
+Generalised Land Use Database Statistics for England 2005(Enhanced
+Basemap); London, 2007.
+ (32) Wheeler, B. W.; White, M.; Stahl-Timmins, W.; Depledge, M.
+H. Does living by the coast improve health and wellbeing? Health Place
+2012, 18 (5), 1198−1201.
+ (33) White, M. P.; Alcock, I.; Wheeler, B. W.; Depledge, M. H.
+Coastal proximity and health: A fixed effects analysis of longitudinal
+panel data. Health Place 2013, 23, 97−103.
+ (34) Noble, M.; McLennon, D.; Wilkinson, K.; Whitworth, A.;
+Barnes, H.; Dibben, C. The English Indices of Deprivation 2007; HMSO
+Department for Communities and Local Government: London, 2008.
+ (35) Dolan, P.; Peasgood, T.; White, M. Do we really know what
+makes us happy? A review of the economic literature on the factors
+associated with subjective well-being. J. Econ. Psychol. 2008, 29 (1),
+94−122.
+ (36) Jenkins, S. P. The British Household Panel Survey and its
+Income Data. Institute for Social and Economic Research Working
+Paper 2010-33, 2010. http://www.iser.essex. ac.uk/publications/
+working-papers/iser/2010-33.pdf (accessed May 20, 2012).
+ (37) Lynn, P. Sample Design for Understanding Society. Understanding
+Society Working Paper Series No. 2009-01, 2009. https://www.
+understandingsociety.ac.uk/research/ publications/working-paper/
+understanding-society/2009-01.pdf (accessed May 20, 2013).
+ (38) Medical Research Council. Using Natural Experiments to
+Evaluate Population Health Interventions: Guidance for Producers and
+Users of Evidence. 2011. http://www.mrc. ac.uk/Utilities/
+Documentrecord/index.htm?d=MRC008043 (accessed January 16,
+2013).
+ (39) Tzoulas, K.; Korpela, K.; Venn, S.; Yli-Pelkonen, V.;
+Kazmierczak, A.; Niemela, J.; James, P. Promoting ecosystem and
+
+                                                                            1255  dx.doi.org/10.1021/es403688w | Environ. Sci. Technol. 2014, 48, 1247−1255

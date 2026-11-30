@@ -1,0 +1,11 @@
+# Footer: 050-vinaya-brahmali (haiku, schema v1)
+
+Read the whole chunk in two passes (lines 1-942, then 943-1371). Nothing skipped. 59 records, all quotes checked by the script with zero failures.
+
+Could not tell: ages. "Student", "pupil" and "novice" are never given an age, so no child or teen tag was used except as an unknown; the chunk may hold children but does not say. No enslaved or bonded person appears; "monastery workers" are tagged servant_unstated and nothing more is known of them. "Poor" never appears. Those absences are a finding for the corpus, not a gap in reading. Women are present (four records, one where a woman speaks, 5.1.12 and 5.1.15). Sick and dying appear (4.1.27, 8.1.2, 11.18.12, 12.3.1). Outsiders appear as laity who complain and as criminals in the wilderness.
+
+Translator's voice: the English is pitched in an idiom ("the monks of few desires", "the Sakyan monastics", "the Incomparable one", "the Caravan Leader") that is almost certainly the translator's, not the Pali's. "Group of six" and "wooden and ceramic goods" are consistent renderings I could not check against the source. The repeated "…" marks in the prose are editorial elisions, and the verse summaries at 12.11.230 onward are the editor's mnemonic indexes, not narrative.
+
+Schema problems: agency ("first non-householder, non-ruler, non-renunciant group") almost never applies in monk-centred passages, so most records read "acts" for the monks by default. Verse indexes have no actor, so agency fits poorly there. The kind "other" was needed once (3.3.9). "Student" and "pupil" have no tag of their own and fall under other:student. The layer "household" is singular while other layers are plural-ish; I used it as given.
+
+Most surprising, in plain sentences: the chunk is almost entirely rules addressed to monks about monks, and the people it says are ordinary (donors, laity, the woman in the house) are seen mainly as sights, sounds or objects. The one time a woman speaks in the chunk, she overturns her husband's accusation and frees the monk. Equally odd: a junior pupil is given the power to send away a preceptor who has lost heart, a clause that a chapter summary would be likely to drop.

@@ -1,0 +1,216 @@
+SOURCE: No evidence for nudging after adjusting for publication bias (Maier 2022)
+FETCHED-FROM: https://pure.uva.nl/ws/files/100872641/pnas.2200300119.pdf
+MATCHED-AS: No evidence for nudging after adjusting for publication bias (2022) https://doi.org/10.1073/pnas.2200300119
+
+UvA-DARE (Digital Academic Repository)
+
+
+
+
+No evidence for nudging after adjusting for publication bias
+
+Maier, M.; Bartoš, F.; Stanley, T.D.; Shanks, D.R.; Harris, A.J.L.; Wagenmakers, E.-J.
+DOI
+10.1073/pnas.2200300119
+Publication date
+2022
+Document Version
+Final published version
+Published in
+Proceedings of the National Academy of Sciences of the United States of America
+License
+CC BY
+Link to publication
+
+
+Citation for published version (APA):
+Maier, M., Bartoš, F., Stanley, T. D., Shanks, D. R., Harris, A. J. L., & Wagenmakers, E.-J.
+(2022). No evidence for nudging after adjusting for publication bias. Proceedings of the
+National Academy of Sciences of the United States of America, 119(31), Article
+e2200300119. https://doi.org/10.1073/pnas.2200300119
+
+
+
+
+General rights
+It is not permitted to download or to forward/distribute the text or part of it without the consent of the author(s)
+and/or copyright holder(s), other than for strictly personal, individual use, unless the work is under an open
+content license (like Creative Commons).
+
+
+Disclaimer/Complaints regulations
+If you believe that digital publication of certain material infringes any of your rights or (privacy) interests, please
+let the Library know, stating your reasons. In case of a legitimate complaint, the Library will make the material
+inaccessible and/or remove it from the website. Please Ask the Library: https://uba.uva.nl/en/contact, or a letter
+to: Library of the University of Amsterdam, Secretariat, P.O. Box 19185, 1000 GD Amsterdam, The Netherlands.
+You will be contacted as soon as possible.
+
+UvA-DARE is a service provided by the library of the University of Amsterdam (https://dare.uva.nl)
+
+Download date:25 Nov 2026
+                                                                                                                                                                 LETTER
+
+
+
+
+                                                                                                                          No evidence for nudging after adjusting for publication bias
+                                                                                                                          Maximilian Maiera,1,2 , Frantisek Bartosb,1                       , T. D. Stanleyc,d, David R. Shanksa                 , Adam J. L. Harrisa, and
+                                                                                                                          Eric-Jan Wagenmakersb
+
+                                                                                                                          Thaler and Sunstein’s “nudge” (1) has spawned a revolution                                             Domain:
+                                                                                                                          in behavioral science research. Despite its popularity, the
+                                                                                                                                                                                                                                                                                                    0.01 [0.00, 0.10]
+                                                                                                                          “nudge approach” has been criticized for having a “limited                                               Health                                                           BF01 = 8.98
+                                                                                                                          evidence base” (e.g., ref. 2). Mertens et al. (3) seek to                                                                                                                 0.02 [−0.09, 0.32]
+                                                                                                                          address that limitation with a timely and comprehensive                                                    Food                                                           BF01 = 5.16
+
+                                                                                                                          metaanalysis. Mertens et al.’s headline ﬁnding is that                                                                                                                    0.01 [−0.18, 0.25]
+                                                                                                                                                                                                                             Environment
+                                                                                                                          “choice architecture [nudging] is an effective and widely                                                                                                                 BF01 = 4.41
+
+                                                                                                                          applicable behavior change tool” (p. 8). We propose their                                                                                                                 0.00 [0.00, 0.00]
+                                                                                                                                                                                                                                  Finance
+                                                                                                                          ﬁnding of “moderate publication bias” (p. 1) is the real                                                                                                                  BF01 = 41.23
+
+                                                                                                                          headline; when this publication bias is appropriately cor-                                                                                                                0.00 [0.00, 0.05]
+                                                                                                                                                                                                                               Pro−social                                                           BF01 = 11.93
+                                                                                                                          rected for, no evidence for the effectiveness of nudges
+                                                                                                                          remains (Fig. 1).                                                                                         Other
+                                                                                                                                                                                                                                                                                                    0.08 [0.00, 0.33]
+                                                                                                                                                                                                                                                                                                    BF01 = 1.38
+                                                                                                                              Mertens et al. (3) ﬁnd signiﬁcant publication bias,
+                                                                                                                          through Egger regression. Their sensitivity analysis (4)
+                                                                                                                          indicates that the true effect size could be as low as                                         Intervention
+                                                                                                                                                                                                                            category:
+                                                                                                                          d = 0.08 (if publication bias is severe). Mertens et al.
+                                                                                                                                                                                                                                                                                                    0.00 [0.00, 0.00]
+                                                                                                                          argue that severe publication bias is only partially sup-                                           Information                                                           BF01 = 33.84
+                                                                                                                          ported by the funnel plot and proceed largely without
+Downloaded from https://www.pnas.org by Universiteit van Amsterdam on December 13, 2022 from IP address 146.50.157.192.
+
+
+
+
+                                                                                                                                                                                                                                                                                                    0.12 [0.00, 0.43]
+                                                                                                                          taking publication bias into account in their subsequent                                              Structure                                                           BF01 = 1.12
+                                                                                                                          analyses. However, the reported Egger coefﬁcient (b = 2.10) is                                                                                                            0.01 [0.00, 0.07]
+                                                                                                                          “severe” (5).                                                                                        Assistance                                                           BF01 = 9.05
+                                                                                                                              A newly proposed bias correction technique, robust Bayes-
+                                                                                                                          ian metaanalysis (RoBMA) (6), avoids an all-or-none debate                                                                                                                0.04 [0.00, 0.14]
+                                                                                                                                                                                                                              Combined
+                                                                                                                          over whether or not publication bias is “severe.” RoBMA                                                                                                                   BF01 = 0.95
+
+                                                                                                                          simultaneously applies 1) selection models that estimate rela-
+                                                                                                                          tive publication probabilities (7) and 2) models of the relation-
+                                                                                                                                                                                                                                                −0.4      −0.2       0.0        0.2        0.4
+                                                                                                                          ship between effect sizes and SEs [i.e., Precision Effect Test
+                                                                                                                          and Precision Effect Estimate with Standard Error (6, 8, 9)].                                                                          Cohen's d
+                                                                                                                          Multimodel inference is then guided mostly by those models                                     Fig. 1. RoBMAPSMA model-averaged posterior mean effect size estimates
+                                                                                                                          that predict the observed data best (6, 9, 10). RoBMA makes                                    with 95% credible intervals and Bayes factors for the absence of the effect
+                                                                                                                                                                                                                         for the combined sample or split by either the domain or intervention cate-
+                                                                                                                          multimodel inferences about the presence or absence of an                                      gory (ignoring the clustering of SEs). BF01 quantiﬁes evidence for the null
+                                                                                                                          effect, heterogeneity, and publication bias (6, 9).                                            hypothesis. BF01 larger than one corresponds to evidence in favor of the
+                                                                                                                              Table 1 compares the unadjusted results to the publica-                                    null hypothesis, and BF01 lower than one corresponds to evidence in favor
+                                                                                                                                                                                                                         of the alternative hypothesis (evidence for the alternative hypothesis can
+                                                                                                                          tion bias–adjusted results.* Since publication bias–corrected                                  be obtained by reciprocating the Bayes factor; BF10 = 1/BF01). As a rule of
+                                                                                                                          three-level selection models are computationally intracta-                                     thumb, Bayes factors between 3 and 10 indicate moderate evidence, and
+                                                                                                                          ble, we analyzed the data in two ways: 1) ignoring the three-                                  Bayes factors larger than 10 indicate strong evidence.
+
+                                                                                                                          level structure (column 2) and 2) using only the most
+                                                                                                                          precise estimate from studies with multiple results (column
+                                                                                                                          3). Strikingly, there is an absence of evidence for an overall
+                                                                                                                          effect and evidence against an effect in the “information”
+                                                                                                                          and “assistance” intervention categories, whereas the evi-                                     Author afﬁliations: aDepartment of Experimental Psychology, University College London,
+                                                                                                                          dence is undecided for “structure” interventions. When                                         London WC1H 0AP, United Kingdom; bDepartment of Psychological Methods, University
+                                                                                                                                                                                                                         of Amsterdam, Amsterdam, 1018 WS, The Netherlands; cDeakin Laboratory for the Meta-
+                                                                                                                          using only the most precise estimates, we further ﬁnd evi-                                     Analysis of Research, Deakin University, Burwood, VIC 3125, Australia; and dDepartment
+                                                                                                                                                                                                                         of Economics, Deakin University, Burwood, VIC 3125, Australia
+                                                                                                                          dence against an effect in most of the domains, apart from
+                                                                                                                          “other,” “food,” and “prosocial” (the evidence is indecisive)
+                                                                                                                          and weak evidence for the overall effect.† However, all inter-                                 Author contributions: M.M. and F.B. designed research; M.M. and F.B. performed
+                                                                                                                          vention categories and domains apart from “ﬁnance” show                                        research; M.M. and F.B. analyzed data; and M.M., F.B., T.D.S., D.R.S., A.J.L.H., and E.-J.W.
+                                                                                                                                                                                                                         wrote the paper.
+                                                                                                                          evidence for heterogeneity, which implies that some nudges
+                                                                                                                                                                                                                         The authors declare no competing interest.
+                                                                                                                          might be effective, even when there is evidence against the
+                                                                                                                                                                                                                         Copyright © 2022 the Author(s). Published by PNAS. This article is distributed under
+                                                                                                                                                                                                                         Creative Commons Attribution License 4.0 (CC BY).
+                                                                                                                                                                                                                         1
+                                                                                                                                                                                                                             M.M. and F.B. contributed equally to this work.
+                                                                                                                          *Our analysis is based on the corrected dataset in ref. 12.                                    2
+                                                                                                                          †                                                                                                  To whom correspondence may be addressed. Email: m.maier@ucl.ac.uk.
+                                                                                                                            We also reanalyzed the data by including only models of selection for statistical signifi-
+                                                                                                                            cance, confirming our results.                                                               Published July 19, 2022.
+
+
+
+
+                                                                                                                          PNAS       2022      Vol. 119       No. 31       e2200300119                                                                  https://doi.org/10.1073/pnas.2200300119                         1 of 2
+                                                                                                                                                       Table 1. Comparison of unadjusted and adjusted effect size estimates for all studies and for subsets of
+                                                                                                                                                       studies based on different categories or domains
+                                                                                                                                                                                                  Random effects                                  RoBMAPSMA                                  RoBMAPSMA (precise)
+
+                                                                                                                                                       Combined                                   0.43 [0.38, 0.48]                            0.04 [0.00, 0.14]                                 0.11 [0.00, 0.24]
+                                                                                                                                                                                                   t(333) = 16.51                                BF01 = 0.95                                       BF01 = 0.31
+                                                                                                                                                       Intervention category
+                                                                                                                                                         Information                              0.25 [0.19, 0.30]                            0.00 [0.00, 0.00]                                 0.00 [0.00, 0.07]
+                                                                                                                                                                                                     t(88) = 8.79                                BF01 = 33.84                                      BF01 = 10.57
+                                                                                                                                                          Structure                               0.58 [0.50, 0.66]                            0.12 [0.00, 0.43]                                 0.23 [0.00, 0.49]
+                                                                                                                                                                                                   t(186) = 13.93                                BF01 = 1.12                                       BF01 = 0.33
+                                                                                                                                                          Assistance                              0.22 [0.15, 0.29]                            0.01 [0.00, 0.07]                                 0.01 [0.00, 0.12]
+                                                                                                                                                                                                     t(65) = 6.42                                BF01 = 9.05                                       BF01 = 8.00
+                                                                                                                                                       Domain
+                                                                                                                                                        Health                                    0.31 [0.22, 0.39]                            0.01 [0.00, 0.10]                                 0.02 [0.00, 0.19]
+                                                                                                                                                                                                    t(64) = 7.03                                 BF01 = 8.98                                       BF01 = 3.53
+                                                                                                                                                          Food                                    0.66 [0.52, 0.81]                           0.02 [ 0.09, 0.32]                                 0.27 [0.00, 0.64]
+                                                                                                                                                                                                    t(81) = 9.01                                 BF01 = 5.16                                       BF01 = 0.55
+                                                                                                                                                          Environment                             0.48 [0.37, 0.58]                           0.01 [ 0.18, 0.25]                                0.00 [ 0.44, 0.34]
+                                                                                                                                                                                                    t(56) = 9.16                                 BF01 = 4.41                                       BF01 = 3.05
+                                                                                                                                                          Finance                                 0.23 [0.15, 0.31]                            0.00 [0.00, 0.00]                                 0.00 [0.00, 0.00]
+                                                                                                                                                                                                    t(34) = 6.08                                 BF01 = 41.23                                      BF01 = 30.95
+                                                                                                                                                          Prosocial                               0.32 [0.22, 0.42]                            0.00 [0.00, 0.05]                                 0.05 [0.00, 0.27]
+                                                                                                                                                                                                    t(38) = 6.36                                 BF01 = 11.93                                      BF01 = 1.89
+                                                                                                                                                          Other                                   0.40 [0.29, 0.50]                            0.08 [0.00, 0.33]                                0.04 [ 0.22, 0.40]
+                                                                                                                                                                                                    t(55) = 7.66                                 BF01 = 1.38                                       BF01 = 2.45
+
+                                                                                                                                                       First column: Random effects metaanalysis estimates with 95% CI based on clustered SEs, all P values < 0.001. Second and
+                                                                                                                                                       third columns: RoBMAPSMA model-averaged posterior mean effect size estimates with 95% credible intervals and Bayes
+Downloaded from https://www.pnas.org by Universiteit van Amsterdam on December 13, 2022 from IP address 146.50.157.192.
+
+
+
+
+                                                                                                                                                       factor for the presence of the effect ignoring the clustering of SEs or using the most precise estimates (precise). Results
+                                                                                                                                                       differ slightly from the moderator analysis presented in the article because we analyzed each subﬁeld separately to
+                                                                                                                                                       allow 1) testing for the presence of the effect in each category/domain in the Bayesian framework, and 2) publication
+                                                                                                                                                       bias to operate differently in different subdomains.
+
+
+                                                                                                                              mean effect. Finally, we ﬁnd strong evidence for publication                                                   after correcting for this bias, no evidence remains that
+                                                                                                                              bias across all subdomains (BFpb > 10), apart from food,                                                       nudges are effective as tools for behaviour change.
+                                                                                                                              when using only the most precise estimates (BFpb = 2.49).
+                                                                                                                                                                                                                                             Data Availability. Data and analysis script are available in ref. 11.
+                                                                                                                                 We conclude that the “nudge” literature analyzed in
+                                                                                                                              ref. 3 is characterized by severe publication bias. Contrary                                                   ACKNOWLEDGMENTS. We thank Mertens et al. for sharing well-documented
+                                                                                                                              to Mertens et al. (3), our Bayesian analysis indicates that,                                                   data and code.
+
+
+                                                                                                                              1.  R. H. Thaler, C. R. Sunstein, Nudge: Improving Decisions about Health, Wealth, and Happiness (Yale University Press, 2008).
+                                                                                                                              2.  Y. Lin, M. Osman, R. Ashcroft, Nudge: Concept, effectiveness, and ethics. Basic Appl. Soc. Psych. 39, 293–306 (2017).
+                                                                                                                              3.  S. Mertens, M. Herberz, U. J. J. Hahnel, T. Brosch, The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proc. Natl. Acad. Sci. U.S.A. 119, e2107346118
+                                                                                                                                  (2022).
+                                                                                                                              4. J. L. Vevea, C. M. Woods, Publication bias in research synthesis: Sensitivity analysis using a priori weight functions. Psychol. Methods 10, 428–443 (2005).
+                                                                                                                              5. C. Doucouliagos, T. D. Stanley, Theory competition and selectivity: Are all economic facts greatly exaggerated? J. Econ. Surv. 27, 316–339 (2013).
+                                                                                                                              6. M. Maier, F. Bartos, E. J. Wagenmakers, Robust Bayesian meta-analysis: Addressing publication bias with model-averaging. Psychol. Methods, 10.1037/met0000405 (2022).
+                                                                                                                              7. J. L. Vevea, L. V. Hedges, A general linear model for estimating effect size in the presence of publication bias. Psychometrika 60, 419–435 (1995).
+                                                                                                                              8. T. D. Stanley, H. Doucouliagos, Meta-regression approximations to reduce publication selection bias. Res. Synth. Methods 5, 60–78 (2014).
+                                                                                                                              9. F. Bartos, M. Maier, E.-J. Wagenmakers, H. Doucouliagos, T. D. Stanley, No need to choose: Model-averaging across complementary publication bias adjustment methods. Evidence Synthesis Methods, in press.
+                                                                                                                              10. J. A. Hoeting, D. Madigan, A. E. Raftery, C. T. Volinsky, Bayesian model averaging: A tutorial. Stat. Sci. 14, 382–417 (1999).
+                                                                                                                              11. S. Mertens, M. Herberz, U. J. J. Hahnel, T. Brosch, mhhb_nma_data_corrected.csv. Open Science Framework. https://osf.io/ubt9a/. Accessed 3 May 2022.
+                                                                                                                              12. M. Maier et al., Code and data for analyses in “No evidence for nudging after adjusting for publication bias.” Open Science Framework. https://osf.io/svz6e/. Deposited 6 January 2022.
+
+
+
+
+                                                                                                                          2 of 2   https://doi.org/10.1073/pnas.2200300119                                                                                                                                                              pnas.org
+

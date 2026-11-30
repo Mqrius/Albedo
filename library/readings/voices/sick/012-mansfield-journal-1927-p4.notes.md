@@ -1,0 +1,10 @@
+# Footer: 012-mansfield-journal-1927-p4
+
+**Coverage.** I read the whole chunk (2,621 lines, Journal 1921 to 1922, ending with Murry's account of her death). I wrote 55 records; the checker reports 0 quote failures and 0 ref failures. Refs are dates, headings, or the first words of an unheaded paragraph, as the addendum asks. No stretch was left without a ref.
+
+**Who speaks.** Mansfield speaks in about 25 records, which meets the 15-record requirement for a sick person in her own voice. Children, servants, and the poor woman at Randogne never speak in the chunk. The servant maid's "Don't look at me!" is the narrator's invention, and I recorded it as a separate record.
+
+**Editor's voice.** Murry's brackets, footnotes and final frame shape the reading. He chooses the ending ("fitting close"), says the treatment was abandoned "to my great regret", gives the cause of death in his own words, and prints an entry she had torn out to send to someone and then changed her mind about. Some entries are fiction fragments ("The New Baby", "The Family", the story notes), so the line between her life and her material is blurred.
+**Schema trouble.** `layers` takes only the nine listed words, but "effect" often needed "person" or "dyad" where the passage is about a relationship. About eleven records have a `doesnt_fit` note, mostly for quotes cut at a line break or for passages where the frame and the speaker are the same person. The "first group not householder" rule for `agency` was unclear when the first listed group was a child or animal; I used the first tag in my list.
+
+**Surprising.** The most striking thing is that the editor's frame and her own journal say opposite things about the same final days. Her last entry is written as a decision to risk a new treatment and to show the letter to J. ("He may do with it what he likes"). Murry then calls the last words "a fitting close", and he prints an entry she had withdrawn from the person it was meant for. Her own voice keeps asking to be left alone, and the text keeps being edited.

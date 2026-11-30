@@ -1,0 +1,11 @@
+# Notes: 002-bashkirtseff-journal-1890-p1 (good reader)
+
+Records: 45, all `own_voice: true` (the translators' preface and the memorial poem were read and skipped as editors' words about her). Checker: records=45, quote_fail=0, ref_not_in_chunk=0.
+
+Passages thought about and skipped, about 30: the duke's-marriage grief (Oct 1873) and the Madame Savelieff deathbed (kept only the line about the nurse's affection, then dropped it for count); the long jealousy/prayer-changing entries, which are pain, not a good thing; passages whose line ends were cut by OCR damage (the Mrs. Howard singing evening and the "I am pretty" lines near the start, lines about 459-495 and 553-590, were unquotable and are missing from the records even though they plainly hold pleasure in singing and being praised); quotes that crossed a page header or a line-end hyphen (the grandmamma soup joke, "I believe in God, and He is kind to me", the horse-and-Paul "frivolous disguise" passage, the "intoxicated by the novelty" Vienna trip); also dropped for count: rearranging her room, the soft turf, Milan's green plain, "annoyances of society are my delight", singing after dinner, "I write for myself". One quote keeps an OCR/hyphen break exactly ("say- ing") so the checker passes.
+
+Spread: preface and childhood memories (first records), 1873 Nice and Paris, 1874. Fewer from the second half of the chunk's grief entries, by design.
+
+Caveats: she writes for an audience and says so; many records are self-admiration and are marked as performance in `reading` where it shows. Her age in the early entries is uncertain (manifest).
+
+Most surprising: how often the good thing is plain bodily or sensory and has nothing to do with her ambition: the soft green turf she wanted to roll on, waking before the rising-bell, a dog's big head on the breakfast table, being alone, a storm's silvery trace in the sky. The sharpest surprise is September 1874: in the middle of the worst homesickness and pain she writes that she does not curse life, that she finds it good to live, even tears, and that in despair she blesses life. For a girl who dramatises everything, that is her steadiest sentence, and the attachment to Nice (sunrise, window, mirror and two candles) is where it is most concrete.

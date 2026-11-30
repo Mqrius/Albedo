@@ -1,0 +1,1827 @@
+SOURCE: Pelin Akyol and Cagla Okten, The role of religion in female labor supply: evidence from two Muslim denominations, Journal of Demographic Economics 90, 2024, pp. 116-153
+FETCHED-FROM: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D700154BC43C221223AA9A98D23BE7CD/S2054089222000037a.pdf/div-class-title-the-role-of-religion-in-female-labor-supply-evidence-from-two-muslim-denominations-div.pdf
+NOTE: Complete open-access article via pdftotext; empirical (Turkey, Sunni versus Alevi).
+
+             Journal of Demographic Economics (2024), 90, 116–153
+             doi:10.1017/dem.2022.3
+
+
+             R E S E A R C H PA P E R
+
+
+             The role of religion in female labor supply:
+             evidence from two Muslim denominations
+             Pelin Akyol1*         and Çağla Ökten2
+             1
+              Bilkent University, Ankara, Turkey and 2Bilkent University and IZA, Ankara, Turkey
+             *Corresponding author. E-mail: pelina@bilkent.edu.tr
+
+             (Received 2 December 2020; revised 24 November 2021; accepted 24 November 2021;
+             first published online 2 February 2022)
+
+
+                 Abstract
+                 This paper investigates the association between religion and female labor market outcomes
+                 using new micro-level data on two distinct Muslim denominations in Turkey: Sunni and
+                 Alevi Muslims. We find a positive and significant association between being an Alevi
+                 Muslim and female labor force participation and employment, whereas there are no
+                 significant differences in male labor market outcomes between the two denominations.
+                 We provide evidence that Alevi Muslims have more gender-equal views regarding the
+                 role of women in the labor market and consider themselves as more modern. Both
+                 Sunnis and Alevis consider themselves as believers in religion (Islam). However, Sunnis
+                 are more likely to abide by the rules of religion. We argue that differences in views on
+                 gender roles and self-identity regarding modernity between the two denominations
+                 drive the results on female labor market outcomes.
+
+
+             Key words: Culture; female labor force participation; gender; religion; Turkey
+             JEL classification: J16; J21
+
+
+             1. Introduction
+             Female labor force participation (FLFP) remains low in several parts of the world,
+             particularly in the Middle East and North Africa, where thirteen of the fifteen
+             countries with the lowest rates of female participation in the labor market are located
+             [Bursztyn et al. (2018), World Bank (2019)]. In addition to geographical proximity to
+             each other, these countries share another common trait as Islam is the dominant
+             religion of their nations. Several cross-country studies have documented that FLFP and
+             female education are lower [Tzannatos (1999), Norton and Tomal (2009)] while
+             fertility rates are higher [De La Croix and Delavallade (2018)] in Islamic countries
+             although a study by Bayanpourtehrani and Sylwester (2013) finds that the negative
+             association of Islam and FLFP greatly diminishes once other controls are included
+             in the regression. In general, it is hard to evaluate whether observed variations in
+             economic or social outcomes across countries or along time are attributable to
+             differences in religious and cultural values since, besides religious and cultural norms,
+             © Université catholique de Louvain 2022. This is an Open Access article, distributed under the terms of the Creative
+             Commons Attribution licence (https://creativecommons.org/licenses/by/4.0/), which permits unrestricted re-use,
+             distribution, and reproduction in any medium, provided the original work is properly cited.
+
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics          117
+
+           a range of economic and institutional factors tend to differ across time and space. This
+           can explain some of the contradicting results in the literature regarding the effect of
+           religion on economic outcomes [Noland (2005), McCleary and Barro (2006)].
+               This study focuses on a single country Turkey, a predominantly Muslim nation, and
+           specifically aims to show the association of religion with FLFP and employment using
+           new micro-level data on two distinct Muslim denominations in Turkey: Sunni and Alevi
+           Muslims. Alevis read from the same Islamic texts as Sunni Muslims, but worship in a
+           cemevi, or prayer hall, rather than a mosque. In cemevis, men and women pray
+           alongside one another, and—unlike observant Sunnis—are not expected to pray five
+           times a day (Photographs A.1 and A.2).
+               While there are many quantitative studies analyzing the association of economic
+           outcomes and different religious doctrines within Christianity religion such as those
+           of Catholic and Protestant denominations [Lehrer (1995, 1996), Becker and
+           Woessmann (2009), Cantoni (2015), Berman et al. (2018)]; there are almost no
+           empirical studies that examine how different religious doctrines within Islam and
+           economic outcomes are linked.1 In addition to contributing to an unexplored area,
+           focusing on a single country such as Turkey has its advantages as labor market
+           institutions, education system, language, geography, and economic conditions are
+           uniform across the country at a given point in time. Since the Turkish Statistical
+           Institute or any other government agency does not request information on a person’s
+           religious affiliation (other than to ascertain whether they are Islamic, Christian, or
+           atheist) the differences in the economic outcomes of Sunni and Alevi Muslims have
+           not been empirically studied in the literature. In this study, we use newly available
+           and nationally representative individual-level data with information on religious
+           affiliation, ethnicity, and all the relevant socio-demographic characteristics and labor
+           market outcomes collected by the Research and Consultancy company Konda in 2015.
+               In recent years, an increasing number of papers combining sociology and economic
+           outcomes have enriched the economic literature. The investigation of the relationship
+           between religion and economic performance has been the focus of a number of these
+           [Iannaccone (1998), Noland (2005), McCleary and Barro (2006), Becker and Woessmann
+           (2018), Berman et al. (2018)]. Both religion and social norms may play a major role in
+           the formation of a country’s culture; hence, economists also tried to understand the
+           connection between culture and economic outcomes [Guiso et al. (2006), Tabellini
+           (2008), Zhan (2015)], frequently finding a significant effect of culture. Moreover, social
+           norms, religion, and culture not only influence the economic development but also have
+           an intergenerational transmission effect [Hazan and Maoz (2002), Bisin et al. (2004)].
+               Guiso et al. (2006) suggest that a necessary first step is to define culture in a
+           sufficiently narrow way so that it becomes easier to identify a causal link from
+           culture to economic outcomes. Some aspects of a specific religion such as its
+           emphasis on strong work ethic and honesty can be conducive to economic growth
+           and some others such as its discouragement of female education or labor supply can
+           be an impediment to economic development. Hence broad categorizations of
+           populations into large religious denominations such as Christian or Muslim and
+
+
+              1
+               In particular Haller and Hoellinger (1994) find that a higher percentage of Protestants in a country is
+           associated with a more egalitarian attitude toward employment of women and Feldmann (2007) find that
+           countries where the largest share of the population is Protestant have higher female labor force
+           participation and employment rates than others.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             118        Pelin Akyol and Çağla Ökten
+
+             examining outcomes across countries and time may not be very helpful in
+             understanding how religion and culture affect economic outcomes.
+                 The literature analyzing the relationship between social norms and FLFP [Lehrer
+             (1995), Antecol (2000), Vendrik (2003), Fernández et al. (2004), Guiso et al. (2006),
+             Burda et al. (2013), Scoppa and Stranges (2019)] show that the influence of social
+             norms is significant. Lehrer (1995, 1996) finds that in the United States, exclusivist
+             Protestant groups tend to be least egalitarian in their definitions of male and female
+             roles. Individuals with no religious affiliation are most egalitarian, with ecumenical
+             Protestant and Catholic groups falling somewhere in between. She then shows that
+             among women in homogamous unions, those affiliated to exclusivist Protestant
+             unions display the lowest level of attachment to the labor force and attributes this
+             result to their less egalitarian social norms regarding the role of men and women.
+             Dean and Dilmaghani (2016) find that religious affiliation (Protestant, Catholic,
+             Muslim, Jewish) is not a predictor of FLFP in Canada and only within the Protestant
+             tradition, FLFP decreases with the degree of commitment to the religious doctrine.
+             While there are studies examining the social norms and labor supply behavior across
+             different denominations in Christianity, there are no such studies for different
+             religious identities within Islam.
+                 Antecol (2000) finds that over half of the variation in the gender gap in labor force
+             participation rate (LFPR) of immigrants is attributable to home country LFPR using
+             data on immigrants to the US pointing out the enduring effect of social norms.
+             Scoppa and Stranges (2019) find that immigrants’ FLFP rates at the host country can
+             be explained by FLFP rates of their home countries using data on immigrants to
+             Italy. One caveat in these studies is that migration is an endogenous decision to
+             labor market outcomes in the home countries, and that results obtained for a
+             selected sample may not be completely representative of the underlying population.
+                 In our analysis, we do not have any sample selection issues since we have a
+             representative sample of Turkish population and religious identity is determined at
+             birth as children adopt the religious identity of their parents and changing
+             denominations in adulthood is extremely rare in Turkey. Furthermore, the two
+             religious identities, Sunni and Alevi Islam, have existed in their present form for
+             centuries in Anatolia [Oz (1995)]. We contribute to the literature on FLFP and social
+             norms by showing that religious identity is the basis of the social norm, and the social
+             norm is the mechanism through which the religious beliefs manifest themselves in
+             economic behavior. Ours is one of the first studies of female labor supply that defines
+             religion in such a narrow way that institutions, language, geography, and economic
+             conditions are held constant. To our knowledge, it is the first study that examines the
+             effect of religion on female labor supply within the Islamic tradition.
+                 Focusing on a single country allows us to investigate the channels through which
+             religion may affect female employment as we can quantitatively compare the two
+             denominations with respect to each probable channel. Specifically, we examine gender
+             views, modernity, and piousness as possible channels through which being a member of
+             Alevi denomination may have a positive effect on female labor market outcomes.2 We
+             find that an Alevi Muslim woman is 11.6 percentage point (ppt) more likely to
+             participate in labor force than a Sunni Muslim woman whereas there are no significant
+             differences in male labor market outcomes between the two denominations.
+
+               2
+                We also examine the effect of Aleviness on educational, marriage market, and fertility outcomes in
+             Appendix B.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics   119
+
+               We examine underlying religious and cultural channels that can explain these
+           differences. Alevi Muslims consider themselves as more modern and have more
+           equal views on gender roles, especially regarding the role of women in the labor
+           market. While members of both denominations consider themselves as believers of
+           their faith (Islam), Alevis are more likely to state that they do not much abide by the
+           rules of religion. We argue that differences in self-identity regarding modernity and
+           gender roles between the two denominations drive the results on female labor
+           market outcomes.
+               FLFP is an important topic for Turkey since FLFP rate, at 35%, is the lowest among
+           OECD countries and the 23rd lowest in the world. Furthermore, FLFP has been
+           relatively stagnant over time despite a recent policy in 2008 which provided tax
+           incentives to employers for hiring female workers. Policy makers that aim to increase
+           female labor supply need to consider how proposed policies will interact with
+           existing social norms. More research is needed on interventions that can mitigate the
+           adverse effects of social norms on female labor supply. In particular, work-family
+           reconciliation such as flexible and alternative work arrangements, childcare supports,
+           and care-related leaves may have more potential in mitigating the adverse effects of
+           the traditional caregiver role of women in the household on female labor supply.
+               In the next section, we describe the institutional and cultural background for education
+           and labor market in Turkey. Section 3 presents our conceptual framework that motivates
+           our empirical analysis. In section 4, we describe the data used. Section 5 specifies our
+           empirical methodology. Section 6 presents descriptive statistics and the main results. In
+           section 7, we investigate possible channels through which Aleviness affects labor
+           market outcomes. Section 8 presents alternative specifications to our main specification
+           controlling for channels identified in section 7. Section 9 concludes.
+
+           2. Background
+           2.1 Alevis and Sunnis in Turkey
+           The Alevi Muslims comprise the second-largest faith community after Sunni Muslims
+           in Turkey, estimated at about 15% of the population [Shankland (2003), Erdemir
+           (2005)]. Incorporating Shiite, Sufi, Sunni, and local traditions, Alevism is a strain of
+           Islam that emerged in the 10th century in Turkey. Alevi Muslims believe that the
+           Prophet Muhammad’s nephew Ali Ibn Abi Talib was his rightful successor rather
+           than the first three caliphs following the Prophet’s death. Alevi means descendent
+           from the lineage of Ali. In this fundamental difference from Sunni Muslims, Alevis
+           can be considered to be a branch of Shiite Muslims who believe that Muhammad
+           chose Ali as his successor. After Ali’s death, Shiite Muslims were led by twelve
+           imams, whom they believe were spiritual successors to the Prophet Muhammad
+           rather than having any family connection to him. Alevis also believe in the twelve
+           imams and look up to religious leaders for guidance [Tanriverdi (2018)]. These
+           spiritual leaders are often called Pir (sage), Rehber (guide), Seyyid (master), “Dede”
+           (grandfather) and follow a hereditary line [Rençber (2013)]. However, the succession
+           is not pre-determined. Dede is supposed to be the most competent person in the
+           family with a high level of education and ethical values. There is an emphasis on
+           collective decision making where the Alevi community agrees that Dede indeed has
+           these qualities. The tradition of Dedes with its emphasis on following the “Road of
+           Muhammed and Ali” leaves room for debate and heterodox views. The Alevis
+           hereditary holy men are empowered to solve disputes, but according to the dominant
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             120        Pelin Akyol and Çağla Ökten
+
+             religious philosophy, women are equal to men [Shankland (2003)]. Photograph A.1
+             shows Sunni men praying in a mosque where men and women worship in segregated
+             areas.3 Photograph A.2 shows a cemevi where men and women pray together.4
+                 After the Turkish Republic was established in 1923, the attempt to create a uniform
+             public national ethnic identity was paralleled in the field of religion. The decision both
+             to restrain and to permit religion had certain immediate consequences. The state had
+             decided right from the onset that the basis of its reformed Islam was to be, broadly
+             speaking, Sunni practice, it was able to take certain formal steps: grant permission to
+             build mosques, print Korans, facilitate the pilgrimage to Mecca, which gradually
+             resulted in albeit within the secular nation-state a huge increase in public orthodox
+             activity. The state-sponsored Directorate of Religious Affairs (Diyanet Isleri
+             Baskanligi) with its personnel of more than 100,000 people and power to appoint
+             clerics to over 90,000 mosques has aimed to promote a unified, singular, orthodox
+             version of Sunni Islam [Koca (2014) and Lord (2017)].5 A sense of being part of the
+             (Sunni) Islamic community, even within a secular republic, enabled ethnic
+             differences among orthodox believers to be overlooked or forgotten in all but the
+             sharply distinct Kurdish tribal regions in eastern Anatolia, and provides a forceful
+             argument as to how such diverse ethnic, linguistic, and national groups could form
+             modern Turkey so smoothly [Meeker (2002)]. The Alevis, on the other hand, are far
+             less comfortable in using active participation within a supra-religious community as
+             a means to establish wider social contact. Instead, they have preferred to stress
+             citizenship within a secular nation. As this conception of national identity is only
+             one strand of the dominant Turkish/Islamic perception of citizenship, it means that
+             they only partially overlap with the majority view. As they are not giving priority to
+             fasting, to praying in the mosque, or to the everyday sayings and affirmations of
+             belief, they are not automatically incorporated into one of the most important means
+             by which diverse peoples have been socialized into a Turkish national community
+             [Shankland (2003)].
+                 Some have argued that being an Alevi is a life style rejecting tradition and dogma
+             embracing change and modernity [Balkiz (1992) and Yetkin (1993)]. Yetkin (1993)
+             points out Alevis’ historical support for leftist parties and argues that Alevism is a
+             life style choice that transcends individual, societal, and political spheres. On the
+             other hand, Oz (1995) argues that while Alevism is a life style that has evolved with
+             social and political events throughout centuries, one cannot overlook that Alevism is
+             also a system of beliefs and people of Alevi faith believe in Allah, Prophet
+             Muhammet, and the Holy Book Kuran. Practicing Alevis read from the same Islamic
+             texts as Sunni Muslims, but worship in a cemevi, or prayer hall, rather than a
+             mosque. In cemevis, men and women pray alongside one another, and—unlike
+             observant Sunnis—are not expected to pray five times a day. These differences in
+
+                3
+                 https://www.islamveihsan.com/islamda-ibadet-hayati.html
+                4
+                 https://tr.euronews.com/2018/12/17/video-cemevleri-ibadethane-sayilacak-mi
+                5
+                 Following the creation of the Republic, the Diyanet Işleri Başkanlığı, or Directorate for Religious Affairs
+             was created to maintain control over the religious sphere of Islam. All imams in every mosque across
+             Turkey were appointed by Diyanet, which wrote their Friday sermons. Diyanet was a key institution of
+             the Republic: it helped legitimize the modernization and westernization of Turkey from a religious
+             perspective, and prevented the mosque from becoming a central focus point for reactionary activity. In
+             this, it largely succeeded; and it is no coincidence that it is considered among the three key institutions
+             of the republican era, together with the Army and the Ministry of Education.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics   121
+
+           lifestyles in individual, societal, and political spheres concur with the idea that Sunnism
+           and Alevism are different interpretations of Islam.
+               For centuries Alevis had to practice their rites in secret and have been victims of
+           persecution during Ottoman times. Alevis in the secular Turkish Republic still have
+           to struggle with distrust from some Sunni Muslims. By some metrics, however, the
+           Alevis are safer now than at many points in their history. There are over 1,000
+           cemevis in Turkey, and although they do not benefit from states resources, Alevi
+           Muslims are free to practice their religion at cemevis. In 2007, President Erdogan,
+           who is an overtly Sunni Muslim, began what was termed an “Alevi opening”, a
+           yearlong effort to discuss the improvement of Alevi rights. Mr. Erdogan spoke to a
+           group of Alevi Muslims “We are all citizens of the Turkish republic. We are all hosts
+           of this country, siblings without discrimination between you and us” [Kingsley (2017)].
+               Sunni Muslims are estimated to form about 80% of the population and Alevi
+           Muslims are estimated to form about 15% of the population. Since the Turkish
+           Statistical Institute or any other government agency does not request information on
+           a person’s religious affiliation, the exact share of Alevis in the population is not
+           known [Shankland (2003)]. Çarkoğlu (2005) in a survey of political preferences of
+           Alevi and Sunni voters find that when individuals are asked their religious affiliation
+           directly about 3.3% identify themselves as Alevi in their data, whereas when
+           individuals are asked from a list of religious figures whom they perceive as
+           prominent nearly 15% picked a figure that is of clear significance in the Alevi
+           tradition. Hence, he argues that direct questions on religious affiliation may result in
+           underreporting of religious minorities. In our data, about 88% of the population
+           identify themselves as Sunni Muslims, and 6% of the population identify themselves
+           as Alevi Muslims. The 6% is lower than some of the estimates in the literature.
+           While some of the survey respondents might have chosen to hide their religious
+           affiliation, we would argue that in today’s climate, in a recent survey conducted by a
+           reputable research and consulting company, underreporting/nonreporting may not be
+           a major issue for our purposes for several reasons. First, we should point out that
+           the purpose of this survey is not to collect information on political preferences of
+           respondents which in Turkey is a sensitive issue. Second, if there is underreporting,
+           that means that some of the respondents who identify themselves as Sunnis are
+           actually Alevis. To the extent that underreporting Alevis are closer to true-reporting
+           Alevis in terms of their gender views, life style, and labor supply behavior than they
+           are to Sunnis, this under-reporting will make it difficult for us to find an effect of
+           being an Alevi on female labor supply. Hence our estimates can be interpreted as a
+           lower bound and the true effect may even be higher. However, if underreporting
+           Alevis are closer to Sunnis in terms of their labor supply behavior and only
+           politically active Alevis who also happen to be more modern with more equal gender
+           views and higher female labor supply report their Alevi identity, this can also cause
+           an upward bias in our estimates. Third, it can be argued that some of the
+           respondents who identify themselves as Alevis might choose to skip the question
+           altogether and are dropped from the sample, which might create an upward bias in
+           our estimates. We check the robustness of our results by assigning Alevi status to
+           those who skip the religious identity question and show that our main results
+           continue to hold.6 Finally, in a 2006 Konda survey [Konda (2006)] on religious and
+           ethnic identity, 53% of Alevis state that they live their religious identity freely, about
+              6
+               These results are available upon request.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             122        Pelin Akyol and Çağla Ökten
+
+             28% state that there are some problems, 14% state that there are legal impediments, and
+             only 4% state that there are societal/environmental impediments. Furthermore, in a 2010
+             Konda survey [Konda (2010)] which is soon after to Alevi opening of 2007–2008, the
+             percentage of Alevis is about 5% again consistent with the estimate in our data.
+                 There are two major ethnic groups in Turkey: Turks and Kurds. About 80% of the
+             population identify themselves as Turkish, and 20% identify themselves as Kurdish
+             ethnically. Being an Alevi is a religious identity; hence, Alevis may belong to Turkish
+             or Kurdish ethnic groups. Hence, there are no significant physical differences
+             between Alevi Muslims and Sunni Muslims. In general, there are also no significant
+             differences in the given names and last names of the two groups. Therefore, it is not
+             possible to identify whether a person is an Alevi Muslim or a Sunni Muslim simply
+             by physical appearance or by name.
+
+
+             2.2 Gender roles and modernity
+             2.2.1 Gender roles
+             Differences in gender roles have been offered as an explanation for observed gender
+             differences in educational and labor market outcomes [Fortin (2005) and Bertrand
+             (2011)]. Many believe that views on gender roles are largely determined early in
+             childhood [Vella (1994)]. In some countries, children grow up in an environment in
+             which son preference is strong [see, e.g., Zhang et al. (2007) for China and Stash
+             and Hannum (2001) for Nepal]. Even in countries that are not typically considered
+             to have patrilineal family systems, female labor market outcomes may depend on
+             parental views on gender roles [Farre and Vella (2013)].
+                 A large body of research on Judeo-Christian influences finds a strong association
+             between fundamentalist affiliation and participation and inegalitarian gender role
+             attitudes [Heaton and Cornwall (1989), Lehrer (1995), Bartkowski (1999) and Read
+             (2003)]. Women who belong to and participate in orthodox Jewish and conservative
+             Christian denominations, where issues regarding the family and gender roles are
+             particularly important, hold more traditional gender role attitudes than women who
+             belong to more moderate denominations or who have no religious affiliation [Peek
+             et al. (1991) and Hardacre (1997)].
+                 Ongoing resistance to gender equality in Muslim societies, despite considerable
+             industrialization and development in many, has reinforced the assumption that Islam
+             itself poses a formidable barrier to gender equality [Afkhami (1995), Fish (2002),
+             Inglehart and Norris (2003), Inglehart (2004) and Hoodfar (2007)]. Hoodfar (2007)
+             argues promoting more liberal interpretations of Islamic texts and reexamining what
+             it means to be Muslim within an enabling environment can potentially empower
+             women to make choices that can change gender relations. Through a review of the
+             Afghan refugee educational movement in Iran, he outlines the processes that
+             culminated in the empowerment of Afghan refugee women in ways that have
+             substantially transformed women’s roles and gender relations in Iranian Afghan
+             refugee communities.
+                 Painting all Muslims with a broad brush in terms of their attitudes toward gender
+             equality can be misleading and unhelpful in understanding transformations favoring
+             more gender equal views. Turkey is a good example illustrating that there can be
+             important nuances in views on gender roles even in a predominantly Muslim society.
+                 In socially conservative parts of Turkey, a traditional view on gender roles prevails
+             [Caner et al. (2016)]. Indeed, several studies that have conducted face-to-face
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics   123
+
+           interviews with parents, teachers, and local officials in Turkey report conservative views
+           against girls’ education as a major impediment [Tunç (2009) and Alat and Alat (2011)].
+           Dildar (2015) finds that patriarchal norms and religiosity are negatively associated with
+           FLFP. Conservative views on gender roles are also reflected in popular discourse. In
+           2015, the Minister of Health at the time has been quoted to say “Mothers should not
+           put another career other than motherhood at the center of their lives” [Hurriyet
+           Daily News (2015)].
+              However, Turkey also displays a wide spectrum of gender views across its regions, as
+           shown by a gender view indicator based on the degree to which the respondents agree
+           with the statement “when jobs are scarce, men should have more right to a job than
+           women”. The regional averages (NUTS-1 level) of the indicator in Turkey vary
+           between 3.22 in the most gender-equal region and 4.12 in the most unequal region.
+           By comparison, the average value of the indicator is about 3.23 in Great Britain,
+           about 3.48 in China, 3.59 in Russia, 3.78 in India, and 4 in Saudi Arabia [Caner
+           et al. (2016)]. Anecdotal evidence suggests that Alevi Muslims have more
+           gender-equal views than Sunni Muslims. However, prior to our study, this also has
+           not been established empirically in the literature.
+
+           2.2.2 Modernity
+           Modernity refers to a powerful set of cultural, political, and economic relationships that
+           are characterized by an emphasis upon rationality and science over tradition and myth;
+           a belief in progress and improvement and a focus on individuality.
+               From a classical perspective, modernity was understood as a linear process,
+           spreading from the West to the rest of the world. In this view, modernization was
+           equated with westernization, and as such, was very much visible in the narrative of
+           Turkish modernization [Kaya and Tecmen (2011)]. The idea of multiple modernities
+           opposes classical views of modernization and therefore denies the West its
+           monopoly. Eisenstadt (2000) observes the emergence of new centers of modernity
+           all over the world in which the originally western model of modernity is
+           continuously reinterpreted and reconstructed. Gole (2003) supports this point of
+           view by arguing that the rising visibility of Islamic symbols in the public space can
+           be interpreted as modernity since it is a manifestation of social (civil) and political
+           (civic) participation.
+               The notion of modernity in Turkey transcends socio-demographic characteristics,
+           religious and ethnic identities for several reasons. First, in its classical meaning, it
+           has been the premise in the foundation of the secular Turkish Republic. “The
+           supreme guide in life is science” and “Our great ideal is to raise our nation to the
+           highest standards of civilization and prosperity” are the very words of the founder of
+           the Republic, Kemal Ataturk. Second, since its foundation, the country has
+           experienced rapid economic development accompanied with dramatic mass
+           migration from traditional rural areas to more progressive urban centers as the share
+           of urban population increased from 25% during the 1927–50 period, to 42% by 1975
+           and 76% by 2019. Third, secular education is preferred over religious education by a
+           vast majority of Turks. During 2019–2020 academic year, about 600,000 students
+           were enrolled in religious high schools whereas over 3 million students were enrolled
+           in secular high schools although there is ample supply of religious schools.
+               In our data, about a third of individuals identify themselves as modern and the rest
+           define themselves as either traditional conservative or religious conservative. True to the
+           complexity of the term, neither individuals’ views on gender roles nor the extent of their
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             124        Pelin Akyol and Çağla Ökten
+
+             piousness can fully explain whether they consider themselves modern or conservative
+             (Table A.2). Balkiz (1992) and Yetkin (1993) have argued that being an Alevi is a life
+             style rejecting tradition and dogma embracing change and modernity. However, prior
+             to our study, this has not been empirically examined in the literature.
+
+
+             3. Conceptual framework
+             The history of Western modernity can be briefly outlined as a history characterized by
+             the progressive emergence of individual freedom. Starting in the 16th century, divisions
+             occurring between the Catholic Church and the Reformed Churches played an
+             important role in the trajectory followed in the subsequent centuries by the countries
+             that drove modernity—mostly Reformation countries—and by countries that aimed
+             at modernity—especially Counter-Reformation countries [Magatti and Martinelli
+             (2016)]. Hence, the interpretation of religion has played a significant role in
+             embracing or rejecting modernity in Western civilization.
+                 Religion and the Protestant Reformation have been credited, both in the original
+             Weberian formulation and more sophisticated versions of it, as developments in
+             Europe in the centuries before the Industrial Revolution that in many ways were
+             decisive in bringing it about [Weber (1904), Mokyr (2018)].
+                 When we consider the two Muslim denominations in Turkey, Alevis are described as
+             more modern and less pious compared to Sunnis in several qualitative studies [Balkiz
+             (1992), Yetkin (1993)]. Modernity refers to a powerful set of cultural, political, and
+             economic relationships that have fundamentally influenced the nature of social life,
+             political life, and the economy. The general characteristics of these relationships
+             include an emphasis upon rationality and science over tradition and myth; a belief in
+             progress and improvement and a focus on individuality. In this paper, we
+             hypothesize that Alevi Muslim women are more likely to participate in labor force
+             than Sunni Muslim women because as a denomination Alevi Muslims are more
+             modern, have more gender-equal views, and are less likely to abide by rules of
+             religion compared to Sunni Muslims.
+                 Focusing on a single country such as Turkey has its advantages as labor market
+             institutions, education system, language, geography, and economic conditions are
+             uniform across the country at a given point in time; and we can further investigate
+             the channels through which religion may affect female employment. Specifically, we
+             will examine gender views, modernity, and piousness as possible channels through
+             which being a member of Alevi denomination may have a positive effect on female
+             employment.
+                 There can be alternative explanations for higher LFPR of Alevi women than the one
+             we propose. First, Alevis and Sunnis might have different preferences for labor/leisure
+             choice. Alevis might have a stronger taste for work. If the marginal rate of substitution
+             of leisure for consumption is lower for Alevis at the non-participation point, this will
+             result in lower reservation wage and job quality expectations. Hence at a given
+             market wage, the probability of participating in the labor force may be higher for an
+             Alevi Muslim than a Sunni Muslim. Second, Alevis may have better employment
+             opportunities than Sunnis. They may face higher market wages than Sunnis, perhaps
+             because they are more productive or find employment more easily due to their social
+             networks or even face positive discrimination. These differences in labor/leisure
+             preferences and employment opportunities between the two denominations, if they
+             exist, are likely to hold for men as well as women. Hence, we will test the hypothesis
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics   125
+
+           that observed differences in the labor market outcomes are due to differences in
+           preferences and/or employment opportunities by examining whether there are
+           differences in labor market outcomes of Alevi and Sunni men. If it is primarily the
+           role of women in the society that is driving the results, we should observe that an
+           Alevi woman is more likely to participate in the labor force than a Sunni woman,
+           but there should not be any significant differences between an Alevi man and a
+           Sunni man in terms of their labor market outcomes.
+               It is also possible that Alevi women face positive discrimination and/or Sunni
+           women face negative discrimination in the labor market. Cindoglu (2010) documents
+           that women who wear headscarves are more likely to face employer discrimination in
+           the labor market, even in the private sector. At the time of her study, there was even
+           a ban on wearing a headscarf for public sector employees. This ban in the public
+           sector was appealed in 2013 and women with headscarves have become more visible
+           in both private and public sectors since then. Even though our data are from 2015,
+           we will consider that headscarf ban can have long-run effects on human capital
+           investments and labor market attachment of women. If Alevi women are less likely
+           to wear headscarves than Sunni women, they might face positive discrimination in
+           the labor market and we might falsely attribute the effect of not wearing a headscarf
+           on labor market outcome to the Alevi variable. We will investigate this channel and
+           examine how our results vary according to wearing a headscarf.
+
+
+           4. Data
+           The main data source for labor market studies in Turkey, the Turkish Household
+           Labor Force Survey (HLFS), does not have any information on religious affiliation
+           or ethnicity as the Turkish Statistical Institute does not collect data on religious
+           affiliation or ethnic identity. Turkish Demographic Household Survey (TDHS) also
+           does not have any questions on religious affiliation. Hence, to study the effect of
+           religious affiliation on FLFP and employment, we draw on a new survey conducted by
+           Konda, Research and Consulting company, in 2015. The sample was collected
+           according to the address-based population system with stratified sampling according to
+           the 2011 General Election Results. The survey is representative of adults (18 years old
+           or older) at the NUTS-1 regional level. There are 12 regions at NUTS-1 level in
+           Turkey. The primary purpose of the survey was to gather views and opinions on
+           gender roles and domestic violence [Konda (2015)]. We created our main estimation
+           sample by dropping respondents who identified themselves as any denomination other
+           than Alevis and Sunnis (3% of the observations) or skipped the question altogether
+           (2.3% of the observations). In the final sample, 6.4% of the respondents are Alevis,
+           and the rest are Sunnis.
+               Turkish HLFS asks an individual if she worked even one hour in order to earn
+           income or as an unpaid family worker during the reference week. If the answer to
+           this question is “yes” then the individual is classified as employed and hence in the
+           labor force. In our survey, the individual is asked whether she is a paid employee,
+           employer, own-account worker, farmer, retired, student, housewife, or unemployed.
+           We classify an individual in labor force if she states that she is working as a paid
+           employee, employer, own-account worker, farmer, or if she is unemployed. If an
+           individual classifies herself as retired, housewife, student, or cannot work, we classify
+           the individual as not in the labor force. The average female LFPR in our data is
+           about 22%, which is lower than 35% that is computed using Turkish HLFS.
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             126        Pelin Akyol and Çağla Ökten
+
+                 We believe that the lack of unpaid family worker category might be the primary
+             reason for our lower female participation rate. Since there is a farmer category, some
+             women who work on the family farm as unpaid family workers might have classified
+             themselves as farmers while others might have considered themselves as housewives.
+             Since we are more interested in FLFP for monetary gain, we think ours is the more
+             appropriate measure for our purposes. In addition to labor force participation, we
+             also construct variables for employment and unemployment status of respondents.
+                 The survey has a number of questions on gender views of respondents which we use
+             to examine whether Alevis have more equal gender views. Survey respondents are asked
+             whether they strongly disagree, disagree, agree, or strongly agree with the following
+             statements: (1) The main responsibility of a woman is to raise children and run a
+             household; (2) Women entering the labor force leads to unemployment among men;
+             (3) Women cannot be good managers by nature; (4) Women are delicate, it is not
+             appropriate for them to work in men’s jobs; (5) Women should be careful about
+             their outfit. We construct dependent variables on gender views using this
+             information. We define a gender view variable as equal to 1 if an individual strongly
+             agrees or agrees with a gender view variable and 0 otherwise. Additionally, we
+             construct a traditional gender view index which is the first principal component of
+             all five gender view variables.
+                 The survey also has a number of questions on modernity and piousness. About
+             modernity, respondents are asked whether they consider themselves as: (1) religious
+             conservative; (2) traditional conservative; (3) modern. About piousness, respondents
+             are asked whether they consider themselves as: (1) believer and abides by the rules of
+             religion; (2) believer and tries to abide by the rules of religion; (3) believer but does
+             not much abide by the rules of Islam; (4) not a believer. Also, about piousness, there
+             is a question about wearing a headscarf. We construct variables on modernity and
+             piousness using these survey questions. Specifically, we construct modern variable
+             coded as 1 if an individual is modern and 0 if an individual is religious conservative
+             or traditional conservative. We construct pious variable coded as 1 if an individual is
+             a believer and abides or tries to abide by the rules of religion and 0 if the individual
+             is a believer but does not much abide by the rules of Islam. Since there are very few
+             (only 1.7% of the data) observations where the individual is not a believer, we code
+             pious variable as missing if individual is not a believer. Headscarf variable is equal to
+             1 if the individual (if the respondent is female) wears a headscarf and 0 otherwise.
+
+
+             5. Empirical framework
+             We estimate the effect of being an Alevi Muslim on female labor market outcomes by
+             estimating the following linear probability model:
+
+                                             Lir = a0 + bAir + dXir + gr + gi + 1ir ,               (1)
+
+             where Lir is the labor market outcome of individual i residing in region r. We have two
+             primary labor market outcomes: labor force participation and employment. Labor force
+             participation is equal to 1 if individual i residing in region r is in labor force or zero
+             otherwise. Employment is equal to 1 if individual i is in labor force and employed (not
+             looking for a job), zero otherwise. The sample used in these estimations is composed of
+             individuals 18–65 years old. This is slightly different than working age population
+             defined as 15–65 years old because the survey is conducted to adults, aged 18 or older.
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics   127
+
+               Air is equal to 1 if the individual is Alevi Muslim or zero otherwise. The coefficient will
+           give us the percentage point difference in labor force participation and employment of an
+           Alevi woman from a Sunni woman. Xir is a vector of sociodemographic characteristics
+           such as age, education, marital status, household size, ethnicity, and urban/rural/
+           metropolitan status. γr is a vector of dummies for the region of residence, γi is a vector
+           of dummies for the region of birth. We control for age, age squared, education, and
+           region of residence in order to control for differences in labor market opportunities of
+           individuals. We control for marital status since married women have lower
+           participation rates than single women due to their responsibilities at home. Women
+           with children also have lower participation rates than women without children.
+           Unfortunately, we do not have data on the number of children. As a proxy, we control
+           for household size. Other than religious affiliation, the region of birth and ethnicity are
+           socio-demographic characteristics that can influence social norms about work. Hence
+           in our analysis, we also control for these variables. We do not have data on the hourly
+           wage rate. However, we have data on household income. To check whether Alevi
+           households have better income opportunities, we will also estimate equation (1) using
+           household income as the dependent variable.
+               As we explained in the Conceptual framework section, Alevis and Sunnis might have
+           different preferences for labor/leisure choice. Alevis might have a stronger taste for
+           consumption and thereby for work and have lower reservation wage and job quality
+           expectations. Besides, they may face a higher market wage due to higher productivity or
+           positive discrimination. Hence, both Alevi women and men might be more likely to be in
+           labor force or in employment than their Sunni counterparts. In order to examine this
+           hypothesis, we will also estimate equation (1) with the male sample for comparison.
+               We will also examine the hypothesis that Alevis may find employment more easily;
+           perhaps they have better employment networks, productivity levels, or even face
+           positive discrimination in the labor market. We will estimate equation (1) with
+           unemployment as the dependent variable. Unemployed is defined as 1 if the individual
+           is looking for work and 0 if the individual is employed. In this estimation, the sample
+           is composed of those in the labor force and hence smaller than our main sample.
+               After we show the effect of being an Alevi Muslim on the probability of FLFP and
+           employment, we will examine the possible channels through which Aleviness may affect
+           FLFP and employment, namely views on gender roles, modernity, and piousness. First,
+           we will examine whether members of the two denominations differ according to each
+           of these dimensions. Hence, variables on gender roles, modernity, and piousness will
+           be outcome variables in these estimations. Second, we will estimate alternative
+           specifications of equation (1) where we introduce additional explanatory variables for
+           gender roles, modernity, and piousness to determine how the coefficient on the Alevi
+           variable changes in response to the inclusion of these additional controls.
+
+           6. Descriptive statistics and main results
+           6.1 Descriptive statistics
+           Table 1 presents descriptive statistics for variables of interest. We present averages and
+           standard deviations of variables for men and women separately. We also test whether
+           differences in averages between Alevis and Sunnis are statistically different and
+           present the results. Average labor force participation in the sample of Alevi women is
+           40.6% while it is 20.1% in the sample of Sunni women. Labor force participation
+           and employment rates of Alevi women are significantly higher than that of Sunni
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 1. Descriptive statistics
+
+
+
+
+                                                                                                                                                                                                                                    128
+                                                                                                                                             Female                                                 Male
+
+
+
+
+                                                                                                                                                                                                                                    Pelin Akyol and Çağla Ökten
+                                                                                                                      Sunni        Alevi         Obs.    Difference (1)–(2)   Sunni      Alevi         Obs.    Difference (4)–(5)
+
+                                                                                                                        (1)        (2)                          (3)            (4)        (5)                         (6)
+                                                                                                                        Mean       Mean                      Estimate         Mean       Mean                      Estimate
+                                                                                                                        (SD)       (SD)                                       (SD)       (SD)
+                                                                                      Labor market outcomes
+                                                                                        Labor force participation         0.201     0.406        1,115        −0.205**         0.689      0.709        1,189        −0.02
+                                                                                                                         (0.401)    (0.495)                                    (0.463)    (0.457)
+                                                                                        Employment                        0.164     0.362        1,115        −0.198**         0.608      0.658        1,189        −0.05
+                                                                                                                         (0.371)    (0.484)                                    (0.488)    (0.477)
+                                                                                      Educational outcomes
+                                                                                        Primary school                    0.538     0.42         1,111         0.118           0.288      0.203        1,185         0.085
+                                                                                                                         (0.499)    (0.497)                                    (0.453)    (0.404)
+                                                                                        Middle school                     0.138     0.13         1,111         0.008           0.196      0.253        1,185        −0.057
+                                                                                                                         (0.345)    (0.339)                                    (0.397)    (0.438)
+                                                                                        High school                       0.218     0.275        1,111        −0.058           0.321      0.38         1,185        −0.059
+                                                                                                                         (0.413)    (0.45)                                     (0.467)    (0.488)
+                                                                                        University/Master/Ph.D.           0.106     0.174        1,111        −0.068           0.195      0.165        1,185         0.031
+                                                                                                                         (0.307)    (0.382)                                    (0.397)    (0.373)
+                                                                                      Ethnicity
+                                                                                        Turkish                           0.823     0.855        1,115        −0.032           0.803      0.684        1,189         0.119*
+                                                                                                                         (0.382)    (0.355)                                    (0.398)    (0.468)
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                      Kurdish        0.133      0.101    1,115    0.031      0.144      0.139    1,189    0.005
+                                                                                                     (0.34)    (0.304)                       (0.351)   (0.348)
+                                                                                      Zaza           0.011      0        1,115    0.011***   0.011      0.089    1,189   −0.078*
+                                                                                                     (0.102)   (0)                           (0.103)   (0.286)
+                                                                                      Arab           0.013      0.014    1,115   −0.001      0.012      0.051    1,189   −0.039
+                                                                                                     (0.115)   (0.12)                        (0.108)   (0.221)
+                                                                                      Other          0.017      0.029    1,115   −0.012      0.028      0.038    1,189   −0.01
+                                                                                                     (0.13)    (0.169)                       (0.165)   (0.192)
+                                                                                      Missing        0.003      0        1,115    0.003      0.003      0        1,189    0.003
+                                                                                                     (0.054)    0                            (0.052)   (0)
+                                                                                    Marital status
+                                                                                      Single         0.179      0.232    1,115   −0.053      0.314      0.354    1,189   −0.041
+
+
+
+
+                                                                                                                                                                                          Journal of Demographic Economics
+                                                                                                     (0.383)   (0.425)                       (0.464)   (0.481)
+                                                                                      Engaged        0.016      0.029    1,115   −0.013      0.011      0.038    1,189   −0.027
+                                                                                                     (0.127)   (0.169)                       (0.103)   (0.192)
+                                                                                      Married        0.739      0.638    1,115    0.101      0.659      0.57     1,189    0.09
+                                                                                                     (0.439)   (0.484)                       (0.474)   (0.498)
+                                                                                      Widow          0.052      0.058    1,115   −0.006      0.011      0.038    1,189   −0.027
+                                                                                                     (0.221)   (0.235)                       (0.103)   (0.192)
+                                                                                      Divorced       0.012      0.043    1,115   −0.031      0.005      0        1,189    0.005*
+                                                                                                     (0.111)   (0.205)                       (0.067)    0
+                                                                                      Missing        0.002      0        1,115    0.002      0.001      0        1,189    0.001
+                                                                                                     (0.044)    0                            (0.03)     0
+
+
+
+
+                                                                                                                                                                                          129
+                                                                                                                                                                           (Continued )
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                                                                                                                                                                                          130
+                                                                                    Table 1. (Continued.)
+
+                                                                                                                                                             Female                                                       Male
+
+
+
+
+                                                                                                                                                                                                                                                          Pelin Akyol and Çağla Ökten
+                                                                                                                                  Sunni            Alevi         Obs.    Difference (1)–(2)     Sunni          Alevi         Obs.    Difference (4)–(5)
+
+                                                                                      Type of residence
+                                                                                        Rural                                          0.205        0.261        1,115        −0.056              0.257         0.127        1,189         0.130**
+                                                                                                                                      (0.404)       (0.442)                                       (0.437)       (0.335)
+                                                                                        Urban                                          0.278        0.058        1,115         0.220***           0.27          0.152        1,189         0.118**
+                                                                                                                                      (0.448)       (0.235)                                       (0.444)       (0.361)
+                                                                                        Metropolitan                                   0.517        0.681        1,115        −0.164**            0.473         0.722        1,189        −0.249***
+                                                                                                                                      (0.5)         (0.469)                                       (0.499)       (0.451)
+                                                                                        Age                                          38.35         38.203        1,115         0.147             38.279        36.316        1,189         1.963
+                                                                                                                                     (12.449)     (11.815)                                      (13.838)      (14.149)
+                                                                                        Number in household                            4.626        4.971        1,115        −0.345              4.571         4.873        1,189        −0.302
+                                                                                                                                      (2.337)       (2.823)                                       (2.515)       (2.959)
+                                                                                        Household income                          1,869.47      2,122.95         1,043     −253.485           2,150.51      2,293.84         1,125     −143.329
+                                                                                                                                  (1,386.73)    (1,174.861)                                   (1,825.087)   (1,462.255)
+                                                                                      Gender view: agree with the statement
+                                                                                        The main responsibility of the woman is        0.637        0.522        1,109         0.115              0.72          0.582        1,184         0.138*
+                                                                                        to raise kids and run a household
+                                                                                                                                      (0.481)       (0.503)                                       (0.449)       (0.496)
+                                                                                        Women entering the labor market leads          0.254        0.106        1,109         0.148***           0.354         0.228        1,184         0.126*
+                                                                                        to unemployment among men
+                                                                                                                                      (0.436)       (0.31)                                        (0.478)       (0.422)
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                         Women cannot be good managers by                         0.177            0.132       1,109             0.045                 0.311            0.19        1,183             0.121*
+                                                                                         their nature
+                                                                                                                                                 (0.382)          (0.341)                                             (0.463)          (0.395)
+                                                                                         Women are delicate, it is not appropriate                0.633            0.559       1,109             0.075                 0.79             0.667       1,181             0.123*
+                                                                                         for them to work in men’s jobs
+                                                                                                                                                 (0.482)          (0.5)                                               (0.408)          (0.474)
+                                                                                         Women should be careful about their                      0.803            0.536       1,109             0.267***              0.829            0.603       1,179             0.227***
+                                                                                         outfit
+                                                                                                                                                 (0.398)          (0.502)                                             (0.376)          (0.493)
+                                                                                         Traditional gender view index                          −0.220           −0.898        1,090             0.678***              0.292          −0.446        1,171             0.737***
+                                                                                                                                                 (1.351)          (1.455)                                             (1.403)          (1.609)
+
+
+
+
+                                                                                                                                                                                                                                                                                        Journal of Demographic Economics
+                                                                                         Modern                                                   0.255            0.627       1,106           −0.372***               0.249            0.628       1,179           −0.379***
+                                                                                                                                                 (0.436)          (0.487)                                             (0.433)          (0.486)
+                                                                                         Pious                                                    0.795            0.269       1,106             0.527***              0.677            0.329       1,151             0.349***
+                                                                                                                                                 (0.404)          (0.447)                                             (0.468)          (0.473)
+                                                                                         Wear headscarf                                           0.65             0.232       1,102             0.418***
+                                                                                                                                                 (0.477)          (0.425)
+                                                                                    Note: The table presents the means, standard deviations, and number of observations. Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1, **p < 0.05,
+                                                                                    ***p < 0.01. Variables related to gender view are defined as a dummy variable equal to 1 if the respondent somewhat agrees or strongly agrees, 0 if the respondent strongly disagrees or does not
+                                                                                    agree. The lower value of the variables represents a more equal gender view.
+
+
+
+
+                                                                                                                                                                                                                                                                                        131
+             132        Pelin Akyol and Çağla Ökten
+
+             women by 20.5 and 19.8 percentage points (ppt), respectively. However, there are no
+             significant differences in LFPR or employment rates between Alevi and Sunni men.
+                 Interestingly, there does not seem to be important differences in education levels
+             between Alevis and Sunnis. Alevis are marginally less likely to have a primary school
+             degree compared to Sunnis. Also, the average higher education attainment rate seems
+             slightly higher for Alevi women compared to Sunni women; however, the difference
+             is not statistically significant. Hence, given that there are some small differences
+             between the education levels of the two groups, it is important to control for
+             education in our estimations. We will also divide our sample into two groups:
+             primary/middle school graduates and high school/university graduates and estimate
+             equation (1) for these two groups separately and also examine the differences in
+             education outcomes between the two groups in regression analysis.
+                 When we consider variables on gender views, we observe that both Alevi women and
+             men are more likely to hold more gender-equal views than their Sunni counterparts. For
+             instance, while 80.3 of Sunni women agree with the statement that women should be
+             careful about their outfit, only 53.6 of Alevi women agree with this statement. While
+             72% of Sunni men agree with the statement that the main responsibility of a woman is
+             to raise children and run a household, only 53.2% of Alevi men agree with this
+             statement. The statistics on the traditional gender view index also show that Alevis
+             (both men and women) are significantly less likely to have traditional gender views.
+                 There are also significant differences between the two denominations in terms of
+             modernity and piousness. While 62.7% of Alevi women describe themselves as
+             modern, only 25.5% of Sunni women do so. Similarly, Alevi women are less likely to
+             describe themselves as pious and less likely to wear headscarf compared to Sunni
+             women. While 79.5% of Sunni women consider themselves as pious, only 26.9% of
+             Alevi women consider themselves as pious. Significant differences in modernity and
+             piousness also exist between Alevi and Sunni men, such that Alevi men are more
+             likely to describe themselves as modern and less likely to describe themselves as pious.
+
+
+             6.2 Main results: labor market outcomes
+             In Table 2, we present the estimation results of equation (1) where the dependent
+             variable is equal to one if the individual is in labor force and zero otherwise. In
+             columns 1 through 5, we present results for females and in columns 6 through 10
+             we present results for males. Columns 1 and 6 control for age, age squared, ethnicity,
+             and region of birthplace. Hence, we first present results with control variables that
+             are most exogenous to individual’s labor market decision. We then start introducing
+             other control variables which are arguably less exogenous. Columns 2 and 7 control
+             for current region fixed effects and urban and metropolitan status (rural is the
+             omitted variable) of the current region in addition to control variables in columns 1
+             and 6. Columns 3 and 8 include household size in addition to earlier controls.
+             Columns 4 and 9 also include controls for education. Education is controlled by
+             dummy variables. Middle school is equal to 1 if the individual’s final diploma is
+             middle school and zero otherwise. High school, and university or above dummy
+             variables are defined similarly. The omitted category is equal to one if the
+             individual’s final diploma is primary school. Columns 5 and 10 further include
+             marital status in addition to earlier controls.
+                In our most Spartan regression presented in column 1, we find the coefficient on
+             Alevi variable is positive and significant and equal to 19.2. This means that being an
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 2. Labor force participation regression results
+
+                                                                                                                         (1)           (2)          (3)          (4)         (5)         (6)         (7)         (8)         (9)        (10)
+
+                                                                                      Variables                                                 Female LFPR                                                   Male LFPR
+
+                                                                                      Alevi                            0.192***      0.185***     0.187***     0.140**     0.116**     0.045       0.049       0.048       0.045       0.050
+                                                                                                                      (0.059)       (0.059)       (0.059)     (0.055)     (0.053)     (0.046)     (0.046)      (0.046)    (0.044)     (0.043)
+                                                                                      Age                              0.013**       0.013**      0.014**      0.019***    0.036***    0.119***    0.119***    0.119***    0.117***    0.107***
+                                                                                                                      (0.007)       (0.007)       (0.007)     (0.006)     (0.007)     (0.006)     (0.006)      (0.006)    (0.006)     (0.007)
+                                                                                      Age2                           −0.000***     −0.000***     −0.000***    −0.000***   −0.000***   −0.002***   −0.002***   −0.002***   −0.002***   −0.001***
+                                                                                                                      (0.000)       (0.000)       (0.000)     (0.000)     (0.000)     (0.000)     (0.000)      (0.000)    (0.000)     (0.000)
+                                                                                      Ethnicity (base: Turkish)
+                                                                                                                     −0.084**      −0.079**      −0.073*      −0.024      −0.017
+
+
+
+
+                                                                                                                                                                                                                                                     Journal of Demographic Economics
+                                                                                        Kurdish                                                                                        0.037       0.042       0.041       0.042       0.036
+                                                                                                                      (0.037)       (0.037)       (0.038)     (0.035)     (0.036)     (0.043)     (0.043)      (0.043)    (0.043)     (0.043)
+                                                                                        Zaza                         −0.019        −0.037        −0.037        0.002       0.006      −0.091      −0.056      −0.055      −0.031      −0.040
+                                                                                                                      (0.097)       (0.104)       (0.105)     (0.103)     (0.091)     (0.084)     (0.086)      (0.085)    (0.085)     (0.085)
+                                                                                        Arab                         −0.129*       −0.107        −0.101       −0.014      −0.018      −0.102      −0.056      −0.055      −0.046      −0.051
+                                                                                                                      (0.068)       (0.071)       (0.071)     (0.073)     (0.069)     (0.101)     (0.100)      (0.101)    (0.097)     (0.095)
+                                                                                        Other                        −0.070        −0.063        −0.062       −0.004       0.001       0.078       0.101       0.101       0.105       0.098
+                                                                                                                      (0.094)       (0.097)       (0.096)     (0.086)     (0.083)     (0.063)     (0.062)      (0.063)    (0.065)     (0.066)
+                                                                                        Missing                        0.120         0.064        0.055        0.004       0.038       0.210**     0.198**     0.193*      0.189**     0.200**
+                                                                                                                      (0.253)       (0.260)       (0.264)     (0.101)     (0.109)     (0.095)     (0.095)      (0.100)    (0.079)     (0.081)
+                                                                                                                                                                                                                                      (Continued )
+
+
+
+
+                                                                                                                                                                                                                                                     133
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                                                                                                                                                                                                                    134
+                                                                                    Table 2. (Continued.)
+
+
+
+
+                                                                                                                                                                                                                                                                                    Pelin Akyol and Çağla Ökten
+                                                                                                                              (1)            (2)            (3)            (4)             (5)            (6)            (7)             (8)            (9)           (10)
+
+                                                                                      Variables                                                       Female LFPR                                                                   Male LFPR
+
+                                                                                      Schooling level (base: primary school)
+                                                                                         Middle school                                                                   0.099***        0.099***                                                     0.072**        0.075**
+                                                                                                                                                                        (0.037)         (0.035)                                                      (0.034)        (0.034)
+                                                                                         High school                                                                     0.113***        0.080**                                                    −0.066**       −0.064**
+                                                                                                                                                                        (0.033)         (0.034)                                                      (0.031)        (0.031)
+                                                                                         University/Master/Ph.D.                                                         0.573***        0.523***                                                     0.045          0.050
+                                                                                                                                                                        (0.048)         (0.051)                                                      (0.034)        (0.034)
+                                                                                         Constant                          0.246           0.187          0.221        −0.126          −0.324**       −1.378***      −1.330***      −1.345***       −1.319***      −1.172***
+                                                                                                                           (0.152)        (0.156)        (0.152)        (0.142)         (0.144)        (0.117)        (0.129)        (0.129)         (0.128)        (0.137)
+                                                                                         Number of observations             1,115          1,115           1,115          1,111          1,111           1,189          1,189          1,189          1,185           1,185
+                                                                                         Childhood region FE                 Yes             Yes            Yes            Yes            Yes             Yes            Yes            Yes            Yes             Yes
+                                                                                         Type of residence FE                 No             Yes            Yes            Yes            Yes             No             Yes            Yes            Yes             Yes
+                                                                                         Current region FE                    No             Yes            Yes            Yes            Yes             No             Yes            Yes            Yes             Yes
+                                                                                         Number in household                  No             No             Yes            Yes            Yes             No             No             Yes            Yes             Yes
+                                                                                         control
+                                                                                         Marital status control               No             No             No             No             Yes             No             No             No              No             Yes
+                                                                                    Note: Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1; **p < 0.05; ***p < 0.01. Standard errors are clustered by NUTS2 childhood region-birth cohort
+                                                                                    level.
+                                                                       Journal of Demographic Economics   135
+
+           Alevi woman is associated with a 19.2 ppt increase in labor force participation probability
+           compared to a Sunni woman. When we include additional control variables, the
+           coefficient on the Alevi variable decreases but remains positive and significant. In
+           column 5, we observe that controlling for age, age squared, education, marital status,
+           household size, ethnicity, region controls for birthplace, and residence, an Alevi woman
+           is 11.6 ppt more likely to participate in the labor force than a Sunni woman.
+               The results in Table 2 show that when we control educational attainment and marital
+           status of women, the coefficient of Alevi indicator decreases by about 7 percentage
+           points, from 18.7 to 11.6. This suggests that there are differences between two
+           denominations in these dimensions. In section 8 and Appendix B, we examine the
+           differences between two groups in more detail. Interestingly, the coefficient on the
+           Alevi variable is not significant in any of the regressions when we use the male
+           sample (columns 6 through 10), and the size of the coefficient does not respond to
+           the inclusion of additional controls. Hence, there is no statistical difference between
+           an Alevi and a Sunni man in terms of their labor force participation.
+               In Table 3, we estimate equation (1) with employment status as the dependent
+           variable. The sample is composed of working-age population in this estimation, the
+           same sample used in labor force participation regressions. Employed is equal to one
+           if the individual is employed and zero otherwise. We gradually introduce our control
+           variables as we did in Table 2. Our results on employment are similar to results on
+           labor force participation. An Alevi woman is 12.7 ppt more likely to be employed
+           than a Sunni woman; however, there are no significant differences between an Alevi
+           and a Sunni man in terms of employment outcomes.
+               Since we do not find any significant differences between Alevi men and Sunni men in
+           terms of their labor market outcomes, it is unlikely that differences in preferences for work
+           or labor market opportunities between Alevis and Sunnis can explain the observed
+           differences in the labor market outcomes of Alevi women and Sunni women. However,
+           one can still argue that difficulty or easiness of finding employment can also affect
+           FLFP. Perhaps Alevi women have an easier time finding employment than Sunni
+           women because they have better employment networks, are more productive or face
+           positive discrimination. If that is the case, we expect Alevi women to have lower
+           unemployment rates than Sunni women. To check this possibility, we estimate equation
+           (1) with unemployment as the dependent variable. Unemployment is equal to 1 if the
+           individual is looking for work and 0 otherwise. In this estimation, the sample is
+           composed of individuals who are in the labor force and hence smaller in size than the
+           working-age population sample. Table 4 presents these results. Columns 1–5 present
+           results for women and columns 6–10 present results for men. Although the coefficient
+           on the Alevi variable is negative in both female and male samples, it is not significant
+           in any of these regressions. Hence, we do not find that unemployment rates are lower
+           for Alevi women than Sunni women. Therefore, it is unlikely that differences in
+           productivity or employment networks can completely explain our finding that Alevi
+           women have higher labor force participation and employment rates than Sunni women.
+               It is also possible that Alevi women face positive discrimination and/or Sunni
+           women face negative discrimination in the labor market. As we discussed in the
+           Conceptual framework Section, if Alevi women are less likely to wear headscarves
+           than Sunni women, they might face positive discrimination in the labor market and
+           we might falsely attribute the effect of not wearing a headscarf on labor market
+           outcome to the Alevi variable. We will investigate this channel in the next section
+           and examine how our results vary according to wearing a headscarf.
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 3. Employment regression results
+
+
+
+
+                                                                                                                                                                                                                                                    136
+                                                                                                                      (1)         (2)           (3)           (4)          (5)         (6)         (7)           (8)           (9)        (10)
+
+
+
+
+                                                                                                                                                                                                                                                    Pelin Akyol and Çağla Ökten
+                                                                                      Variables                                          Female employment                                                 Male employment
+
+                                                                                      Alevi                         0.192***    0.183***      0.185***       0.146***    0.127***    0.082*      0.071         0.071         0.069       0.073
+                                                                                                                   (0.056)     (0.056)        (0.057)    (0.051)        (0.049)     (0.047)     (0.046)        (0.046)       (0.046)    (0.045)
+                                                                                      Age                           0.018***    0.018***      0.019***       0.022***    0.031***    0.127***    0.125***      0.125***      0.123***    0.099***
+                                                                                                                   (0.006)     (0.006)        (0.006)    (0.005)        (0.006)     (0.005)     (0.005)        (0.005)       (0.005)    (0.007)
+                                                                                      Age   2
+                                                                                                                  −0.000***    −0.000***     −0.000***   −0.000***      −0.000***   −0.002***   −0.002***     −0.002***   −0.002***     −0.001***
+                                                                                                                   (0.000)     (0.000)        (0.000)    (0.000)        (0.000)     (0.000)     (0.000)        (0.000)       (0.000)    (0.000)
+                                                                                      Ethnicity (base: Turkish)
+                                                                                        Kurdish                   −0.068**     −0.068**      −0.058*     −0.017         −0.007       0.034       0.060         0.060         0.065       0.055
+                                                                                                                   (0.034)     (0.034)        (0.034)    (0.032)        (0.033)     (0.043)     (0.044)        (0.044)       (0.045)    (0.043)
+                                                                                        Zaza                      −0.092**     −0.107**      −0.107**    −0.074**       −0.065*     −0.132      −0.078        −0.078      −0.056        −0.061
+                                                                                                                   (0.039)     (0.046)        (0.047)    (0.037)        (0.037)     (0.081)     (0.085)        (0.085)       (0.085)    (0.082)
+                                                                                        Arab                      −0.156***    −0.136***     −0.128***   −0.053         −0.052       0.004       0.060         0.060         0.066       0.058
+                                                                                                                   (0.035)     (0.040)        (0.041)    (0.036)        (0.039)     (0.098)     (0.096)        (0.096)       (0.093)    (0.089)
+                                                                                        Other                     −0.089       −0.075        −0.073      −0.022         −0.016       0.119*      0.148**       0.148**       0.152**     0.150**
+                                                                                                                   (0.079)     (0.081)        (0.080)    (0.068)        (0.068)     (0.068)     (0.065)        (0.065)       (0.066)    (0.068)
+                                                                                        Missing                     0.145       0.075         0.061          0.014       0.039      −0.062      −0.089        −0.088      −0.103        −0.081
+                                                                                                                   (0.239)     (0.232)        (0.238)    (0.095)        (0.099)     (0.295)     (0.280)        (0.282)       (0.288)    (0.249)
+                                                                                      Schooling level (base: primary school)
+                                                                                        Middle school                                                        0.102***    0.098***                                            0.066*      0.069*
+                                                                                                                                                         (0.036)        (0.035)                                              (0.039)    (0.038)
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    High school                                             0.074**     0.058*                                         −0.041      −0.033
+                                                                                                                                           (0.031)     (0.032)                                         (0.034)     (0.033)
+                                                                                    University/Master/                                      0.506***    0.483***                                        0.066*      0.081**
+                                                                                    Ph.D.
+                                                                                                                                           (0.049)     (0.050)                                         (0.036)     (0.035)
+                                                                                    Constant                 0.118     0.094     0.141     −0.133      −0.243*     −1.606***   −1.513***   −1.509***   −1.500***   −1.140***
+                                                                                                             (0.133)   (0.139)   (0.134)   (0.126)     (0.128)     (0.107)     (0.120)     (0.122)     (0.122)     (0.141)
+                                                                                    Number of                 1,115     1,115     1,115      1,111       1,111       1,189       1,189       1,189       1,185       1,185
+
+
+
+
+                                                                                                                                                                                                                               Journal of Demographic Economics
+                                                                                    observations
+                                                                                    Childhood region FE        Yes       Yes       Yes       Yes         Yes          Yes         Yes         Yes         Yes         Yes
+                                                                                    Type of residence FE       No        Yes       Yes       Yes         Yes          No          Yes         Yes         Yes         Yes
+                                                                                    Current region FE          No        Yes       Yes       Yes         Yes          No          Yes         Yes         Yes         Yes
+                                                                                    Number in household        No        No        Yes       Yes         Yes          No          No          Yes         Yes         Yes
+                                                                                    control
+                                                                                    Marital status control     No        No        No         No         Yes          No          No          No          No          Yes
+
+
+
+
+                                                                                                                                                                                                                               137
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 4. Unemployment regression results
+
+
+
+
+                                                                                                                                                                                                                                                     138
+                                                                                                                               (1)      (2)           (3)           (4)       (5)         (6)         (7)           (8)          (9)       (10)
+
+
+
+
+                                                                                                                                                                                                                                                     Pelin Akyol and Çağla Ökten
+                                                                                      Variables                                               Female unemployment                                            Male unemployment
+
+                                                                                      Alevi                              −0.060      −0.044        −0.075      −0.065      −0.065      −0.057      −0.033        −0.034      −0.034      −0.033
+                                                                                                                         (0.069)     (0.077)        (0.077)    (0.077)     (0.087)     (0.037)     (0.038)        (0.038)    (0.038)     (0.039)
+                                                                                      Age                                −0.024      −0.024        −0.023      −0.024      −0.008      −0.041***   −0.040***     −0.039***   −0.039***   −0.020**
+                                                                                                                         (0.015)     (0.015)        (0.015)    (0.016)     (0.021)     (0.007)     (0.007)        (0.007)    (0.007)     (0.009)
+                                                                                      Age2                                0.000       0.000         0.000       0.000       0.000       0.000***    0.000***      0.000***    0.000***    0.000**
+                                                                                                                         (0.000)     (0.000)        (0.000)    (0.000)     (0.000)     (0.000)     (0.000)        (0.000)    (0.000)     (0.000)
+                                                                                      Ethnicity (base: Turkish)
+                                                                                        Kurdish                           0.008       0.018         0.006      −0.005      −0.048      −0.004      −0.033        −0.038      −0.043      −0.034
+                                                                                                                         (0.128)     (0.132)        (0.135)    (0.132)     (0.135)     (0.037)     (0.041)        (0.041)    (0.042)     (0.040)
+                                                                                        Zaza                              0.810***    0.592**       0.586**     0.602***    0.507**     0.081       0.036         0.033       0.026       0.022
+                                                                                                                         (0.104)     (0.227)        (0.232)    (0.230)     (0.237)     (0.091)     (0.095)        (0.093)    (0.093)     (0.090)
+                                                                                        Arab                              0.747***    0.671***      0.677***    0.653***    0.745***   −0.162***   −0.168***     −0.164***   −0.162***   −0.147***
+                                                                                                                         (0.094)     (0.118)        (0.112)    (0.134)     (0.144)     (0.031)     (0.040)        (0.041)    (0.041)     (0.041)
+                                                                                        Other                             0.184       0.194         0.233       0.212       0.170      −0.090      −0.100*       −0.100*     −0.099*     −0.102*
+                                                                                                                         (0.220)     (0.240)        (0.234)    (0.237)     (0.239)     (0.062)     (0.057)        (0.057)    (0.058)     (0.061)
+                                                                                        Missing                          −0.018       0.264**       0.251*      0.284**     0.256*      0.244       0.268         0.258       0.270       0.255
+                                                                                                                         (0.053)     (0.127)        (0.132)    (0.143)     (0.147)     (0.273)     (0.262)        (0.269)    (0.271)     (0.239)
+                                                                                      Schooling level (base: primary school)
+                                                                                        Middle school                                                          −0.122      −0.090                                            −0.015      −0.022
+                                                                                                                                                               (0.077)     (0.078)                                           (0.033)     (0.032)
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    High school                                                  0.061      0.048                                      −0.004      −0.013
+                                                                                                                                                (0.093)    (0.095)                                     (0.032)     (0.030)
+                                                                                    University/Master/Ph.D.                                     −0.061     −0.086                                      −0.034      −0.048
+                                                                                                                                                (0.070)    (0.072)                                     (0.033)     (0.031)
+                                                                                    Constant                      0.562**   0.376     0.182      0.216     −0.009     0.910***   0.833***   0.800***    0.817***    0.532***
+                                                                                                                  (0.277)   (0.303)   (0.315)    (0.354)    (0.406)   (0.152)    (0.154)    (0.154)     (0.156)     (0.172)
+                                                                                    Number of observations          238      238       238        238        238       821        821        821         818         818
+
+
+
+
+                                                                                                                                                                                                                               Journal of Demographic Economics
+                                                                                    Childhood region FE             Yes      Yes       Yes        Yes        Yes       Yes        Yes        Yes         Yes         Yes
+                                                                                    Type of residence FE            No       Yes       Yes        Yes        Yes        No        Yes        Yes         Yes         Yes
+                                                                                    Current region FE               No       Yes       Yes        Yes        Yes        No        Yes        Yes         Yes         Yes
+                                                                                    Number in household control     No        No       Yes        Yes        Yes        No         No        Yes         Yes         Yes
+                                                                                    Marital status control          No        No        No         No        Yes        No         No         No          No         Yes
+
+
+
+
+                                                                                                                                                                                                                               139
+             140        Pelin Akyol and Çağla Ökten
+
+                 We also checked whether there are differences in income opportunities between the
+             two groups and estimated equation (1) with household income as a dependent variable.
+             We do not observe any effect of being an Alevi woman (man) relative to a Sunni
+             woman (man) on household income in these regressions. These results are presented
+             in Appendix Table A.1.
+                 Alevis have a reputation for giving importance to education. We observed that the
+             coefficient on Alevi variable decreased when dummy variables for education levels were
+             included in the regression. A natural concern is that the process of selection into higher
+             education might vary across the two groups. Perhaps we are finding the effect of an
+             elite minority who is very engaged in both higher education and the labor market. In
+             order to test whether our results hold for individuals with lower levels of education, we
+             divide our female and male samples into two groups according to level of education
+             (primary or middle school graduates and high school or university graduates) and
+             estimate equation (1) for each group separately.7 Table 5 panels A–C present results
+             where the dependent variable is labor force participation, employment, and
+             unemployment respectively. Columns 1 and 2 present results for the female sample and
+             columns 3 and 4 present results for the male sample. Columns 1 and 3 present results
+             for primary or middle school graduates and columns 2 and 4 present results for high
+             school or university graduates. In panel A, we observe that the coefficient on the Alevi
+             variable is positive and significant for primary and middle school graduate women
+             (column 1) and positive but insignificant for high school or university graduate women
+             (column 2). Specifically, an Alevi woman with less than a high school degree is 16.7 ppt
+             more likely to participate in the labor market than her Sunni counterpart. We know
+             from earlier results in the literature that [Karaoglan and Okten (2015)] the average
+             gender gap in FLFP decreases with education. Our result contributes to this finding in
+             that the gap in FLFP between religious denominations also decreases with education.
+             We do not find a significant association between being an Alevi and labor force
+             participation probability for males in either education group.
+                 Panel B presents results for employment outcome. Being an Alevi is positive and
+             significantly associated with employment for females in both education groups
+             (columns 1 and 2) whereas it is not significantly associated with employment for
+             males (columns 3 and 4). It is intriguing to find no significant association of being
+             an Alevi with labor force participation but positive and significant association with
+             employment for highly educated women. This suggests that highly educated Alevi
+             women either have an easier time in finding employment or have lower wage/job
+             quality expectations than their Sunni counterparts. Results on unemployment
+             support these hypotheses (panel C). An Alevi woman with high school or university
+             degree is less likely to be unemployed than her Sunni counterpart, although the
+             coefficient on the Alevi variable is significant only at 15.5% (panel C, column 2).
+             There are no differences between Alevi and Sunni men in terms of unemployment
+             outcomes in either education level (panel C, columns 3 and 4).
+                 In conclusion, we observe a positive and significant association of being an Alevi and
+             labor force participation and employment for females with only primary or middle
+             school degrees as well as for the overall population of females. These results suggest
+             that observed differences between Alevi and Sunni female labor market outcomes are
+
+
+                7
+                 In 1931, primary school consisting of 5 years has become mandatory. In 1997 mandatory schooling has
+             been extended to include 3 years of middle school.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                          Journal of Demographic Economics                        141
+           Table 5. Labor market result by education level
+
+                                                 (1)                    (2)                     (3)                      (4)
+
+                                                        Female                                              Male
+
+                                         Primary or             High school or             Primary or              High school or
+                                        middle school             university              middle school              university
+              Variables                    degree                   degree                   degree                    degree
+
+              Panel (A) LFPR
+                Alevi                        0.167**                   0.064                  −0.031                     0.037
+                                            (0.072)                   (0.082)                  (0.071)                  (0.050)
+                Number of                     743                      368                      571                      614
+                observations
+              Panel (B) Employment
+                Alevi                        0.128*                    0.141*                 −0.019                     0.068
+                                            (0.067)                   (0.075)                  (0.075)                  (0.048)
+                Number of                     743                      368                      571                      614
+                observations
+              Panel (C) Unemployment
+                Alevi                        0.016                   −0.122                   −0.004                   −0.012
+                                            (0.174)                   (0.085)                  (0.071)                  (0.050)
+                Number of                   92                      146                      402                      416
+                observations
+                Childhood                 Yes                       Yes                      Yes                      Yes
+                region FE
+                Type of                   Yes                       Yes                      Yes                      Yes
+                residence FE
+                Current                   Yes                       Yes                      Yes                      Yes
+                region FE
+           Note: Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1; **p < 0.05; ***p <
+           0.01. Standard errors are clustered by NUTS2 childhood region-birth cohort level. Regressions include age, age squared,
+           current region and birth region fixed effects, ethnicity control, schooling level controls, marital status, number of people
+           in the household, and the type of residence (rural, urban, or metropolitan).
+
+
+           not due to an omitted variable such as elite minority status characterized by higher
+           education levels and higher labor supply responses of their female members.
+
+
+           7. Channels through which Aleviness affect labor market outcomes
+           We have established that there are important differences in labor force participation and
+           employment outcomes between Alevi and Sunni women whereas there are no observed
+           differences in labor market outcomes of Alevi and Sunni men. Since we only find
+           differences in labor market outcomes of women and not men, it is unlikely that
+           differences in labor/leisure preferences and employment opportunities between the
+           two groups can explain our results. Also, we should emphasize that the effect of
+           Alevi on female labor market outcomes we found go above and beyond the effect of
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             142        Pelin Akyol and Çağla Ökten
+
+             being an Alevi on educational outcomes, marital status, and number of children as we
+             control these variables in our main specification. Therefore, we will not focus on these
+             channels in this section but present related results in Appendix B.
+                 In this section, we explore possible differences in views on gender roles, modernity,
+             and piousness between Alevis and Sunnis as possible transmission channels of the two
+             religious doctrines that induce the observed differences in labor market outcomes
+             between Alevi and Sunni women. We will also explore whether Alevi women face
+             positive discrimination in the labor market as they may be less likely to wear a headscarf.
+
+
+             7.1 Gender views
+             As we explained in the Background section, differences in gender roles have been offered
+             as an explanation for observed gender differences in labor market outcomes [Bertrand
+             (2011)]. Scholars of ethnography and sociology that study Alevi and Sunni
+             communities argue that men and women are more equal in Alevi communities than in
+             Sunni communities [Shankland (2003)]. In this section, we empirically analyze this
+             observation and examine the association of being an Alevi versus being a Sunni and
+             views on gender roles. We estimate equation (1), using gender view variables described
+             in the data section as dependent variables with the full set of controls. A negative and
+             significant coefficient on Alevi variable indicates that an Alevi person is less likely to
+             agree with the associated gender biased statement compared to her Sunni counterpart.
+             Again, we estimate regression equations for men and women samples separately. It is
+             important to consider gender views of men as well as women since labor supply
+             decisions of women might depend on gender views of their father and/or husbands.
+                 Table 6 panel A presents gender view regression results for the women sample. Our
+             results show that Alevi women have more equal gender views than Sunni women.
+             They are 9.8 ppt less likely to agree with the statement of “The main responsibility of a
+             woman is to raise children and run a household”. They are also 12.7 and 21.3 ppt less
+             likely to agree with the statement of “Women entering the labor market leads
+             to unemployment among men”, and “Women should be careful about their outfit”
+             than their Sunni counterparts. Additionally, the traditional gender index is significantly
+             lower for Alevi women showing they have more equal gender views than Sunni women.
+                 Our results on the gender views of men are even more striking. We present these results
+             in Table 6 panel B. Alevi men are significantly less likely to agree with all the gender-biased
+             statements than Sunni men. They have a significantly lower traditional gender index. Alevi
+             men are 14.5 ppt less likely to agree with the statement of “The main responsibility of a
+             woman is to raise children and run a household” and they are 17.2 ppt less likely to
+             agree with the statement of “Women are delicate, it is not appropriate for them to work
+             in men’s jobs”. Hence differences in views on gender roles can help explain observed
+             differences in female labor market outcomes between Alevi and Sunni women. We will
+             examine how the inclusion of traditional gender view index as additional control may
+             affect our results on labor market outcomes in section 8.
+
+
+             7.2 Modernity and piousness
+             As we discussed in the background section, Alevis are described as more modern and
+             less pious compared to Sunnis in several qualitative studies [Balkiz (1992) and Yetkin
+             (1993)]. In this section, we examine whether there are differences in modernity and
+             piousness between Alevis and Sunnis using survey questions on self-identity.
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 6. Gender view regression results
+
+                                                                                                                               (1)                              (2)                          (3)                         (4)                        (5)                     (6)
+
+
+
+                                                                                                                         The main                                                                                 Women are
+                                                                                                                   responsibility of the            Women entering the              Women cannot               delicate, it is not              Women
+                                                                                                                    woman is to raise              labor market leads to               be good                  appropriate for                should be              Traditional
+                                                                                                                      kids and run a               unemployment among                managers by               them to work in               careful about           gender view
+                                                                                                                        household                          men                       their nature                 men’s jobs                  their outfit               index
+
+                                                                                      Panel (A) Female sample
+                                                                                         Alevi                           −0.098*                          −0.127***                     −0.060                      −0.095                     −0.213***              −0.609***
+                                                                                                                          (0.059)                          (0.042)                       (0.041)                     (0.059)                    (0.057)                 (0.157)
+                                                                                         Number of                          1,105                            1,100                        1,103                       1,106                      1,100                   1,086
+                                                                                         observations
+
+
+
+
+                                                                                                                                                                                                                                                                                          Journal of Demographic Economics
+                                                                                      Panel (B) Male sample
+                                                                                         Alevi                           −0.145***                        −0.151***                     −0.153***                   −0.172***                  −0.167***              −0.787***
+                                                                                                                          (0.055)                          (0.052)                       (0.049)                     (0.056)                    (0.053)                 (0.169)
+                                                                                         Number of                          1,180                            1,180                        1,179                       1,177                      1,175                   1,167
+                                                                                         observations
+                                                                                         Childhood                       Yes                              Yes                          Yes                         Yes                        Yes                     Yes
+                                                                                         region FE
+                                                                                         Type of                         Yes                              Yes                          Yes                         Yes                        Yes                     Yes
+                                                                                         residence FE
+                                                                                         Current region                  Yes                              Yes                          Yes                         Yes                        Yes                     Yes
+                                                                                         FE
+                                                                                    Note: Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1; **p < 0.05; ***p < 0.01. Standard errors are clustered by NUTS2 childhood region-birth cohort
+                                                                                    level. Regressions include age, age squared, current region and childhood region fixed effects, ethnicity control, schooling level controls, marital status, number of people in the household, and
+
+
+
+
+                                                                                                                                                                                                                                                                                          143
+                                                                                    the type of residence (rural, urban, or metropolitan).
+             144        Pelin Akyol and Çağla Ökten
+
+                 We construct dummy variables for modernity, religiousness, and wearing headscarf
+             using survey questions as described in the data section. In Table 7, columns 1, 2, and 3,
+             we present regression results for the female sample where dependent variables are pious,
+             modern, and headscarf, respectively. Results for the male sample are presented in
+             columns 4 and 5. Our results show that female Alevis are less likely to be pious and
+             more likely to be modern than female Sunnis. They are also less likely to wear a
+             headscarf. The results for the male sample are similar. Male Alevis are less likely to
+             be pious and more likely to be modern than male Sunnis. Hence, we provide the
+             first quantitative evidence supporting qualitative studies in the literature. Alevis are
+             more likely to be modern and less likely to abide by the rules of religion.8
+                 In Table 7, we also show that Alevi women are less likely to wear headscarf which
+             may affect their labor market outcomes positively if women wearing headscarf face
+             discrimination in the labor market. To investigate this channel, we divide our sample
+             into two subsamples: (1) women wearing headscarves; (2) women not wearing
+             headscarves. We conduct our analysis separately for these samples for each labor
+             market outcome variable. The results presented in Table 8 show that the association
+             between Aliveness and labor market outcomes that we found earlier are still present
+             in the sample of women not wearing headscarves. Hence in the sample of women
+             not wearing headscarves, Alevi women are still more likely to be in the labor force
+             and employed compared to Sunni women. This suggests that employer/customer
+             discrimination against covered Sunni women is not the reason why Alevi women are
+             more likely to be in the labor force and employed compared to Sunni women.
+                 A natural question at this point is whether the positive and significant association of
+             being an Alevi with FLFP and employment remains in the presence of controls for
+             gender views, modernity, and religiousness. We will examine this in section 8.
+
+
+             8. Alternative specifications
+             Our analysis on the channels through which Alevism and Sunnism affect female
+             employment informed us that Alevis have more gender-equal views, less likely to
+             wear headscarf consider themselves more modern and less pious.
+                In this section, we present alternative specifications to equation (1) where we include
+             controls for gender views, modernity, piousness, and headscarf. Table 9 shows results
+             for labor force participation, employment, and unemployment in panels A, B, and C,
+             respectively. We present results for females and males separately. All regressions
+             include controls for age, age squared, current region and birth region fixed effects,
+             ethnicity control, schooling level controls, marital status, number of people in the
+             household, and the type of residence.
+                We first discuss our results for the female sample. Column 1 presents our main
+             specification for comparison. Columns 2 through 4 introduce controls for modern,
+
+                8
+                 As we explained in the background section, modern is a complex concept and there is an ongoing
+             debate in terms of what it means to be a modern individual. In order to determine which styles and
+             values pertain to being modern, we examined the correlation of modern with piousness, wearing a
+             headscarf and gender values. Modern is significantly correlated with all these variables. We also
+             regressed Modern on piousness, headscarf, and gender views. Interestingly, all variables are significant
+             and have the expected signs. In other words, a modern woman is less likely to have gender biased
+             views, less likely to wear a headscarf, and less likely to be pious. These results are presented in
+             Appendix Table A.2.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 7. Differences in two Muslim denominations in terms of religiosity, modernity, and wearing scarf
+
+                                                                                                                                           (1)                             (2)                               (3)                               (4)                            (5)
+
+                                                                                                                                                                           Female                                                                           Male
+
+                                                                                      Variables                                      Pious                            Modern                        Wear Headscarf                          Pious                         Modern
+
+                                                                                      Alevi                                           −0.524***                        0.335***                        −0.378***                          −0.356***                       0.375***
+                                                                                                                                       (0.053)                        (0.058)                           (0.055)                            (0.063)                        (0.052)
+
+
+
+
+                                                                                                                                                                                                                                                                                          Journal of Demographic Economics
+                                                                                      Number of observations                            1,098                          1,102                              1,103                             1,148                          1,175
+                                                                                      Childhood region FE                            Yes                             Yes                               Yes                               Yes                            Yes
+                                                                                      Type of residence FE                           Yes                             Yes                               Yes                               Yes                            Yes
+                                                                                      Current region FE                              Yes                             Yes                               Yes                               Yes                            Yes
+                                                                                    Note: Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1; **p < 0.05; ***p < 0.01. Standard errors are clustered by NUTS2 childhood region-birth cohort
+                                                                                    level. Regressions include age, age squared, current region and birth region fixed effects, ethnicity control, schooling level controls, marital status, number of people in the household, and the
+                                                                                    type of residence (rural, urban, or metropolitan).
+
+
+
+
+                                                                                                                                                                                                                                                                                          145
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                                                                                                                                                                                                                          146
+                                                                                                                                                                                                                                                                                          Pelin Akyol and Çağla Ökten
+                                                                                    Table 8. Labor market result across women wearing and not wearing headscarf
+
+                                                                                                                         (1)                          (2)                         (3)                         (4)                          (5)                         (6)
+
+                                                                                                                                      LFPR                                                 Employment                                              Unemployment
+
+                                                                                                                 Women wearing                 Women not                  Women wearing                 Women not                  Women wearing                Women not
+                                                                                      Variables                    headscarf                 wearing headscarf              headscarf                wearing headscarf               headscarf                wearing headscarf
+
+                                                                                      Alevi                              0.112                       0.135*                      0.070                       0.124**                    −0.118                         0.026
+                                                                                                                        (0.091)                     (0.070)                      (0.081)                    (0.062)                      (0.313)                      (0.092)
+                                                                                      Observations                    687                         416                          687                        416                            87                         149
+                                                                                      Childhood                       Yes                         Yes                          Yes                         Yes                          Yes                         Yes
+                                                                                        region FE
+                                                                                      Type of                         Yes                         Yes                          Yes                         Yes                          Yes                         Yes
+                                                                                        residence FE
+                                                                                      Current region                  Yes                         Yes                          Yes                         Yes                          Yes                         Yes
+                                                                                        FE
+                                                                                    Note: Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1; **p < 0.05; ***p < 0.01. Standard errors are clustered by NUTS2 childhood region-birth cohort
+                                                                                    level. Regressions include age, age squared, current region and birth region fixed effects, ethnicity control, schooling level controls, marital status, number of people in the household, and the
+                                                                                    type of residence (rural, urban, or metropolitan).
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 9. Labor market results with additional controls
+
+                                                                                                                 (1)          (2)             (3)             (4)        (5)        (6)        (7)       (8)       (9)      (10)       (11)
+
+                                                                                      Variables                                                     Female                                                         Male
+
+                                                                                      Panel (A) LBFP
+                                                                                        Alevi                   0.116**       0.089           0.098*          0.109*     0.104*     0.080      0.050     0.059     0.048    0.063       0.068
+                                                                                                                (0.053)      (0.056)         (0.053)         (0.057)    (0.056)    (0.057)    (0.043)   (0.044)   (0.046)   (0.042)    (0.044)
+                                                                                        Modern                                0.078**                                               0.071**             −0.023                        −0.013
+                                                                                                                             (0.031)                                               (0.034)              (0.027)                        (0.028)
+                                                                                        Headscarf                                        −0.043
+                                                                                                                                             (0.029)
+                                                                                        Pious                                                                −0.002                                                0.023
+                                                                                                                                                             (0.030)                                              (0.024)
+
+
+
+
+                                                                                                                                                                                                                                                     Journal of Demographic Economics
+                                                                                        Traditional gender                                                              −0.017**   −0.010                                   0.020**     0.020**
+                                                                                        view index
+                                                                                                                                                                        (0.009)    (0.009)                                  (0.008)    (0.008)
+                                                                                        Observations            1,111        1,102           1,103           1,098      1,086      1,080      1,185     1,175     1,148     1,167      1,157
+                                                                                      Panel (B) Employment
+                                                                                        Alevi                   0.127***      0.104**        0.106**          0.113**    0.128**    0.111**    0.073     0.086*    0.080    0.077*      0.088*
+                                                                                                                (0.049)      (0.051)         (0.050)         (0.052)    (0.053)    (0.054)    (0.045)   (0.046)   (0.049)   (0.045)    (0.047)
+                                                                                        Modern                                0.058*                                                0.040               −0.027                        −0.024
+                                                                                                                             (0.030)                                               (0.032)              (0.029)                        (0.029)
+                                                                                        Headscarf                                        −0.055**
+
+
+
+
+                                                                                                                                                                                                                                                     147
+                                                                                                                                             (0.028)
+                                                                                                                                                                                                                                      (Continued )
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+
+
+
+
+                                                                                    Table 9. (Continued.)
+
+
+
+
+                                                                                                                                                                                                                                                                                          148
+                                                                                                                       (1)             (2)            (3)             (4)           (5)            (6)            (7)           (8)           (9)           (10)           (11)
+
+
+
+
+                                                                                                                                                                                                                                                                                          Pelin Akyol and Çağla Ökten
+                                                                                      Variables                                                             Female                                                                            Male
+
+                                                                                         Pious                                                                       −0.014                                                                   0.049*
+                                                                                                                                                                     (0.029)                                                                 (0.025)
+                                                                                         Traditional gender                                                                       −0.018**       −0.014                                                     0.008           0.007
+                                                                                         view index
+                                                                                                                                                                                   (0.008)        (0.009)                                                   (0.009)        (0.009)
+                                                                                         Observations            1,111           1,102           1,103          1,098          1,086          1,080           1,185         1,175         1,148         1,167          1,157
+                                                                                      Panel (C) Unemployment
+                                                                                         Alevi                      −0.065          −0.049          −0.035           −0.036       −0.090         −0.088          −0.033       −0.044        −0.050        −0.023          −0.036
+                                                                                                                     (0.087)         (0.091)         (0.089)         (0.093)       (0.080)        (0.081)         (0.039)      (0.039)       (0.048)        (0.040)        (0.040)
+                                                                                         Modern                                       0.005                                                        0.055                        0.032                                       0.039
+                                                                                                                                     (0.065)                                                      (0.066)                      (0.028)                                     (0.028)
+                                                                                         Headscarf                                                   0.118*
+                                                                                                                                                     (0.067)
+                                                                                         Pious                                                                        0.038                                                                 −0.037
+                                                                                                                                                                     (0.060)                                                                 (0.026)
+                                                                                         Traditional gender                                                                         0.016          0.023                                                    0.012           0.014*
+                                                                                         view index
+                                                                                                                                                                                   (0.018)        (0.019)                                                   (0.008)        (0.008)
+                                                                                         Observations              238             235             236            235            233            231             818          812            790           805            799
+                                                                                    Note: Data are from 2015 KONDA Barometer collected by KONDA Research and Consultancy. *p < 0.1; **p < 0.05; ***p < 0.01. Standard errors are clustered by NUTS2 childhood region-birth cohort
+                                                                                    level. Regressions include age, age squared, current region and birth region fixed effects, ethnicity control, schooling level controls, marital status, number of people in the household, and the
+                                                                                    type of residence (rural, urban, or metropolitan).
+                                                                       Journal of Demographic Economics          149
+
+           headscarf, and pious respectively and separately. Column 5 controls for the traditional
+           gender view index we created by taking first principal component of five variables
+           regarding gender views. Column 6 controls modern and traditional gender view
+           index simultaneously. By far, the variable that decreases both the magnitude of the
+           coefficient and its significance on Alevi variable is the control for modernity. In
+           column 2, when modern variable is included, Alevi variable is no longer significant
+           at 10% (it is significant at 11.2%) in labor force participation regression (panel A)
+           but remains positive and significant in employment regression although its
+           magnitude decreases from 12.7 to 10.4 ppt (panel B). Modern is associated positively
+           and significantly with both labor force participation and employment. Being modern
+           is associated with a 7.8 and 5.8 ppt increase in FLFP and employment, respectively.
+           Alevi variable remains positive and significant when headscarf variable and pious
+           variables are introduced in both labor force participation and employment regressions
+           though both its magnitude and significance decrease (columns 3 and 4). While pious
+           variable is not significantly associated with labor force participation or employment
+           wearing a headscarf is negatively and significantly associated with employment.
+           Furthermore, in the unemployment regression, we find that wearing a headscarf is
+           positively and significantly associated with unemployment. These results provide
+           support for our concern that women with headscarves might face discrimination in the
+           labor market. Hence, it is important that we have shown in Table 8 that our results on
+           the positive association of Alevi variable with female labor supply are robust to
+           restricting the sample of women to those that do not wear headscarves.
+               When we introduce traditional gender view index, Alevi variable remains positive
+           and significant in both labor force participation and employment regressions with a
+           slight decrease in magnitude and significance. Traditional gender view index is
+           significantly and negatively associated with both labor force participation and
+           employment. It is not surprising that females who have more traditional gender
+           views are less likely to be in the labor force and less likely to be employed. Finally, in
+           column 6, we control for modern and traditional gender view index simultaneously
+           to see the change in Alevi effect when these mechanisms are controlled for. The
+           results show that the coefficient of Alevi variable becomes insignificant in the labor
+           force participation regression; however, it stays significant in the employment
+           regression though both its magnitude and significance decrease.9 The fact that the
+           Alevi variable is no longer significant in FLFP decision when modernity and
+           traditional gender view index are both controlled for provides further evidence that
+           differences in gender views and modernity are the primary mechanisms through
+           which Aleviness affects female labor supply.
+               In section 7.1, we found that differences in gender views between Alevi and Sunni
+           men were even higher and more significant than differences in gender views between
+           Alevi and Sunni women. Unfortunately, we do not observe the gender views of
+           husbands of married women. This variable is likely to be important in determining
+           the labor force participation of married women.10
+
+              9
+               We also check the robustness of our results by controlling modern, pious, scarf, and traditional gender
+           view index simultaneously. Our results are similar to the results in column 6, both in terms of size and
+           significance.
+              10
+                We do not present results separately for single and married women because sample size is very small
+           for single women with only 222 observations. Also, selection to marriage may differ between the two groups
+           as Sunnis marry at a younger age.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             150        Pelin Akyol and Çağla Ökten
+
+                We next discuss our results for the male sample. Alevi variable remains insignificant
+             in the labor force participation regressions when additional controls are introduced
+             (columns 7 through 11, panel A) and furthermore additional controls are not
+             significant in these regressions except for traditional gender view index. Men who
+             have a more traditional gender view are more likely to be in the labor force. When
+             we consider employment regressions for the male sample (panel B), Alevi variable
+             becomes positive and significant at 10% when modern variable is introduced
+             (column 8) and when traditional gender view index is introduced (column 10).
+             Additional controls are not significant with the exception of pious. Men who are
+             pious are more likely to be employed. The results on male employment suggest that
+             there might be a penalty for being modern and not pious for men in the labor market.
+                It is intriguing that Alevi variable is no longer statistically significant (its significance
+             drops to 16%) in FLFP regression but remains significant at 5% in female employment
+             regression when both modern and traditional gender view index variables are included
+             as an additional control. It might be the case that an Alevi and Sunni woman with
+             similar gender views and with the same modernity levels may have equal likelihood of
+             being in the labor force but an Alevi woman may be more likely to be employed either
+             to her lower reservation wage and job quality expectations or better employment
+             networks than her Sunni counterpart. Hence, in panel C, we examine the association of
+             being an Alevi with being unemployed with additional controls. Our sample is restricted
+             to those in labor force and therefore smaller in these regressions. The coefficient on the
+             Alevi variable remains negative and insignificant when controls for modern and
+             traditional gender view index are introduced as additional controls in both female and
+             male samples. Insignificance may be due to small sample size in these regressions.
+             Hence, the possible explanations for higher employment/lower unemployment of Alevi
+             women such as their lower reservation wage or job quality requirements or better
+             employment networks may warrant further examination in future work.
+
+
+             9. Conclusion
+             Social norms play an important role in female labor supply [Antecol (2000), Vendrik
+             (2003), Fernández et al. (2004); Guiso et al. (2006), Burda et al. (2013), Bursztyn
+             et al. (2018), Scoppa and Stranges (2019)]. We investigate the effect of religion on
+             female labor market outcomes using new nationally representative data collected by
+             Konda, Research and Consulting company, which includes information on the
+             religious affiliations of the individuals in Turkey. There are mainly two distinct
+             Muslim denominations in Turkey: Sunni and Alevi Muslims. We show that,
+             although they are exposed to the same labor market institutions, education system,
+             and economic conditions, Alevi Muslim women have better labor market outcomes
+             compared to their Sunni counterparts. Specifically, Alevi women are more likely to
+             be in labor force and employment, whereas we do not find any difference in the
+             labor market outcomes of Alevi and Sunni men.
+                 We also investigate the channels through which religion can affect labor market
+             outcomes of women. We do not find any evidence for the hypotheses that Alevis as
+             a group have a lower reservation wage or job quality expectations or better
+             employment opportunities as there are no differences between Alevi and Sunni men
+             in their labor market outcomes.
+                 We investigate the association of being an Alevi on modernity, piousness, and views
+             on gender roles. Our findings show that both Alevi men and women describe
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics           151
+
+           themselves as more modern and have more equal views regarding the role of women in
+           the labor market than their Sunni counterparts. While members of both denominations
+           describe themselves as believers in religion (Islam), Alevis are less likely to abide by the
+           rules of religion (Islam).
+               Overall, our results imply that religious identity is the basis of the social norm, and the
+           social norm is the mechanism through which the religious beliefs manifest themselves in
+           economic behavior. Given our results, perhaps it is not surprising that FLFP rate in
+           Turkey, at 30%, is still the lowest among OECD countries and has been relatively
+           stagnant over time despite public policies that provided tax incentives to employers for
+           hiring female workers in 2008. Policymakers that aim to increase female labor supply
+           need to consider how proposed policies will interact with existing social norms. Exiting
+           literature finds that the average gender gap in FLFP decreases with education. We
+           contribute to this literature as we find that the gap in FLFP between religious
+           denominations also decreases with education. More research is needed on
+           interventions that can mitigate the adverse effects of social norms on female labor supply.
+           Supplementary material. The supplementary material for this article can be found at https://doi.org/10.
+           1017/dem.2022.3.
+
+
+
+           References
+           Afkhami, M. (1995) Faith and Freedom: Women’s Human Rights in the Muslim World. London: I.B. Tauris.
+           Alat, Z. and K. Alat (2011) A qualitative study of parental resistance to girls’ schooling. Educational
+              Sciences: Theory and Practice 11(3), 1369–1373.
+           Antecol, H. (2000) An examination of cross-country differences in the gender gap in labor force
+              participation rates. Labour Economics 7(4), 409–426.
+           Balkiz, A. (1992). Diyanetin Kapisina Kul Olma. Pir Sultan Abdal Dergisi, Number:1, Page:6.
+           Bartkowski, J. P. (1999) One step forward one step back, progressive traditionalism and the negotiation of
+              domestic labor within evangelical families. Gender Issues 17, 40–64.
+           Bayanpourtehrani, G. and K. Sylwester (2013) Female labor force participation and religion: a cross country
+              analysis. Bulletin of Economic Research 65(2), 107–133.
+           Becker, S. O. and L. Woessmann (2009) Was weber wrong? A human capital theory of protestant economic
+              history. The Quarterly Journal of Economics 124(2), 531–596.
+           Becker, S. O. and L. Woessmann (2018) Social cohesion, religious beliefs, and the effect of Protestantism on
+              suicide. Review of Economics and Statistics 100(3), 377–391.
+           Berman, E., L. R. Iannaccone and G. Ragusa (2018) From empty pews to empty cradles: fertility decline
+              among European Catholics. Journal of Demographic Economics 84(2), 149–187.
+           Bertrand, M. (2011) New perspectives on gender. In Ashenfelter, O. and Card, D. (eds.), Handbook of
+              Labor Economics, pp. 1543–1590. Volume 4. Amsterdam: Elsevier.
+           Bisin, A., G. Topa and T. Verdier (2004) Religious intermarriage and socialization in the United States.
+              Journal of Political Economy 112(3), 615–664.
+           Burda, M., D. S. Hamermesh and P. Weil (2013) Total work and gender: facts and possible explanations.
+              Journal of Population Economics 26(1), 239–261.
+           Bursztyn, L., A. L. González and D. Yanagizawa-Drott (2018) Misperceived social norms: female labor force
+              participation in Saudi Arabia. National Bureau of Economic Research (No. w24736).
+           Caner, A., C. Guven, C. Okten and S. O. Sakalli (2016) Gender roles and the education gender gap in
+              Turkey. Social Indicators Research 129(3), 1231–1254.
+           Cantoni, D. (2015) The economic effects of the protestant reformation: testing the weber hypothesis in the
+              German lands. Journal of the European Economic Association 13(4), 561–598.
+           Çarkoğlu, A. (2005) Political preferences of the Turkish electorate: reflections of an Alevi–Sunni cleavage.
+              Turkish Studies 6(2), 273–292.
+           Cindoglu, D. (2010) Basortusu Yasagi ve Ayirimcilik: Is Hayatinda Meslek Sahibi Basortulu Kadinlar.
+              TESEV yayinlari.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+             152        Pelin Akyol and Çağla Ökten
+             Dean, J. and M. Dilmaghani (2016) Economic integration of pre-WWI immigrants from the British isles in
+                the Canadian labour market. Journal of International Migration and Integration 1(17), 55–76.
+             De la Croix, D. and C. Delavallade (2018) Religions, fertility, and growth in Southeast Asia. International
+                Economic Review 59(2), 907–946.
+             Dildar, Y. (2015) Patriarchal norms, religion, and female labor supply: evidence from Turkey. World
+                Development 76(C), 40–61.
+             Eisenstadt, S. N. (2000) Multiple modernities. Daedalus 129(1), 1–29.
+             Erdemir, A. (2005) Tradition and modernity: Alevis’ ambiguous terms and Turkey’s ambivalent subjects.
+                Middle Eastern Studies 41(6), 937–951.
+             Farre, L. and F. Vella (2013) The intergenerational transmission of gender role attitudes and its implications
+                for female labour force participation. Economica 80(318), 219–247.
+             Feldmann, H. (2007) Protestantism labor force participation and employment across countries. American
+                Journal of Economics and Sociology 66(4), 795–816.
+             Fernández, R., A. Fogli and C. Olivetti (2004) Mothers and sons: preference formation and female labor
+                force dynamics. The Quarterly Journal of Economics 119(4), 1249–1299.
+             Fish, S. M. (2002) Islam and authoritarianism. World Politics 55(1), 4–37.
+             Fortin, N. M. (2005) Gender role attitudes and the labour-market outcomes of women across OECD
+                countries. Oxford Review of Economic Policy 21(3), 416–438.
+             Gole, N. (2003) The voluntary adoption of Islamic stigma symbols. Social Research 70(3), 809–828.
+             Guiso, L., P. Sapienza and L. Zingales (2006) Does culture affect economic outcomes? Journal of Economic
+                Perspectives 20(2), 23–48.
+             Haller, M. and F. Hoellinger (1994) Female employment and a change in gender roles: conflictual
+                relationship between participation and attitudes in international comparison. International Sociology
+                9(1), 87–112.
+             Hardacre, H. (1997) The impact of fundamentalisms on women, the family, and interpersonal relations. In
+                M. E. Marty and S. R. Appleby (eds.), Fundamentalisms and Society: Reclaiming the Sciences, the Family,
+                and Education, pp. 129–150. Chicago: University of Chicago Press.
+             Hazan, M. and Y. D. Maoz (2002) Women’s labor force participation and the dynamics of tradition.
+                Economics Letters 75(2), 193–198.
+             Heaton, T. B. and M. Cornwall (1989) Religious group variation in the socioeconomic Status and family
+                behavior of women. Journal for the Scientific Study of Religion 28(3), 283–299.
+             Hoodfar, H (2007) Women religion and the Afghan education movement in Iran. Journal of Development
+                Studies 43(2), 265–293.
+             Hurriyet Daily News (2015) Mothers’ only career should be motherhood, Turkish Health Minister Says.
+                Hurriyet Daily News.
+             Iannaccone, L. R. (1998) Introduction to the economics of religion. Journal of Economic Literature 36(3),
+                1465–1495.
+             Inglehart, R. E. (2004) Islam Gender, Culture and Democracy: Finding from the Values Survey. Ontario:
+                deSitter Publications.
+             Inglehart, R. E. and P. Norris (2003) Rising Tide: Gender Equality and Cultural Change around the World.
+                Cambridge: Cambridge University Press.
+             Karaoglan, D. and C. Okten (2015) Labor-force participation of married women in Turkey: a study of the
+                added-worker effect and the discouraged-worker effect. Emerging Markets Finance and Trade 51(1),
+                274–290.
+             Kaya, A. and A. Tecmen (2011) Turkish Modernity a Continuous Journey of Europeanisation, in Europe,
+                Nations and Modernity. London: Palgrave Macmillan. pp. 13–36.
+             Kingsley, P. (2017) Turkey’s Alevis, a Muslim minority, fear a policy of denying their existence. The
+                New York Times, 22.
+             Koca, B. (2014) Diyanet Isleri Baskanligi ve Aleviler Arasindaki Meseleye Liberal Bir Bakis. Liberal Dusunce
+                Dergisi 74, 39–61.
+             Konda (2006) Toplumsal Yapı Araştırması 2006: Biz Kimiz? KONDA Araştirma ve Danişmanlık, İstanbul.
+             Konda (2010) Başını Örtme ve Türban Araştırması 2010. KONDA Araştirma ve Danişmanlık, İstanbul.
+             Konda (2015) Kadına Şiddet ve Devlet Algısı 2015. KONDA Araştirma ve Danişmanlık, İstanbul.
+             Lehrer, Evelyn L. (1995) The effects of religion on the labor supply of married women. Social Science
+                Research 24, 281–301.
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+                                                                       Journal of Demographic Economics             153
+           Lehrer, Evelyn L. (1996) Religion as a determinant of marital fertility. Journal of Population Economics 9(2),
+              173–196.
+           Lord, C. (2017) Between Islam and the Nation; Nation-Building, the Ulama and Alevi Identity in Turkey.
+              Nations and Nationalism 23(1), 48–67.
+           Magatti, M. and M. Martinelli (2016) Modern individualism and Christian schism: why what we miss is
+              important. International Review of Economics 63, 51–75.
+           McCleary, R. M. and R. J. Barro (2006) Religion and economy. Journal of Economic Perspectives 20(2), 49–72.
+           Meeker, M. (2002) A Nation of Empire: The Ottoman Legacy of Turkish Modernity. Berkeley, CA: University
+              California Press.
+           Mokyr, J. (2018) Bottom up or top down: the origins of the industrial revolution. Journal of Institutional
+              Economics 14(6), 1003–1024.
+           Noland, M. (2005) Religion and economic performance. World Development 33(8), 1215–1232.
+           Norton, S. W. and A. Tomal (2009) Religion and female educational attainment. Journal of Money, Credit
+              and Banking 41(5), 961.
+           Oz, B. (1995) Alevilik Nedir?. Der Yayinlari.
+           Peek, C. W., G. D. Lowe and L. S. Williams (1991) Gender and god’s word: another look at religious
+              fundamentalism and sexism. Social Forces 69(4), 1205–1221.
+           Read, J. N. G. (2003) The sources of gender role attitudes among Christian and Muslim Arab-American
+              women. Sociology of Religion 64(2), 207–222.
+           Rençber, F. (2013) Adıyaman Yöresi Alevî Ocakları. Ondokuz Mayıs Üniversitesi İlahiyat Fakültesi Dergisi
+              35(35), 159–170.
+           Scoppa, V. and M. Stranges (2019) Cultural values and decision to work of immigrant women in Italy.
+              Labour 33(1), 101–123.
+           Shankland, D. (2003) The Alevis in Turkey: The Emergence of a Secular Islamic Tradition. London:
+              RoutledgeCurzon.
+           Stash, S. and E. Hannum (2001) Who goes to school? Educational stratification by gender, caste, and
+              ethnicity in Nepal. Comparative Education Review 45(3), 354–378.
+           Tabellini, G. (2008) Institutions and culture. Journal of the European Economic Association 6(2-3), 255–294.
+           Tanrıverdi, A. (2018) Anadolu Alevi Geleneğinde Kutsalların Bir Berlemesi: Adıyaman Örneği. Abant
+              Kültürel Araştırmalar Dergisi 3(5), 139–158.
+           Tunç, A. İ. (2009) Kiz Çocuklarinin Okula Gitmeme Nedenleri Van İli Örneği. Yüzüncü Yıl Üniversitesi
+              Eğitim Fakültesi Dergisi 6(1), 237–269.
+           Tzannatos, Z. (1999) Women and labor market changes in the global economy: growth helps, inequalities
+              hurt and public policy matters. World Development 27(3), 551–569.
+           Vella, F. (1994) Gender roles and human capital investment: the relationship between traditional attitudes
+              and female labour market performance. Economica 61, 191–211.
+           Vendrik, M. C. (2003) Dynamics of a household norm in female labour supply. Journal of Economic
+              Dynamics and Control 27(5), 823–841.
+           Weber, M. (1904) 1905 1930. The protestant ethic and the spirit of capitalism.
+           World Bank (2019) Labor force participation rate (% of female population ages 15+). https://data.
+              worldbank.org/indicator/SL.TLF.CACT.FE.ZS?most_recent_value_desc=false, retrieved on February
+              2020.
+           Yetkin C. (1993). Günümüzde Aleviligin Anlam ve Önemi-1, Nefes Dergisi, 2, 28.
+           Zhan, C. (2015) Money vs prestige: cultural attitudes and occupational choices. Labour Economics 32, 44–56.
+           Zhang, Y., G. Kao and E. Hannum (2007) Do mothers in rural China practice gender equality in
+              educational aspirations for their children? Comparative Education Review 51(2), 131–115.
+
+
+
+
+           Cite this article: Akyol P, Ökten Çağla (2024). The role of religion in female labor supply: evidence from
+           two Muslim denominations. Journal of Demographic Economics 90, 116–153. https://doi.org/10.1017/
+           dem.2022.3
+
+
+
+https://doi.org/10.1017/dem.2022.3 Published online by Cambridge University Press
+

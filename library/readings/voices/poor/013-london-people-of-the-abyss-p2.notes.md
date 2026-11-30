@@ -1,0 +1,10 @@
+# Footer: London, The People of the Abyss, chunk p2 (lines 1 to 2710)
+
+Read the whole chunk, from the unheaded end of chapter IX through XVII. No segment ids: refs are page-number lines (41 to 77), chapter headings, and paragraph openings for the unmarked start.
+
+Where the editor's or narrator's voice shapes the wording: this is Jack London's first-person account, not transcription. Speech of the poor is rendered in phonetic cockney and Irish dialect by an American who says he is writing in a 'Yankee tramp' register, and the scan adds OCR noise ("Eyethorne" for "Haythorne", "Eyght", "sez"). The woman's name is spelled both ways in the chunk; I recorded the spelling as printed. Reported speech is often recast in the narrator's verbs ("thundered", "contended", "sneered"), and I kept those as separate records where I could.
+
+Schema trouble: `agency` is defined on the first non-householder, non-ruler group, so it reads "poor" even when the speaker is a teen or a woman; the field cannot show that the speaker and the group differ. `people` cannot record that the narrator himself plays a poor man in several passages, so I used `doesnt_fit` for that. The unmarked opening forced a few refs to be paragraph openings, which are weak locators.
+Counts against the quota: 60 records. Records where a child, teen or other marginal person speaks about their own life: about 25. Teen voices: one (the boy of fourteen or fifteen in Hyde Park); child voices: none. Children appear only narrated (the spike-line children, the hop-field children aged nine to fourteen, the Mugridges' absent children).
+
+Most surprising: the refusals that are recorded are the plainest things in the chunk. Eyethorne's "No work 'ouse for me", Dan Cullen's request to have the window opened on the missionary's slippers, the two men shaking their heads at "Do you want to stay?" and the hoppers' "We ayn't crossin'-sweepers" are each a clear no, given in the poor person's own words or in an act. The sentences the narrator builds around them ("a wise mercy", "encumbrances", "the breakdown of the poor as a law") are not refusals and do not invite one.

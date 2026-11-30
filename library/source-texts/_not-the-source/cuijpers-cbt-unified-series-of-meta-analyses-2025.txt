@@ -1,0 +1,686 @@
+SET-ASIDE-BECAUSE: third batch, 28 Nov 2026: not the work it was filed as. It is: Cuijpers et al. 2026, Cognitive Behaviour Therapy 55:2, delivery formats of CBT for eating disorders (network meta-analysis). Wanted: Cuijpers et al. 2025, JAMA Psychiatry unified series of CBT meta-analyses. (moved from source-texts/modern/cuijpers-cbt-unified-series-of-meta-analyses-2025.txt)
+SOURCE: cuijpers-cbt-unified-series-of-meta-analyses-2025
+FETCHED-FROM: hand download by Mars, third batch, 27-28 Nov 2026
+EXTRACTED-BY: pdftotext
+ORIGINAL-FILE: cuijpers-cbt-unified-series-of-meta-analyses-2025.pdf
+
+      Cognitive Behaviour Therapy
+
+
+
+
+      ISSN: 1650-6073 (Print) 1651-2316 (Online) Journal homepage: www.tandfonline.com/journals/sbeh20
+
+
+
+
+Delivery formats of cognitive behavior therapy
+in adults with eating disorders: a network meta-
+analysis
+
+Pim Cuijpers, Mathias Harrer, Clara Miguel, Tara Donker, Aaron Keshen,
+Eirini Karyotaki & Jake Linardon
+
+To cite this article: Pim Cuijpers, Mathias Harrer, Clara Miguel, Tara Donker, Aaron Keshen,
+Eirini Karyotaki & Jake Linardon (2026) Delivery formats of cognitive behavior therapy in adults
+with eating disorders: a network meta-analysis, Cognitive Behaviour Therapy, 55:2, 292-304,
+DOI: 10.1080/16506073.2025.2495950
+
+To link to this article: https://doi.org/10.1080/16506073.2025.2495950
+
+
+
+
+       © 2025 The Author(s). Published by Informa            View supplementary material
+       UK Limited, trading as Taylor & Francis
+       Group.
+
+       Published online: 29 Apr 2025.                        Submit your article to this journal
+
+
+
+       Article views: 1550                                   View related articles
+
+
+
+       View Crossmark data                                   Citing articles: 6 View citing articles
+
+
+
+
+                      Full Terms & Conditions of access and use can be found at
+            https://www.tandfonline.com/action/journalInformation?journalCode=sbeh20
+COGNITIVE BEHAVIOUR THERAPY
+2026, VOL. 55, NO. 2, 292–304
+https://doi.org/10.1080/16506073.2025.2495950
+
+
+
+
+Delivery formats of cognitive behavior therapy in adults with
+eating disorders: a network meta-analysis
+Pim Cuijpers a,b, Mathias Harrer                         a,c
+                                                               , Clara Miguel a, Tara Donker                      a,d
+                                                                                                                        ,
+Aaron Keshen e, Eirini Karyotaki                          a
+                                                               and Jake Linardon f,g
+a
+ Department of Clinical, Neuro and Developmental Psychology, WHO Collaborating Centre for Research and
+Dissemination of Psychological Interventions, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands;
+b
+  International Institute for Psychotherapy, Babeș-Bolyai University, Cluj-Napoca, Romania; cDepartment of
+Psychiatry and Psychotherapy, School of Medicine, Technical University of Munich, Munich, Germany;
+d
+  Department of Biological Psychology, Clinical Psychology and Psychotherapy, Institute of Psychology,
+Albert Ludwigs-University of Freiburg, Freiburg im Breisgau, Germany; eDepartment of Psychiatry, Dalhousie
+University, Halifax, Nova Scotia, Canada; fSchool of Psychology, Deakin University, Geelong, Victoria,
+Australia; gCenter for Social and Early Emotional Development, Deakin University, Burwood, Victoria,
+Australia
+
+
+    ABSTRACT                                                                                            ARTICLE HISTORY
+    Although CBT has been found to be effective in the treatment of                                     Received 11 September 2024
+    eating disorders, it is not clear if there are differences between                                  Accepted 8 April 2025
+    treatment formats. We conducted a network meta-analysis (NMA)                                       KEYWORDS
+    of randomized trials of broadly defined CBT comparing individual,                                   Eating disorders; cognitive
+    group, guided self-help (GSH) and unguided self-help (USH) with                                     behavior therapy; network
+    each other or with a control condition. The NMA used a frequentist                                  meta-analysis; randomized
+    graph-theoretical approach and included 36 trials (53 comparisons;                                  controlled trials
+    3,136 participants). Only one trial was aimed at anorexia nervosa. All
+    formats resulted in large, significant effects when compared to
+    waitlists, with no significant difference between formats (group: g
+    = 1.08, 95% CI: 0.84; 1.31; GSH: g = 0.94, 95% CI: 0.75; 1.13; indivi­
+    dual: g = 1.06, 95% CI: 0.77; 1.36; USH: g = 0.62, 95% CI: 0.30; 0.93).
+    No significant difference was found between any format and care-
+    as-usual. Analyses limited to binge eating disorder supported the
+    effects of individual, group and GSH formats, with no significant
+    differences between them. Few trials with low risk of bias were
+    available. CBT for eating disorders can probably be delivered effec­
+    tively in any format, without significant differences between the
+    formats. These results should be considered with caution because
+    of the non-significant differences when compared to care-as-usual
+    and the considerable risk of bias.
+
+
+
+Introduction
+Eating disorders are serious psychiatric conditions that affect one in 6–7 women
+(Kessler et al., 2013; Schmidt et al., 2016) and are characterised by chronicity, relapse,
+
+CONTACT Pim Cuijpers         p.cuijpers@vu.nl      Department of Clinical, Neuro and Developmental Psychology,
+Amsterdam Public Health Research Institute, Vrije Universiteit Amsterdam, Van der Boechorststraat 7-9, Amsterdam 1081
+BT, The Netherlands
+    Supplemental data for this article can be accessed online at https://doi.org/10.1080/16506073.2025.2495950
+© 2025 The Author(s). Published by Informa UK Limited, trading as Taylor & Francis Group.
+This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/
+licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly
+cited. The terms on which this article has been published allow the posting of the Accepted Manuscript in a repository by the author(s) or
+with their consent.
+                                                       COGNITIVE BEHAVIOUR THERAPY      293
+
+
+and comorbidity. Their economic and societal costs are comparable to other common
+mental health disorders (e.g. depression and anxiety) and recent data indicate that
+they are associated with the second highest premature mortality rate of all psychiatric
+disorders (Weissman & Rosselli, 2017; Wu et al., 2020).
+   Pharmacological treatments have a limited role in the treatment of eating disorders
+and psychotherapies are the treatment of choice (Schmidt et al., 2016). Cognitive–
+behavioral therapy (CBT) is one of the most utilized treatments for some eating dis­
+orders, including bulimia nervosa (BN), binge eating disorder (BED) and other specified
+feeding and eating disorders (OSFED; Byrne et al., 2017; Fairburn et al., 1991, 2015). A
+considerable number of randomized controlled trials (RCTs) have shown that CBT is
+effective in these disorders, prompting clinical guideline recommendations about how
+CBT should be considered the front-line treatment for many of the eating disorders
+(Hilbert et al., 2017; National Institute of Clinical Excellence, 2017).
+   CBT can be delivered in several formats, including individual, group, guided self-help
+(including digital guided self-help) and unguided self-help. Each of the treatment formats
+in CBT for eating disorders has been examined in multiple randomized trials (Linardon
+et al., 2017) and a considerable number of trials have also compared different formats
+with each other (e.g. Barakat et al., 2023; de Zwaan et al., 2017; Shapiro et al., 2007).
+However, it is not yet clear if one format is more effective than another, which is
+important to know when offering certain treatments to patients. To the best of our
+knowledge, no network meta-analysis has examined the relative effects of these treatment
+formats in CBT. A network meta-analysis, making optimal use of all available evidence by
+combining both direct and indirect evidence, is the best method to examine the relative
+effects of these treatment formats (Tonin et al., 2017).
+   The goal of the current study is to conduct a network meta-analysis to examine the
+relative effects of treatment formats in CBT for eating disorders in adults.
+
+
+Methods
+Identification and selection of studies
+The protocol for the meta-analysis has been published in the Open Science Framework
+(Cuijpers et al., 2024; https://osf.io/bxhkj).
+   Studies were identified through an earlier meta-analysis of CBT for eating disorders
+(Linardon et al., 2017) and an update of this meta-analysis up to 1 January 2024. For the
+update, we conducted new searches in PubMed, Embase, PsycINFO and CINAHL
+(deadline 1 January 2024), based on the search strings developed for the previous
+meta-analysis. We combined text and key words on eating disorders, cognitive behavior
+therapy and randomized trials. The search strings from the current and the previous
+meta-analyses are provided in Appendix A.
+   All records were screened by two independent researchers and all papers that could
+possibly meet inclusion criteria according to one of the researchers were retrieved as full
+text. The decision to include or exclude a study in the database was also done by the two
+independent researchers, and disagreements were resolved through discussion.
+   We included RCTs comparing CBT for eating disorders in adults in a specific
+treatment format with a waiting list or care-as-usual (CAU) control group or with
+294      P. CUIJPERS ET AL.
+
+
+CBT in another format. We considered individual, group, guided self-help (GSH)
+(including digital GSH) and unguided self-help (USH) formats. Studies were included
+if the eating disorder diagnoses were established through a diagnostic interview.
+    Self-help interventions entail the independent use of a treatment manual or protocol
+following step-by-step instructions contained in a book or via a web-based or app-
+supported system (Wilson & Zandberg, 2012). In USH, no professional support is
+provided, while in GSH the patient receives assistance from a mental health provider.
+This assistance is primarily supportive and facilitative in nature and can be delivered
+through face-to-face contact, by telephone, via the internet, or by email. In the case of
+face-to-face meetings with a provider in GSH, the number and length of sessions, as well
+as their content and structure, differ importantly from traditional psychological therapy
+(Wilson & Zandberg, 2012).
+    We excluded abstracts, studies in children and adolescents, and studies using other
+control groups than waiting list or CAU (we did not exclude studies without control
+group when they compared two or more formats) and studies with insufficient data to
+calculate effect size data (M, SD and N at post-test; change score, dichotomous outcomes,
+t or p-values).
+
+
+Risk of bias and data extraction
+The validity of included studies was assessed using four criteria of version 1 of the
+Cochrane “Risk of bias” (RoB) assessment tool (Higgins et al., 2011). The RoB tool
+assesses possible sources of bias in randomized trials, including the adequate generation
+of allocation sequence; the concealment of allocation to conditions; the prevention of
+knowledge of the allocated intervention (masking of assessors); and dealing with incom­
+plete outcome data (this was assessed as positive when intention-to-treat analyses were
+conducted, meaning that all randomized patients were included in the analyses). We
+considered trials as having low risk of bias when they scored positive on all four domains.
+   We also coded participant characteristics (type of eating disorder; recruitment
+method; mean age; the proportion of women); characteristics of CBT (treatment format;
+and number of sessions); and general characteristics of the studies (type of control group;
+publication year; the country where the study was conducted).
+   Assessment of the validity of the included studies and the data extraction was
+conducted by two independent researchers, and disagreements were solved through
+discussion.
+
+
+Outcomes
+As the main outcome for each study, we used an algorithm to select the outcome variable
+from each study that best represents eating disorder psychopathology: (1) a general
+indication of the psychopathology (such as the total score of the EDE or EDE-Q); (2)
+Objective Binge Eating episodes (OBEs); (3) abstinence; (4) not meeting criteria for a
+diagnosis of an eating disorder anymore. We prioritized (1) questionnaires above data
+from a diary; (2) clinician ratings above self-report outcomes; (3) EDE or EDE-Q above
+other general measures of eating disorder psychopathology (e.g. the Eating Attitudes
+                                                       COGNITIVE BEHAVIOUR THERAPY       295
+
+
+Test, the Binge Eating Scale). We calculated the post-treatment standardized mean
+difference for each study, while adjusting for small sample bias (Hedges’ g).
+   Acceptability of the intervention was examined as secondary outcome and was defined
+as study drop-out for any reason.
+
+
+Meta-analyses
+We explored the geometry of the network of evidence using network plots (Hutton et al.,
+2015). We conducted pairwise meta-analyses for all direct comparisons using a random-
+effects pooling model. The I2 statistic was calculated to assess the homogeneity of effect
+sizes.
+    We then conducted NMAs on effectiveness and acceptability using the frequentist
+graph-theoretical approach described by Rücker (2012; see also Harrer et al., 2021). We
+used a random-effects model in all analyses (Higgins et al., 2012). Standardized mean
+differences (SMDs) and relative risks (RR) were reported with 95% confidence intervals
+(CI). The ranking of treatment formats was assessed with the “netrank” function of the
+netmeta package in R. This frequentist method uses P-scores to rank treatments and
+measures the certainty that one treatment is better than another treatment, averaged over
+all competing treatments. The P-score has been shown to be equivalent to the SUCRA
+score (Rücker & Schwarzer, 2015). The certainty of evidence for the network estimates
+was examined through CINeMA (Papakonstantinou et al., 2020).
+    To assess the transitivity assumption, we created a table of characteristics of patients
+and interventions for direct comparisons, verifying if potential effect modifiers were
+similarly distributed across the network. Consistency of the network was examined
+through several methods. We generated a “direct evidence plot” to show the percentage
+of direct and indirect evidence used for each estimated comparison. We also generated a
+“net heat plot” to visualize the inconsistency in the networks (Krahn et al., 2013).
+Furthermore, we used the net splitting method to compare the contribution of direct
+and indirect evidence (Dias et al., 2010). We also generated comparison-Adjusted Funnel
+Plots to examine potential small-study effects and publication bias.
+    We conducted the main analyses for all eating disorders together and had planned to
+conduct separate analyses for each of the three main eating disorders (anorexia nervosa
+(AN), BN and BED) but only if there are at least 20 comparisons available, which was
+only the case for binge eating disorder. We also ran sensitivity analyses with studies with
+low risk of bias.
+    The analyses were conducted in R and R Studio, using the “netmeta” package. The
+network plot and the certainty of evidence for the network estimates was examined
+through CINeMA (Papakonstantinou et al., 2020).
+
+
+Results
+Inclusion of studies
+We included 28 RCTs meeting inclusion criteria from the previous meta-analysis
+(Linardon et al., 2017). For the update, we identified 756 records (505 after removal of
+duplicates). We retrieved 230 papers as full text and excluded 223 of them. We also
+296      P. CUIJPERS ET AL.
+
+
+identified an older study that was not characterized as CBT but did meet all inclusion
+criteria (Palmer et al., 2002). The PRISMA flowchart describing the selection process,
+with the reasons for the exclusion of studies, is presented in Appendix B. The references
+of the included trials are given in Appendix C, the references of excluded studies with the
+reason for exclusion are in Appendix D, and a summary of key characteristics in
+Appendix E.
+   In total, we included 36 trials with 53 comparisons (106 conditions). The total number
+of participants was 3,136. A total of 22 trials were aimed at BED (28 comparisons), 10 on
+BN (16 comparisons), 1 on AN (1 comparison) and 3 on mixed eating disorders (8
+comparisons). Out of the 106 conditions, 11 were individual CBT, 17 group, 21 GSH, 11
+USH, 5 CAU and 41 waitlist.
+
+
+Characteristics of included studies
+The aggregated characteristics of the included studies are presented in Appendix F. In
+most studies, participants were recruited through the community (75%), or clinical
+referrals only (19%). In most trials (56%), all participants were women; in the remaining
+studies, more than 90% were women (28% of studies) or 78–90% were women (17%).
+The mean proportion of women was 0.96 (SD = 0.01) and the mean age of the partici­
+pants was 35.4 (SD = 9.6). Three studies included participants above 17 years of age
+(while 18 years was our initial age limit), but we included these studies anyway because
+the mean age was above 26 and we assumed that hardly any participants were actually
+below 18 (Barakat et al., 2023; Griffiths et al., 1994; Jenkins et al., 2021).
+   The number of sessions in the CBT conditions was 11.8 (SD = 5.4). Most studies were
+conducted in North America (50%) or Europe (42%), while 8% was conducted in
+Australia.
+   Overall, 56% of the studies reported an adequate sequence generation; 28% reported
+allocation to conditions by an independent party; 39% reported using blinded outcome
+assessors, while 47% used only self-report outcomes. In 61% of the studies, intent-to-treat
+analyses were conducted. In total, 14% of the trials met all criteria for low risk of bias,
+58% met two or three criteria, and 28% met only one or zero criteria.
+   The characteristics of BED and BN separately can be found in Appendix F.
+
+
+Network plot
+The network plot is presented in Figure 1 and the number of studies in each comparison
+is presented in Appendix I. As can be seen, the network was relatively well connected.
+Among the active treatments, all nodes were connected, except for the comparison
+between group and GSH formats, and between group and individual treatment.
+Waitlist was the most examined control condition.
+
+
+Pairwise meta-analyses
+The results of the pairwise meta-analyses of the comparisons with more than three trials
+are presented in Appendix G, and the forest plots for these comparisons are given in
+Appendix H. The number of studies for several comparisons was small. Five comparisons
+                                                            COGNITIVE BEHAVIOUR THERAPY   297
+
+
+
+
+Figure 1. Network plot for each of the CBT treatment formats for eating disorders.
+
+
+were examined in three or more trials, six comparisons were examined in one or two
+studies and three comparisons were not examined in any trial.
+   All four formats were compared with waiting list control groups in more than three
+comparisons. Individual (g = 1.24; 95% CI: 0.65; 1.83), group (g = 1.08; 95% CI: 0.78;
+1.38), GSH (g = 0.90; 95% CI: 0.70; 1.10) and USH (g = 0.59; 95% CI: 0.10; 1.07) resulted
+in large and significant effect sizes when compared to waitlist control groups.
+Heterogeneity was varied between the analyses, with I2 ranging from 0% to 66%. There
+were only five comparisons with CAU as control group (two comparing CAU with an
+individual format, two with GSH and one with a group format).
+
+
+Network meta-analysis
+The results of the network meta-analysis are given in Table 1 and Figure 2. All formats
+resulted in moderate to large and significant effect sizes when compared to waiting lists
+(group: g = 1.08, 95% CI: 0.84; 1.32; GSH: g = 0.94, 95% CI: 0.75; 1.13; individual: g =
+1.06, 95% CI: 0.77; 1.36; USH: g = 0.62, 95% CI: 0.30; 0.93). Group (g = 0.46; 95% CI: 0.08;
+0.84) and individual therapy (g = 0.45; 95% CI: 0.06; 0.83) were more effective than USH.
+There were no other significant differences between any of the formats. We also found no
+significant difference between any of the formats and CAU.
+   Ranking the treatment formats according to the P-score (Table 2), indicated that the
+group format had the highest probability to be effective (0.92), followed by the individual
+format (0.83), GSH (0.62) and USH (0.25). CAU (0.37) had a higher score than USH.
+298            P. CUIJPERS ET AL.
+
+
+Table 1. Network meta-analyses of cognitive behavior therapy (CBT) delivery formats for eating
+disorders: effects and study drop-out.a
+    Care-as-usual           1.65 (0.72; 3.82)    1.32 (0.62; 2.81)         1.23 (0.63;      1.58 (0.69; 3.64)   1.79 (0.84;
+                                                                              2.42)                                3.78)
+    − 0.38 ( − 0.79;             Group           0.80 (0.47; 1.37)         0.74 (0.38;      0.95 (0.52; 1.74)   1.08 (0.69;
+       0.04)                                                                  1.44)                                1.69)
+    − 0.24 ( − 0.62;          0.14 ( − 0.15;     Guided self-help          0.93 (0.54;      1.20 (0.74; 1.95)   1.35 (0.98;
+       0.14)                      0.43)                                       1.62)                                1.87)
+    − 0.37 ( − 0.74;          0.01 ( − 0.35;      − 0.13 ( − 0.44;         Individual       1.28 (0.68; 2.40)   1.45 (0.87;
+       0.01)                      0.37)                0.19)                                                       2.42)
+    0.08 ( − 0.38; 0.55)    0.46 (0.08; 0.84)   0.32 ( − 0.01; 0.65)       0.45 (0.06;       Unguided self-     1.13 (0.71;
+                                                                              0.83)               help             1.81)
+    0.70 (0.32; 1.08)       1.08 (0.84; 1.31)    0.94 (0.75; 1.13)         1.06 (0.77;      0.62 (0.30; 0.93)   Waiting list
+                                                                              1.36)
+a
+    Effect sizes (Hedges’ g) are reported in the lower left side of the table and Relative Risks (RRs) for study drop-out are
+     reported in the upper right part of the table.
+
+
+
+   Visual inspection of the distribution of potential effect modifiers (see Appendix H)
+indicated that these potential effect modifiers were similarly distributed across the
+
+
+
+
+Figure 2. Ranked forest plot of effect sizes for each of the treatment formats (compared to waitlist
+control groups).
+
+
+                                 Table 2. Ranking of treatment formats: P-score.
+                                    Format                           Effects             Drop-out
+                                    Group                             0.92                 0.31
+                                    Individual                        0.83                 0.68
+                                    Guided self-help                  0.62                 0.63
+                                    Care-as-usual                     0.37                 0.83
+                                    Unguided self-help                0.25                 0.37
+                                    Waiting list                      0.00                 0.17
+
+
+
+comparisons in the network, suggesting no significant evidence against the transitivity
+assumption. The proportion of direct evidence for each comparison in the network is
+presented in Appendix I. None of the comparisons between direct and indirect evidence
+indicated a significant difference between the two (p’s >0.14). The comparisons of direct
+                                                      COGNITIVE BEHAVIOUR THERAPY     299
+
+
+and indirect evidence for each comparison in the network can be seen in Appendix J. The
+net heat plot (Appendix K) also did not suggest major differences between direct and
+indirect evidence.
+   The comparison-adjusted funnel plot is given in Appendix L. No indication was found
+for publication bias (Egger’s test: p = 0.44).
+   We assessed the confidence in the outcome used the GRADE criteria, using the
+CINeMA software. Details of how the evidence was weighted can be found in
+Appendix M. Of the 15 comparisons, 4 were rated as very low confidence, 5 as low, 5
+as moderate and 1 as high.
+
+
+Outcomes for binge eating disorder only
+We ran analyses separately for BED because the number of comparisons (28) was
+relatively small but sufficient for analysis. The network plot (Appendix O) indi­
+cates that the network plot was relatively well connected, with direct comparisons
+between all formats (except for group versus GSH and for group versus indivi­
+dual), although the number of comparisons was small (group versus waitlist: nine
+comparisons; GSH versus waitlist: seven comparisons; all other comparisons had
+two or fewer comparisons). The ranked forest plot (Appendix P) and the league
+table with all effect sizes (Appendix Q) show that individual, group and GSH
+formats are more effective than waitlist controls and that individual CBT is more
+effective than CAU. None of the other effect sizes were significant. The compar­
+isons between direct and indirect evidence (Appendix R, S, T) do not indicate
+major discrepancies between the two, and the comparison-adjusted funnel plot
+(Appendix U) did not indicate significant publication bias (Egger’s test: p = 0.72).
+   We did not conduct separate analyses for BN due to the small number of
+comparisons (16 in total; with only 5 for group versus waitlist and 2 or fewer for
+other comparisons). The number of trials with low risk of bias was also insufficient
+for sensitivity analyses. Additionally, we could not examine the outcomes at the
+longer term, because most trials were waitlist controlled trials and did not report
+outcomes at follow-up.
+
+
+Study drop-out
+We found no significant difference for study drop-out rates for any of the comparisons in
+Table 1. The network plot can be found in Appendix V and the ranked forest plot in
+Appendix W. The ranking of formats for drop-out according to the P-score is presented
+in Table 2, with CAU as the most optimal condition, followed by GSH and individual
+therapy.
+   There were no concerns about differences between direct and indirect effects (the
+proportion of direct evidence for each comparison is given in Appendix X; comparisons
+between direct and indirect evidence in Appendix Y; the net heat plot in Appendix Z), or
+indications for publication bias (Egger’s test: p = 0.53; the Comparison-Adjusted Funnel
+Plot is given in Appendix AA).
+300      P. CUIJPERS ET AL.
+
+
+Discussion
+We aimed to examine potential differences between treatment formats in CBT for eating
+disorders in a network meta-analysis. We found that all examined formats, including
+individual, group, GSH and USH, resulted in large and significant effect sizes when
+compared to waiting list control groups. Although the effect of USH was somewhat
+smaller than the effects of the other formats, the difference was not significant, and no
+significant differences between any of the other formats was found. When we limited the
+analyses to trials on BED only, we found that individual, group and GSH were more
+effective than waitlist and individual CBT was also more effective than CAU. These
+findings suggest that any of the formats can be considered effective, when compared to
+waiting lists. It should be noted that we included only one of the included studies was
+exclusively aimed at anorexia nervosa, meaning that these results cannot be generalized
+to underweight people with eating disorders.
+    Notably, none of the treatment formats of CBT was significantly more effective than
+CAU, except when limiting the analyses to BED only, in which case individual CBT was
+more effective than CAU. We did find small to moderate effect sizes comparing indivi­
+dual, group and GSH formats with CAU for all eating disorders, but these were not
+significant. This may be related to low statistical power, because we could only include a
+small number of trials including a CAU control group. It could also mean that the
+formats are not more effective than CAU. It is well known from other fields that waiting
+list control groups are associated with larger effect sizes than other control groups
+(Cuijpers et al., 2016, 2021; Furukawa et al., 2014) and may overestimate the true effects
+of therapies.
+    We also found that study drop-out was not significantly higher in any of the formats,
+except for GSH when compared to waiting list controls. This finding is inconsistent with
+the literature which has generally shown that USH tends to have higher dropout rates
+GSH (Beintner et al., 2014; Hilbert et al., 2019). It is not clear why drop-out was higher in
+GSH. It is possible that less direct contact with a professional makes it easier to stop with
+the treatment because there is less personal relationship pressure to continue with the
+treatment or the study (Cuijpers et al., 2019). However, this explanation would also apply
+to USH, where we did not observe a similar increase in drop-out rates. More research
+directed at examining the underlying reasons for dropout in self-help treatments would
+be useful.
+    Our findings are largely in agreement with comparable network meta-analyses exam­
+ining treatment formats of psychological interventions in other mental disorders
+(Cuijpers et al., 2019; Papola et al., 2023). We established that all treatment formats in
+CBT for adult depression are effective when compared to waitlist control conditions
+(Cuijpers et al., 2019). The same was found for CBT in panic disorder (Papola et al.,
+2023). This suggests that CBT can at least be delivered in an individual, group or GSH
+format without a significant difference in outcomes. While USH shows effects across
+different disorders, these are significantly smaller in depression and panic disorder than
+formats with human support. USH was significantly better than waitlist controls in eating
+disorders, but that may be related to the small number of studies in the network. Notably,
+in eating disorders, no significant difference between these formats and CAU was found,
+indicating the need for further research.
+                                                            COGNITIVE BEHAVIOUR THERAPY   301
+
+
+    The results of this study should be considered with caution because of several
+important limitations. One is that the number of studies was relatively small (35 trials
+with 3,015 participants), certainly when compared to comparable network meta-analyses
+of treatment format in depression (155 trials with 15,191 participants; Cuijpers et al.,
+2019), but also when compared to the network meta-analysis in panic disorder (74 trials
+with 6,699 participants, Papola et al., 2023). This resulted in low statistical power and
+may have affected the outcomes of several comparisons, especially those with few direct
+evidence. Related to this limitation is that we were only able to examine the results for all
+eating disorders together and separately for BED, but not separately for other eating
+disorders, such as bulimia nervosa or anorexia nervosa. This means that we cannot
+simply assume that the results are also valid for these other disorders. We could include
+only study that was exclusively aimed at anorexia nervosa, so our results are only relevant
+for non-underweight people with eating disorders. Another related limitation is that we
+had insufficient trials with low risk of bias, to run sensitivity analyses with only these
+trials. That is in line with the low ratings of the confidence in the outcomes, according to
+the GRADE criteria. Another major limitation is that we were only capable of looking at
+short-term outcomes, as longer-term outcomes were not available, because most trials
+included a waitlist control condition in which participants received the intervention after
+the waiting period. We have also used a broad definition of CBT for the inclusion of
+studies. That has resulted in some interventions that were different from the CBT that is
+examined in most studies (such as the interventions examined by Kristeller et al., 2014),
+and the one from Schag et al. (2019)). This increased the clinical heterogeneity of the
+included studies and may have impacted the outcomes of the meta-analysis. Another
+source of clinical heterogeneity that may have influenced the results of our meta-analysis
+is that the included studies used different versions of the DSM to include participants and
+there have been several changes to the criteria in these versions (Regier et al., 2013;
+Wakefield, 2013). Another limitation is that some included studies examine interven­
+tions that were not completely in line with treatment guidelines. For example, some
+interventions had fewer sessions than guidelines recommend (e.g. National Institute for
+Health and Care Excellence, 2017). This may have had an impact on the outcomes of the
+trials.
+    Despite these limitations, it seems safe to conclude that CBT for eating disorders can
+be delivered effectively in individual, group and GSH formats, without significant
+differences between the formats. However, these results should be considered with
+caution because of the non-significant differences when compared to CAU and because
+of the considerable risk of bias in the majority of studies.
+
+
+Disclosure statement
+No potential conflict of interest was reported by the author(s).
+
+
+
+Funding
+JL received support from the National Health and Medical Research Council, Grant/Award
+Number: APP1196948. MH is a part-time employee of Get.On Institut GmbH/HelloBetter, a
+302       P. CUIJPERS ET AL.
+
+
+company that implements digital mental health interventions into routine care. National Health
+and Medical Research Council [APP1196948]; Get.On Institut GmbH/HelloBetter [n/a].
+
+
+
+ORCID
+Pim Cuijpers     https://orcid.org/0000-0001-5497-2743
+Mathias Harrer      https://orcid.org/0000-0001-7016-2687
+Clara Miguel     https://orcid.org/0000-0001-5563-5896
+Tara Donker      https://orcid.org/0000-0002-7470-8234
+Aaron Keshen      https://orcid.org/0000-0003-0462-9749
+Eirini Karyotaki    https://orcid.org/0000-0002-0071-2599
+Jake Linardon     https://orcid.org/0000-0003-4475-7139
+
+
+
+References
+Barakat, S., Burton, A. L., Cunich, M., Hay, P., Hazelton, J. L., Kim, M., & Maguire, S. (2023). A
+  randomised controlled trial of clinician supported vs self-help delivery of online cognitive
+  behaviour therapy for bulimia nervosa. Psychiatry Research, 329, 115534. https://doi.org/10.
+  1016/j.psychres.2023.115534
+Beintner, I., Jacobi, C., & Schmidt, U. H. (2014). Participation and outcome in manualized self-
+  help for bulimia nervosa and binge eating disorder—A systematic review and metaregression
+  analysis. Clinical Psychology Review, 34(2), 158–176. https://doi.org/10.1016/j.cpr.2014.01.003
+Byrne, S., Wade, T., Hay, P., Touyz, S., Fairburn, C. G., Treasure, J., & Crosby, R. D. (2017). A
+  randomised controlled trial of three psychological treatments for anorexia nervosa.
+  Psychological Medicine, 47(16), 2823–2833. https://doi.org/10.1017/S0033291717001349
+Cuijpers, P., Cristea, I. A., Karyotaki, E., Reijnders, M., & Huibers, M. J. (2016). How effective are
+  cognitive behavior therapies for major depression and anxiety disorders? A meta-analytic
+  update of the evidence. World Psychiatry, 15(3), 245–258. https://doi.org/10.1002/wps.20346
+Cuijpers, P., Harrer, M., & Linardon, J. (2024, July 11). Delivery formats of cognitive behavior
+  therapy in adults with eating disorders: A network meta-analysis.
+Cuijpers, P., Noma, H., Karyotaki, E., Cipriani, A., & Furukawa, T. A. (2019). Effectiveness and
+  acceptability of cognitive behavior therapy delivery formats in adults with depression: A net­
+  work meta-analysis. JAMA Psychiatry, 76(7), 700–707. https://doi.org/10.1001/jamapsychiatry.
+  2019.0268
+Cuijpers, P., Quero, S., Noma, H., Ciharova, M., Miguel, C., Karyotaki, E., & Furukawa, T. A.
+  (2021). Psychotherapies for depression: A network meta-analysis covering efficacy, acceptability
+  and long-term outcomes of all main treatment types. World Psychiatry, 20(2), 283–293. https://
+  doi.org/10.1002/wps.20860
+de Zwaan, M., Herpertz, S., Zipfel, S., Svaldi, J., Friederich, H. C., Schmidt, F., & Hilbert, A. (2017).
+  Effect of internet-based guided self-help vs individual face-to-face treatment on full or subsyn­
+  dromal binge eating disorder in overweight or obese patients: The INTERBED randomized
+  clinical trial. JAMA Psychiatry, 74(10), 987–995. https://doi.org/10.1001/jamapsychiatry.2017.
+  2150
+Dias, S., Welton, N. J., Caldwell, D. M., & Ades, A. E. (2010). Checking consistency in mixed
+  treatment comparison meta-analysis. Statistics in Medicine, 29(7–8), 932–944. https://doi.org/
+  10.1002/sim.3767
+Fairburn, C. G., Bailey-Straebler, S., Basden, S., Doll, H. A., Jones, R., Murphy, R., & Cooper, Z.
+  (2015). A transdiagnostic comparison of enhanced cognitive behaviour therapy (CBT-E) and
+  interpersonal psychotherapy in the treatment of eating disorders. Behaviour Research and
+  Therapy, 70, 64–71. https://doi.org/10.1016/j.brat.2015.04.010
+                                                              COGNITIVE BEHAVIOUR THERAPY          303
+
+
+Fairburn, C. G., Jones, R., Peveler, R. C., Carr, S. J., Solomon, R. A., O’Connor, M. E., & Hope, R. A.
+   (1991). Three psychological treatments for bulimia nervosa: A comparative trial. Archives of
+   General Psychiatry, 48(5), 463–469. https://doi.org/10.1001/archpsyc.1991.01810290075014
+Furukawa, T. A., Noma, H., Caldwell, D. M., Honyashiki, M., Shinohara, K., Imai, H., & Churchill,
+   R. (2014). Waiting list may be a nocebo condition in psychotherapy trials: A contribution from
+   network meta-analysis. Acta Psychiatrica Scandinavica, 130(3), 181–192. https://doi.org/10.
+   1111/acps.12275
+Griffiths, R. A., Hadzi-Pavlovic, D., & Channon-Little, L. (1994). A controlled evaluation of
+   hypnobehavioural treatment for bulimia nervosa: Immediate pre-post treatment effects.
+   European Eating Disorders Review, 2, 202–220.
+Harrer, M., Cuijpers, P., Furukawa, T. A., & Ebert, D. D. (2021). Doing meta-analysis in R: A
+   practical guide. PROTECT Lab Friedrich-Alexander University Erlangen-Nuremberg. https://
+   bookdown.org/MathiasHarrer/Doing_Meta_Analysis_in_R/
+Higgins, J. P. T., Altman, D. G., Gøtzsche, P. C., Jüni, P., Moher, D., Oxman, A. D., & Sterne, J. A.
+   C. (2011). The Cochrane collaboration’s tool for assessing risk of bias in randomised trials. BMJ,
+   343(Oct18 2), d5928. https://doi.org/10.1136/bmj.d5928
+Higgins, J. P. T., Jackson, D., Barrett, J. K., Lu, G., Ades, A. E., & White, I. R. (2012). Consistency
+   and inconsistency in network meta-analysis: Concepts and models for multi-arm studies.
+   Research Synthesis Methods, 3(2), 98–110. https://doi.org/10.1002/jrsm.1044
+Hilbert, A., Hoek, H. W., & Schmidt, R. (2017). Evidence-based clinical guidelines for eating
+   disorders: International comparison. Current Opinion in Psychiatry, 30(6), 423–437. https://doi.
+   org/10.1097/YCO.0000000000000360
+Hilbert, A., Petroff, D., Herpertz, S., Pietrowsky, R., Tuschen-Caffier, B., Vocks, S., & Schmidt, R.
+   (2019). Meta-analysis of the efficacy of psychological and medical treatments for binge-eating
+   disorder. Journal of Consulting & Clinical Psychology, 87(1), 91–105. https://doi.org/10.1037/
+   ccp0000358
+Hutton, B., Salanti, G., Caldwell, D. M., Chaimani, A., Schmid, C. H., Cameron, C., & Moher, D.
+   (2015). The PRISMA extension statement for reporting of systematic reviews incorporating
+   network meta-analyses of health care interventions: Checklist and explanations. Annals of
+   Internal Medicine, 162(11), 777–784.
+Jenkins, P. E., Luck, A., Violato, M., Robinson, C., & Fairburn, C. G. (2021). Clinical and cost‐ 
+   effectiveness of two ways of delivering guided self‐help for people with an eating disorder: A
+   multi‐arm randomized controlled trial. International Journal of Eating Disorders, 54(7), 1224–
+   1237.
+Kessler, R. C., Berglund, P. A., Chiu, W. T., Deitz, A. C., Hudson, J. I., Shahly, V., & Xavier, M.
+   (2013). The prevalence and correlates of binge eating disorder in the world health organization
+   world mental health surveys. Biological Psychiatry, 73(9), 904–914. https://doi.org/10.1016/j.
+   biopsych.2012.11.020
+Krahn, U., Binder, H., & König, J. (2013). A graphical tool for locating inconsistency in network
+   meta-analyses. BMC Medical Research Methodology, 13(1), 1–18. https://doi.org/10.1186/1471-
+   2288-13-35
+Kristeller, J., Wolever, R. Q., & Sheets, V. (2014). Mindfulness-based eating awareness training
+   (MB-EAT) for binge eating: A randomized clinical trial. Mindfulness, 5, 282–297.
+Linardon, J., Wade, T. D., De la Piedad Garcia, X., & Brennan, L. (2017). The efficacy of cognitive-
+   behavioral therapy for eating disorders: A systematic review and meta-analysis. Journal of
+   Consulting & Clinical Psychology, 85(11), 1080. https://doi.org/10.1037/ccp0000245
+National Institute for Health and Care Excellence. (2017). Eating disorders: Recognition and
+   treatment, full guideline. www.nice.org.uk/guidance/ng69
+Palmer, R. L., Birchall, H., McGrain, L., & Sullivan, V. (2002). Self-help for bulimic disorders: A
+   randomised controlled trial comparing minimal guidance with face-to-face or telephone gui­
+   dance. British Journal of Psychiatry, 181(3), 230–235. https://doi.org/10.1192/bjp.181.3.230
+Papakonstantinou, T., Nikolakopoulou, A., Higgins, J. P., Egger, M., & Salanti, G. (2020). Cinema:
+   Software for semiautomated assessment of the confidence in the results of network meta-
+   analysis. Campbell Systematic Reviews, 16(1), e1080. https://doi.org/10.1002/cl2.1080
+304       P. CUIJPERS ET AL.
+
+
+Papola, D., Ostuzzi, G., Tedeschi, F., Gastaldon, C., Purgato, M., Del Giovane, C., & Barbui, C.
+  (2023). CBT treatment delivery formats for panic disorder: A systematic review and network
+  meta-analysis of randomised controlled trials. Psychological Medicine, 53(3), 614–624. https://
+  doi.org/10.1017/S0033291722003683
+Regier, D. A., Kuhl, E. A., & Kupfer, D. J. (2013). The DSM-5: Classification and criteria changes.
+  World Psychiatry, 12(2), 92–98. https://doi.org/10.1002/wps.20050
+Rücker, G. (2012). Network meta-analysis, electrical networks and graph theory. Research
+  Synthesis Methods, 3(4), 312–324. https://doi.org/10.1002/jrsm.1058
+Rücker, G., & Schwarzer, G. (2015). Ranking treatments in frequentist network meta-analysis
+  works without resampling methods. BMC Medical Research Methodology, 15(1), 1–9. https://
+  doi.org/10.1186/s12874-015-0060-8
+Schag, K., Rennhak, S. K., Leehr, E. J., Skoda, E. M., Becker, S., Bethge, W., & Giel, K. E. (2019).
+  IMPULS: Impulsivity-focused group intervention to reduce binge eating episodes in patients
+  with binge eating disorder–a randomised controlled trial. Psychotherapy & Psychosomatics, 88
+  (3), 141–153.
+Schmidt, U., Adan, R., Böhm, I., Campbell, I. C., Dingemans, A., Ehrlich, S., & Zipfel, S. (2016).
+  Eating disorders: The big issue. Lancet Psychiatry, 3(4), 313–315. https://doi.org/10.1016/S2215-
+  0366(16)00081-X
+Shapiro, J. R., Reba-Harrelson, L., Dymek-Valentine, M., Woolson, S. L., Hamer, R. M., & Bulik, C.
+  M. (2007). Feasibility and acceptability of CD-ROM-based cognitive-behavioural treatment for
+  binge-eating disorder. European Eating Disorders Review, 15(3), 175–184. https://doi.org/10.
+  1002/erv.787
+Tonin, F. S., Rotta, I., Mendes, A. M., & Pontarolo, R. (2017). Network meta-analysis: A technique
+  to gather evidence from direct and indirect comparisons. Pharmacy Practice, 15(1), 943. https://
+  doi.org/10.18549/PharmPract.2017.01.943
+Wakefield, J. C. (2013). DSM-5: An overview of changes and controversies. Clinical Social Work
+  Journal, 41(2), 139–154. https://doi.org/10.1007/s10615-013-0445-2
+Weissman, R. S., & Rosselli, F. (2017). Reducing the burden of suffering from eating disorders:
+  Unmet treatment needs, cost of illness, and the quest for cost-effectiveness. Behaviour Research
+  and Therapy, 88, 49–64. https://doi.org/10.1016/j.brat.2016.09.006
+Wilson, G. T., & Zandberg, L. J. (2012). Cognitive–behavioral guided self-help for eating disorders:
+  Effectiveness and scalability. Clinical Psychology Review, 32(4), 343–357. https://doi.org/10.
+  1016/j.cpr.2012.03.001
+Wu, J., Liu, J., Li, S., Ma, H., & Wang, Y. (2020). Trends in the prevalence and disability-adjusted
+  life years of eating disorders from 1990 to 2017: Results from the global burden of disease study
+  2017. Epidemiology and Psychiatric Sciences, 29, e191. https://doi.org/10.1017/
+  S2045796020001055
+

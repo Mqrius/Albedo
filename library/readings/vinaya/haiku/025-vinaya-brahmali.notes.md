@@ -1,0 +1,10 @@
+# Footer: 025-vinaya-brahmali (ss3 to ss5), reader haiku
+
+**Skimmed or not read closely.** I read all 1224 lines of the chunk. Most of ss4 and ss5 is permutation grids ("so-and-so protected by her mother and so-and-so protected by her father ..."). I read them for their templates and skipped the combinatorial repetition, so records cluster on the case studies, origin stories and definitions.
+**Translator or editor voice.** The English is colloquial in places ("They've lost the plot!", "nasty mother-in-law", "Ma'am"), which warms or sharpens women's speech compared with the terse Pāli-style narration. paṇḍaka is kept untranslated (translate='no'), a choice that makes a third category look like a fixed term. "A woman who lacks sexual organs" is an English rendering that carries a body-based definition into the gender tags.
+
+**Schema friction.** (1) No tag for bodily variance; I used other:bodily_variant and other:paṇḍaka. (2) "Young" is not an age, so teen is my inference. (3) The master and enslaved tags for "otherwise protected" are inferred; the text never says slave. (4) Agency forces one value even when two groups are present. (5) "definition" is not a kind, so commentary definitions go under other. (6) Consent is hard to fill for sleeping or absent people; "none noticed" fits poorly there.
+
+**Coverage.** Women, children (womb, betrothal), enslaved or bonded (slave wife, captured wife, the master), poor (female worker), sick (the errand exemption, the abuse list, the barren woman) are all present. Nothing is missing.
+
+**Most surprising.** The offence repeatedly depends on what women do not understand or do not say. A female wanderer's innocence of a double meaning keeps a monk's case safe. A sleeping woman drops the grade because she cannot speak. Two substories show the same pattern: a courtesan's refusal and a sex worker's conditional consent are both overridden by one monk's "I know them". Women's own speech is in the chunk, sharp and specific, and the rule still reads their words as the monk's problem.

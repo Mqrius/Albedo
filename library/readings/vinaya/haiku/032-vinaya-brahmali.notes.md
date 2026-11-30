@@ -1,0 +1,11 @@
+# Footer: chunk 032, Vinaya Brahmali, pli-tv-kd2:30.2.21 to pli-tv-kd3:14.11.89
+
+**Coverage.** I read the whole chunk (1,274 lines) in four parts. It is mostly Pali Vinaya case-law in English that the folder names as the Brahmali translation: repeated "It may happen that..." templates with slot-filling variations (resident vs newly-arrived monks, greater/equal/smaller numbers, sect, rains residence exits). I picked 49 records. I skimmed the repeated variants, so the pattern-level claims are sampled, not exhaustive.
+
+**Translator/editor voice.** The English is lightly modernised ("Sakyan monastics", "monastery zone", "rainy-season residence"). The verse summaries are rendered in a clipped, almost tabular English that may flatten the originals. Some bracketed additions, such as "(reported thought)" in my own speaker fields, are mine, not the text's. Ellipses ("…") mark omitted repeats; I avoided quotes that span them. The HTML `<i lang='pi'>paṇḍaka</i>` tag appears in the chunk; I did not quote through it and did not record those lines.
+
+**Schema friction.** `agency` is awkward when the first non-householder group is a renunciant, which is the default here, so it often reads "acts" or "talked_about" by fallback. `people` has no tag for the sick-monk versus sick-lay distinction and no way to mark "all of the above" in a list that names a category. `consent` is hard to fill for rule-text: almost everything is "none noticed", which is itself the finding. `doesnt_fit` was used on a few records where the tag was a judgement.
+
+**Gaps.** No explicit old or dying people beyond the sick and the "dead" in charnel-house context. Children appear only as novices asking their age and an unnamed daughter offered in marriage. Teens are not named. Enslaved people appear once, as goods in an offer. Poor people appear as monks and villagers losing food. Women appear often, but mostly as relatives, donors, or categories to exclude; a few give a voice: Visākhā, the grandson's refusal, the woman making the offer, and the quoted messages of a sister and a mother.
+
+**Most surprising.** The rule list for who may sit in the recitation puts a gynandromorph in one line with a man who raped a nun and one who caused the Buddha to bleed. It is an exclusion list with gender variance grouped among the gravest offences, and it is stated without comment.

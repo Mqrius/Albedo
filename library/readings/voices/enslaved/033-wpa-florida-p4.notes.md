@@ -1,0 +1,10 @@
+# Footer: 033-wpa-florida-p4 (WPA Florida, Narratives, chunk 4 of the volume)
+
+**Skimmed or not tellable.** I read the whole chunk (2,606 lines). It ends mid-sentence in David Lee's account, with "[TR: rest of page cut off.]". With no segment ids, `ref` is a run-in label, an interview heading or a story title. Will Sherman's section title sits in the previous chunk.
+
+**Where the editor's voice shows.** Dialect is eye-dialect throughout and the FWP field workers and state editors shape the wording: "pooh-poohed," "the 'Sheds'," "Negro Writers' Unit," and "colored" in frames. "[TR: ...]" notes are transcriber or editor remarks and carry the claim that the transcription "varies." The Dave Taylor piece is headed "Stories of Florida, Prepared for Use in Public Schools," so its register is written for children. The Miami "Ex Slave Club" section claims "verbatim" stories, then records "etc." and a walk-away. Speakers are adults recalling childhood, as the manifest warns.
+
+**Schema friction.** The rule that `agency` describes the first non-householder group fails when a child speaks and the group is the owner's household; I chose the group and said so in `doesnt_fit`. The single-line `ref` rule pushed me to run-in labels. `consent` as free text was clumsy for frame-level refusals (Hannah Taylor's "pooh-poohed," Annie Trip's walk-away).
+**Counts.** 58 records. About 30 have a child, teenager or other marginal person speaking in their own voice, so the 15-record requirement is met.
+
+**Most surprising.** The clearest refusals and wishes in this chunk belong to children, and each is recorded in one clause before the frame moves on: a calf asked for and refused (Fannie McCay), a mother avoided by running to the owner (Priscilla Mitchell), sugar taken from a barrel and paid for in thimble raps (David Lee). A second thing: Jefferson Davis's line in the Sherman section ("I'll wade knee deep in blood") reappears in Salena Taswell's recalled Lincoln speech ("I'll wade in blood and water up to my neck"). A single formula seems to have been attached to whichever ruler a speaker wanted to quote, and the chunk does not flag it.

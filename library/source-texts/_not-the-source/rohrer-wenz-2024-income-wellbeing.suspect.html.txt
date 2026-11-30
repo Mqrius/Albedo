@@ -1,0 +1,30 @@
+SOURCE: rohrer-wenz-2024-income-wellbeing
+FETCHED-FROM: hand download by Mars, third batch, 27-28 Nov 2026
+SET-ASIDE-BECAUSE: suspect-flag
+ORIGINAL-FILE: rohrer-wenz-2024-income-wellbeing.suspect.html
+WORDS: 735
+
+Income and emotional well-being: Evidence for well-being plateauing around $200,000 per year
+
+Skip to main content
+
+ License: CC BY 4.0
+
+arXiv:2401.05347v1 [econ.GN] 02 Dec 2023
+
+Income and emotional well-being: 
+
+Evidence for well-being plateauing around $200,000 per year
+
+Mikkel Bennedsen
+††thanks: 
+Department of Economics and Business Economics,
+Aarhus University,
+Fuglesangs Allé 4,
+8210 Aarhus V, Denmark.
+E-mail: mbennedsen@econ.au.dk
+
+In a notable instance of adversarial collaboration (Killingsworth et al., 2023), Matthew Killingsworth and Daniel Kahneman, together with facilitator Barbara Mellers, recently set out to resolve the apparent conflict between the contradictory findings that larger incomes make people happier up to a certain threshold, after which the gains to happiness from additional income plateaus (Kahneman and
+Deaton, 2010), and that happiness increases consistently with income without reaching a plateau (Killingsworth, 2021). The adversarial collaboration validates the former finding for the most unhappy individuals in the sample, but argues that the latter finding is true for the remaining parts of the sample. This conclusion may appear surprising because a visual inspection of the data reveals what seems to be a flattening happiness profile for the higher incomes, regardless of the part of the happiness distribution considered (Figure 1 and Figure 2).
+
+The analysis of Killingsworth et al. (2023) rests on two crucial assumptions. The first assumption is that the relationship between well-being and log(income) is piecewise linear with one change in both intercept and slope. The second assumption is that the change occurs at the income threshold $100,000 per year. Here, we retain the first assumption and relax the second. We may choose an “optimal” threshold in a data-driven way, by running the same analysis as in Killingsworth et al. (2023) and searching for the threshold resulting in the best model fit. We follow the econometrics literature on detecting “structural breaks” in regression models and propose to choose the threshold as the place where the sum of squared residuals of the regression analysis is minimized (Bai and Perron, 1998; Perron, 2006). The sum of squared residuals for various placements of the threshold are shown in the left panel of Figure 1. The optimal threshold is found to be between $175,000 and $250,000. In the right panel of Figure 1, we plot the estimated relationship between well-being and log(income) using

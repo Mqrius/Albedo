@@ -1,0 +1,10 @@
+# Notes: Lowell Offering vol. 5 (1845), chunk 010-p7
+
+**Coverage.** I read the whole chunk (2417 lines). The OCR is heavy: stray glyphs (`^`, `|`, `**`), broken words ("ai^y", "sufllering", "hoth"), and running heads with page numbers. I quoted only short spans I could read cleanly, and I did not correct any OCR. The chunk mixes several genres: poems, a temperance tale, moral essays, letters from travellers, a dialogue, the Lowell girls' autobiography, and a long fiction, "The Maniac Mother". I skimmed the poems.
+
+**Voice and editor.** The magazine's frame is strong and the chunk shows it in several places. H. F. (Harriet Farley) signs an editorial note written "from a sick-bed". The writer L. L. jokes that the printer is thanked "for sparing his I's", which shows a male hand in the women's text. The temperance tale ends with "so you may guess the rest", a frame that closes a child's story. "A Week in the Mill" is unsigned and speaks for the operative from outside.
+**Schema.** Three points were awkward. (1) Passages where a child's own refusal is overridden are hard to fit into `consent` and `agency` together; I used `acted_on` and put the refusal in `consent`. (2) For a fable with a bluebell or a spider speaking, `people` and `agency` are forced; I flagged this in `doesnt_fit`. (3) The `ref` rule is brittle with OCR headings, so I used the nearest clean line. The addendum's "at least 15" requirement is met: most of the first-person voices in this chunk are girls, teenagers, sick women or women in unpaid or underpaid work.
+
+**Missing.** No enslaved or bonded woman speaks in this chunk. The one enslaved voice is a servant in a joke, reported by a gentleman's frame, and I recorded it as such. The mill girls' own voices are mostly mediated by editors and essayists.
+
+**Most surprising.** The temperance tale includes a small boy's refusal of his father's kiss because the father smells of a bottle, and the frame then closes the story with a wink: "so you may guess the rest." It is the only direct child's account of home drinking in the chunk, and the magazine prints it as an anecdote, not as the child's complaint.

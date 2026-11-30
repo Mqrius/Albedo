@@ -1,0 +1,9 @@
+# Notes: 027-wpa-alabama-p4 (WPA Alabama narratives, chunk 4)
+
+Skimmed the whole chunk (lines 1-2322). Interviews run from Mandy Leslie through Frank Menefee and Isaam Morgan; the chunk ends on the heading "Tony Morgan" with "From record of a conversation in 1884" and no text under it, so that interview is absent. Records are spread over the chunk, with the densest coverage in the Mandy, Hannah Irwin, Martha Jackson, Everett Ingram, Hilliard Johnson and Isaam Morgan sections, and one or two records each for the shorter pieces.
+
+Editorial voice: the chunk is full of interviewer framing that shapes what the speakers say. Examples: Diard's "her manner was that of a well educated person" and "like the average educated Negro"; the "Guinea nigger" label for Louis; Mary A. Poole's note that she was "somewhat at a loss" over "juking"; the closing line "I knew that Mammy Lucy died content." Dialect is heavy and the state editors' spelling choices are not visible here, so I could not tell which renderings were the editors' and which the speakers'. Several questions ("Were you glad that they set you free?") are recorded verbatim with the answer.
+
+Schema notes: "agency" takes one value for a whole passage, which fails where a speaker is both reporting and acting (Jane, Isaam). "teen" versus "child" was unclear for ages 14 to 16. "poor" and "enslaved_or_bonded" overlap heavily for this group. The "_voice" suffix was hard to apply to reported speech; I tagged it where the speaker is the quoted person's own words.
+
+Surprising: the most damaging sentence in the chunk, "let a nigger go widout a boss an' he jes' no good," is spoken by a formerly enslaved man (Tom McAlpin) to a white interviewer, repeating the owners' view of freedom. The most dignified refusal, Everett Ingram's mother refusing to give up her older children and being hung for it, comes in a passage presented as a family anecdote.

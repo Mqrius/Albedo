@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# --- allow-list (vault.py ignore) ---
+# privacy holds from library/PUBLIC-EXCLUDE.txt (kept in the vault)
+/inbox/mars/2026-11-24-julian-chat-transcript.md
+/inbox/mars/2026-11-24-julian-chat-notes.md
+# --- end allow-list ---

@@ -1,0 +1,9 @@
+# Notes: 001 court ladies diaries, p1
+
+**Coverage.** I read the whole chunk (3,162 lines): Amy Lowell's introduction, the translators' note, and the Sarashina Diary up to where the chunk stops mid-sentence (p. 47, "listen to"). Murasaki's and Izumi's diaries are not in this chunk. The 57 records cover front matter, the travel section, the Kyoto years and the court years. The chunk has a child narrator, nieces, a nurse, a dead sister, singers, a cat and a legendary princess.
+
+**Translator and editor voice.** Three layers shape the wording. (1) Square brackets complete sentences and sometimes add rules: "[tears were bad manners]" is not in the diarist's words. (2) Footnotes give alternative readings, including one that changes the gender of the Takeshiba watch-fire guards, and one that calls a daughter's look "unconventional". (3) Lowell's introduction explains family poverty as the daughter's "gentle, poetic nature". Where the diarist and the frame disagree, I recorded both.
+
+**Schema problems.** Running heads ("Of Old Japan", "Diaries of Court Ladies") repeat dozens of times, so `ref` does not locate a passage; a line number would help. `child_voice` was used for the nieces. Footnotes and paratext strain `layers` and `people`, and kind `other` covered them. `consent` often needed a sentence, not "none noticed".
+
+**Most surprising.** The clearest non-elite voices here are not in the diarist's life story. They are a nurse's unfinished letter ("Ink seems to have frozen up, I cannot write any more"), which the translators then gloss as tears; two motherless nieces asking what their aunt can do for them; and a woman who says she was sent to court "against my will" and goes. The frame spends its space on the era's taste. The children's and servants' lines show who does the work and who is kept out of the room.

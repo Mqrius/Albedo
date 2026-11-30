@@ -1,0 +1,87 @@
+---
+slug: beveridge-social-insurance-and-allied-services-1942
+title: "Social Insurance and Allied Services"
+author: "Beveridge"
+year: "1942"
+type: "unclassified"
+doi: "10.2307/3026316"
+isbn_in_text: ""
+why_stand_in: "copyright notice in the text"
+licence_in_text: "copyrighted: All use subject to http://about.jstor.org/terms"
+licence_crossref: "none declared"
+licence_openalex: ""
+oa_status_openalex: "green"
+free_to_read_at: "http://europepmc.org/abstract/MED/10916922"
+private_text: "corpus/source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"
+private_text_words: 170816
+private_text_sha256_12: "bc818f012448"
+reading: "pending"
+corpus_uses: 38
+flat_ids: [K0148, K0159, T0127, T0128]
+generated: 2026-11-29
+---
+
+# Social Insurance and Allied Services (Beveridge, 1942)
+
+*Stand-in.* The project holds this source's full text privately and does not publish it, because it is not openly licensed (copyright notice in the text). This page is what the public copy has instead. Facts above come from `corpus/source-texts/REGISTER.tsv`; rebuild with `corpus/tools/build_standins.py`. Licence calls are best effort; if one is wrong, say so and it will be fixed.
+
+Find it: <https://doi.org/10.2307/3026316> · free to read: <http://europepmc.org/abstract/MED/10916922>
+
+## Abstract
+
+Quoted from the publisher's abstract, as served by OpenAlex:
+
+> 3 ... The first task of the Committee has been to attempt for the first time a comprehensive survey of the whole field of social insurance and allied services, to show just what provision is now made and how it is made for many different forms of need. The results of this survey are set out in Appendix B describing social insurance and the allied services as they exist today in Britain. The picture presented is impressive in two ways. First, it shows that provision for most of the many varieties of need through interruption of earnings and other causes that may arise in modern industrial communities has already been made in Britain on a scale not surpassed and hardly rivalled in any other country of the world. In one respect only of the first importance, namely limitation of medical service, both in the range of treatment which is provided as of right and in respect of the classes of persons for whom it is provided, does Britain's achievement fall seriously short of what has been accomplished elsewhere; it falls short also in its provision for cash benefit for maternity and funerals and through the defects of its system/or workmen's compensation. In all other fields British provision for security, in adequacy of amount and in comprehensiveness, will stand comparison with that of any other country; few countries will stand comparison with Britain. Second, social insurance and the allied services, as they exist today, are conducted by a complex of disconnected administrative organs, proceeding on different principles, doing invaluable service but at a cost in money and trouble and anomalous treatment of identical problems for which there is no justification. In a system of social security better on the whole than can be found in almost any other country there are serious deficiencies which call for remedy. 4. Thus limitation of compulsory insurance to persons under contract of service and below a certain remuneration if engaged on non-manual work is a serious gap. Many persons working on their own account are poorer and more in need of State insurance than employees; the remuneration limit for non-manual employees is arbitrary and takes no account of family responsibility. There is, again, no real difference between the income needs of persons who are sick and those who are unemployed, but they get different rates of benefit involving different contribution conditions and with meaningless distinctions between persons of different ages. An adult insured man with a wife and two children receives 38/- per week should he become unemployed; if after some weeks of unemployment he becomes sick and not available for work, his insurance income falls to 18/-. On the other hand a youth of 17 obtains 9/-when he is unemployed, but should he become sick his insurance income rises to 12/- per week. There are, to take another example, three different means tests for non-contributory pensions, /or supplementary pensions and for public assistance, with a fourth test--for unemployment assistance--differing from that /or supplementary pensions in some particulars. 5. Many other such examples could be given; they are the natural result of the way in which social security has grown in Britain. It is not open to question that, by closer co-ordination, the existing social services could be made at once more beneficial and more intelligible to those whom they serve and more economical in their administration. THREE GUIDING PRINCIPLES OF RECOMMENDATIONS 6. In proceeding from this first comprehensive survey of social insurance to the next task--of making recommendations--three guiding principles may be laid down at the outset. 7. The first principle is that any proposals for the future, while they should use to the full the experience gathered in the past, should not be restricted by consideration of sectional interests established in the obtaining of that experience. Now, when the war is abolishing landmarks of every kind, is the opportunity for using experience in a clear field. …
+
+## Our reading
+
+<!-- reading:start -->
+*Not written yet.* A reader who has read the private text writes here: what the work argues or finds, in our words, how strong it is, and what it does not show. Name yourself and the date.
+<!-- reading:end -->
+
+## Where the corpus uses it
+
+38 lines in 9 files name it. Quotations in them are short and stay public.
+
+- `corpus/audit/THIRD-BATCH-by-audit.md`
+  - line 449: - `source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt` (170788 words; replaced)
+- `corpus/audit/THIRD-BATCH.tsv`
+  - line 51: beveridge-social-insurance-and-allied-services-1942.pdf	beveridge-social-insurance-and-allied-services-1942	beveridge-social-insurance-and-allied-services-1942	accept	replaced	auto	170788	648	corpus/source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt	social-democracy	report	Social Insurance and Allied Services (Cmd 6404)	Beveridge	1942
+- `corpus/audit/verify-notes/social-democracy.md`
+  - line 14: | `modern/beveridge-social-insurance-and-allied-services-1942.txt` (662 words) | **No.** It is a JSTOR review note, "Review by: A. G. B.", *International Affairs Review Supplement*, Vol. 19 No. 11 (Mar. 1943), p. 581, of the Report and its Memoranda. It is not the 1942 report | One page, a short review, not the report text | **wrong file, partial** |
+  - line 30: ## 10.2 (rests on: beveridge-social-insurance-and-allied-services-1942.txt)
+  - line 37: ## 10.3 (rests on: beveridge-social-insurance-and-allied-services-1942.txt; keynes-general-theory-of-employment-interest-and-money-1936.txt; and Rawls, held but out of scope for this seat)
+  - line 61: ## 2.para302 (number, section 2; rests on: beveridge-social-insurance-and-allied-services-1942.txt)
+- `corpus/audit/verify-notes/social-democracy.third.md`
+  - line 11: - **Replaced, now checkable:** `beveridge-social-insurance-and-allied-services-1942.txt` is the full 1942 Report (OCR from pdftotext, 170,000 words), not the 1943 review note the audit's source log describes. `keynes-general-theory-of-employment-interest-and-money-1936.txt` is the full text of the General Theory (Gutenberg Australia, with chapter 24 "Concluding Notes on the Social Philosophy" at line 8766), not Schum…
+  - line 16: ## 1.2 (rests on: beveridge-social-insurance-and-allied-services-1942.txt)
+  - line 24: ## 1.3 (rests on: beveridge-social-insurance-and-allied-services-1942.txt)
+  - line 31: ## 1.4 (rests on: beveridge-social-insurance-and-allied-services-1942.txt)
+  - line 38: ## S2 para 302 (rests on: beveridge-social-insurance-and-allied-services-1942.txt)
+- `corpus/frames/FLAT-POOL.md`
+  - line 2512: - Body: health and disease are public concerns; Beveridge's [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]comprehensive health and rehabilitation services[[/quote]] (para. 14 and assumption B). [source, Beveridge, held 28 Nov] The held texts give more. Marshall: [[quote src="source-texts/ideologies/marshall-citizenship-and-social-class-1950-pluto-1992.txt"]]a general reduc…
+  - line 2525: 2. CLAIM: Want can be abolished by social insurance plus child allowances, paid by redistribution. Beveridge 1942, paras 8, 11, 13, 14: [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]Abolition of want requires, second, adjustment of incomes, in periods of earning as well as in interruption of earning, to family needs[[/quote]] and [[quote src="source-texts/modern/beveridge-…
+  - line 2526: 3. CLAIM: The state must keep mass unemployment from happening. Beveridge para 14: the plan assumes [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]maintenance of employment, that is to say avoidance of mass unemployment[[/quote]] as a condition of its success (also assumption C in Part V, para 301 by position, the label not legible), so for Beveridge it is a condition of th…
+  - line 2552: …atch): the Report's insurance was a flat-rate scheme, as of right and without means test, at subsistence level, with room above it for voluntary insurance. Beveridge, para. 10: [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]benefits up to subsistence level, as of right and without means test, so that individuals may build freely upon it[[/quote]]; para. 303 lists [[quote sr…
+  - line 2554: …he plan, in its own words, made the married woman a special class of the insured and the couple a unit, which is more than a bare dependant rule. Beveridge, para. 107: the Plan [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]treats married women as a special insurance class of occupied persons and treats man and wife as a team[[/quote]]. Para. 20 still has her contributions …
+- `corpus/ideologies/social-democracy.md`
+  - line 19: | Beveridge, *Social Insurance and Allied Services* (1942), file `beveridge-social-insurance-and-allied-services-1942.txt` (the full Report, pdftotext OCR, about 170,000 words, with broken words and two-column noise) | **Held 28 Nov (replaced the 1943 review note); passage-checked, not read through.** Checked by search and short windows: paras 8, 9, 10, 11, 12-14, 20, 107-108, and the Part V block on the three assump…
+  - line 38: 2. Want is the first and most removable obstacle to a decent life, and the state should end it through insurance and income redistribution. Beveridge: Want is one only of [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]five giants on the road of[[/quote]] reconstruction (para. 8; the OCR reads "Wapt is,,onc only ... reconstr uction", so the quote tag takes the clean middle),…
+  - line 39: 3. A national minimum should be guaranteed with room left for individual effort. Beveridge (para. 9): the State, [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]in establishing a national minimum, it should leave room and encouragement for voluntary action by each individual to provide more than that minimum for himself and his family[[/quote]]. [source, Beveridge, held 28 N…
+  - line 40: 4. The state should maintain employment, health services and child allowances as preconditions of insurance. Beveridge's plan assumes children's allowances, [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]comprehensive health and rehabilitation services and maintenance of employment, that is to say avoidance of mass unemployment, as necessary conditions of success in social …
+  - line 50: … by dependence on market income alone, and by humiliation (hence the preference for universal over means-tested benefits; Beveridge's rule that social insurance benefit is paid [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]irrespective of the resources of the individual at the time of the claim[[/quote]] [source, Beveridge, held 28 Nov; the sentence is in the Part V block …
+  - line 85: - Household: Beveridge's scheme assumed child allowances (assumption A) and, in para. 20, that every citizen of working age contributes [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]or as a married woman will have contributions made by the husband[[/quote]]; para. 108 argues the housewife needs less in sickness or unemployment because [[quote src="source-texts/modern/bever…
+  - and 6 more lines
+- `corpus/synthesis/FLAT.md`
+  - line 186: - Social democracy: health and disease are public concerns (Beveridge, held 28 Nov: [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]comprehensive health and rehabilitation services[[/quote]], para. 14 and assumption B); Marshall, [[quote src="source-texts/ideologies/marshall-citizenship-and-social-class-1950-pluto-1992.txt"]]a general reduction of risk and insecurity[[/quote…
+  - line 838: **{#K0148}** …ge plan, in its own words, made the married woman a special class of the insured and the couple a unit, which is more than a bare dependant rule. Beveridge, para. 107: the Plan [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]treats married women as a special insurance class of occupied persons and treats man and wife as a team[[/quote]]. Para. 20 still has her contributions …
+  - line 1457: **{#T0127}** - Social democracy (Beveridge 1942, paras 8, 11, 13 and 14, held 28 Nov): want can be abolished by social insurance plus child allowances, paid for by redistribution. [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]Abolition of want requires, second, adjustment of incomes, in periods of earning as well as in interruption of earning, to family needs[[/quote]] and [[quote src=…
+  - line 1458: **{#T0128}** …ocracy (Beveridge para. 14, held 28 Nov; Keynes 1936 ch. 24, held 28 Nov; Rawls §43): the state must keep mass unemployment from happening. Beveridge para. 14: the plan assumes [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]maintenance of employment, that is to say avoidance of mass unemployment[[/quote]] as a condition of its success (also assumption C in Part V, para. 301…
+  - line 1594: **{#K0159}** … Beveridge Report's insurance was a flat-rate scheme, as of right and without means test, at subsistence level, with room above it for voluntary insurance. Beveridge, para. 10: [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]benefits up to subsistence level, as of right and without means test, so that individuals may build freely upon it[[/quote]]; para. 303 lists [[quote sr…
+- `corpus/synthesis/parts/FLAT-A.md`
+  - line 131: - Social democracy: health and disease are public concerns (Beveridge, held 28 Nov: [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]comprehensive health and rehabilitation services[[/quote]], para. 14 and assumption B); Marshall, [[quote src="source-texts/ideologies/marshall-citizenship-and-social-class-1950-pluto-1992.txt"]]a general reduction of risk and insecurity[[/quote…
+  - line 783: **{#K0148}** …ge plan, in its own words, made the married woman a special class of the insured and the couple a unit, which is more than a bare dependant rule. Beveridge, para. 107: the Plan [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]treats married women as a special insurance class of occupied persons and treats man and wife as a team[[/quote]]. Para. 20 still has her contributions …
+- `corpus/synthesis/parts/FLAT-B.md`
+  - line 587: **{#T0127}** - Social democracy (Beveridge 1942, paras 8, 11, 13 and 14, held 28 Nov): want can be abolished by social insurance plus child allowances, paid for by redistribution. [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]Abolition of want requires, second, adjustment of incomes, in periods of earning as well as in interruption of earning, to family needs[[/quote]] and [[quote src=…
+  - line 588: **{#T0128}** …ocracy (Beveridge para. 14, held 28 Nov; Keynes 1936 ch. 24, held 28 Nov; Rawls §43): the state must keep mass unemployment from happening. Beveridge para. 14: the plan assumes [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]maintenance of employment, that is to say avoidance of mass unemployment[[/quote]] as a condition of its success (also assumption C in Part V, para. 301…
+  - line 724: **{#K0159}** … Beveridge Report's insurance was a flat-rate scheme, as of right and without means test, at subsistence level, with room above it for voluntary insurance. Beveridge, para. 10: [[quote src="source-texts/modern/beveridge-social-insurance-and-allied-services-1942.txt"]]benefits up to subsistence level, as of right and without means test, so that individuals may build freely upon it[[/quote]]; para. 303 lists [[quote sr…

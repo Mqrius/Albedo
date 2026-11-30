@@ -1,0 +1,11 @@
+# Notes: 023 mayhew-street-children-slice-1851-62 p1
+
+**Read.** I read the whole chunk (2,702 lines), from "The London Flower Girls" through the watercress girl's statement, which stops mid-speech at "I ain't a goin' to". Where a number or word is unclear ("Is.", "6d.", "comifortable", "taturs") I copied the chunk as printed. Quotes were matched against the chunk by a script, so each one is character-exact. Some quotes end early to avoid OCR column marks ("|", stray "j", stray quotation marks) and page headers.
+
+**Editor's voice.** Mayhew's frame shapes most of the child material. He calls the eight-year-old "a woman" in thought and manner, describes her as "cruelly pathetic", and sets the cress-sellers' "heroism" against thieves. He chose which children to put in the book. He also says what he asked: parks, toys, games. The dialect spellings may be the transcriber's or Mayhew's. The flower-girl prostitution case is told third-hand, so the girl's own words appear only in short fragments.
+
+**Could not tell.** Whether the parks answer means she never went: the manifest says so, but the chunk only shows that she asks whether such as her may go. Whether any child was coached: nothing in the chunk says. Whether "the Jews" in the Friday-night passage carries Mayhew's own bias: I did not assess this, and I recorded only the girl's words and the work she describes.
+
+**Schema.** The agency field only looks at the first non-householder group, so I put the child first when I wanted "acted_on" and the speaker first when I wanted "speaks". Consent is a poor fit for children questioned by an adult. There is no slot for "the narrator frames the speaker as adult", which is the most common editorial move here.
+
+**Most surprising.** The fullest account of a child's daily life in this chunk is an eight-year-old's: her meals (no dinner, meat only on Sundays), her sleep at seven, her games, her beatings and her mother's kindness, all in her own sentences. The narrator's only comment on her is the gloss that she is already a woman. Her Friday-night work for a Sabbath household is the one place where she names food as the thing she values most, and the chunk gives it no further comment.

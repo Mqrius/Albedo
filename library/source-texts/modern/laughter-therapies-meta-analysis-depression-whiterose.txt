@@ -1,0 +1,1367 @@
+SOURCE: Laughter-inducing therapies: Systematic review and meta-analysis ( )
+FETCHED-FROM: https://findresearcher.sdu.dk/ws/files/161059841/1_s2.0_S0277953619300851_main.pdf
+MATCHED-AS: Laughter-inducing therapies: Systematic review and meta-analysis (2019) https://doi.org/10.1016/j.socscimed.2019.02.018
+
+University of Southern Denmark
+
+
+
+
+Laughter-inducing therapies
+Systematic review and meta-analysis
+van der Wal, C Natalie; Kok, Robin N
+
+
+
+Published in:
+Social Science & Medicine
+
+
+DOI:
+10.1016/j.socscimed.2019.02.018
+
+
+Publication date:
+2019
+
+
+Document version:
+Final published version
+
+
+Document license:
+CC BY
+
+
+Citation for pulished version (APA):
+van der Wal, C. N., & Kok, R. N. (2019). Laughter-inducing therapies: Systematic review and meta-analysis.
+Social Science & Medicine, 232(July), 473-488. https://doi.org/10.1016/j.socscimed.2019.02.018
+
+
+
+
+Go to publication entry in University of Southern Denmark's Research Portal
+
+
+
+
+Terms of use
+This work is brought to you by the University of Southern Denmark.
+Unless otherwise specified it has been shared according to the terms for self-archiving.
+If no other license is stated, these terms apply:
+
+        • You may download this work for personal use only.
+        • You may not further distribute the material or use it for any profit-making activity or commercial gain
+        • You may freely distribute the URL identifying this open access version
+If you believe that this document breaches copyright please contact us providing details and we will investigate your claim.
+Please direct all enquiries to puresupport@bib.sdu.dk
+
+
+
+
+Download date: 25. Nov. 2026
+                                                                  Social Science & Medicine 232 (2019) 473–488
+
+
+                                                                    Contents lists available at ScienceDirect
+
+
+                                                                Social Science & Medicine
+                                                    journal homepage: www.elsevier.com/locate/socscimed
+
+
+Review article
+
+Laughter-inducing therapies: Systematic review and meta-analysis                                                                                                     T
+                                      a,b,c,∗                           b,d,e
+C. Natalie van der Wal                         , Robin N. Kok
+a
+  University of Leeds, Leeds University Business School, Centre for Decision Research, Leeds, United Kingdom
+b
+  Vrije Universiteit, Faculty of Behavioural and Movement Sciences, Department Clinical, Neuro & Developmental Psychology, Section Clinical Psychology, Amsterdam,
+Netherlands
+c
+  Vrije Universiteit, Department of Computer Science, Section Artificial Intelligence, Amsterdam, Netherlands
+d
+  University of Southern Denmark, Faculty of Health Sciences, Institute for Psychology, Odense, Denmark
+e
+  Centre for Innovative Medical Technology, Odense University Hospital, Odense, Denmark
+
+
+
+
+ARTICLE INFO                                               ABSTRACT
+
+Keywords:                                                  Rationale: Laughter-inducing therapies are being applied more regularly in the last decade, and the number of
+Laughter-inducing therapy                                  scientific reports of their beneficial effects is growing. Laughter-inducing therapies could be cost-effective
+Spontaneous laughter                                       treatments for different populations as a complementary or main therapy. A systematic review and meta-analysis
+Simulated laughter                                         has not yet been performed on these therapies for different populations and outcomes, but is needed to examine
+Humor
+                                                           their potential benefits. This research aims to broadly describe the field of laughter-inducing therapies, and to
+Psychological and physical well-being
+Systematic review
+                                                           estimate their effect on mental and physical health for a broad range of populations and conditions.
+Meta-analysis                                              Method: A systematic review of the field was undertaken, followed by a meta-analysis of RCTs and quasi-ex-
+                                                           perimental studies. The systematic review included intervention studies, one-session therapies, lab studies and
+                                                           narrative reviews to provide a broad overview of the field. The meta-analysis included RCTs or quasi-experi-
+                                                           mental studies that assessed multi-session laughter or humor therapies compared to a control group, performed
+                                                           on people of any age, healthy or with a mental or physical condition. English and non-English articles were
+                                                           searched using PubMed, Web of Science, EBSCO and EMBASE. Search terms included laugh(ing), laughter, humo
+                                                           (u)r, program, therapy, yoga, exercise, intervention, method, unconditional, spontaneous, simulated, forced.
+                                                           Studies were classified as using humor (‘spontaneous’ laughter) or not using humor (‘simulated’ laughter).
+                                                           Results: This systematic review and meta-analysis suggests that (1) ‘simulated’ (non-humorous) laughter is more
+                                                           effective than ‘spontaneous’ (humorous) laughter, and (2) laughter-inducing therapies can improve depression.
+                                                           However, overall study quality was low, with substantial risk of bias in all studies. With rising health care costs
+                                                           and the increasing elderly population, there is a potential for low-cost, simple interventions that can be ad-
+                                                           ministered by staff with minimal training. Laughter-inducing therapies show a promise as an addition to main
+                                                           therapies, but more methodologically rigorous research is needed to provide evidence for this promise.
+
+
+
+
+1. Introduction                                                                                  ‘simulated’ versus ‘spontaneous’ laughter (Mora-Ripoll, 2011; Yim,
+                                                                                                 2016). Spontaneous laughter is laughter triggered by a stimulus (e.g., a
+    There is some evidence that laughter has physical, emotional, and                            joke). This typically causes contractions around the eye sockets
+social benefits (Bennett et al., 2014; Mora-Ripoll, 2011; Yim, 2016).                            (Duchenne laughter/smile or ‘humorous laughter’; Ekman et al., 1990),
+However, scientific research is still in an early stage when it comes to                         and is often perceived as a ‘genuine’ laugh. Simulated laughter is vo-
+empirically determining the therapeutic value of laughter. Different                             luntarily and consciously triggered by oneself (self-induced, a ‘fake’
+physiological and psychological effects of laughter have been anecdo-                            laugh, or non-humorous laughter), in a controlled environment, for no
+tally reported, e.g. decreasing pain, strengthening immune function,                             specific reason, and by definition is not caused by humor or other sti-
+mitigating stress and improving social support (Bennett and Lengacher,                           muli. The term forced laughter has also been coined in the literature as
+2006; Martin, 2001; Mora-Ripoll, 2011). Laughter is presumed to de-                              meaning simulated laughter (Foley et al., 2002), but is better known as
+crease levels of stress hormones, and theorized to buffer the effects of                         pathological, uncontrollable laughter (Black, 1982). In this article, we
+stress on the immune system and thus elevate our mood (Bennett and                               use the terms ‘spontaneous’ for humorous, stimulus-induced laughter
+Lengacher, 2009). Current literature broadly distinguishes between                               and ‘simulated’ for non-humorous, self-induced laughter.
+
+
+    ∗
+        Corresponding author. University of Leeds, Leeds University Business School, Centre for Decision Research, Leeds, United Kingdom.
+        E-mail addresses: c.n.vanderwal@leeds.ac.uk (C.N. van der Wal), rkok@health.sdu.dk (R.N. Kok).
+
+https://doi.org/10.1016/j.socscimed.2019.02.018
+Received 13 March 2018; Received in revised form 24 January 2019; Accepted 11 February 2019
+Available online 05 March 2019
+0277-9536/ © 2019 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license
+(http://creativecommons.org/licenses/BY/4.0/).
+C.N. van der Wal and R.N. Kok                                                                                           Social Science & Medicine 232 (2019) 473–488
+
+
+    Following the saying that laughter is the best medicine, in the past            but that there is insufficient evidence that the laughter itself is causing
+twenty years, ‘spontaneous’ (humorous) and ‘simulated’ (non-hu-                     the enhancement, as there are a range of confounding factors. They
+morous) laughter have been applied in humor or laughter therapies in a              note that participant laughter has to be isolated and measured to build
+wide range of settings to improve health and well-being. These thera-               evidence for these interventions.
+pies have been tried in a range of settings, from children to the elderly,              Overall, all four reviews concluded that sufficient evidence exists to
+and with a broad range of targeted outcomes such as mental health,                  suggest health benefits of laughter and humor, but that clear guidelines
+cancer, diabetes, migraine, and other chronic conditions. Despite many              for laughter and humor therapies are necessary. In two reviews
+studies on myriad forms of laughter therapies for different patient po-             (Bennett et al., 2014; Mora-Ripoll, 2011), ‘simulated’ (non-humorous)
+pulations or healthy individuals; as yet there has been no comprehen-               laughter was mentioned as specifically interesting for laughter thera-
+sive systematic review or meta-analysis to assess whether these appli-              pies, due to its applicability to many different populations and settings.
+cations are effective or not. In this study, we focus on laughter-inducing              Against a backdrop of increasing healthcare expenditure, there is a
+therapies that are compared to control groups (no treatment or atten-               potential for simple, cheap, broadly applicable, and easily im-
+tion control). We also investigate the outcome differences based on how             plementable therapies such as laughter therapies as a cost-effective
+laughter was induced, either through ‘spontaneous’ or simulated’                    addition to regular healthcare. Therefore, there is a need for a sys-
+laughter.                                                                           tematic review and meta-analysis of laughter-inducing therapies to
+    Laughter-inducing therapies come in different formats. Humor                    explore their potential efficacy and effectiveness. Moreover, the ex-
+therapies typically include laughter exercises with humor such as hu-               isting (narrative) reviews are due for an update with evidence from
+morous videos or clowns (Brodaty et al., 2014; Low et al., 2013; Szabo,             recently published laughter-inducing interventions.
+2003; Tan et al., 2007). Laughter therapy without using humor typi-                     The goal of this article is to provide a systematic review of the lit-
+cally includes exercises such as clapping, dancing, and vocalizing                  erature on laughter-inducing therapies. Specifically, we aimed to
+laughter-like sounds like “hoho-hahaha”, but can also include elements              summarize the state of the literature on laughter-inducing interventions
+not involving laughter, such as breathing and relaxation exercises (Yim,            for a broad range of (mental) health outcomes. In this work, we focus
+2016). Laughter Yoga is a specific example of non-humorous laughter-                on laughter-inducing therapies that are compared to control groups (no
+inducing therapy; is encouraged to be done in groups, involving                     treatment or attention control), and, following previous literature,
+laughter exercises, clapping, and yoga exercises like breathing and re-             looking specifically at how laughter was induced: using humor or not
+laxation exercises. (Cokolic et al., 2013; Farifeth et al., 2014; Miles             using humor. Sufficient outcome data were retrieved to perform a meta-
+et al., 2016; Nagendra et al., 2007; Yazdani et al., 2014). Overall, most           analysis of randomized and quasi-experimental laughter-inducing
+of these studies report an improvement of physical or mental health, as             therapy trials.
+compared to a control group. The control group typically receives usual
+care, no intervention, or an attention control condition where e.g.                 2. Method
+plants are watered or crafts projects are made (Cai et al., 2014; George
+and Jacob, 2014; Jung et al., 2009; Kim et al., 2015; Low et al., 2013).            2.1. Search strategy
+Improvements such as decreased depression, pain, and stress hormones,
+and improved mood and life satisfaction, were reported and will be                      All searches in PubMed, EMBASE, Web of Science (WoS) and EBSCO
+discussed briefly.                                                                  were performed in October 2016 and continuously updated until
+    Previous reviews have attempted to summarize the field.                         December 2017 using the following queries (for WoS and EBSCO):
+McCreaddie and Wiggins (2008) reviewed the direct and indirect links                TITLE: (laugh* OR humo$r) AND TITLE: (program* OR therapy OR
+between humor and health, specifically in nursing applications. They                yoga OR exercise OR intervention OR method OR unconditional OR
+found that research designs were lacking methodologically, and were                 spontaneous OR simulated OR forced) NOT TITLE: (“aqueous humor”
+unable to provide strong evidence for humor having a positive effect on             OR “aqueous humor” OR “vitreous humor” OR “vitreous humor”).
+health. Furthermore, most included studies were correlational and                   Exact search terms can be found in Online Supplement Appendix I.
+lacked the appropriate randomized controlled design to infer causality.             Initial searches for laughter-inducing therapies in the grey literature
+    Mora-Ripoll (2011) conducted a narrative literature review of both              were performed from July until October 2016 to determine a minimum
+‘simulated’ and ‘spontaneous’ laughter therapies, and concluded that                of 10 benchmark articles for the complete search in the databases.
+there is some evidence that ‘simulated’ laughter (non-humorous                      Google Scholar was searched with the search terms: Laughter, Laughter
+laughter) has positive effects on health compared to control groups                 yoga, Unconditional laughter, Simulated laughter, Laughter therapy,
+(waiting list or receiving no intervention), other experimental groups              Laugh, Laughing, Laugh therapy, Review. Eligible studies on the first 10
+(exercise therapy), or not compared to another group (interventional                Google Scholar pages were added. References from eligible studies and
+study). He also noted that there are practically no contraindications of            review articles were checked for articles to add. Authors of included
+laughter, and that few adverse effects were reported. These conclusions             articles and experts in the field were contacted for additions. Journals
+were based on a combination of randomized, interventional, observa-                 in which eligible studies were published were hand-searched for more
+tional, and non-randomized studies.                                                 studies. This resulted in a list of 13 benchmark studies for the complete
+    Bennett et al. (2014) conducted a narrative review of laughter and              search in the databases mentioned above, as well as providing addi-
+humor therapy specifically for patients undergoing dialysis. They con-              tional search terms (Beckman et al., 2007; Bennett et al., 2003, 2014,
+cluded that laughter and humor therapies have positive effects com-                 Chang et al., 2013, Cho and Oh, 2011, De La Fuente and Gonzalez,
+pared to control groups (no intervention or active control) on im-                  2010, Dolgoff-Kaspar et al., 2012, Foley et al., 2002, Hirosaki et al.,
+munity, pain, sleep quality, respiratory function, depression, and                  2013, Hsieh et al., 2015, Ko and Youn, 2011, Mora-Ripoll, 2011,
+anxiety; all of which are relevant for patients undergoing dialysis.                Nagendra et al., 2007, Neuhoff and Schaefer, 2002, Raja and Sundari,
+Bennett and colleagues concluded that non-humorous laughter thera-                  2014., Sakai et al., 2013, Shahidi et al., 2011, Yazdani et al., 2014,
+pies, such as Laughter Yoga, are suitable for dialysis patients. However,           Weinberg et al., 2014). Of all included studies for the systematic re-
+they noted that it is unclear if these health benefits are sustained in the         view, one article was in Spanish, one in German and 31 in Korean. The
+long-term. Again, these conclusions were based on a combination of                  articles were translated with Google Translate. One of the authors reads
+both randomized and non-randomized studies.                                         German and Spanish, verified the translations against the original text
+    Gonot-Schoupinsky and Garip (2018) conducted a systematic re-                   and found that the translations were sufficient to extract the necessary
+view of laughter and humor interventions for adults over 60 years old.              data. The translations from Korean to English were first checked against
+They concluded that these interventions appear to enhance well-being,               the provided English language abstract. The authors and a Korean
+
+                                                                              474
+C.N. van der Wal and R.N. Kok                                                                                              Social Science & Medicine 232 (2019) 473–488
+
+
+translator looked at the translations to see if the data could be ex-                  2.5. Outcome measures
+tracted. Even though the grammar was suboptimally translated by
+Google Translate, we concluded that sufficient data could be extracted                     All mental and physical health outcome measures were included in
+as most tables with statistics were understandable and the translator                  the systematic review to give a full overview of the field. This was done
+clarified mistranslations from Google Translate.                                       for two reasons: 1. the absence of a systematic review so far; 2. the
+                                                                                       relatively low number of studies allowed for this task to be undertaken.
+2.2. Eligibility criteria                                                              In the meta-analysis, only mental health outcomes were used due to the
+                                                                                       diversity of physiological outcomes, which would have made pooling of
+    We included studies in the systematic review with (a): people of any               results difficult to interpret.
+age, healthy or with a mental or physical health condition; undergoing
+(b) laughter-inducing therapy compared to (c): all forms of control or                 2.6. Analytic approach and data synthesis
+comparison groups (e.g. waiting list control or control group therapy),
+as assessed by (d) all mental and physical health-related outcomes.                        Due to the methodological differences in the data set, a two-step
+Case-control studies were excluded. From this selection, included stu-                 approach to data synthesis was used. Firstly, a systematic review was
+dies in the meta-analysis (e): had a control group and (f) used multiple               performed on all included studies to provide an overview of the field
+intervention sessions.                                                                 (see Sections 3.2-3.5). We included quantitative results in this overview
+                                                                                       as well, such as effect sizes and mean differences with 95% confidence
+2.3. Study selection                                                                   intervals. Adding quantitative results prevents a simple vote-counting
+                                                                                       procedure, which could leave important information out about the re-
+    Eligibility assessment was performed independently in a blinded stan-              plicability of results, effect sizes, and difference in mean values between
+dardized manner by 2 reviewers (CNvdW and RK), screening first on a title              the experimental and control groups. Moreover, it adds contextual in-
+basis, and then on an abstract and full-text basis. In the title and abstract          formation on clinical relevance in the case of statistically significant
+phase, disagreement on whether to include a paper meant this paper would               outcomes, for example in cases where outcomes are statistically sig-
+be assessed in more detail at the abstract or full-text level. Final disagree-         nificant but the difference is so small as to be clinically negligible. The
+ments between reviewers on full-text basis were resolved by discussion until           Cohen's d effect sizes are corrected by using the pooled pretest standard
+consensus was reached (initial kappa at full-text screening = 0.62; final              deviation for weighting the differences of the pre-post-means, dppc2,
+kappa after discussion = 1). Disagreements were about whether articles                 (Morris, 2008) or by computing Hedges' g for both groups and to sub-
+should be included in the systematic review if it included (1) more back-              tract them afterwards to correct for different sample sizes and pre-test
+ground information on laughter, but no report from an experiment, or (2)               values, dKorr, (Klauer, 2001).
+experiments with just one laughter session. We agreed to exclude ex-                       Secondly, for a subset of quasi-experimental studies and randomized
+plorative, correlational and one-session studies.                                      controlled trials, a meta-analysis was performed to estimate separate
+                                                                                       pooled effect sizes for both study designs. Randomized and quasi-ex-
+2.4. Data extraction                                                                   perimental studies were not pooled and analyzed as separate data sets
+                                                                                       (see Section 3.6) (Verde and Ohmann, 2015). For the randomized stu-
+    Study information on the publication language, study design, par-                  dies, the outcome measures were the standardized effect sizes between
+ticipants, type of intervention, study outcomes, number of sessions,                   treatment and control groups as calculated using Hedges' g, which re-
+overall duration of treatment, and humorous/non-humorous therapy,                      sembles Cohen's d but attempts to correct the effect size for small stu-
+was extracted by one reviewer (CNvdW) and independently cross-                         dies (Hedges and Olkin, 1985). Studies with insufficient information for
+checked by another reviewer (RK) using a predefined, standardized                      calculating effect sizes using Comprehensive Meta-analysis were ex-
+data extraction spreadsheet. Inconsistencies in data extraction were                   cluded if sufficient additional information could not be retrieved from
+resolved between the reviewers by referring to the source study, and                   article appendices, additional publications from the same data set, or by
+consensus was reached between both reviewers.                                          contacting study authors. Subgroup analyses were conducted using the
+                                                                                       procedures as implemented in Comprehensive Meta-Analysis, using a
+2.4.1. Therapy classification                                                          mixed effects model (pooled within groups using a random effects
+    Therapies were classified based on the way laughter was induced in                 model; but differences between groups were tested using a fixed-effects
+the therapy, as mentioned in the primary study's methods section.                      model). We calculated the I2 and T2 statistics to assess relative and
+Interventions were classified as ‘using humor’, ‘not using humor’ or                   absolute heterogeneity of effect sizes within subgroups. A common in-
+‘unknown’. The classifications were operationalized as following: an                   terpretation is that an I2 value of 0% indicates no observed hetero-
+intervention was classified as ‘using humor’ (‘spontaneous laughter’) if               geneity, and higher values indicate higher observed within-subgroup
+some humorous stimulus was mentioned as being part of the therapy,                     heterogeneity (25% - low, 50% - moderate, 75% - high; Higgins et al.,
+such as humor, jokes or humorous videos. Interventions were classified                 2003). A higher observed statistical heterogeneity indicates a higher
+‘not using humor’ (‘simulated laughter’) if it was specifically mentioned              proportion of observed variance, which can indicate underlying dif-
+that only Laughter Yoga (which is non-humorous per definition) or non-                 ferences between the pooled studies. This makes interpreting the
+humorous laughter was used, or when all elements of the interventions                  pooled effect size difficult, as it is difficult to distinguish the observed
+were clearly mentioned and none of them involved humor. ‘Unknown’                      effect size from the true population effect size (Borenstein et al., 2017).
+interventions were classified as such when the content of the ‘laughter                Comprehensive Meta-Analysis version 2.2.057 was used for all ana-
+therapy’ was not specifically mentioned, and thus could not be defini-                 lyses.
+tively classified as ‘humorous’ or ‘non-humorous’ laughter. When in-
+terventions combined both non-humorous and humorous laughter,                          2.7. Assessment of risk of bias
+these interventions were classified ‘humorous’, to indicate the effects of
+non-humorous laughter therapies versus a therapy that includes only                        RK and CNvdW independently rated the risk of bias in each study
+humorous laughter or a mix of laughter including humorous laughter.                    using the Cochrane Collaboration's Risk of Bias Assessment Tool.
+In case of disagreement between the reviewers, the text was revisited                  Studies were rated for adequate sequence allocation, concealment of
+for a stimulus inducing laughter to determine if humor was used or not.                allocation, selective outcome reporting, masking of assessors, and
+All disagreements were due to overlooking this information and after                   whether incomplete data were addressed (Higgins et al., 2011). Dif-
+careful inspection of the text, all disagreements were resolved.                       ferences in the assessment of bias were resolved through discussion.
+
+                                                                                 475
+C.N. van der Wal and R.N. Kok                                                                                            Social Science & Medicine 232 (2019) 473–488
+
+
+
+
+                                                               Fig. 1. Risk of bias assessment.
+
+
+Since treatment allocation was obvious for most studies, blinding of                 humor. From all 83 articles about interventions, 14 were randomized
+participants was not assessed. Additionally, blinding of outcome as-                 controlled trials and 41 quasi-experimental pre-test post-test design
+sessment was not considered a major risk of bias as most outcomes were               studies including a control group. The other 31 studies were either pilot
+self-report measures; nevertheless, this was assessed. Risk of bias is               studies, field studies without a control group, or had an unknown study
+presented graphically in Fig. 1 and per-study results can be found in                design. These study details are presented in Online Supplement Table 2.
+Online Supplement Table 1. In the meta-analysis, publication bias was                    Studies originated from the Americas (USA, Colombia), Asia and the
+tested by inspecting a funnel plot of primary outcome measures, and the              Middle East (China, Iran, India, Hong Kong, Korea, Taiwan, Thailand,
+‘trim and fill’-procedure was used to correct for publication bias by                Japan), Europe (Germany, Slovenia, Switzerland, United Kingdom),
+imputing studies presumed missing due to unpublished negative or null                Africa (South Africa) and Australia. Outcome measures varied broadly,
+findings (Duval and Tweedie, 2000). Egger's intercept test (Egger et al.,            from mental health and well-being (e.g. agitation, anxiety, cognitive
+1997) and Begg and Muzamdar's tests (Begg and Mazumdar, 1994)                        function, coping responses, depression, laughter, life satisfaction,
+were performed as additional tests of publication bias.                              mood, pain, quality of life, resilience, self-efficacy, self-esteem, stress)
+                                                                                     to physical health (e.g. blood glucose level, blood pressure, body
+3. Results                                                                           weight, fatigue, heart rate, immune function, insomnia, pulmonary
+                                                                                     function, sleep quality). Laughter was induced through: clapping,
+3.1. Risk of bias                                                                    dancing, facial muscle exercises, laughing with a clown, laughter ex-
+                                                                                     ercises (e.g. laughing ‘big’ and ‘small’, giving each other applause,
+    Overall, reporting quality was low or very low, and crucial in-                  smiling), laughter yoga, and watching (self-selected) humorous videos.
+formation to assess risk of bias was often missing from the studies.                 Detailed study characteristics, such as study aim, outcome measures,
+Therefore, most studies were at unclear risk of bias for the five out-               assessment points, limitations, and results are presented in Online
+comes that were assessed. Since none of the assessed studies were pre-               Supplement Table 3. The study results will be discussed below.
+registered in a trial registry, we could not evaluate whether outcomes
+were switched or selectively reported; hence the risk of bias assessment             3.4. Systematic review: broad overview of all included studies
+for these elements was performed using only information available in
+the study. Thus, if a study reported using an outcome measure in the                     When reviewing the literature, we found three broad main sub-
+methods section but failed to report the actual outcome of this measure              groups. The first subgroup is based on three most common outcome
+in the results section, this would be rated as being at a high risk of bias.         measures reported in the studies: depression, anxiety and stress. The
+This is a rather lenient interpretation of the selective outcome reporting           second subgroup is based on the elderly population that was used most
+criterion as used in the Cochrane Collaboration's Risk of Bias                       often in the studies. The third subgroup consists of populations or
+Assessment Tool (Higgins et al., 2011). Fig. 1 graphically depicts the               outcome measures that otherwise do not come to light in the meta-
+overall risk of bias within studies, and the individual assessments are              analysis or systematic review, but we feel are important when giving a
+presented in Online Supplement Table 1.                                              full overview of the field.
+
+3.2. Systematic review                                                               3.4.1. Subgroup 1: most common outcomes - depression, stress, and anxiety
+                                                                                         Depression. In 31 different studies, depression was an outcome
+    We screened 98 potentially relevant articles, and finally included 86            measure (see Table 1). In 26 studies, depression significantly decreased
+studies in our systematic review and 29 in our meta-analysis. Reasons                due to laughter-inducing therapy. Besides the statistical significance,
+for exclusion from the systematic review were: no intervention (k=7),                we compared effect sizes and mean differences for all studies. The
+full-text unavailable (k = 3), or the text was not translatable using                average corrected effect size for all studies is ddppc2 = 0.85
+Google Translate (k = 3). Reasons for exclusion from the meta-analysis               (dKorr = 0.80). The average effect size for randomized controlled trials
+were: the intervention had only 1 session (k = 12), there was no control             only is ddppc2 = 0.57 (dKorr = 0.63). We also made a distinction be-
+group (k = 14), mixed-therapies intervention (1), or is a review article             tween the way laughter was induced in the therapy; either with or
+(k = 3). The process of study selection is shown in Fig. 2. Therefore, the           without using humor. The average effect size for humorous therapies is:
+systematic review includes low quality studies, such as studies without              ddppc2 = 0.43 (dKorr = 0.40), and for non-humorous therapies:
+a control group, a small sample size, or a very high risk of bias, but               ddppc2 = 1.14 (dKorr = 1.187). After removal of an extreme outlier (Kim,
+gives a more complete overview. The meta-analysis only includes quasi-               2010), for non-humorous therapies, this dropped to ddppc2 = 0.73 and
+experimental studies and randomized controlled trials.                               dKorr = 0.78. Overall, all studies show a medium effect size and non-
+                                                                                     humorous therapies show an effect size twice as large as humorous
+3.3. Study characteristics                                                           therapies.
+                                                                                         We then looked at ‘replicability’ of results. This meant, we plot the
+    The 86 articles in this systematic review can be categorized into                mean differences and the 95% confidence intervals of studies that
+three review articles and 83 studies on laughter therapy with humor,                 measured depression with the Beck Depression Inventory (BDI) and the
+without humor, or from which it is unknown if it is with or without                  Geriatric Depression Scale (GDS) respectively (see Figs. 3 and 4). These
+
+                                                                               476
+      Table 1
+      Effect sizes and mean differences for studies with depression as outcome.
+
+       Study                     Oa        Tb   Rc   Pre-test                                   Post-test                                  Follow-up                           pd               dcorrectede   dcorrected   Mean difference
+                                                                                                                                                                                                                           [95% CI]f
+                                                     intervention          control              intervention         control               intervention   control                               Pre-post      Pre-flw-up
+
+       Kim (2010) g              BDI       NH   –    1.45 ± 0.13           1.41 ± 0.1           0.78 ± 0.13          1.44 ± 0.16           0.92 ± 0.17    1.39 ± 0.11          < .001#          5.316∼        3.873∼       −0.7 [-0.82,
+                                                     (n = 12)              (n = 12)             (n = 12)             (n = 12)              (n = 12)       (n = 12)                              5.255§        3.59§        −0.58]
+                                                                                                                                                                                        ∗
+                                                                                                                                                                                                                                                  C.N. van der Wal and R.N. Kok
+
+
+
+
+       Park et al. (2013)        BDI       NH   –    19.29 ± 6.65          16.3 ± 6.02          14 ± 7.65 (n = 17)   14.15 ± 5.72          NA             NA                   .122             0.493∼        NA           −3.14 [-7.61,
+                                                     (n = 17)              (n = 20)                                  (n = 20)                                                                   0.496§                     1.33]
+       Cho & Oh (2011)           BDI       NH   –    14.06 ± 7.93          11.05 ± 5.56         10.5 ± 8.01          10.52 ± 5.67          NA             NA                   .176∗            0.450∼        NA           −3.03 [-7.07,
+                                                     (n = 16)              (n = 21)             (n = 16)             (n = 21)                                                                   0.454§                     1.64]
+       Cai et al. (2014)         BDI       H    +    36.6 ± 8.3 (n = 15)   38.9 ± 9 (n = 15)    30.7 ± 8.7           36.9 ± 7.7 (n = 15)   NA             NA                   < .005           0.446∼        NA           −6.2 [-12.15,
+                                                                                                (n = 15)                                                                                        0.489§                     −0.25]
+       Kim et al. (2010)         CES-D     NH   –    15.4 ± 10.89          14 ± 10.47           11.33 ± 8.24         13.26 ± 12.02         NA             NA                   .611#            0.310∼        NA           −3.33 [-8.55,
+                                                     (n = 30)              (n = 31)             (n = 30)             (n = 31)                                                                   0.318§                     1.89]
+                                                                                                                                                                                            #
+       Cha et al. (2012)         CES-D     NH   –    45 ± 8.8 (n = 28)     45.3 ± 6.75          37.5 ± 6.03          42.9 ± 8.27           NA             NA                   < .001           0.649∼        NA           −5.1 [-8.89,
+                                                                           (n = 29)             (n = 28)             (n = 29)                                                                   0.706§                     1.31]
+       Low et al. (2014) h       CSDD      H    +    8.5 ± 6.1 (n = 189)   7.8 ± 5.6            6.9 ± 5.2            6.5 ± 4.5 (n = 197)   6.4 ± 4.8      6.3 ± 5.4            .01#             −0.051∼       −0.103∼      0.4 [-0.61, 1.41]
+                                                                           (n = 209)            (n = 197)                                  (n = 162)      (n = 181)            .89∗             −0.037§       −0.1§
+       George & Jacob (2014)     GDS       ?    –    16.7 ± 3.63           ? (n = 30)           11.97 ± 3.55         17.1 ± 3.22           13.9 ± 3.52    19.43 ± 2.68          < .001∗         1.514&        1.768&       −5.13 [-6.87,
+                                                     (n = 30)                                   (n = 30)             (n = 30)              (n = 30)       (n = 30)                                                         −3.39]
+                                                                                                                                                                                        #             ∼             ∼
+       Hirosaki et al. (2013)    GDS       H    +    8.7 ± 6.8 (n = 14)    8.3 ± 6.3 (n = 13)   7.1 ± 5.4 (n = 14)   8.8 ± 7.4 (n = 12)    6.3 ± 4.5      9 ± 7.4 (n = 12)     .211             0.316         0.467        −1.7 [-6.81,
+                                                                                                                                           (n = 14)                                             0.327§        0.511§       3.41]
+                                                                                                                                                                                        #
+       Hirsch et al. (2010)      GDS       H    –    7.65 ± 3.47           7.89 ± 3.47          4.75 ± 3.63          5.45 ± 3.63           NA             NA                   .001             0.132∼        NA           −0.46 [-2, 1.08]
+                                                     (n = 52)              (n = 38)             (n = 52)             (n = 38)                                                                   0.124§
+       Hsieh et al. (2015)       GDS       NH   –    4.91 ± 4.49           5.69 ± 4.35          3.39 ± 3.14          6.37 ± 3.95           NA             NA                   .001#            0.495∼        NA           −2.2 [-4.01,
+                                                     (n = 32)              (n = 30)             (n = 32)             (n = 32)                                                                   0.659§                     −0.39]
+       Jung et al. (2009) i      GDS       ?    +    7.98 ± 3.58           8.08 ± 3.95          6.94 ± 3.19          8.43 ± 3.44           NA             NA                   .027#            0.366∼        NA           −1.39 [-2.65,
+
+
+
+
+477
+                                                     (n = 48)              (n = 61)             (n = 48)             (n = 61)                                                  .006*            0.421§                     −0.13]
+       Konradt et al. (2013)     GDS       H    –    8.73 ± 2.81           8.56 ± 3.22          5.39 ± 3.71          6.12 ± 3.99           NA             NA                   .000#            0.297∼        NA           −0.9 [-2.44,
+                                                     (n = 49)              (n = 50)             (n = 49)             (n = 50)                                                                   0.246§                     0.64]
+       Lee & Eun (2011)          GDS       H    –    10.4 ± 3.15           8.45 ± 3.17          7.4 ± 2.96           10.45 ± 3.61          NA             NA                   .000#            1.571∼        NA           −5 [-7.07,
+                                                     (n = 20)              (n = 20)             (n = 20)             (n = 20)                                                                   1.541§                     −2.93]
+       Lee & Ji (2011)           GDS       NH   -    ?                     ?                    ?                    ?                     NA             NA                   ?                ?             NA           ?
+       Lee et al. (2013)         GDS       NH   –    16.9 ± 7.1 (n = 24)   15 ± 7.1 (n = 25)    13.5 ± 7 (n = 24)    15.8 ± 7.9 (n = 25)   NA             NA                   < .05#           0.588∼                     −4.2 [-8.43,
+                                                                                                                                                                                                0.575§                     0.03]
+       Park (2013)               GDS       H    –    8.45 ± 2.29           9.26 ± 2.32          5.06 ± 3.29          7.01 ± 3.02           NA             NA                    < .001#         0.346∼        NA           −1.14 [-2.47,
+                                                     (n = 42)              (n = 47)             (n = 42)             (n = 47)                                                  .02∗             0.127§                     0.19]
+       Shahidi et al., 2011      GDS       NH   –    16 ± 5.3 (n = 20)     15.2 ± 3.9           10 ± 6.9 (n = 20)    15.2 ± 6.1 (n = 20)   NA             NA                    < .01#          1.28∼         NA           −6 [-10.09,
+                                                                           (n = 20)                                                                                            .001∗            0.97§                      −1.91]
+       Walter et al. (2007) j    GDS       H    –    5.3 ± 5.3 (n = 10)    2.5 ± 2 (n = 10)     ?                    ?                     ?              ?                    ?                ?             NA           ?
+       Walter et al. (2007)      GDS       H    –    6.7 ± 3.3 (n = 10)    7.6 ± 5.3 (n = 10)   ?                    ?                     ?              ?                    .005#            ?             NA           ?
+       Yazdani et al. (2014)     GHQ       NH   –    4.7 ± 5.3 (n = 19)    4.3 ± 3.9 (n = 19)   2.2 ± 2.9 (n = 19)   5.2 ± 2.8 (n = 19)    1.7 ± 2.4      5.1 ± 3.3 (n = 19)   .001#            0.725∼        0.811∼       −3.5 [-5.33,
+                                                                                                                                           (n = 19)                                             1.138§        1.246§       −1.67]
+       Kim et al. (2009)         HAD       NH   +    7.32 ± 3.2 (n = 31)   6.59 ± 2.96          4.74 ± 3.33          6.55 ± 3.26           NA             NA                   < .01#           0.819∼        NA           −1.81 [-3.5,
+                                                                           (n = 29)             (n = 31)             (n = 29)                                                                   0.786§                     −0.12]
+       Kim and Lee (2012)        MHS       NH   +    3.33 ± 1 (n = 10)     3.2 ± 0.84           2.1 ± 0.79           3.33 ± 0.77           NA             NA                   < .05#           1.449∼        NA           −1.23 [-1.92,
+                                                                           (n = 10)             (n = 10)             (n = 10)                                                                   1.718§                     −0.54]
+       Lee & Sohn (2010)         SCL-90R   H    –    2 ± 0.64 (n = 15)     1.9 ± 0.42           1.7 ± 0.42           1.8 ± 0.54 (n = 16)   NA             NA                   .892#            0.366∼        NA           −0.2 [-0.54,
+                                                                           (n = 16)             (n = 15)                                                                                        0.391§                     0.14]
+                                                                                                                                                                                    #
+       Park (2010)               SCL-90R   H    –    48.44 ± 11.57         ?                    41.64 ± 7.75         ?                     NA             NA                   .00              ?             NA           ?
+                                                     (n = 25)                                   (n = 25)
+       Sahai-Srivastava et al.   PHQ-9     NH   +    14.5 ± ? (n = 19)     17.5 ± ? (?)         6.75 ± ? (n = 14)    12.5 ± ? (?)          NA             NA                   ?                ?             NA           −5.75 [?]
+           (2014)
+       Song et al. (2013)        POMS      ?    –    2.45 ± 1.2 (n = 24)   1.18 ± 0.64          1.2 ± 0.69           1.14 ± 0.65           NA             NA                   .000#            1.287∼        NA           −1.21 [-1.59,
+                                                                           (n = 24)             (n = 24)             (n = 24)                                                                   1.268§                     −0.83]
+       Koo & Kim (2013)          ?         ?    –    ?                     ?                    ?                    ?                     NA             NA                   < .01            ?             NA           ?
+                                                                                                                                                                                                                                                Social Science & Medicine 232 (2019) 473–488
+
+
+
+
+                                                                                                                                                                                                                     (continued on next page)
+C.N. van der Wal and R.N. Kok                                                                                                                                                                                 Social Science & Medicine 232 (2019) 473–488
+
+
+                                                                                                                                                                         plots show the results between different studies over time. One can then
+                                                                                                                                                                         analyze if the outcomes show the same trend. Kim (2010) is a clear
+                      Mean difference
+
+
+                                                                                                                                                                         outlier (see Fig. 3). Further, there is no clear replication of the sig-
+                      [95% CI]f
+
+
+                                                                                                                                                                         nificant Cai et al. (2014) outcome, in the other two studies with non-
+                                                                                                                                                                         significant outcomes (Park et al., 2013; Cho and Oh, 2011). From this
+                                                   ?
+                                                   ?
+                                                                                                                                                                         plot, we cannot conclude whether laughter-inducing therapy has an
+                                    Pre-flw-up
+
+
+
+
+                                                                                                                                                                         effect on depression. For GDS as outcome, a reduction in depression is
+                      dcorrected
+
+
+
+
+                                                                                                                                                                         likely, as seven out of 10 studies have their 95% confidence interval
+                                                   NA
+                                                   NA
+
+
+
+
+                                                                                                                                                                         below zero (see Fig. 4). Only four out of 10 studies have an expected
+                                                                                                                                                                         reduction of the GDS outcome of four or more points (GDS outcome
+                      dcorrectede
+
+                                    Pre-post
+
+
+
+
+                                                                                                                                                                         range is [0,30]). The other six studies show a reduction of zero to two
+                                                                                                                                                                         points. Even though the reduction is significant, it might not be clini-
+                                                   ?
+                                                   ?
+
+
+
+
+                                                                                                                                                                         cally relevant. Only a small to medium reduction in the GDS score can
+                                                                                                                                                                         be expected based on this plot. There is no clear reduction for CES-D
+                                                    < .05
+                                                   .028
+
+
+
+
+                                                                                                                                                                         and CSDD scores (see Table 2). For the other results there are not en-
+                      pd
+
+
+
+
+                                                                                                                                                                         ough similar outcomes measures to plot a comparison.
+                                                                                                                                                                             Stress. In 19 different studies, stress was an outcome measure (see
+                                                                                                                                                                         Table 2). In 18 studies, stress significantly decreased due to laughter-
+                                                                                                                                                                         inducing therapy. Stress was measured subjectively as perceived stress
+                                                                                                                                                                         or objectively as a cortisol level. The average effect size of all studies is:
+                                    control
+
+
+
+
+                                                                                                                                                                         ddppc2 = 0.58 (dKorr = 0.60). The average effect size for randomized
+                                                   NA
+                                                   NA
+
+
+
+
+                                                                                                                                                                         controlled trials only: ddppc2 = 0.51 (dKorr = 0.56). We could not as-
+                                                                                                                                                                         certain the difference in effect sizes between humorous and non-hu-
+                                                                                                                                                                         morous therapies, as there were only non-humorous therapies for this
+                                    intervention
+
+
+
+
+                                                                                                                                                                         outcome measure. The average effect size for non-humorous therapies
+                      Follow-up
+
+
+
+
+                                                                                                                                                                         only: ddppc2 = 0.66 (dKorr = 0.55).
+                                                                                                                                                                             Next, we looked at the possible ‘replication’ of stress outcomes. The
+                                                   NA
+                                                   NA
+
+
+
+
+                                                                                                                                                                         confidence intervals of the perceived stress measures show evidence of
+                                                                                                                                                                         a reduction in stress (see Table 2). The upper bounds of four out of five
+                                                                                                                                                                         studies stay below zero, but because they are different measures we
+                                                                                                                                                                         cannot conclude replicability of these results. The mean differences for
+                                                                                                                                                                         cortisol measurements indicate there is no evidence that laughter-in-
+                                    control
+
+
+
+
+                                                                                                                                                                         ducing therapy will be beneficial for cortisol (see Fig. 5). The majority
+                                                                                                                                                                         of mean differences (6/7) show a positive (statistically significant) ef-
+                                                   ?
+                                                   ?
+
+
+
+
+                                                                                                                                                                         fect, but the effects are between zero and negative two, and the upper
+                                                                                                                                                                         bound of the confidence intervals cross zero in all cases. Although most
+                                                                                                                                                                         studies report statistically significant reductions in cortisol levels, these
+                                    intervention
+
+
+
+
+                                                                                                                                                                         differences are unlikely to be of meaningful clinical benefit.
+                      Post-test
+
+
+
+
+                                                                                                                                                                             Anxiety. In 15 different studies, anxiety was an outcome measure
+                                                                          For RCT's mean diff at post-test, other designs difference between mean diff pre-post.
+
+
+
+
+                                                                                                                                                                         (see Table 3). In 14 studies, anxiety significantly decreased after
+                                                   ?
+                                                   ?
+
+
+
+
+                                                                                                                                                                         laughter-inducing therapy. The average effect size for all studies is:
+                                                                                                                                                                         ddppc2 = 0.81 (dKorr = 0.92) and for randomized controlled trials:
+                                                                                                                                                                         ddppc2 = 0.98 (dKorr = 1.04). A further distinction between humorous
+                                                                                                                                                                         and non-humorous therapies could be made. The average effect size for
+                                                                                                                                                                         humorous therapies is: ddppc2 = 0.51 (dKorr = 0.53) and for non-hu-
+                                    control
+
+
+
+
+                                                                                                                                                                         morous therapies is: ddppc2 = 1.00 (dKorr = 1.19). Similarly, as for the
+                                                   ?
+                                                   ?
+
+
+
+                                                                          Therapy type: H = Humor, NH = non-humor, ? = unknown.
+
+
+
+
+                                                                                                                                                                         studies with depression as an outcome, the non-humorous studies have
+                                                                          # = t-test post-test; * = ANCOVA or ANOVA interaction.
+
+
+
+
+                                                                                                                                                                         an effect size twice as large as the humorous studies.
+                                                                                                                                                                             The possible replication of anxiety outcomes is plotted in Fig. 6. The
+                                                                                                                                                                         results are inconclusive. All mean differences show a positive effect, but
+                                    intervention
+
+
+
+
+                                                                                                                                                                         only two upper bounds of the confidence intervals stay below zero.
+                                                                          Unusual results, but not technically impossible.
+                      Pre-test
+
+
+
+
+                                                                                                                                                                         Again, the vote counting does not translate to the analysis of the mean
+                                                                                                                                                                         differences.
+                                                   ?
+                                                   ?
+                      Rc
+
+
+
+
+                                                   –
+                                                   –
+
+
+
+
+                                                                                                                                                                         3.4.2. Subgroup 2: elderly people
+                                                                          Two different populations tested.
+                                                                          ∼ = dppc2, § = dKorr, & = dCohen.
+                      Tb
+
+
+
+
+                                                                                                                                                                             In 21 different studies, a positive effect of laughter or humor on the
+                                                   ?
+                                                   ?
+
+
+
+
+                                                                                                                                                                         mental and physical health of the elderly was found. Most studies
+                                                                          and Brodaty et al. (2014)..
+                                                                          and Ko and Youn (2011)..
+                                                                          + = RCT, - = non-RCT.
+
+
+
+
+                                                                                                                                                                         classified ‘elderly’ as 65 years or older (Bains et al., 2014; Brodaty et al.,
+                      Oa
+
+
+
+
+                                                                                                                                                                         2014; Cha and Hong, 2013; Hsieh et al., 2015; Jung et al., 2009; Kim
+                                                   ?
+                                                   ?
+
+
+
+
+                                                                                                                                                                         and Lee, 2012; Ko and Youn, 2011; Lee and Eun, 2011; Lee et al., 2013;
+                                                   Lee & Young (2011)
+Table 1 (continued)
+
+
+
+
+                                                                                                                                                                         Park, 2013; Song et al., 2013; Tse et al., 2010; Walter et al., 2007),
+                                                   Yu & Kim (2009)
+
+
+
+
+                                                                                                                                                                         some studies as 60 years or older (George and Jacob, 2014; Hirosaki
+                                                                          Outcome.
+
+
+
+
+                                                                                                                                                                         et al., 2013; Konradt et al., 2013; Lee and Sohn, 2010, Shahidi et al.,
+                                                                                                                                                                         2011), one study in this subgroup studied middle-aged women between
+                      Study
+
+
+
+
+                                                                                                                                                                         40 and 60 years old (Cha and Hong, 2013), and two studies had un-
+                                                                        h
+                                                                        d
+                                                                                b
+
+
+
+
+                                                                        g
+                                                                        a
+
+
+
+
+                                                                        e
+
+
+
+
+                                                                                                                                                                         specified samples (Lee and Young, 2011; Song et al., 2011). In general,
+                                                                        c
+
+
+
+
+                                                                        f
+
+
+
+
+                                                                        i
+
+                                                                        j
+
+
+
+
+                                                                                                                                                                   478
+C.N. van der Wal and R.N. Kok                                                                                               Social Science & Medicine 232 (2019) 473–488
+
+
+
+
+                                                                     Fig. 2. Flow diagram.
+
+
+reported effects were: improved sleep quality, improved mood, in-                      improves depression in the elderly (eight out of 11 studies). Next, Table 1
+creased life satisfaction, decreased depression and decreased pain. For                shows average effect sizes for humorous versus non-humorous therapies.
+most of these outcome measures, there are between one and three                        For humorous therapies, the average effect size is: ddppc2 = 0.79
+studies that investigated the effect. We chose to focus on the three most              (dKorr = 0.73), while for non-humorous therapies it is: ddppc2 = 0.53
+common outcome measures: stress, depression, and anxiety.                              (dKorr = 0.52). The positive effect of laughter-inducing therapy on depres-
+    Depression. Eight different studies reported that laughter-inducing                sion in the elderly and the larger effect size for non-humorous therapies are
+therapy significantly decreased depression in the elderly; two used ‘spon-             in accordance with the results for all studies and populations in subgroup 1.
+taneous’ (humorous) laughter, three used ‘simulated’ (non-humorous)                        Stress. The effect of laughter on cortisol is mixed. One study reported
+laughter and three are unknown. (George and Jacob, 2014; Hsieh et al.,                 decreased cortisol in the elderly, which is reported to be beneficial for
+2015; Jung et al., 2009; Ko and Youn, 2011; Konradt et al., 2013; Lee and              memory (Bains et al., 2014) versus two studies that did not (Cha and
+Eun, 2011; Lee et al., 2013; Lee and Young, 2011, Shahidi et al., 2011). In            Hong, 2013; Hsieh et al., 2015). This is in accordance with the incon-
+three studies, humor therapy did not have a significant effect on depression           clusive cortisol results over all studies in subgroup 1.
+(Hirosaki et al., 2013; Low et al., 2013, 2014; Park, 2013). Two of these                  Anxiety. Only one study determined laughter-inducing therapy to
+studies are the largest studies in this review (Low et al., 2013, 2014). Based         have no effect on anxiety in the elderly (Low et al., 2014). No com-
+on vote-counting only, most studies show that laughter-inducing therapy                parison could be made with other studies.
+
+
+                                                                                 479
+      Table 2
+      Effect sizes and mean differences for studies with stress as outcome.
+
+       Study                         Oa                     Tb   Rc   Pre-test                                          Post-test                                     pd                     dcorrectede   Mean difference [95% CI]f
+
+                                                                      intervention             control                  intervention             control                                     Pre-Post
+
+       Kim et al. (2009)             BEPSI                  NH +      9.45 ± 2.19 (n = 31)     8.93 ± 2.28 (n = 29)     7.77 ± 1.86 (n = 31)     9.28 ± 1.89          < .01∗                 0.905∼        −0.03 [-2.47, −0.55]
+                                                                                                                                                 (n = 29)                                    1.038§
+                                                                                                                                                                                 ∗
+                                                                                                                                                                                                                                         C.N. van der Wal and R.N. Kok
+
+
+
+
+       Nagendra et al. (2007)        PSS                    NH +      17.79 ± 6.89 (n = 61)    19.33 ± 5.04 (n = 57)    15.80 ± 5.28 (n = 61)    18.14 ± 5.78         < .05                  0.132∼        −2.34 [-4.37, −0.31]
+                                                                                                                                                 (n = 57)                                    0.17§
+                                                                                                                                                                                     #
+       Song et al. (2011, 2013)      POMS scale             ?    –    2.28 ± 1.21 (n = 24)     1.43 ± 0.78 (n = 24)     1.22 ± 0.73 (n = 24)     1.45 ± 0.77          < .001                 1.055∼        −1.08 [-1.66, −0.50]
+                                                                                                                                                 (n = 24)                                    1.132§
+       Farifeth et al. (2014)        QSC-R23                NH +      8.9 ± 4.4 (n = 23)       8.5 ± 3.8 (n = 14)       6.1 ± 4.2 (n = 23)       8.4 ± 4.4 (n = 14)   .03#                   0.64∼         −2.3 [-5.02, 0.42]
+                                                                                                                                                                                             0.633§
+       Choi et al. (2010)            VAS                    NH –      4.8 ± 2.82 (n = 20)      4.83 ± 2.83 (n = 20)     2.95 ± 1.88 (n = 20)     4.35 ± 2.72          .02∗                   1.905∼        −2.33 [-3.84, −0.82]
+                                                                                                                                                 (n = 20)                                    1.6§
+                                                                                                                                                                             ∗
+       Jung and Park (2012)          VAS                    ?    –    71.84 ± 14.13 (n = 38)   ?                        50.26 ± 15.68 (n = 38)   ?                    .000                   ?             ?
+       Chuchuen et al. (2015)        SPST-60                ?    –    ? (n = 20)               ? (n = 20)               ? (n = 20)               ? (n = 20)            > .05∗                ?             ?
+       Chung (2011)                  ?                      ?    ?    ? (n = 20)               ? (n = 20)               ? (n = 20)               ? (n = 20)           .019∗                  ?             ?
+       Lee and Ji (2011)             STAI                   NH   –    ?                        ?                        2 ± 0.47 (n = 53)        ?                     > .05∗                ?             ?
+                                                                                                                                                                       < .001∗
+       Mesidor (2009)                PSS                    H    –    ? (n = 30)               ?                        ? (n = 30)               ?                    ?                      ?             ?
+       Park et al. (2007)            VAS                    ?    +    ? (n = 11)               ? (n = 18)               ? (n = 11)               ? (n = 18)            < .05∗                ?             ?
+       Bennett et al. (2003)         SACL                   H    –    ?                        ?                        ?                        ?                    .008∗                  ?             ?
+       Jung and Park (2012)          ?                      ?    –    ? (n = 38)               ?                        ? (n = 38)               ?                    ?                      ?             ?
+       Koo and Kim (2013)            ?                      ?    ?    ?                        ?                        ?                        ?                     < .05∗                ?             ?
+       Szabo (2003)                  SEES                   H    –    ? (n = 39)               ? (n = 39)               ? (n = 39)               ? (n = 39)            < .001#               ?             ?
+       Oh et al. (2011)              SRS                    ?    ?    ? (n = 18)               ? (n = 17)               ? (n = 18)               ? (n = 17)            > .05∗                ?             ?
+       Kim et al. (2012)             Stress coping          ?    ?    ? (n = 11)               ? (n = 10)               ? (n = 11)               ? (n = 10)           ?                      ?             ?
+
+
+
+
+480
+       Chang et al. (2013)           Salivary cortisol      NH   +    48.35 ± 12.53 (n = 34)   36.37 ± 14.53 (n = 33)   38.51 ± 13.13 (n = 34)   35.87 ± 14.01        .058#                  0.686∼        −0.88 [-7.47, 5.71]
+                                                                                                                                                 (n = 33)                                    0.689§
+       Cha and Hong (2013)           cortisol               NH –      10.1 ± 4 (n = 27)        10.3 ± 6.2 (n = 27)      8.6 ± 3.8 (n = 27)       9.6 ± 4.4 (n = 27)   .158∗                  0.153∼        −0.8 [-3.02, 1.42]
+                                                                                                                                                                                             0.205§
+       Choi et al. (2010)            Serum cortisol         NH –      13.51 ± 9.89 (n = 20)    10.88 ± 6.94 (n = 20)    12.56 ± 9.37 (n = 20)    11.71 ± 6 (n = 20)   .498∗                  0.207∼        −1.78 [-6,72, 3,16]
+                                                                                                                                                                                             0.2§
+       Han et al. (2011)             Serum cortisol         NH –      7.86 ± 3.46 (n = 23)     7.97 ± 3.01 (n = 17)     6.2 ± 2.75 (n = 23)      6.63 ± 2.53          .613∗                  0.097∼        −0.32 [-1.99, 1.35]
+                                                                                                                                                 (n = 17)                                    0.128§
+                                                                                                                                                                             ∗           ∗
+       Hsieh et al. (2015)           Salivary cortisol      NH –      0.24 ± 0.19 (n = 32)     0.19 ± 0.2 (n = 30)      0.18 ± 0.16 (n = 32)     0.27 ± 0.13          .009 , .003            0.715∼        −0.14 [-0.21, −0.07]
+                                                                                                                                                 (n = 30)                                    0.874§
+       Nagendra et al. (2007)        Salivary cortisol      NH +      0.25 ± 0.14 (n = 32)     0.24 ± 0.16 (n = 15)     0.18 ± 0.11 (n = 32)     0.20 ± 0.12          < .001∗                0.204∼        −0.01 [-0.08, 0.06]
+                                                                                                                                                 (n = 15)                                    0.245§
+       Oh et al. (2011)              Serum cortisol         ?  ?      ? (n = 18)               ? (n = 18)               ? (n = 17)               ? (n = 17)            < .05∗                ?             ?
+       Park et al. (2007)            Serum cortisol         ?  +      ? (n = 11)               ? (n = 18)               ? (n = 11)               ? (n = 18)            > .05∗                ?             ?
+       Shin et al. (2011)            Breast milk cortisol   NH –      22.85 ± 16.57 (n = 33)   22.41 ± 12.07 (n = 34)   16.14 ± 10.19 (n = 33)   19.3 ± 14.56         .601∗, .021∗           0.247∼        −3.6 [-9.68, 2.48]
+                                                                                                                                                 (n = 34)                                    0.282§
+
+        a
+          Outcome.
+        b
+          Therapy type: H = Humor, NH = non-humor, ? = unknown.
+        c
+          + = RCT, - = non-RCT.
+        d
+          # = t-test post-test; * = ANCOVA or ANOVA interaction.
+        e
+          ∼ = dppc2, § = dKorr.
+        f
+          For RCT's mean diff at post-test, other designs difference between mean diff pre-post.
+                                                                                                                                                                                                                                       Social Science & Medicine 232 (2019) 473–488
+      Table 3
+      Effect sizes and mean differences for studies with anxiety as outcome.
+
+       Study                                          Oa                         Tb                Rc                  Pre-test                               Post-test                        Follow-up
+
+                                                                                                                       intervention                           control                          intervention
+
+       Cai et al. (2014)                              STAI                       H                 +                   45.2 ± 4.1(n = 15)                     43.8 ± 6(n = 15)                 40.6 ± 3.6(n = 15)
+       Park et al. (2013)                             STAI                       NH                –                   44.47 ± 8.06(n = 17)                   44.05 ± 10.07(n = 20)            36.17 ± 7.58(n = 17)
+                                                                                                                                                                                                                         C.N. van der Wal and R.N. Kok
+
+
+
+
+       Szabo et al. (2005)                            STAI                       H                 –                   35.8 ± 4.5(n = 20)                     38.2 ± 9.5(n = 20)               33 ± 5(n = 20)
+       You and Choi (2012)                            STAI                       NH                –                   56.53 ± 15.88(n = 17)                  60.19 ± 11.38(n = 16)            41.41 ± 9.1(n = 17)
+       Jung and Park (2012)                           STAI                       ?                 –                   46.92 ± 8.96(n = 38)                   ?(n = 38)                        39.66 ± 8.02(n = 38)
+       Han et al. (2011)                              STAI                       NH                –                   43.47 ± 11.99(n = 23)                  48.82 ± 10.03(n = 17)            34.39 ± 12.63(n = 23)
+       Chung (2011)                                   STAI                       ?                 –                   ?(n = 20)                              ?(n = 20)                        ?(n = 20)
+       Szabo (2003)                                   STAI                       H                 –                   ?(n = 39)                              ?(n = 39)                        ?(n = 39)
+       Yu and Kim (2009)                              STAI                       ?                 –                   ?                                      ?                                ?
+       Yazdani et al. (2014)                          GHQ                        NH                –                   7.1 ± 5.3(n = 19)                      6.1 ± 4.3(n = 19)                3.7 ± 3.19(n = 19)
+       Kim et al. (2009)                              HAD                        NH                +                   7.9 ± 3.27(n = 31)                     7.24 ± 2.81(n = 29)              6.16 ± 2.63(n = 31)
+       Kim and Lee (2012)                             MHS                        NH                +                   3.13 ± 0.59(n = 10)                    3.14 ± 0.6(n = 10)               1.63 ± 0.61(n = 10)
+       Lee and Sohn (2010)                            SCL-90                     H                 –                   1.3 ± 0.45(n = 15)                     1.5 ± 0.39(n = 16)               1.6 ± 0.59(n = 15)
+       Low et al. (2013)                              BEAM                       H                 +                   43.6 ± 93.8(n = 209)                   35.2 ± 92(n = 189)               30.1 ± 73(n = 209)
+       Park (2010)                                    SCL-90                     H                 –                   48.8 ± 10.33(n = 25)                   NA                               43.2 ± 9.07(n = 25)
+
+
+       Study                             pd                            dcorrectede                      dcorrected                    Mean difference   Pre-Post              Pre-flw-up
+                                                                                                                                      [95% CI]f
+                                         control                       intervention                     control
+
+       Cai et al. (2014)                 43.8 ± 5.1(n = 15)            NA                               NA                             < .005∗          0.886∼0.997§          NA             −2.6 [-5.80, 0.60]
+       Park et al. (2013)                43.55 ± 11.22(n = 20)         NA                               NA                            .002∗             0.841∼0.804§          NA             −7.8 [-13.98, −1.63]
+
+
+
+
+481
+       Szabo et al. (2005)               36.3 ± 9.9(n = 20)            NA                               NA                             < .02∗           0.107∼0.085§          NA             −0.9 [-5.82, 4.02]
+       You and Choi (2012)               59.13 ± 8.87(n = 16)          NA                               NA                            .001∗             1.004∼1.708§          NA             −14.06 [-23.56, −4.56]
+       Jung and Park (2012)              ?(n = 38)                     NA                               NA                            .000#             ?                     NA             ?
+       Han et al. (2011)                 44.53 ± 0.12(n = 17)          NA                               NA                            .006#             0.424∼0.578§          NA             −4.79 [-10.02, 0.44]
+       Chung (2011)                      ?(n = 20)                     NA                               NA                            .046#             ?                     NA             ?
+       Szabo (2003)                      ?(n = 39)                     NA                               NA                             < .01∗           ?                     NA             ?
+       Yu and Kim (2009)                 ?                             NA                               NA                            .046#             ?                     NA             ?
+       Yazdani et al. (2014)             6.8 ± 4.5(n = 19)             4.1 ± 4.1(n = 19)                6.9 ± 5.4(n = 19)             .04#, .02#        0.843∼1.002§          0.782∼0.791§   −4.1 [-6.61, −1.59]
+       Kim et al. (2009)                 6.83 ± 3.07(n = 29)           NA                               NA                            .04#              0.433∼0.451§          NA             −0.67 [-2.14, 0.80]
+       Kim and Lee (2012)                3.14 ± 0.54(n = 10)           NA                               NA                             < .001#          2.481∼2.604§          NA             −1.51 [-2.02, −1]
+       Lee and Sohn (2010)               1.4 ± 0.34(n = 16)            NA                               NA                            .475#             0.943∼0.895§          NA             0.4 [0.05, 0.75]
+       Low et al. (2013)                 32.5 ± 70.2(n = 189)          14.2 ± 45.8(n = 209)             16.7 ± 56.8(n = 189)           < .001#, .414∗   0.116∼0.124§          0.117∼0.139§   −2.4 [-16.65, 11.85]
+       Park (2010)                       NA                            NA                               NA                            .000#             ?                     NA             ?
+
+        a
+          Outcome.
+        b
+          Therapy type: H = Humor, NH = non-humor, ? = unknown.
+        c
+          + = RCT, - = non-RCT.
+        d
+          # = t-test post-test; * = ANCOVA or ANOVA interaction.
+        e
+          ∼ = dppc2, § = dKorr.
+        f
+          For RCT's mean diff at post-test, other designs difference between mean diff pre-post.
+                                                                                                                                                                                                                       Social Science & Medicine 232 (2019) 473–488
+C.N. van der Wal and R.N. Kok                                                                                          Social Science & Medicine 232 (2019) 473–488
+
+
+
+
+                                       Fig. 3. Mean differences in depression (BDI) with 95% confidence intervals.
+
+
+
+
+                                       Fig. 4. Mean differences in depression (GDS) with 95% confidence intervals.
+
+
+3.4.3. Subgroup 3: other important populations and outcome measures               et al., 2013), but no effect on immunity was found in Cho and Oh
+    Cancer patients. Eight studies reported that laughter therapy had a           (2011). Improvement of mood and perceived stress in cancer patients
+significant positive effect on the mental and physical health of cancer           seems convincing; with three out of four studies being a RCT and half of
+patients. More specifically, laughter therapy decreased perceived stress          the criteria show mostly a low risk of bias versus an unclear risk of bias
+and improved mood (Choi et al., 2010; Farifeth et al., 2014; Kim et al.,          in the other half. For pain and immunological response, no clear in-
+2009, 2015). Laughter therapy also decreased anxiety (You and Choi,               dication can be given at this point.
+2012; Han et al., 2011; Kim et al., 2009). Mixed results were found for               Healthy adults. Thirteen studies reported a positive effect of laughter
+pain and immunological response. Laughter therapy decreased pain in               inducing-therapy on mental, social or physical health in (healthy)
+one study (You and Choi, 2012), but not in another one (Choi et al.,              adults. Seven of these studies used ‘spontaneous’ laughter (Bennett
+2010). The immunological response was improved in one study (Sakai                et al., 2003; Berk et al., 2014; Buchowski et al., 2007; Lowis, 1997; Lee
+
+
+
+
+                                        Fig. 5. Mean differences in stress (cortisol) with 95% confidence intervals.
+
+
+                                                                            482
+C.N. van der Wal and R.N. Kok                                                                                          Social Science & Medicine 232 (2019) 473–488
+
+
+
+
+                                         Fig. 6. Mean differences in anxiety (STAI) with 95% confidence intervals.
+
+
+and Ji, 2011; Park, 2010; Szabo, 2003; Szabo et al., 2005), three studies          chronic migraines (Sahai-Srivastava et al., 2014). The relationship be-
+used ‘simulated’ laughter (Nagendra et al., 2007; Wagner et al., 2014;             tween laughter intensity and pain in rheumatoid women has also been
+Yazdani et al., 2014) and two studies were unclear (Jung and Park,                 investigated, but no results are reported in the article (Herschenhorn,
+2012; Oh et al., 2011). Findings report that laughter or humor can re-             1995). Again, most of these findings are unconvincing due to the high
+duce stress and increase “Natural Killer cell activity” (Bennett et al.,           risk of bias or small sample size.
+2003), improve mental health (Park, 2010; Yazdani et al., 2014), in-                   Female health and wellbeing: postpartum stress & infertility. Three
+crease coping humor (Lowis, 1997), have EEG correlates in beta and                 studies reported that laughter therapy can decreases infertility stress
+gamma bands (Berk et al., 2014), increase energy expenditure, activate             and anxiety and increases laughter (Jung and Park, 2012), improve the
+abdominal and back-lifting muscles (Buchowski et al., 2007; Wagner                 immunoresponse in postpartum women (Ryu et al., 2015) and decrease
+et al., 2014) and improve mood and reduce anxiety or reduce stress                 fatigue and serum cortisol levels in breastfeeding postpartum women
+(Szabo, 2003; Szabo et al., 2005; Jung and Park, 2012; Lee and Ji, 2011;           (Shin et al., 2011). These studies are at high or unclear risk of bias and
+Nagendra et al., 2007). Although Oh et al. (2011) found laughter                   are therefore not very convincing.
+therapy can decrease serum cortisol, there was no effect on coping and
+stress response in their study. The positive findings on stress reduction          3.5. Results summary systematic review
+and energy expenditure can be convincing, given they come from lab
+studies and have low risk of bias; however, these studies used small                   In conclusion, there is a reasonably convincing trend indicating
+sample sizes. The other results are hampered by medium to high risk of             ‘simulated’ (non-humorous) laughter having a more positive effect on
+bias, mainly coming from non-randomization. Three studies determined               depression and anxiety compared to ‘spontaneous’ (humorous)
+the effect of humor on employees and found it can increase self-efficacy           laughter. This is based on effect sizes twice as large for ‘simulated’
+in employees (Beckman et al., 2007), increase enjoyment at work and                laughter than ‘spontaneous’ laughter-inducing therapies. Both for sub-
+reduces employees' stress levels (Chenoweth et al., 2014) or increase              group 1 (all populations), as well as in subgroup 2 (the elderly).
+positive mood and reduce blood pressure (Nagendra et al., 2007). These             Furthermore, laughter-inducing therapies seem to improve depression,
+results are not very convincing because they either lack a control group           and perceived stress. This is based on the replication of a decrease in
+(Beckman et al., 2007), had a high drop-out rate (Chenoweth et al.,                depression (measured with GDS) and perceived stress (measured with
+2014) or found no significant changes in stress with a stronger study              differing instruments). The majority of the lower bounds of these con-
+design (Nagendra et al., 2007).                                                    fidence intervals stay below zero, indicating a positive effect, though
+    Children and teenagers. Four studies reported that laughter sig-               this may not be clinically relevant. For cortisol levels, the results remain
+nificantly improved the social health of children and teenagers. More              inconclusive. Finally, laughter-inducing therapy also seems to improve
+specifically, laughter improved social support and life satisfaction (Kim          mood, perceived stress and depression in cancer patients, infertile
+et al., 2012), improved self-efficacy and social competence (Koo, 2010),           women, adults and children. This conclusion should be interpreted with
+reduced stress and depression (Koo and Kim, 2013), and self-esteem                 caution, as the systematic review included a high number of low quality
+and coping skills (Choi and Cho, 2011) of children and teenagers. For              studies (no control, small N or no results in the article due to conference
+all four studies it is unknown what type of laughter was used. These               abstract) and studies with a high risk of bias. Therefore, although a
+results should be interpreted with caution due to the unclear risk of bias         summary of these studies suggests an overall positive effect of these
+in three studies and the small sample size and non-randomization in the            therapies, the methodological shortcomings of these studies make it
+other study.                                                                       hard to critically interpret the positive results. As most of the included
+    Physical health: pain. Nine studies determined the effect of laughter-         studies in the systematic review used nonrandomized study designs,
+inducing therapy on pain. (Choi et al., 2010; Herschenhorn, 1995;                  had very small sample sizes or were otherwise at high risk of bias, many
+Kessler et al., 2010, 2012; Kim et al., 2010; Ko and Youn, 2011; Lee and           of these positive results could be spurious findings or other statistical
+Eun, 2011; Tse et al., 2010; You and Choi, 2012; Yu and Kim, 2009). Six            artefacts such as regression to the mean or nonspecific factors.
+out of nine studies reported a decrease of pain after laughter-inducing                As a practical significance, laughter-inducing therapies seem to be
+therapy. Moreover, studies reported that laughter can improve fatigue              applicable in a wide range of settings and for many different popula-
+in patients with arthrosis (Kim et al., 2010) or decrease anxiety, de-             tions, including severe or terminally ill, disabled, healthy, employees,
+pression, pulse rate and blood pressure in military patients with low              elderly, adults and children. Moreover, there are almost no contra-
+back pain (Yu and Kim, 2009). One study did not find significant effects           indications, which makes it safe for many people to try. It seems to be
+on quality of life, headache, fatigue, or general health in females with           feasible for practitioners to teach laughter-inducing therapies after
+
+                                                                             483
+C.N. van der Wal and R.N. Kok                                                                                             Social Science & Medicine 232 (2019) 473–488
+
+
+Table 4
+Meta-analysis results.
+
+  Study                                 N           g             95% CI of g               p                 Q (df)           I2            T2              pbetween
+
+  All studies
+  Quasi-experimental studies            20          0.72          0.49, 0.96                < .001            86 (19)          78            0.28
+  Randomized controlled trials          9           0.50          0.15, 0.85                < .01             22 (8)           63            0.08
+                                                                                                                                                             0.30
+  Type of laughter therapy
+  Randomized controlled trials
+    No humor                            5           0.62          0.17, 1.04                < 0.01            18 (4)           77            0.24
+    Humor                               3           0.33          −0.17, 0.83               0.40              2 (2)            0             0.00
+                                                                                                                                                             0.46
+  Quasi-experimental studies
+   No humor                             18          0.83          0.56, 1.09                < 0.001           69 (17)          75            0.27
+   Humor                                2           0.05          −0.68, 0.79               0.89              0 (1)            0             0.00
+                                                                                                                                                             0.05
+  Mental health outcomes
+  Randomized controlled trials
+  All depression outcomes               7           0.48          0.21, 0.75                < 0.001           14 (6)           55            0.06
+  Validated depression outcomesa        5           0.65          0.27, 1.04                0.001             7 (4)            43            0.08
+  All anxiety outcomes                  3           1.05          −0.10, 2.21               0.07              17 (2)           89            0.89
+  Quasi-experimental studies
+  All depression outcomes               15          0.74          0.43, 1.06                < 0.001           66 (14)          79            0.29
+  Validated depression outcomesb        15          0.75          0.45, 1.06                < 0.001           62 (14)          78            0.27
+  All anxiety outcomes                  5           0.59          −0.11, 1.29               < 0.001           23 (4)           83            0.52
+
+  a
+      BDI, GDS, MHS-depression.
+  b
+      BDI, BDI-II, CES-D, GDS, HADS-depression, MHS-depression, POMS-depression, SCL-90-depression.
+
+
+following a laughter teacher training and when experienced in giving                  available to pool effect sizes for stress-specific or quality of life out-
+group therapy or other type of group sessions (e.g. improvisation,                    comes.
+singing, dancing, sports, yoga, etc.) as the group dynamics seem to be                    Results are presented for depression and anxiety outcomes for all
+important to stimulate and manage.                                                    types of laughter-inducing therapies. Randomized versus quasi-experi-
+                                                                                      mental studies will be compared and integrated with the results found
+3.6. Meta-analysis                                                                    in the systematic review (qualitative synthesis). See Figs. 7 and 8 for
+                                                                                      forest plots of these results and Table 4 for detailed quantitative results.
+    In total, 29 studies (Flow diagram 2) reported sufficient informa-
+tion, such as outcome statistics and number of participants, to be eli-               3.6.1. Depression and anxiety outcomes for all types of laughter-inducing
+gible for the meta-analysis, with a total number of n = 1986 partici-                 therapy
+pants (n = 976 in the intervention group and 1010 in the control group;                   Randomized controlled trials. Seven comparisons from randomized
+on average n = 68 participants per study, range n = [20, 398]). Of                    controlled trials were available for combined depression outcomes. The
+these, a total of n = 894 participants were available from randomized                 mean depression effect size for randomized studies was g = 0.48 (95%
+controlled trial designs (n = 430 in the intervention group and n = 464               CI = 0.21, 0.75; I2 = 55, T2 = 0.06), which increased slightly when
+in the control group).                                                                considering only validated measures (g = 0.65, 95% CI = 0.27, 0.04).
+    Of all mental health outcomes, depression, anxiety, and stress were               Heterogeneity in this subgroup analysis was medium (I2 = 43%,
+reported most often in the included studies. Depression outcomes in-                  T2 = 0.08, see Fig. 7). A separate analysis for all anxiety outcomes, had
+cluded both validated and commonly accepted measures of depression                    only 3 comparisons available, yielding g = 1.05 (95% CI = −0.10,
+(e.g., BDI and GDS), but also ad-hoc self-report measures. We therefore               2.21) with high heterogeneity (I2 = 89%, T2 = 0.89, see Table 4).
+report depressions outcomes both at a pooled level, and as a subgroup                     Quasi-experimental studies. For quasi-experimental studies 15 com-
+present results only from validated measures (see Table 4). For anxiety               parisons were available, yielding a combined depression effect size of
+outcomes, too few validated measures were used to make this distinc-                  g = 0.74 (95% CI = 0.43, 1.06). As these studies included mostly va-
+tion. Too few studies - randomized or quasi-experimental - were                       lidated measure, this result was relatively robust when we calculated
+
+
+
+
+                                                Fig. 7. Forest plot of RCT studies with depression as outcome.
+
+
+                                                                                484
+C.N. van der Wal and R.N. Kok                                                                                           Social Science & Medicine 232 (2019) 473–488
+
+
+
+
+                                        Fig. 8. Forest plot of quasi-experimental studies with depression as outcome.
+
+
+effect sizes for depression as for validated outcomes g = 0.75 (95%                a positive image, while taking sample sizes, effect sizes and mean dif-
+CI = 0.45, 1.06) Heterogeneity was high in quasi-experimental studies              ferences into account can show a different picture and provide a
+(I2 = 79%, T2 = 0.30, see Fig. 8). For all anxiety outcomes, 5 com-                meaningful context with information on clinical relevance. Therefore
+parisons were available, yielding g = 0.59 (95% CI = −0.11, 1.29),                 we included quantitative measures when reported in the article.
+again with high heterogeneity (I2 = 83%, T2 = 0.52, see Table 4).                      In this review, limitations are the low quality of studies and high
+                                                                                   risk of bias in the included studies. Many studies in the meta-analysis
+3.7. Results summary meta-analysis                                                 had a very low sample size (average n = 68) with one distinctive out-
+                                                                                   lier, a multi-site randomized controlled trial (Low et al., 2013; Low
+    The results show that overall, laughter interventions show medium              et al., 2014, n = 398). Twelve studies had 20 or fewer participants per
+to large between-group effect sizes for depression and anxiety out-                condition, and they could perhaps more accurately be described as pilot
+comes, which were the only outcomes that were reported often enough                studies unsuitable for reliable effect size estimations (Kraemer et al.,
+to be pooled meaningfully. The results are similar to those in the sys-            2006). This limits the conclusions drawn from the systematic review,
+tematic review. Although the effect sizes are comparable to, e.g., those           where generally favorable results were found; and in the meta-analytic
+found for various psychotherapeutic interventions for depression - see             results, this is reflected in the large confidence intervals around the
+e.g. (Barth et al., 2013) - this does not mean that laughter therapies are         estimated pooled effect size and the high heterogeneity. Moreover, the
+equally as effective as established therapies as these effect sizes cannot         results of the systematic review rely for the largest part on non-
+be compared directly.                                                              randomized studies. This means that the results of these studies –
+                                                                                   mostly statistically significant – could be the result of nonspecific
+                                                                                   treatment effects, spurious findings, regression to the mean or non-
+3.8. Publication bias
+                                                                                   corrected multiple testing, suboptimal analytic strategies, and all the
+                                                                                   other inherent limitations of nonrandomized studies.
+     Publication bias was assessed using Duval and Tweedie's trim and
+                                                                                       None of the included trials were pre-registered in a publicly acces-
+fill procedure. The procedure indicated considerable publication bias,
+                                                                                   sible trial registry, as required by the declaration of Helsinki and re-
+imputing 10 missing studies. This lowered the pooled effect size from
+                                                                                   commended by the ICMJE guidelines, which made it impossible to
+g = 0.47 (95% CI = 0.13, 0.81) to g = 0.28 (95% CI = 0.08, 0.53).
+                                                                                   check if outcome measures were omitted or switched. Some studies had
+However, in the presence of high heterogeneity as in this sample, the
+                                                                                   mixed therapies, which make it difficult to conclude whether the results
+trim-and-fill procedure may give unreliable results (Peters et al., 2007).
+                                                                                   found are attributable to the laughter or humor part of the therapy, or
+Additionally, both Egger's test (intercept = 3.67, p < 0.0001) and
+                                                                                   to nonspecific treatment effects. Dismantling studies could provide
+Begg and Mazumdar's test (Kendall's Tau = 0.51, p < 0.0001) were
+                                                                                   more insight into this. Moreover, a number of outliers in the meta-
+significant, also indicating publication bias. Therefore, the results of
+                                                                                   analysis reported improbably high effect sizes, which could have re-
+publication bias analysis must be interpreted with caution as they
+                                                                                   sulted in the distortion of the effect size estimates (e.g., Kim, 2010;
+warrant no conclusion to the (non)existence of publication bias.
+                                                                                   g = 4.19; however, the very small sample size (n = 24) attenuates its
+                                                                                   effects on the analyses). Conversely, the study of Low et al. (2013) in
+4. Discussion                                                                      the meta-analysis could be considered a negative outlier, as its effect
+                                                                                   size was very low but its sample size very high. Almost all pooled
+4.1. Strengths and limitations                                                     outcomes showed high heterogeneity, even in subgroup analyses. This
+                                                                                   can be explained by a large variability between studies, especially the
+    To our knowledge, this review is the first to systematically retrieve          ‘simulated’ (non-humorous) laughter studies. There were many non-
+and assess literature on laughter interventions. Systematic reviews and            English journal articles of studies performed in Asian countries, which
+meta-analysis are by necessity limited by the quality of the included              could lead to a language bias in the results, although much data could
+primary studies. We tried to overcome limitations by including quan-               be extracted from non-English papers using Google Translate. We
+titative measures in the systematic review to prevent categorizing re-             would like to suggest to make English reports available as well. Finally,
+sults as either statistically significant or not. Vote-counting could show
+
+                                                                             485
+C.N. van der Wal and R.N. Kok                                                                                           Social Science & Medicine 232 (2019) 473–488
+
+
+even though great care was put into search terms and covering the field             4.3. Theoretical and research implications
+of laughter and humor therapies, we decided to include the databases
+most commonly used for meta-analysis research of health outcomes:                       Although the evidence for laughter-inducing therapies is growing,
+WOS, EBSCO, EMBASE, and PUBMED. Additionally, there is lack of                      methodological rigor is still lacking and the quality of evidence is either
+shared vocabulary among researchers, which leads to a wide range of                 low or very low. Future research should focus on adequately powered,
+phrases, terms, and definitions used; in turn this suggests a research              pre-registered randomized controlled interventions with large samples,
+field that is yet to reach maturity.                                                longer therapy durations (e.g. 10 or more sessions over more than 5
+                                                                                    weeks) and with follow-up measurements. Also, an intervention where
+4.2. Practical implications                                                         the level or ‘dosage’ of laughter can be measured should be created.
+                                                                                    Some efforts in this direction have been made, for example, Mora-Ripoll
+    Laughter-inducing therapies could be a valuable complementary or                (2011) suggests the diaphragm electromyogram as an exact measure-
+in some cases even main therapy in different settings, but the lack of              ment of laughter. We also see possibilities for a web- or smartphone-
+high-quality studies currently preclude recommending its use in clinical            based intervention where laughter is measured with facial recognition
+practice on anything other than a complementary, patient-preference                 and voice analysis using integrated smartphone sensors. Great advances
+basis. The results of the systematic review suggest that laughter                   have been made recently in automatically recognizing (genuine)
+therapies are acceptable in a wide range of settings, and for a broad               laughter through social signals processing and face and voice recogni-
+range of patient groups; this is a good starting point for further re-              tion (Dibeklioğlu et al., 2015; Dupont et al., 2016), and this could
+search. From the included studies it can be concluded that it requires a            provide a useful measure of whether the posited positive effects of the
+trainer that can give the therapy in group sessions. The participants and           therapies are indeed mediated by laughter itself.
+staff can practice laughter on their own as well, between sessions. From                We propose that diverse laughter and humor trainers come together
+multiple studies, it also seems acceptable to use in serious or terminal            to find a consensus on what guidelines for laughter-inducing therapies
+conditions, such as cancer patients waiting for chemotherapy or term-               should be created, and whether a protocol for a ‘standard’ laughter
+inally ill patients (Farifeth et al., 2014; Kessler et al., 2010, 2012; Kim         therapy treatment can be established. Such a protocol should include
+et al., 2015). Laughter-inducing therapy can also be applied in popu-               information on which exercises should be included in training, how
+lations with reduced mobility as it can be done lying or sitting                    many sessions are needed to derive benefit, how long these sessions
+(watching humorous videos or doing laughter exercises). Especially                  should be, and other basic information. Furthermore, it is unclear what
+non-humorous laughter could be used well in elderly or cognitively                  the necessary qualification for teachers or therapists would be, and
+impaired populations, as this type does not rely on, e.g., verbal skills            what the ‘minimal’ dose per session should be. Standardization of
+such as wordplay.                                                                   treatments would make it easier to independently reproduce results and
+    Laughter has shown to produce effects on many levels: emotional,                to systematically research and improve the therapies. This can then be
+psychological, behavioral, and biological. Laughter-inducing therapies              validated in large-scale randomized controlled trials.
+show promise as an addition to main therapies or medication, and
+should be investigated further, especially as an adjunct therapy for
+somatic diseases with a psychological component such as depression or               5. Conclusions
+anxiety. Furthermore, to our knowledge, there are few imaginable
+contraindications, which makes it universally safe to practice. The so-                 The aim was to systematically estimate the efficacy or effectiveness
+cial aspect of laughing together seems to be an advantage to alleviate              of laughter-inducing therapies. This was done by conducting a sys-
+societal problems such as loneliness, bullying at schools, or aggression            tematic review and meta-analysis on the effects of ‘spontaneous’ (hu-
+in general. We can imagine the intensity and therefore effectiveness of             morous) and ‘simulated’ (non-humorous) laughter-inducing therapies
+laughter during sessions might depend on the experience of the teacher              on physical and mental health outcomes. Firstly, the systematic review
+or therapist, and group dynamics. However, more research is needed to               found there was a reasonably convincing trend indicating ‘simulated’
+establish the importance of a possible ‘therapeutic alliance’ as is com-            (non-humorous) laughter has a more positive effect on depression and
+monly measured in psychotherapeutic interventions.                                  anxiety compared to ‘spontaneous’ (humorous) laughter. This was
+    We encourage practitioners to experiment with and test laughter-                based on effect sizes twice as large for non-humorous therapies than
+inducing therapies, and suggest co-creation activities to help develop              humorous therapies. Secondly, in the systematic review as well as the
+and protocolize these therapies. For example, in elderly care homes,                meta-analysis, a similar pattern was found for the laughter-inducing
+there could be a discussion with the residents to assess their pre-                 studies and their effect on depression. Both found a positive effect on
+ferences. Our results show that humor is not necessary, and that                    depression, with similar medium effect sizes ranging between: Hedges' g
+‘laughing about nothing’ seems to work as well, so taste or sense of                [0.48, 0.65] or dppc2 [0.51, 0.58]. The systematic review also found a
+humor is not relevant, although some might initially feel embarrassed               convincing replication of depression outcomes (measured with the
+laughing about ‘nothing’ in a group.                                                GDS). Furthermore, laughter-inducing therapies seem to improve per-
+    In the context of other rising health care costs and the increasing             ceived stress. The systematic review showed that cortisol levels and
+elderly population, there is a potential for low-cost, simple interven-             pain could potentially be reduced by laughter-inducing therapy, but
+tions that can be administered by staff with minimal training.                      results remain inconclusive. Although a summary of these studies
+Unfortunately, the seemingly great potential of laughter-inducing                   suggests an overall positive effect of these therapies, the methodolo-
+therapies has not yet materialized, perhaps partly due to a lack of                 gical shortcomings of these studies make it hard to critically interpret
+evidence of effectiveness. Should effectiveness be shown, how can                   the summary positive results. The systematic review included a high
+laughter be implemented in healthcare? We recommend ‘simulated’                     number of low-quality studies (no control, small n or no results in
+(non-humorous) laughter instead of ‘spontaneous’ (humorous) laughter,               conference abstracts), and studies with a high risk of bias.
+as the systematic review shows a more consistent effect and a higher                    Future directions for this research field are: performing randomized,
+effect size for ‘simulated’ (non-humorous) laughter. Furthermore, ‘si-              pre-registered, controlled trials of some standardized form of laughter
+mulated’ laughter does not need any cognition (e.g. no necessity of                 therapy with sufficient sample sizes; ideally testing the cost-effective-
+understanding a joke or funny story) and could be performed seated or               ness of laughter-inducing therapies in clinical settings with trained
+in a hospital bed. Laughter-inducing therapies can be performed in                  staff, developing interventions where the precise ‘dosage’ of laughter
+group and private settings, preferably with a teacher experienced in                can be measured and managed and investigating the most effective (and
+group dynamics and laughter exercises.                                              minimal) number and recurrence of therapy sessions.
+
+                                                                              486
+C.N. van der Wal and R.N. Kok                                                                                                                      Social Science & Medicine 232 (2019) 473–488
+
+
+Author contributions                                                                                   Cho, E.A., Oh, H.E., 2011. Effects of laughter therapy on depression, quality of life, re-
+                                                                                                           silience and immune responses in breast cancer survivors. Journal of Korean
+                                                                                                           Academy of Nursing 41 (3), 285–293.
+    Study conception and design: NW. Acquisition of data: NW and RK.                                   Choi, J., Kim, K., Cha, S., Pyo, H., Kim, Y., 2010. Effects of laughter therapy on mood,
+Analysis and interpretation of qualitative data: NW. Analysis and in-                                      pain, and stress of mastectomy patients. Journal of Korean Clinical Nursing Research
+terpretation of quantitative data: NW and RK. Drafting of manuscript:                                      16, 83–93.
+                                                                                                       Choi, S.O., Cho, S.Y., 2011. The development and effect analysis of a laughter therapy
+NW and RK. Critical revision: NW and RK.                                                                   program to, improve the self-esteem and stress-coping skills of children using a
+                                                                                                           community children's center. Journal of Family Welfare, The Korean Association of
+Funding                                                                                                    Family Welfare 16 (16), 97–117.
+                                                                                                       Chuchuen, U., Pampiansil, P., Busarakumtragul, P., 2015. Effects of laughing training on
+                                                                                                           stress levels in Thai private office workers. J. Med. Assoc. Thail. 98, S130–S134.
+    Part of the research has been performed under the European Union's                                 Chung, H.J., 2011. The effect of laughter therapy on infertility stress and anxiety of
+Horizon 2020 research and innovation programme: Marie Sklodowska-                                          women receiving in vitro fertilization. Fertil. Steril. 96 (3), S195–S196.
+                                                                                                       Cokolic, M., Stangler Herodez, S., Sternad, S., Krebs, S., 2013. The inhibitory effect of
+Curie grant agreement No 748647. No specific other funding was ob-
+                                                                                                           laughter yoga on the increase in postprandial blood glucose in type 2 diabetic pa-
+tained for this manuscript. The authors declare no conflicts of interest,                                  tients. Diabetol. Croat. 42 (2), 54–58.
+financial or otherwise.                                                                                De La Fuente, M.M., González, C.M., 2010. Laughter therapy for chronic skeletal muscular
+                                                                                                           pain. Rev. Enfermeria (Barc., Spain) 33 (6), 43–44.
+                                                                                                       Dibeklioğlu, H., Salah, A.A., Gevers, T., 2015. Recognition of genuine smiles. IEEE Trans.
+Acknowledgements                                                                                           Multimed. 17 (3), 279–294.
+                                                                                                       Dolgoff-Kaspar, R., Baldwin, A., Johnson, M.S., Edling, N., Sethi, G.K., 2012. Effect of
+    We thank all researchers who responded to our inquiries for addi-                                      laughter yoga on mood and heart rate variability in patients awaiting organ trans-
+                                                                                                           plantation: a pilot study. Altern. Ther. Health Med. 18 (5), 61–66.
+tional information or data even if data from their studies were un-                                    Dupont, S., Çakmak, H., Curran, W., Dutoit, T., Hofmann, J., McKeown, G., et al., 2016.
+available.                                                                                                 Laughter research: a review of the ILHAIRE project. In: Toward Robotic Socially
+                                                                                                           Believable Behaving Systems-Volume I. Springer International Publishing, pp.
+                                                                                                           147–181.
+Appendix A. Supplementary data                                                                         Duval, S., Tweedie, R., 2000. Trim and fill: a simple funnel-plot–based method of testing
+                                                                                                           and adjusting for publication bias in meta-analysis. Biometrics 56 (2), 455–463.
+    Supplementary data to this article can be found online at https://                                 Egger, M., Smith, G.D., Schneider, M., Minder, C., 1997. Bias in meta-analysis detected by
+                                                                                                           a simple, graphical test. Br. Med. J. 315 (7109), 629–634.
+doi.org/10.1016/j.socscimed.2019.02.018.                                                               Ekman, P., Davidson, R.J., Friesen, W.V., 1990. The Duchenne smile: emotional expres-
+                                                                                                           sion and brain physiology: II. J. Personal. Soc. Psychol. 58 (2), 342.
+References                                                                                             Farifeth, S., Mohammadi-Aria, A., Kiamanesh, A., Mofid, B., 2014. The impact of laughter
+                                                                                                           yoga on the stress of cancer patients before chemotherapy. Iran. J. Cancer Prev. 7 (4),
+                                                                                                           179–183.
+Bains, G., Berk, L., Daher, N., Lohman, E., Petrofsky, J., Schwab, E., Deshpande, P., 2014.            Foley, E., Matheis, R., Schaefer, C., 2002. Effect of forced laughter on mood. Psychol. Rep.
+     Effectiveness of humor on short-term memory function and cortisol levels in age                       90 (1) 184-184.
+     matched elderly and diabetic subjects vs. control group (684.4). FASEB J. 28 (1                   George, J.R., Jacob, V., 2014. A study to assess the effectiveness of laughter therapy on
+     Supplement) 684-4.                                                                                    depression among elderly people in selected old age homes at mangalore.
+Barth, J., Munder, T., Gerger, H., Nüesch, E., Trelle, S., Znoj, H., et al., 2013. Comparative             International Journal of Nursing Education 6 (1), 152.
+     efficacy of seven psychotherapeutic interventions for patients with depression: a                 Gonot-Schoupinsky, F.N., Garip, G., 2018. Laughter and humour interventions for well-
+     network meta-analysis. PLoS Med. 10 (5), e1001454. https://doi.org/10.1371/                           being in older adults: a systematic review and intervention classification.
+     journal.pmed.1001454.                                                                                 Complement. Ther. Med. 38, 85–91.
+Beckman, H., Regier, N., Young, J., 2007. Effect of workplace laughter groups on personal              Han, H.J., Park, A., Kim, H.S., Moon, H., Park, Y.H., 2011. The effects of laughter therapy
+     efficacy beliefs. J. Prim. Prev. 28 (2), 167–182.                                                     on stress responses in patients with preoperative breast cancer. Journal of Korean
+Begg, C.B., Mazumdar, M., 1994. Operating Characteristics of a Rank Correlation Test for                   Oncology Nursing 11 (2), 93–100.
+     Publication Bias. Biometrics, pp. 1088–1101.                                                      Hedges, L.V., Olkin, I., 1985. Statistical Methods for Meta-Analysis. Academic Press, New
+Bennett, M.P., Zeller, J.M., Rosenberg, L., McCann, J., 2003. The effect of mirthful                       York.
+     laughter on stress and natural killer cell activity. Altern. Ther. Health Med. 9 (2), 38.         Herschenhorn, S., 1995. The Impact of Focused Laughter Therapy on Chronic Pain in
+Bennett, M.P., Lengacher, C.A., 2006. Humor and laughter may influence health. I.                          Young Women with Rheumatoid Arthritis.
+     History and background. Evid. Based Complement Altern. Med. 3 (1), 61–63.                         Higgins, J.P., Thompson, S.G., Deeks, J.J., Altman, D.G., 2003. Measuring inconsistency
+Bennett, M.P., Lengacher, C., 2009. Humor and laughter may influence health IV. humor                      in meta-analyses. Bmj 327 (7414), 557–560.
+     and immune function. Evid. Based Complement Altern. Med. 6 (2), 159–164.                          Higgins, J.P.T., Altman, D.G., Gøtzsche, P.C., Jüni, P., Moher, D., Oxman, A.D., et al.,
+Bennett, P.N., Parsons, T., Ben-Moshe, R., Weinberg, M., Neal, M., Gilbert, K., et al., 2014.              2011. The Cochrane Collaboration's tool for assessing risk of bias in randomised
+     Laughter and humor therapy in dialysis. Semin. Dial. 27 (5), 488–493. https://doi.                    trials. Br. Med. J. 343, d5928.
+     org/10.1111/sdi.12194.                                                                            Hirosaki, M., Ohira, T., Kajiura, M., Kiyama, M., Kitamura, A., Sato, S., Iso, H., 2013.
+Berk, L., Alphonso, C., Thakker, N., Nelson, B., 2014. Humor similar to meditation en-                     Effects of a laughter and exercise program on physiological and psychological health
+     hances EEG power spectral density of gamma wave band activity (31-40Hz) and                           among community-dwelling elderly in Japan: randomized controlled trial. Geriatr.
+     synchrony. FASEB (Fed. Am. Soc. Exp. Biol.) J. 28 (1).                                                Gerontol. Int. 13 (1), 152–160.
+Black, D.W., 1982. Pathological laughter: a review of the literature. J. Nerv. Ment. Dis.              Hirsch, R.D., Junglas, K., Konradt, B., Jonitz, M.F., 2010. Humor therapy in the depressed
+     170 (2), 67–71.                                                                                       elderly: results of an empirical study. Zeitschrift fur Gerontologie und Geriatrie 43
+Borenstein, M., Higgins, J., Hedges, L.V., Rothstein, H.R., 2017. Basics of meta-analysis:                 (1), 42–52.
+     I2 is not an absolute measure of heterogeneity. Res. Synth. Methods 8 (1), 5–18.                  Hsieh, C.J., Chang, C., Tsai, G., Wu, H.F., 2015. Empirical study of the influence of a
+Brodaty, H., Low, L.F., Liu, Z., Fletcher, J., Roast, J., Goodenough, B., Chenoweth, L.,                   Laughing Qigong Program on long-term care residents. Geriatr. Gerontol. Int. 15 (2),
+     2014. Successful ingredients in the SMILE study: resident, staff, and management                      165–173.
+     factors influence the effects of humor therapy in residential aged care. Am. J. Geriatr.          Jung, H.W., Youn, C.H., Cho, N.R., Lee, M.K., Lee, J.B., 2009. The effect of laughter
+     Psychiatry 22 (12), 1427–1437.                                                                        therapy on sleep in the community-dwelling elderly. Korean Journal of Family
+Buchowski, M., Majchrzak, K., Bloomqist, K., Byrne, D., Chen, K., Bachorowski, J., 2007.                   Medicine 30 (7), 511–518.
+     Energy expenditure of genuine laughter. Obes. Res. 12 A134-A134.                                  Jung, K.H., Park, S.Y., 2012. The effect of laughter program on the stress of nursing
+Cai, C., Yu, L., Rong, L., Zhong, H., 2014. Effectiveness of humor intervention for patients               college students in clinical practice. The Korean Journal of Health Service
+     with schizophrenia: a randomized controlled trial. J. Psychiatr. Res. https://doi.org/                Management 6 (1), 163–172.
+     10.1016/j.jpsychires.2014.09.010.                                                                 Kessler, A.G., Dreher, U., Mueller, M., Fischer, G., Wiedemann, G.J., 2010. Humor
+Cha, M.Y., Na, Y.K., Hong, H.S., 2012. An effect of optimism, self-esteem and depression                   therapy as a new concept in palliative care. J. Clin. Oncol. 28 (15).
+     on laughter therapy of menopausal women. Korean Journal of Women Health                           Kessler, A., Mueller, M., Dreher, U., Wiedemann, G., 2012. Humor Therapy" in palliative
+     Nursing 18 (4).                                                                                       care - a new self-contained concept. Onkologie 35 198-198.
+Cha, M.Y., Hong, H.S., 2013. Effects on the laughter score, cortisol and immunoglobulin                Kim, S.H., Kim, Y.H., Kim, H.J., Lee, S.H., Yu, S.O., 2009. The effect of laughter therapy
+     of laughter therapy in middle aged women. Journal of Korean Biological Nursing                        on depression, anxiety, and stress in patients with breast cancer undergoing radio-
+     Science 15 (4), 230–236.                                                                              therapy. Journal of Korean Oncology Nursing 9 (2), 155–162.
+Chang, C., Tsai, G., Hsieh, C.-J., 2013. Psychological, immunological and physiological                Kim, S.H.S., 2010. The effectiveness of a laughter therapy group counseling program for
+     effects of a Laughing Qigong Program (LQP) on adolescents. Complement. Ther. Med.                     anxiety, depression, and low self-esteem in mothers. Korean Journal of Child Studies
+     21 (6), 660–668. https://doi.org/10.1016/j.ctim.2013.09.004.                                          31 (2), 197–207.
+Chenoweth, L., Low, L.F., Goodenough, B., Liu, Z., Brodaty, H., Casey, A.N., et al., 2014.             Kim, K.S., Yu, J.A., Kim, J.A., Lee, Y.S., Lee, I.O., 2010. Effects of Tai-Chi exercise and
+     Potential benefits to staff from humor therapy with nursing home residents. J.                        self-help management program applying laughter therapy in patients with osteoar-
+     Gerontol. Nurs. 40 (2), 47–52.                                                                        thritis. Journal of muscle and joint health 17 (1), 68–78.
+
+
+                                                                                                 487
+C.N. van der Wal and R.N. Kok                                                                                                                     Social Science & Medicine 232 (2019) 473–488
+
+
+Kim, A.H., Choi, W.S., Park, I.J., 2012. The effects of the group Art therapy with laughing               10.1016/s1098-3015(10)65132-7. A313-A313.
+    activities on the stress-coping ability, social support and life-satisfaction level of            Park, H.W., 2010. The effect of laughter therapy program on mental health. The Korean
+    children in after-school-daycare programs. Korean Journal of Art Therapy 19 (1),                      Journal of Stress Research 18 (3), 287–294.
+    1–24.                                                                                             Park, E., 2013. Effects of visiting laughter therapy on depression and insomnia among the
+Kim, J.-A., Lee, E.H., 2012. A study on the effectiveness of a laughter therapy program for               vulnerable elderly. Journal of Korean Academy of Community Health Nursing 24 (2),
+    the mental health of the elderly. Korean journal of family welfare. Asian Oncology                    205–213.
+    Nursing 9 (2), 155–162 17(1), 85-104.                                                             Park, S.Y., Kwak, E.A., Heo, J.E., Shin, E.K., Kim, J.H., Lee, J.Y., Lee, J.H., 2013. The
+Kim, S.H., Kook, J.R., Kwon, M., Son, M.H., Ahn, S.D., Kim, Y.H., 2015. The effects of                    effects of laughter therapy on the anxiety and depression of inflammatory bowel
+    laughter therapy on mood state and self-esteem in cancer patients undergoing ra-                      disease patients. Journal of Korean Clinical Nursing Research 19 (1), 105–114.
+    diation therapy: a randomized controlled trial. J. Altern. Complement. Med. 21 (4),               Peters, J.L., Sutton, A.J., Jones, D.R., Abrams, K.R., Rushton, L., 2007. Performance of the
+    217–222.                                                                                              trim and fill method in the presence of publication bias and between-study hetero-
+Klauer, K.J., 2001. Handbuch Kognitives Training. Göttingen: Hofgrefe.                                    geneity. Stat. Med. 26, 4544–4562. https://doi.org/10.1002/sim.2889.
+Ko, H.J., Youn, C.H., 2011. Effects of laughter therapy on depression, cognition and sleep            Raja, A., Sundari, F.J., 2014. Comparison of the efficacy of laughter therapy and
+    among the community-dwelling elderly. Geriatr. Gerontol. Int. 11 (3), 267–274.                        breathing exercises on pulmonary function among smokers. Asian Journal of Nursing
+Konradt, B., Hirsch, R.D., Jonitz, M.F., Junglas, K., 2013. Evaluation of a standardized                  Education and Research 4 (1), 105.
+    humor group in a clinical setting: a feasibility study for older patients with depres-            Ryu, Kyung Hee, Shin, Hye Sook, Yang, Eun Young, 2015. Effects of laughter therapy on
+    sion. Int. J. Geriatr. Psychiatry 28 (8), 850–857.                                                    immune responses in postpartum women. J. Altern. Complement. Med. https://doi.
+Koo, J.E., 2010. The influence of the laughter gymnastic program on elementary student's                  org/10.1089/acm.2015.0053.
+    self-efficacy and social competence. Journal of Exercise Rehabilitation 6 (2), 3–12.              Sahai-Srivastava, S., Joyce, A., Christie, C.C., Ugurlu, C., Manh, C., Kimblin Licht, H.,
+Koo, N.H., Kim, H.S., 2013. The effect of laughing exercise on stress and depression in                   2014. Pilot study of laughter yoga therapy in treatment of chronic migraine.
+    teenagers. The Korean Journal of Sport 11 (4), 425–438.                                               Headache 54, 30.
+Kraemer, H.C., Mintz, J., Noda, A., Tinklenberg, J., Yesavage, J.A., 2006. Caution re-                Sakai, Y., Takayanagi, K., Ohno, M., Inose, R., Fujiwara, H., 2013. A trial of improvement
+    garding the use of pilot studies to guide power calculations for study proposals. Arch.               of immunity in cancer patients by laughter therapy. Jpn. Hosp.: the journal of the
+    Gen. Psychiatr. 63 (5), 484–489.                                                                      Japan Hospital Association (32), 53–59.
+Lee, Y.M., Sohn, J.N., 2010. The effects of laughter therapy on anger, anger expressions              Shahidi, M., Mojtahed, A., Moddabbernia, A., Mojtahed, M., Shafiabady, A., Delavar, A.,
+    and mental status after oil spill in victimized community residence. Journal of Korean                Honari, H., 2011. Laughter yoga versus group exercise program in elderly depressed
+    Academy of Psychiatric and Mental Health Nursing 19 (2), 186–195.                                     women: a randomized controlled trial. Int. J. Geriatr. Psychiatry 26 (3), 322–327.
+Lee, K.I., Eun, Y., 2011. Effect of laugher therapy on pain, depression and sleep with                    https://doi.org/10.1002/gps.2545.
+    elderly patients in long term care facility. Journal of muscle and joint health 18 (1),           Shin, H.S., Ryu, K.H., Song, Y.A., 2011. Effects of laughter therapy on postpartum fatigue
+    28–38.                                                                                                and stress responses of postpartum women. Journal of Korean Academy of Nursing 41
+Lee, K.J., Ji, Y.H., 2011. A study on the utilization of laughter therapy program for the                 (3), 294–301.
+    relief and treatment of the job stress (PTSD) of police officers. A collection of Police          Song, M., Park, K., Park, H., 2011. The effect of laughter-therapy on mood and life sa-
+    Science 6 (1), 69–93.                                                                                 tisfaction in older adults staying at nursing facilities. Gerontol. 51 476-476. Journals
+Lee, S.Y., Young, Y., 2011. Effect of laughing therapy on sleep, depression and self-esteem               Dept, 2001, Evans RD, Cary, NC27513 USA: Oxford Univ Press Inc.
+    of elderly women in senior home. Journal of Regional Studies 19 (4), 211–225.                     Song, M.S., Park, K.M., Park, H., 2013. The effects of laughter-therapy on moods and life
+Lee, H.K., Byeon, D.H., Park, Y.S., Kim, J.S., Gil, J.H., 2013. Effects of the laughter                   satisfaction in the elderly staying at care facilities in South Korea. Journal of Korean
+    therapy on blood pressure, depression and quality of life in rural elderly women.                     Gerontological Nursing 15 (1), 75–83.
+    Journal of the Korea Academia-Industrial cooperation Society 14 (4), 1810–1819.                   Szabo, A., 2003. The acute effects of humor and exercise on mood and anxiety. J. Leis.
+Low, L.F., Brodaty, H., Goodenough, B., Spitzer, P., Bell, J.P., Fleming, R., et al., 2013.               Res. 35 (2), 152–162.
+    The Sydney Multisite Intervention of LaughterBosses and ElderClowns (SMILE) study:                Szabo, A., Ainsworth, S.E., Danks, P.K., 2005. Experimental comparison of the psycho-
+    cluster randomised trial of humour therapy in nursing homes. BMJ Open 3 (1).                          logical benefits of aerobic exercise, humor, and music. Humor-International Journal
+Low, L.F., Goodenough, B., Fletcher, J., Xu, K., Casey, A.N., Chenoweth, L., et al., 2014.                of Humor Research 18 (3), 235–246. https://doi.org/10.1515/humr.2005.18.3.235.
+    The effects of humor therapy on nursing home residents measured using observa-                    Tan, S.A., Tan, L.G., Lukman, S.T., Berk, L.S., 2007. Humor, as an adjunct therapy in
+    tional methods: the SMILE cluster randomized trial. J. Am. Med. Dir. Assoc. 15 (8),                   cardiac rehabilitation, attenuates catecholamines and myocardial infarction recur-
+    564–569.                                                                                              rence. Adv. Mind Body Med. 22 (3–4), 8–12.
+Lowis, M.J., 1997. A Humor Workshop program to aid coping with life stress. Mank. Q. 38               Tse, Mimi M.Y., Lo, Anna P.K., Cheng, Tracy L.Y., Chan, Eva K.K., Chan, Annie H.Y.,
+    (1–2), 25–38.                                                                                         Chung, Helena S.W., 2010. Humor therapy: relieving chronic pain and enhancing
+Martin, R.A., 2001. Humor, laughter, and physical health: methodological issues and                       happiness for older adults. J. Aging Res 2010, 343574 9 pages. https://doi.org/10.
+    research findings. Psychol. Bull. 127 (4), 504.                                                       4061/2010/343574.
+McCreaddie, M., Wiggins, S., 2008. The purpose and function of humour in health, health               Verde, P.E., Ohmann, C., 2015. Combining randomized and nonrandomized evidence in
+    care and nursing: a narrative review. J. Adv. Nurs. 61 (6), 584–595.                                  clinical research: a review of methods and applications. Res. Synth. Methods 6 (1),
+Mesidor, M., 2009. Poster 38: evaluation of a laughter-based intervention for individuals                 45–62. http://doi.org/10.1002/jrsm.1122.
+    with serious mental illnesses. Arch. PM&R (Phys. Med. Rehabil.) 90 (10) e23-e23.                  Wagner, H., Rehmes, U., Kohle, D., Puta, C., 2014. Laughing: a demanding exercise for
+Miles, C., Tait, E., Schure, M.B., Hollis, M., 2016. Effect of laughter yoga on psychological             trunk muscles. J. Mot. Behav. 46 (1), 33–37.
+    well-being and physiological measures. Adv. Mind Body Med. 30 (1), 12–20.                         Walter, M., Hanni, B., Haug, M., Amrhein, I., Krebs-Roubicek, E., Muller-Spahn, F.,
+Mora-Ripoll, R., 2011. Potential health benefits of simulated laughter: a narrative review                Savaskan, E., 2007. Humour therapy in patients with late-life depression or
+    of the literature and recommendations for future research. Complement. Ther. Med.                     Alzheimer's disease: a pilot study. Int. J. Geriatr. Psychiatry 22 (1), 77–83.
+    19 (3), 170–177.                                                                                  Weinberg, M.K., Hammond, T.G., Cummins, R.A., 2014. The impact of laughter yoga on
+Morris, S.B., 2008. Estimating effect sizes from pretest-posttest-control group designs.                  subjective wellbeing: a pilot study. Eur. J. Humour Res. 1 (4), 25–34.
+    Organ. Res. Methods 11 (2), 364–386.                                                              Yazdani, M., Esmaeilzadeh, M., Pahlavanzadeh, S., Khaledi, F., 2014. The effect of
+Nagendra, H.R., Chaya, M.S., Nagarathna, R., Kataria, M., Manjunath, M.K.,                                laughter Yoga on general health among nursing students. Iran. J. Nurs. Midwifery
+    Raghavendra, R.M., 2007. The Efficacy of Laughter Yoga on IT Professionals to                         Res. 19 (1), 36–40.
+    Overcome Professional Stress. Laughter Yoga International, Mumbai, India.                         Yim, J., 2016. Therapeutic benefits of laughter in mental health: a theoretical review.
+Neuhoff, C.C., Schaefer, C., 2002. Effects of laughing, smiling, and howling on mood.                     Tohoku J. Exp. Med. 239 (3), 243–249.
+    Psychol. Rep. 91 (3f), 1079–1080.                                                                 You, E.S., Choi, Y.H., 2012. The effects of laughter therapy on pain and anxiety among
+Oh, E., Gang, G., Hand, O., Woo, M., Lee, M., Kim, S., 2011. The effects of laughter                      patients with postmastectomy. Journal of East-West Nursing Research 18 (1), 47–52.
+    therapy on stress response and coping for specialized burn hospital nurses. The                   Yu, J.A., Kim, K.S., 2009. Effects of laughter therapy on stress response and pain of
+    Korean Journal of Stress Research 19 (4), 323–331.                                                    military personnel with low back pain in hospital. Journal of muscle and joint health
+Park, H., Kim, S., Heo, E., Yang, D., 2007. Effect of laughter therapy on stress and health-              16 (1), 36–45.
+    related quality of life in hemodialysis patients. Value Health 10 (6). https://doi.org/
+
+
+
+
+                                                                                                488
+

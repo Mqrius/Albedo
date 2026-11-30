@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" role="img" aria-labelledby="t d">
+  <title id="t">Where this stands, 26 November 2026</title>
+  <desc id="d">A path of four steps: the source sprint (now), another flat pass, re-sorting the repository by how digested things are, and musing and dreaming, which have already started. The automatic loop is paused. Questions are collected along the way, carefully, so as not to anchor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="1" stop-color="#0a1322"/>
+    </linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8fa3b8"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #dbe5f1; }
+      .cap { font-size: 11px; letter-spacing: 2.2px; fill: #8fa3b8; }
+      .lbl { font-size: 15px; font-weight: 600; }
+      .sm  { font-size: 12.5px; fill: #9fb2c7; }
+      .it  { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+    </style>
+  </defs>
+  <rect width="900" height="370" rx="18" fill="url(#bg)"/>
+  <text class="cap" x="40" y="46">WHERE THIS STANDS, 26 NOV 2026</text>
+
+  <!-- path -->
+  <path d="M60,150 L840,150" stroke="#8fa3b8" stroke-opacity="0.5" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+
+  <!-- 1 source sprint (now) -->
+  <circle cx="130" cy="150" r="12" fill="#5fd3c4"/>
+  <circle cx="130" cy="150" r="22" fill="none" stroke="#5fd3c4" stroke-opacity="0.5" stroke-width="2"/>
+  <text class="lbl" x="130" y="102" text-anchor="middle" style="fill:#7fe0d2">now</text>
+  <text class="lbl" x="130" y="198" text-anchor="middle">source sprint</text>
+  <text class="sm" x="130" y="218" text-anchor="middle">collecting full</text>
+  <text class="sm" x="130" y="234" text-anchor="middle">sources, and</text>
+  <text class="sm" x="130" y="250" text-anchor="middle">folding them in</text>
+
+  <!-- 2 another flat -->
+  <circle cx="340" cy="150" r="10" fill="#0a1322" stroke="#8fa3b8" stroke-width="2"/>
+  <text class="lbl" x="340" y="198" text-anchor="middle">another pass</text>
+  <text class="sm" x="340" y="218" text-anchor="middle">pulling together what</text>
+  <text class="sm" x="340" y="234" text-anchor="middle">research already holds</text>
+
+  <!-- 3 re-sort -->
+  <circle cx="550" cy="150" r="10" fill="#0a1322" stroke="#8fa3b8" stroke-width="2"/>
+  <text class="lbl" x="550" y="198" text-anchor="middle">reorganise the notebook</text>
+  <text class="sm" x="550" y="218" text-anchor="middle">by how digested things are,</text>
+  <text class="sm" x="550" y="234" text-anchor="middle">not by who made them</text>
+
+  <!-- 4 musing and dreaming -->
+  <circle cx="770" cy="150" r="10" fill="#0a1322" stroke="#f5d28e" stroke-width="2" stroke-dasharray="3 3"/>
+  <text class="lbl" x="770" y="198" text-anchor="middle" style="fill:#f5d28e">musing and dreaming</text>
+  <text class="sm" x="770" y="218" text-anchor="middle">the hard part, and the</text>
+  <text class="sm" x="770" y="234" text-anchor="middle">most important one</text>
+  <text class="sm it" x="770" y="102" text-anchor="middle" style="font-size:12.5px;">begun 26 Nov, shape not known yet:</text>
+  <text class="sm it" x="770" y="118" text-anchor="middle" style="font-size:12.5px;">found by trying, and by talking</text>
+
+  <!-- notes -->
+  <rect x="40" y="276" width="820" height="32" rx="10" fill="#8fa3b8" fill-opacity="0.08" stroke="#8fa3b8" stroke-opacity="0.35"/>
+  <text class="sm" x="56" y="297" style="font-size:12.5px;">The automatic loop that ran this on a schedule is paused: it came before the shape.</text>
+  <rect x="40" y="316" width="820" height="32" rx="10" fill="#9b8cf0" fill-opacity="0.10" stroke="#9b8cf0" stroke-opacity="0.5"/>
+  <text class="sm" x="56" y="337" style="font-size:12.5px;">Questions are collected as they come, carefully, so as not to anchor.</text>
+</svg>

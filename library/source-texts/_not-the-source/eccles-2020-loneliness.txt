@@ -1,0 +1,891 @@
+SET-ASIDE-BECAUSE: third batch, 28 Nov 2026: not the work it was filed as. It is: Beymer, Benden & Sachisthal 2022, situated expectancy-value theory, panel network analysis (no loneliness content). Wanted: Eccles 2020 on loneliness (10.1111/camh.12389). (moved from source-texts/modern/eccles-2020-loneliness.txt)
+SOURCE: eccles-2020-loneliness
+FETCHED-FROM: hand download by Mars, third batch, 27-28 Nov 2026
+EXTRACTED-BY: pdftotext
+ORIGINAL-FILE: eccles-2020-loneliness.pdf
+
+UvA-DARE (Digital Academic Repository)
+
+
+
+
+Exploring the dynamics of situated expectancy-value theory: A panel network
+analysis
+
+Beymer, P.N.; Benden, D.K.; Sachisthal, M.S.M.
+DOI
+10.1016/j.lindif.2022.102233
+Publication date
+2022
+Document Version
+Final published version
+Published in
+Learning and Individual Differences
+License
+Article 25fa Dutch Copyright Act (https://www.openaccess.nl/en/policies/open-access-in-
+dutch-copyright-law-taverne-amendment)
+Link to publication
+
+
+Citation for published version (APA):
+Beymer, P. N., Benden, D. K., & Sachisthal, M. S. M. (2022). Exploring the dynamics of
+situated expectancy-value theory: A panel network analysis. Learning and Individual
+Differences, 100, Article 102233. https://doi.org/10.1016/j.lindif.2022.102233
+
+
+
+
+General rights
+It is not permitted to download or to forward/distribute the text or part of it without the consent of the author(s)
+and/or copyright holder(s), other than for strictly personal, individual use, unless the work is under an open
+content license (like Creative Commons).
+
+
+Disclaimer/Complaints regulations
+If you believe that digital publication of certain material infringes any of your rights or (privacy) interests, please
+let the Library know, stating your reasons. In case of a legitimate complaint, the Library will make the material
+inaccessible and/or remove it from the website. Please Ask the Library: https://uba.uva.nl/en/contact, or a letter
+to: Library of the University of Amsterdam, Secretariat, P.O. Box 19185, 1000 GD Amsterdam, The Netherlands.
+You will be contacted as soon as possible.
+UvA-DARE is a service provided by the library of the University of Amsterdam (https://dare.uva.nl)
+
+
+Download date:27 Nov 2026
+                                                           Learning and Individual Differences 100 (2022) 102233
+
+
+                                                                 Contents lists available at ScienceDirect
+
+
+                                                       Learning and Individual Differences
+                                                         journal homepage: www.elsevier.com/locate/lindif
+
+
+
+
+Exploring the dynamics of situated expectancy-value theory: A panel
+network analysis
+Patrick N. Beymer a, *, Daria K. Benden b, Maien S.M. Sachisthal c
+a
+  University of Cincinnati, United States of America
+b
+  TU Dortmund University, Germany
+c
+  University of Amsterdam, Netherlands
+
+
+
+
+A R T I C L E I N F O                                    A B S T R A C T
+
+Keywords:                                                Students' competence beliefs and task values are proximal psychological predictors of their achievement-related
+Situated expectancy-value theory                         choices and academic achievement. Situated expectancy-value theory (SEVT) suggests that these beliefs are
+Dynamic processes                                        situationally sensitive and interact over short periods of time. In the present study, we explored the dynamic
+Network analysis
+                                                         nature of students' situation-specific expectancy-value beliefs in five sections of an introductory calculus course
+Diary study
+STEM
+                                                         across one semester (11 weeks, N = 429). Using psychometric network analysis, we examined how facets of the
+                                                         SEVT framework are related between persons (i.e., between-person network), within situations (i.e., within-
+                                                         person contemporaneous network), and from one time point to the next across one semester (i.e., within-
+                                                         person temporal network). Results suggested that differences existed among motivational constructs across the
+                                                         three networks in that costs and positively-valenced facets of motivation (i.e., competence and values) were
+                                                         relatively independent of each other within a given situation, but showed some significant cross-lagged effects
+                                                         over time. Our results suggest that interventions to support students in STEM should target positively and
+                                                         negatively valenced constructs (i.e., values and costs).
+
+
+
+
+1. Introduction                                                                           2017; Robinson et al., 2019). Recently, research grounded in EVT has
+                                                                                          begun to examine more situated components of the model at a smaller
+    Expectancy-value theory (EVT, Eccles et al., 1983) is one of the most                 grain size (e.g., using situation-specific measures of expectancies and
+prominent theories focusing on student motivation, achievement, and                       subjective task values across days or weeks; Benden & Lauermann, 2022;
+achievement-related choices. According to EVT, students' academic                         Dietrich, Viljaranta, Moeller, & Kracke, 2017; Dietrich, Moeller, Guo,
+achievement and choices are driven by their expectancies and task                         Viljaranta, & Kracke, 2019; Parrisius, Gaspard, Zitzmann, Trautwein, &
+values, where expectancies refer to how well a student believes they will                 Nagengast, 2022). Indeed, Eccles and Wigfield (2020) recently renamed
+do on an upcoming task and subjective task values refer to the extent to                  EVT to situated expectancy-value theory (SEVT) in order to highlight
+which a student wants to complete the task. Subjective task values are                    that students' expectancy-value beliefs are situation-specific (i.e., they
+further decomposed into specific facets reflecting different reasons for                  vary across situations and are influenced by situational characteristics).
+engaging in a particular task (Eccles et al., 1983). That is, students may                Yet, little is known about how students' situation-specific expectancies
+engage in a given task because it is interesting (interest value), impor­                 and subjective task values influence each other within learning situa­
+tant for their identity (attainment value), useful for current or future                  tions and from one learning situation to the next over short time periods
+goals (utility value), and/or does not require them to give up too much                   (e.g., one semester in college). Furthermore, prior research on the in­
+in order to complete the task (relative cost).                                            terrelations of students' expectancies and task values has rarely sepa­
+    Substantial evidence has supported the key role of students' expec­                   rated within-person and between-person associations (for an exception,
+tancies and task values for important educational and occupational                        see Moeller et al., 2022). Examining the relations among students'
+choices such as the pursuit of career paths and major selection in the                    situation-specific expectancies and task values within-person and across
+domains of science, technology, engineering, and mathematics (STEM;                       situations at the intraindividual level can allow researchers to under­
+e.g., Guo, Parker, Marsh, & Morin, 2015; Lauermann, Tsai, & Eccles,                       stand how the associations of these motivational beliefs differ from
+
+
+    * Corresponding author at: Department of Psychology, University of Cincinnati, Edwards Building One, #4130B, Cincinnati, OH 45221, United States of America.
+      E-mail address: patrick.beymer@uc.edu (P.N. Beymer).
+
+https://doi.org/10.1016/j.lindif.2022.102233
+Received 6 April 2022; Received in revised form 5 October 2022; Accepted 24 October 2022
+Available online 7 November 2022
+1041-6080/© 2022 Elsevier Inc. All rights reserved.
+P.N. Beymer et al.                                                                                              Learning and Individual Differences 100 (2022) 102233
+
+
+between-person associations, which have been traditionally studied. In             needed to complete a task, whereas outside effort cost refers to the
+doing so, researchers can conduct targeted interventions on student                negative appraisals of effort or time put forth on other activities that
+motivation during specific situations. Further, understanding how these            take away from completing the focus task. Loss of valued alternatives
+situative processes function over time is particularly needed at critical          cost refers to the negative appraisal of what must be given up in order to
+time periods in students' college careers, such as required introductory           complete a task. Finally, emotional cost refers to the negative appraisals
+courses that can be a barrier to further engagement and success in STEM            of a psychological state resulting from completing a task.
+majors (Chen, 2013; Seymour & Hewitt, 1997).                                           Most studies grounded in SEVT have studied global assessments of
+    In order to examine students' situation-specific motivation, an ana­           competence and subjective task value beliefs and their consequences for
+lytic framework allowing for the investigation of these dynamic pro­               students' academic achievement and decision-making over several years
+cesses is needed. The relatively novel psychometric network approach               (e.g., “How much do you like doing math?”; Eccles & Wigfield, 1995).
+(Epskamp, 2020) is particularly well-suited for analyzing the associa­             Only recently have researchers begun to adopt a more situated
+tions of students' expectancy beliefs, values, and costs as a dynamic              perspective on students' competence and task value beliefs by using
+system, which is in line with the conceptualization of students' moti­             situation-specific measures (e.g., “I like these contents”; Dietrich, Vil­
+vational beliefs in SEVT (Eccles & Wigfield, 2020; Murayama & Elliot,              jaranta, Moeller, & Kracke, 2017). These studies underscore the
+2012; Moeller, Viljaranta, Tolvanen, Kracke, & Dietrich, 2022; Tamura              importance of studying students' situated expectancy-value beliefs over
+et al., 2022). Specifically, psychometric network modeling can provide             comparatively shorter time frames (e.g., one semester in college; Benden
+insights not only into how students' expectancy beliefs, values, and costs         & Lauermann, 2022; Dietrich, Viljaranta, Moeller, & Kracke, 2017;
+are related to each other between students, but also within students (i.e.,        Dietrich, Moeller, Guo, Viljaranta, & Kracke, 2019; Kosovich, Flake, &
+within-person contemporaneous relations) and across learning situa­                Hulleman, 2017). For instance, researchers have found that students'
+tions (i.e., within-person temporal relations). Accordingly, the aim of            situation-specific expectancy-value beliefs show substantial variability
+the present study was to explore the dynamics of students' expectancy              across lessons and topics (Dietrich, Viljaranta, Moeller, & Kracke, 2017)
+beliefs, values, and costs unfolding from one week to another over the             and decline across one semester in postsecondary settings, which has
+course of a semester in introductory calculus courses. We focus on                 been linked to lower academic achievement and retention intentions
+introductory calculus, as it is often a course that acts as a gateway course       (Benden & Lauermann, 2022; Kosovich, Flake, & Hulleman, 2017).
+in STEM majors (Chen, 2013; Seymour & Hewitt, 1997) and declines in                Indeed, Eccles and Wigfield (2020) discuss the need for more experience
+students' motivation in introductory math courses have been identified             sampling and diary studies to understand the dynamics and short-term
+as precursors of low academic achievement and dropout tendencies in                development of SEVT constructs. In order to do so, researchers must
+STEM majors (Benden & Lauermann, 2022).                                            assess situationally sensitive competence beliefs and task values because
+                                                                                   class content may differ from week-to-week or day-to-day.
+1.1. Situated expectancy-value theory: concurrent and temporal relations               According to SEVT, competence beliefs and subjective task values are
+of students' motivational beliefs                                                  significantly related to each other, with positive correlations between
+                                                                                   competence beliefs and interest value and importance value and nega­
+    As mentioned above, research based in SEVT suggests that students'             tive associations between perceived cost and competence beliefs as well
+academic outcomes are influenced by their expectancies and task values             as interest and importance values (Wigfield & Eccles, 2020). This has
+for a given task or domain. Expectancy beliefs are conceptually related            been further corroborated by substantial evidence across different do­
+to other competence beliefs such as students' self-concept of ability and          mains and educational settings such as high school and college (e.g.,
+self-efficacy (Bong & Skaalvik, 2003; Eccles & Wigfield, 2020; Marsh               Gaspard et al., 2015; Perez, Cromley, & Kaplan, 2014; Robinson et al.,
+et al., 2019). Whereas expectancies of success are quite time- and task-           2019; Trautwein et al., 2012). Furthermore, SEVT posits that students'
+specific and future-oriented, students' self-concept of ability in a given         expectancies and task values influence each other over time (Eccles &
+domain typically reflects rather stable and retrospective judgments                Wigfield, 1995, 2020). Most of the available evidence examining such
+about their competence in that domain (Eccles & Wigfield, 2020; Marsh              links has focused on students' domain-specific expectancy-value beliefs
+et al., 2019). In the present study, we focus on students' situation-              over many years or a few time points across one semester (Arens,
+specific competence beliefs (i.e., their retrospective assessment about            Schmidt, & Preckel, 2019; Marsh, Trautwein, Lüdtke, Köller, & Baumert,
+whether they were learning or getting better at something they did in              2005; Perez et al., 2019). These studies found quite substantial autore­
+class on a particular day), because we wanted to capture students'                 gressive (i.e., self-reinforcing) effects for students' math-related
+competence beliefs about the specific content covered in class each                competence-related beliefs and subjective task values over time
+week.                                                                              (Arens, Schmidt, & Preckel, 2019; Marsh, Trautwein, Lüdtke, Köller, &
+    As previously stated, task values are further decomposed into four             Baumert, 2005; Perez et al., 2019; Viljaranta, Tolvanen, Aunola, &
+components (Eccles (Parsons) et al., 1983; Eccles & Wigfield, 2020). The           Nurmi, 2014). In addition, although exceptions exist (e.g., Marsh,
+three positively-valenced task values consist of utility value, attainment         Trautwein, Lüdtke, Köller, & Baumert, 2005), when significant cross-
+value, and interest value. In the current study, we focus on attainment            lagged effects between students' math-related competence-related be­
+and utility values together and asked students how important a partic­             liefs and task values emerged, they were mostly limited to effects from
+ular day's class was to them (i.e., importance value; see Watt et al.,             competence-related beliefs on subjective task values rather than vice-
+2012). We also asked students how interesting a particular day's class             versa (Arens, Schmidt, & Preckel, 2019; Perez et al., 2019; Viljaranta,
+was for them (i.e., interest value). The negatively-valenced task value            Tolvanen, Aunola, & Nurmi, 2014).
+refers to relative cost (i.e., the perception of what a student must give up           Still, it is unclear if these findings would be similar across shorter
+in order to complete a task; Eccles et al., 1983; Eccles & Wigfield, 2020),        time periods using situation-specific measures of students' expectancies
+where the task is the object focus (i.e., course, activity, field). Although       and task values (e.g., one semester in college). Reciprocal effects may
+research on students' cost perceptions has increased recently (e.g., Flake,        depend on the chosen time lag, and time lags of typically one year may
+Barron, Hulleman, McCoach, & Welsh, 2015; Jiang, Rosenzweig, &                     overestimate the autoregressive and cross-lagged effects of the studied
+Gaspard, 2018; Perez, Cromley, & Kaplan, 2014), there is no consensus              constructs (Voelkle, Oud, Davidov, & Schmidt, 2012). Examining
+regarding how many dimensions of cost there are (Wigfield & Eccles,                reciprocal effects of students' expectancies and task values across shorter
+2020; Wigfield, Rosenzweig, & Eccles, 2017). In the present study, we              periods of time is important to better understand whether declines in
+use the operationalization by Flake, Barron, Hulleman, McCoach, and                some motivational beliefs (e.g., expectancies) are linked to declines in
+Welsh (2015), in which cost is further broken down into four compo­                others (e.g., interest value), thus contributing to motivational declines
+nents. Task effort cost refers to the negative appraisals of effort or time        that have been identified in prior research (e.g., Benden & Lauermann,
+
+                                                                               2
+P.N. Beymer et al.                                                                                                 Learning and Individual Differences 100 (2022) 102233
+
+
+2022). Moeller et al. (2022) is one of the few examples examining short-             dynamic systems theory – for instance by using network approaches – is
+term relations of students' situation-specific expectancies and task                 a fruitful avenue to study the dynamic nature of expectancies, values,
+values. The authors used a multilevel structural equation modeling                   and costs grounded in SEVT.
+approach to examine autoregressive and cross-lagged effects among                        Using the network approach on panel data, as done in the current
+expectancy beliefs and the different task values within a 90-min psy­                study, is in line with some of the objectives of SEVT highlighted by
+chology lecture across 11 time points during the semester. The authors               Eccles and Wigfield (2020). First, it enables the investigation of SEVT-
+found relatively few significant autoregressive effects of students'                 constructs as a complex system of interacting expectancies and task
+expectancy-value beliefs across the 90-min lectures and found no evi­                values by disentangling how these different constructs are related to
+dence of significant cross-lagged effects between expectancies and task              each other on a between-subject level (i.e., between-persons network), as
+values. However, in this study, only two constructs were modeled                     well as on a situational-level (i.e., within-subjects contemporaneous
+together at a time as a constraint of the analysis approach used. Multiple           network) and from one time point to the next (i.e., within-subjects tem­
+expectancy and task value facets likely work as a complex system,                    poral network; Epskamp, 2020; Epskamp, Waldorp, Mõttus, & Bors­
+however, and concurrent correlations and temporal associations be­                   boom, 2018). In a between-subjects network, the associations between
+tween two constructs may depend on the other expectancy-value con­                   the means (over time and subjects) of the included measures are esti­
+structs included in the model (Eccles & Wigfield, 2020; Wigfield &                   mated, which addresses differences between individuals. For example,
+Eccles, 2020). Accordingly, in the present study, we explore how                     we can ask: Is someone who finds the task more important than the
+different facets of SEVT (i.e., competence beliefs, interest value, and              average student over time also more interested in the task? Next, in a
+importance value, and different cost components) are related to each                 within-subjects contemporaneous network, the relations between mea­
+other between-person, within-person, and temporally from one week to                 sures at the same time point are estimated. Here we can ask questions
+the next across a semester in college. One way to explore these relations            such as: Is someone who finds the task more important than usual on a
+is through the use of psychometric network modeling (Epskamp, 2020;                  specific day also more interested in the task on the same day? Lastly, in a
+Epskamp, Waldorp, Mõttus, & Borsboom, 2018).                                        within-subjects temporal network, the relations of each SEVT construct
+                                                                                     with itself, as well as the other included constructs at the next time point
+1.2. Benefits of psychological network modeling in the context of SEVT               (i.e., one week later) are estimated. These so-called lagged associations
+                                                                                     can give insights into questions such as: Is someone who finds the task
+    Psychometric network models were first introduced as an alternative              more important than usual on a specific day more interested in the task
+to the common cause model, which is the basis of latent variable models              one week later?
+(Schmittmann et al., 2013; van der Maas et al., 2006). In common cause                   Second, the relative importance of the different task values can be
+models, it is assumed that observed variables caused by (i.e., loading on)           studied, which are theorized to differ not only at the between-person
+the same latent factor are not causally related, an assumption which is              level but also across time at the within-person level (Eccles & Wig­
+unlikely to hold for many psychological constructs (e.g., Borsboom,                  field, 2020). In the current study, this is done by investigating the cen­
+2008; Dalege et al., 2016). Instead, by modeling potential dynamic                   trality of the different nodes within each network, which reflects each
+causal relationships of variables included in the network, psychometric              node's importance within the model. Given that change is thought to
+network models can give insights into the relation between a (large) set             travel throughout the network (Schmittmann et al., 2013), nodes that
+of variables, whereas other statistical frameworks are unable to handle              are more closely connected to other nodes (i.e., central nodes) have been
+large sets of variables due to multicollinearity issues. This provides a             assumed to be promising targets for effective interventions (Borsboom &
+strong exploratory method that can aid in generating hypotheses of                   Cramer, 2013; McNally, 2016). Investigating centrality has allowed re­
+possible causal links between variables (Tamura et al., 2022). More                  searchers to examine central nodes as predictors of later outcomes
+specifically, in a psychometric network model, the associations between              (Sachisthal, Jansen, Dalege, & Raijmakers, 2020) and interventions
+a set of nodes (e.g., indicators of competence beliefs and task values) are          targeting central nodes have been shown to lead to changes in behavior
+shown by edges (i.e., partial correlations between the indicators) con­              (Zwicker, Nohlen, Dalege, Gruter, & van Harreveld, 2020).
+necting the nodes (e.g., Schmittmann et al., 2013). Network models can                   Techniques to analyze time-series networks have only been recently
+then show how the included nodes are related and how they interact                   developed (Epskamp, 2020; Epskamp, Waldorp, Mõttus, & Borsboom,
+over time, giving insight into temporal dynamics (Epskamp, 2020) and                 2018). Thus, the empirical applications of such models are still scarce
+potential efficient targets for interventions (Borsboom & Cramer, 2013;              (cf. Bar-Kalifa & Sened, 2020; Faelens et al., 2021). Time series networks
+McNally, 2016).                                                                      generally require many time points (i.e., >20) per participant; however,
+    Recently, researchers have begun using network analysis to examine               the recently developed panel network model requires only three time
+relations of motivational constructs. Using cross-sectional data, in which           points at minimum (Epskamp, 2020). These models thus allow re­
+the focus is on individual differences, Sachisthal et al. (2019) found that          searchers to examine between-person as well as concurrent and tem­
+science interest can be described as a network model of mutually                     poral associations of multiple constructs in educational settings, a
+interacting motivation constructs, such as self-beliefs (i.e., self-efficacy),       context that can be limited by constraints such as the number of weeks in
+values (i.e., interest, instrumental value), and enjoyment, that repre­              a semester.
+sents the science interest network model (SINM). Moreover, Tang, Lee,
+Wan, Gaspard, and Salmela-Aro (2022) compared networks including                     1.3. The present study
+expectancies, task values and achievement across contexts (i.e., grade
+levels, subject domains and countries). Tang et al. (2022) found context-               In the present study, we explored panel networks of students'
+specific differences as well as commonalities, such as the close relation            competence beliefs and task values in introductory calculus from week-
+between expectancies and achievement across all networks. Tang et al.                to-week in order to better understand, first, how the facets are related
+(2022), on the other hand, studied the within-person contemporaneous                 across individuals (i.e., between person), second, how different facets of
+network of motivational engagement based on intensive longitudinal                   the SEVT framework are related within a given situation (i.e., within-
+data of four individuals collected over the course of a year. The resulting          person contemporaneous), and third, how these facets are related to
+network showed the close relations between affective experiences and                 each other over time (i.e., within-person temporal). Although these
+core motivational components (i.e., expectancy beliefs, goal) within                 networks were exploratory, we used theory and empirical evidence to
+individuals, with intrinsic reason (having fun doing the job) having a               guide hypotheses when possible.
+central role within the network. Relatedly to the approach taken in this
+study, Moeller and colleagues (2022), have argued that applying
+
+                                                                                 3
+P.N. Beymer et al.                                                                                               Learning and Individual Differences 100 (2022) 102233
+
+
+1.3.1. Between-person network                                                      university in the United States participated in this study. Two of the
+    SEVT (Eccles et al., 1983) has proposed that competence beliefs,               sections were generally taken by students who intend to pursue a major
+interest value, and importance value are all positively-valenced con­              in business or were in a program for premedical studies. The remaining
+structs, whereas costs are negatively-valenced. Further, empirical                 three sections were meant for students who intend to major in a STEM
+research has shown that cost facets tend to be negatively correlated with          discipline. Both courses were designed to teach students foundational
+competence beliefs and task values (Benden & Lauermann, 2022;                      calculus knowledge (i.e., limits and derivatives) so that they can apply
+Beymer, Ferland, & Flake, 2021; Flake, Barron, Hulleman, McCoach, &                these skills in the future. All sections met in-person Monday,
+Welsh, 2015; Perez et al., 2019; Perez, Cromley, & Kaplan, 2014; Rob­              Wednesday, and Friday, during the fall 2018 semester. Large lectures
+inson et al., 2019). Previous research has also found tight clusters of            occurred on Mondays and Wednesdays and were taught by the faculty of
+closely related motivational variables to form when using network                  record. Students met on Fridays in smaller sections that were taught by a
+analysis on cross-sectional data (Sachisthal et al., 2019). Because of this,       teaching assistant. Four instructors taught these sections (three in­
+we expected that nodes representing constructs of similar valence would            structors for the three sections for STEM majors; one instructor for the
+form tight clusters of positively-related nodes. That is, we expected that         two sections for business and pre-med students). Across the five sections,
+two clusters would emerge: one cluster of competence beliefs, interest             1098 students were enrolled. Of those, 596 students provided consent
+value, and importance value and one cluster of perceived costs. We did             and were then invited to the diary portion of the study. Out of the 596
+not make specific hypotheses regarding the links between constructs of             students, 429 completed at least one diary survey and comprise the
+different valence given that the strength of associations between costs            sample for the current study. Of the 429 students who participated, 37 %
+and positively-valenced constructs are often dependent on the specific             were women, 62 % were white, 5 % were Black, 5 % were Hispanic/
+facets and because we computed partial correlations as compared to                 Latinx, 6 % were Asian, 2 % were two or more races, and 20 % were
+bivariate correlations.                                                            international students. Most of the students who participated in the
+                                                                                   study were either first-year students (78 %) or second-year students (15
+1.3.2. Within-person contemporaneous network                                       %), with only 7 % being in their third year or later.
+    Although there is less empirical research examining within-person
+relations of SEVT- constructs, Moeller et al. (2022) found that costs              2.2. Procedure
+had a negative concurrent correlation with other task values and
+competence beliefs, but the degree of those relations depended on the                  Prior to the study, procedures were approved by the human subjects
+specific cost facets. Further, the authors found positive concurrent cor­          review board at the university where the research was conducted.
+relations between intrinsic value (or interest value), utility/attainment          Ethical safeguards were respected in the treatment of research partici­
+values (or importance value), and competence beliefs. Research exam­               pants as described in the American Psychological Associations' Ethical
+ining within-person correlations between cost facets has found moderate            Principles of Psychologists and Code of Conduct (APA, 2017). Data were
+positive correlations (Beymer, Ferland, & Flake, 2021). Thus, regarding            collected using a diary approach throughout the semester. This type of
+the within-person contemporaneous network, we expected relatively                  intensive longitudinal methodology (Bolger & Laurenceau, 2013) is used
+similar patterns as in the between-person network. That is, we expected            to collect individuals' subjective experiences regarding a specific event,
+to see two positively related clusters of constructs of similar valence (e.        or in the case of this study, a single day's class. Similar to other studies
+g., the four cost components will be positively related).                          using intensive longitudinal methodologies (Durik, Schwartz, Schmidt,
+                                                                                   & Shumow, 2018; Schmidt et al., 2017), students completed a survey
+1.3.3. Within-person temporal network                                              once a week for 11 consecutive weeks after one of their large lectures.
+    Although research has been conducted examining auto-regressive                 An online platform, Remind, was used to distribute weekly surveys.
+and cross-lagged associations between EVT constructs (Moeller et al.,              Email reminders were sent during the last 10 min of class and included a
+2022; Perez et al., 2019; Perez, Cromley, & Kaplan, 2014), the time lag            Qualtrics survey link. Students then had the remainder of the day to
+we use in the current study (i.e., week-to-week) is fairly unique. Whereas         respond to the survey before it closed at midnight. The surveys rotated
+some researchers have focused on moment-to-moment dynamics of                      between Monday and Wednesday each week in order to avoid day-of-
+SEVT constructs across lessons (Moeller et al., 2022), others have                 the-week effects. Students enrolled in the calculus sections for STEM
+focused on longer timeframes across years or a few time points across a            majors who completed 80 % of the surveys were entered into one of two
+semester (Perez, Cromley, & Kaplan, 2014; Perez et al., 2019). Eccles              drawings for a $75 Amazon gift card in their course section. In total, gift
+and Wigfield (2020) posit that the microprocesses of competence beliefs            cards were given to six students. Students who were enrolled in the
+and task values likely interact across short-term situations; however,             calculus section for business and pre-med students received course
+because we focus on week-to-week relations, we did not make any                    credit if they completed 80 % of the surveys. The difference in incentives
+specific hypotheses regarding autoregressive or cross-lagged relations.            was due to instructor preference. Overall, 2435 responses were
+Still, we expected to see some autoregressive and cross-lagged relations.          collected. Students responded to an average of 5.68 surveys (SD = 3.56),
+                                                                                   with a range of responses between 1 and 11. The response rate for the
+1.3.4. Strength centrality                                                         surveys was 52 %, as is expected in intensive longitudinal studies with
+    We also examined which construct is most influential within each of            college students (Feldman Barrett, 2004; Hektner, Schmidt, & Csiks­
+the three networks. This was done by computing the strength centrality             zentmihalyi, 2007).
+of the constructs per network (Freeman, 1978; Opsahl, Agneessens, &
+Skvoretz, 2010). Although exploratory in nature, strength centrality               2.3. Measures
+may indicate efficient routes for possible interventions (e.g., Borsboom
+& Cramer, 2013; McNally, 2016; Zwicker, Nohlen, Dalege, Gruter, & van                 As is typical with studies using intensive longitudinal methodologies
+Harreveld, 2020) and may reveal interesting differences between the                (Goetz, Bieg, & Hall, 2016; Zirkel, Garcia, & Murphy, 2015), single items
+three networks.                                                                    were used to assess each construct. Single items have been shown to be
+                                                                                   psychometrically sound alternatives to longer questionnaires for
+2. Method                                                                          assessing motivational variables in educational research (Gogol et al.,
+                                                                                   2014). Further, researchers have shown that single item measures
+2.1. Course description and sample                                                 perform just as well as multiple-item measures and are suitable for use
+                                                                                   with intensive longitudinal designs (Song, Howe, Oltmanns, & Fisher,
+    Five sections of introductory calculus courses at a midwestern                 2022). Here, we used retrospective assessments of students' competence
+
+                                                                               4
+P.N. Beymer et al.                                                                                                Learning and Individual Differences 100 (2022) 102233
+
+
+beliefs and task values in order to assess their motivational beliefs                person temporal network, which is a directed network showing the
+referencing the specific content taught in class in a given week. These              lagged associations of one variable on another variable from one mea­
+assessments are situationally sensitive because students need to reflect             surement moment to the next, after controlling for all variables at the
+on the specific content that was covered in class that day. In contrast,             previous measurement moment. The within-temporal network is esti­
+prospective items (e.g., “How well do you think you will do in your math             mated by regressing each node on all other nodes of the previous time
+course this year?; Eccles & Wigfield, 1995) are likely less situation-               point (Bringmann et al., 2013; Epskamp, Waldorp, Mõttus, & Borsboom,
+specific because students do not have any information yet about the                  2018).
+content of a class and would likely rely on their previous experiences in                The three networks provide complementary insights into the
+class.                                                                               covariation and possible dynamics of the included motivational vari­
+    Competence beliefs and task values were assessed using items from                ables. First, the between-person network provides insights into associ­
+prior studies that have shown validity properties similar to other scales            ations between means (across measurement moments and persons) of
+(Schmidt et al., 2018; Beymer, Rosenberg, & Schmidt, 2020). Four di­                 the included variables, and results based on this network can be
+mensions of cost were assessed using a shortened cost scale with strong              compared with results from cross-sectional studies (Epskamp, Waldorp,
+validity evidence (Beymer, Ferland, & Flake, 2021). The items were as                Mõttus, & Borsboom, 2018). Second, the within-subjects contempora­
+follows: Competence beliefs: “Thinking about the work you did in class               neous network provides insights into the relations between students'
+today, were you learning anything or getting better at something?”;                  expectancy-value beliefs at the same measurement moment. That is, this
+Importance value: “Thinking about the work you did in class today, was it            model focuses on whether the differences from a person's mean on a
+important to you?”; Interest value: “Thinking about the work you did in              variable at a certain measurement moment are related to their mean on a
+class today, was it interesting?”; Task Effort Cost: “After today's class I          different variable at the same measurement moment. Finally, the within-
+feel like this class requires too much effort.”; Outside Effort Cost: “After         person temporal network provides insights into the relations between
+today's class I feel like because of other things that I do, I don't have time       students' expectancy-value beliefs across any two time points. That is,
+to put into this class.”; Loss of Valued Alternatives: “After today's class I        this network focuses on the differences from a person's mean on a var­
+feel like this class requires me to give up too many other activities that I         iable at a certain measurement moment related to their mean on a
+value.”; Emotional Cost: “After today's class I feel like this class is              different variable one week later.
+emotionally draining.”. All items were assessed using a 7-point Likert                   For each model, three steps were performed to choose the best fitting
+scale (1 = strongly disagree, 7 = strongly agree). Competence-beliefs and            network model. First, we estimated the saturated model, in which all
+positively-valenced value items were asked on a separate page than cost              edges were included. We then estimated a pruned model to include only
+items in Qualtrics.                                                                  edges that were significant at p < .05. Finally, we used the stepup
+                                                                                     function to estimate a model. This function uses a model search strategy
+2.4. Data analytic strategy                                                          in which the edge with the strongest modification index is added step­
+                                                                                     wise until the Bayesian information criterion (BIC) of the model no
+    The 2435 responses collected from 429 students were used in esti­                longer improves (Epskamp, 2020). The best-fitting network model was
+mating all three of the networks in an effort to separate within- and                chosen based on the BIC, Akaike information criterion (AIC), and chi-
+between-person processes. Before estimating the three networks, we                   square difference tests (Epskamp, 2020).
+checked to ensure that the assumption of stationarity held in order to                   We then plotted the final networks using the qgraph package
+proceed with the panel network estimation. Given the relatively short                (Epskamp, Cramer, Waldorp, Schmittmann, & Borsboom, 2012). In the
+time lags and that the focus of the current analysis was the correlational           network plots, blue lines represent positive relations between variables,
+structure of the included variables, assuming stationarity of the mean               whereas red lines represent negative relations. The thickness of the lines
+and variance across time points is appropriate in the current context                represents the strength of the association, with thicker lines representing
+(Rovine & Walls, 2006; Speyer et al., 2021). If stationarity cannot be               stronger relations and thinner lines representing weaker relations. The
+assumed, which is often the case in studies with longer time-lags, the               temporal effects in the within-person temporal network are represented
+network approach can still be used by de-trending the data (e.g., de Vos             by arrows. As an indication for the stability of the edges, we calculated
+et al., 2017). For each variable of each student, we checked for statio­             the 95 % confidence intervals per edge and network. The results of this
+narity (i.e., the mean and variance of each variable do not change as a              analysis are displayed in Fig. S1 in the online supplemental materials.
+function of time) using the Kwiatkowski-Phillips-Schmidt-Shin unit root                  We further calculated strength centrality for all networks (Freeman,
+test (Kwiatkowski, Phillips, Schmidt, & Shin, 1992) as is common when                1978; Opsahl, Agneessens, & Skvoretz, 2010). In the contemporaneous
+examining repeated-measures networks (Aalbers, McNally, Heeren, de                   and between-subjects networks, strength centrality is the sum of all
+Wit, & Fried, 2019; Bringmann, 2016). Additionally, we tested each                   significant absolute edges connecting one node to another node, thus
+variable for normal distribution using the Kolmogorov-Smirnov test.                  showing which node is the most influential (i.e., strongest) within a
+Bonferroni corrections were applied for both assumption checks to                    situation and across individuals. In the temporal network, strength
+control for multiple testing. Finally, we checked whether response rates             centrality is broken down into in-strength and out-strength, where in-
+of the diary survey differed among gender, race/ethnicity, and course                strength centrality is the sum of edge weights of significant incoming
+grades.                                                                              connections and out-strength centrality is the sum of edge weights of
+    To estimate the networks, we used the psychonetrics package                      significant outgoing connections. Here, a node with a high in-strength is
+(Epskamp, 2021) in R Core Team (2021) (see supplemental materials for                strongly predicted by the other nodes, whereas a node with a high out-
+code). Missing data were handled using full information maximum                      strength strongly predicts other nodes. The centrality indices are
+likelihood estimation. The dynamic associations between variables were               standardized.
+analyzed using a panel design (Epskamp, 2020). Three network struc­
+tures were estimated within the panel model. First, a between-person                 3. Results
+network, which is a Gaussian graphic model (GGM) depicting the par­
+tial correlations between any set of two variables after taking into ac­             3.1. Preliminary analyses
+count all other variables included in the model. In other words, the
+between-person network shows the relations between stable means                          Within-person means and standard deviations for all variables are
+(Epskamp, 2020). Second, a within-person contemporaneous network,                    included in Table 1 and were as expected. Results from the Kwiatkowski-
+which is a GGM depicting the relations between variables at the same                 Phillips-Schmidt-Shin Unit Root tests suggested that the assumption for
+time point after controlling for temporal associations. Third, a within-             stationarity was met for each variable in the network (Bonferroni
+
+                                                                                 5
+P.N. Beymer et al.                                                                                                        Learning and Individual Differences 100 (2022) 102233
+
+
+ Table 1
+ Contemporaneous correlations (below diagonal; white shading), between-person correlations (above diagonal; grey shading), and within-person means and
+ standard deviations.
+                       Comp. Beliefs      Importance Val.           Interest Val.           TECost               OECost                 LVCost                EMCost
+                                               ***                  ***                                                                 *
+   Comp. Beliefs                         .41                  .49                   .17                  .14                     −.27                  −.02
+
+   Importance Val.   .27***                                   .41***                .09                  −.04                    −.02                  .11
+
+   Interest Val.     .31***              .26***                                     −.17                 −.19                    .33***                −.24**
+
+   TECost            −.02                −.02                 .01                                        .02                     .58***                .39***
+
+   OECost            −.07**              −.03                 .04                   .16***                                       .66***                .06
+                                                                     *                    ***                  ***
+   LVCost            .01                 .05                  −.05                  .26                  .31                                           .08
+
+   EMCost            −.00                .04                  −.06*                 .28***               .14***                  .19***
+
+   M (SD)            4.57 (1.22)         4.64 (1.38)          3.79 (1.46)           3.18 (1.40)          2.85 (1.32)             2.87 (1.36)           3.25 (1.53)
+
+   SD (SD)           1.05 (0.58)         1.02 (0.60)          0.98 (0.54)           0.81 (0.53)          0.82 (0.55)             0.79 (0.56)           0.85 (0.59)
+
+   Node Name         Comp                Imp                  Int                   Tecost               Oecost                  Lvcost                Emcost
+
+
+ Note. Comp. = competence; val. = value; TECost = take effort cost; OECost = outside effort cost; LVCost = loss of valued alternatives cost; EMCost = emotional cost.
+ *p < .05.
+ **p < .01.
+ ***p < .001.
+
+
+corrected ps > .05). Thus, we did not de-trend the data. The                            change from the pruned model to the stepup model and despite the
+Kolmogorov-Smirnov tests suggested that normality could not be                          decreased BIC and AIC in the pruned model from the saturated model,
+assumed for the variables (Bonferroni corrected ps < .05). Distributions                the chi-square difference test suggested that the model fit significantly
+of competence beliefs and importance value were slightly negatively                     worse (change in χ2 (53) = 88.37, p = .002). Thus, we chose the satu­
+skewed, whereas interest value and cost variables were slightly posi­                   rated model as our final model (i.e., a lag-1 process explained the data
+tively skewed. It may be that the scales were slightly skewed given                     adequately and relations between variables were stationary over time;
+students' self-selection into calculus. Further, it is common to see slight             Deserno, Sachisthal, Epskamp, & Raijmakers, 2021). See Fig. 1 for the
+skews in these variables. Because the variables were only slightly                      final networks and Tables 1 and 2 for parameter estimates.
+skewed, we proceeded to treat variables as continuous, as is common in
+much of the network literature (Robinaugh, Hoekstra, Toner, & Bors­                     3.2.1. Between-person network
+boom, 2020).                                                                                In the between-person network, competence beliefs, importance
+    Missing data analysis was conducted to ensure that data were                        value, and interest value were all positively related suggesting that a
+missing at random, a requirement for using Full Information Maximum                     student with higher competence beliefs over time compared to the
+Likelihood (FIML) estimation (Cham, Reshetnyak, Rosenfeld, & Breit­                     average student also reported comparatively higher importance and
+bart, 2017). First, we examined whether there were significant differ­                  interest value (see Fig. 1, Panel A). Students' cost perceptions were not
+ences in diary response rates by gender and underrepresented minority                   consistently linked to each other (i.e., only three out of six relations were
+(URM) status (defined as Black, Hispanic/Latinx, and people of color.                   significant): Students with higher levels of loss of valued alternatives
+Individual response rates were calculated by dividing the number of                     cost compared to others also reported higher levels of outside effort and
+diary responses for each student by the total number of possible diary                  task effort cost. Additionally, emotional cost was positively related to
+responses (i.e., 11) to check for survey completion rates between stu­                  task effort cost. Three relations were found between the positively-
+dents. A t-test indicated that there were no significant differences in                 valenced and negatively-valenced constructs: loss of valued alterna­
+diary response rates for URM status, t (62.58) = 1.14, p = .26; however,                tives cost was negatively related to competence beliefs and positively
+there was a significant difference in diary response rates among gender, t              linked to interest value and emotional cost was negatively related to
+(339.63) = 3.07, p = .002, suggesting that women had somewhat higher                    interest value.
+response rates (57 %) than men (48 %). Second, we examined if there                         The strength centrality of the between-person network is depicted in
+was attrition from the course. Little attrition occurred among the stu­                 Panel A of Fig. 1. Loss of valued alternatives cost had the highest
+dents that participated in the study (only 16 students did not complete                 strength centrality, being strongly positively connected with two other
+the course), and there were no significant differences in attrition as a                cost components and interest value and negatively linked to competence
+function of students' gender or URM status. In sum, these analyses                      beliefs. Interest value had the second-highest strength centrality, being
+suggest that there were no systematic differences in response rates and                 positively linked with both importance value and competence beliefs
+attrition across the semester between students, and we used FIML for                    and having a negative relation with emotional cost along with the
+handling missing data.                                                                  positive link with loss of valued alternatives cost.
+
+                                                                                        3.2.2. Contemporaneous network
+3.2. Network estimation                                                                    Two tightly related clusters of variables emerged in the contempo­
+                                                                                        raneous network (see Fig. 1, Panel B): one cluster of competence beliefs,
+   The fit indices of the models estimated were as follows: Saturated:                  importance value, and interest value and one with all four cost com­
+BIC = 47,361.30, AIC = 46,909.33; Pruned: BIC = 47,129.79, AIC =                        ponents. That is, when an individual found the task interesting at a
+46,891.69; Stepup: BIC = 47,129.79, AIC = 46,891.69. There was no
+
+                                                                                    6
+P.N. Beymer et al.                                                                                                      Learning and Individual Differences 100 (2022) 102233
+
+
+
+            Network Plots of the Three Network Models (Left) and Their Centrality (Right).
+
+
+
+
+Fig. 1. Note. Panel A represents the between-person network, panel B represents the within-person contemporaneous network, and panel C represents the within-
+person temporal network. On the left side, partial correlations between nodes are displayed with edges or arrows for the temporal network. Arrows represent
+temporal predictions from one time point to the next. The thickness of edges/arrows represents the strength of the relation/prediction between nodes. Blue edges/
+arrows represent positive relations and red edges/arrows represent negative relations. comp = competence; imp = importance value; int = interest value; tecost =
+take effort cost; oecost = outside effort cost; lvcost = loss of valued alternatives cost; emcost = emotional cost. (For interpretation of the references to color in this
+figure legend, the reader is referred to the web version of this article.)
+
+
+                                                                                    7
+P.N. Beymer et al.                                                                                                    Learning and Individual Differences 100 (2022) 102233
+
+
+Table 2
+Temporal network estimates and standard errors.
+  Outcomes              Predictors (t − 1)
+
+                        Comp. beliefs        Importance val.      Interest val.       TECost               OECost                  LVCost                 EMCost
+
+  Comp. beliefs         0.08* (0.03)         0.07* (0.03)         0.02 (0.03)         − 0.04 (0.04)        − 0.14*** (0.04)        0.09* (0.04)           0.02 (0.04)
+  Importance val.       0.06 (0.03)          0.17*** (0.03)       0.06 (0.03)         − 0.03 (0.04)        − 0.09* (0.04)          0.00 (0.04)            − 0.01 (0.04)
+  Interest val.         − 0.01 (0.03)        0.15*** (0.03)       0.08* (0.03)        − 0.02 (0.04)        − 0.11** (0.04)         − 0.02 (0.04)          0.02 (0.04)
+  TECost                0.00 (0.03)          − 0.04 (0.03)        0.01 (0.03)         0.17*** (0.04)       0.06 (0.03)             0.09** (0.04)          0.00 (0.03)
+  OECost                0.06* (0.03)         − 0.06* (0.03)       − 0.03 (0.03)       0.06 (0.03)          0.22*** (0.03)          − 0.00 (0.04)          0.07* (0.03)
+  LVCost                0.03 (0.03)          − 0.03 (0.03)        − 0.03 (0.03)       0.13*** (0.03)       0.10** (0.03)           0.16*** (0.03)         − 0.03 (0.03)
+  EMCost                − 0.03 (0.03)        − 0.02 (0.03)        0.02 (0.03)         0.04 (0.04)          0.09** (0.03)           0.04 (0.04)            0.13*** (0.04)
+
+Note. Comp. = competence; Val. = value; TECost = take effort cost; OECost = outside effort cost; LVCost = loss of valued alternatives cost; EMCost = emotional cost. *
+p < .05. ** p < .01. *** p < .001.
+
+
+certain time point, they were also likely to feel competent and found the             Fig. 1, Panel C), followed by importance value, task effort cost, and loss
+task important. Further, if a student was experiencing one type of cost,              of valued alternatives cost suggesting that these variables are important
+such as loss of valued alternatives, they were also likely experiencing the           predictors of the other expectancy-value beliefs in the model. In-
+other types of cost, such as task effort, outside effort, and emotional cost          strength, on the other hand, represents the extent to which a variable
+at the same time point. Three negative edges between the two clusters                 is predicted by the other variables in the model. Competence beliefs
+emerged. Interest value was negatively linked with emotional cost and                 were found to have the highest in-strength, followed by loss of valued
+loss of valued alternatives cost and competence beliefs were negatively               alternative cost, and interest value, whereas task effort cost, importance
+linked with outside effort cost. Thus, when a student felt interested, they           value, and emotional cost were not well-predicted by the other variables
+were less likely to experience emotional cost and loss of valued alter­               in the model a week earlier.
+natives cost at the same time and vice versa. Similarly, when a student
+felt competent at a particular time point, they were less likely to expe­             4. Discussion
+rience outside effort cost at the same time, and vice versa.
+    The strength centrality for the within-person contemporaneous                         The purpose of this study was to explore the relations among stu­
+network is displayed in Fig. 1, Panel B. Similar to the between-person                dents' competence beliefs and task values across one semester in intro­
+network, loss of valued alternatives cost was the node with the highest               ductory college calculus, highlighting the importance of understanding
+strength centrality within the contemporaneous network, followed by                   the dynamic and situated nature of students' motivational beliefs. We
+task effort cost and outside effort cost. Compared to competence beliefs              employed a novel psychometric network approach to examine the
+and interest value, importance value had the lowest strength centrality,              complex interplay of students' situated expectancies, values, and costs
+whereas of those three constructs, interest value had the highest strength            grounded in SEVT. Doing so allowed us to not only examine relations of
+centrality.                                                                           these motivational beliefs between students, but also within-person re­
+                                                                                      lations of expectancy-value beliefs, both at the same moment and from
+3.2.3. Temporal network                                                               one week to the next. Our findings highlight the importance of exam­
+    In the temporal network, all variables showed a positive autore­                  ining the complex interrelations of motivational beliefs on different
+gression, meaning students who reported higher competence beliefs,                    levels as well as the value of taking into account the different constructs
+importance value, interest value, or cost compared to their baseline also             within the same analysis (Eccles & Wigfield, 2020). Differences across
+reported higher motivational beliefs the following week (see Fig. 1,                  the relations of beliefs within- and between-person emerged and rele­
+Panel C). After controlling for all constructs at the previous time point,            vant temporal relations from one week to the next were revealed, having
+competence beliefs only had a significant positive forward influence on               both theoretical as well as practical implications.
+outside effort cost, but none of the other variables. That is, those with
+high competence beliefs during the week, had higher outside effort costs              4.1. Between- and within-person associations of students' motivational
+the following week. Furthermore, importance value had a positive for­                 beliefs in SEVT
+ward influence on competence beliefs and interest value, and a negative
+forward influence on outside effort cost. Thus, when reports of impor­                    In examining the between-person and within-person contempora­
+tance were high during a week, reports of interest value and competence               neous networks, we observed a few key differences. In the within-person
+beliefs were higher the following week, and outside effort cost was                   contemporaneous network, we found two tight clusters of nodes (i.e., a
+lower. There were no forward influences from interest value to any                    cluster of competence beliefs, interest value, and importance value and a
+variables.                                                                            cluster of all cost components); however, in the between-person
+    Regarding students' cost perceptions, results showed positive recip­              network, not all cost components clustered together. Thus, though it
+rocal links between task effort and loss of valued alternatives cost as well          appears that all costs tend to fluctuate together during a specific week
+as between emotional cost and outside effort cost; lastly, outside effort             (within-person contemporaneous), on the between-person level, stu­
+cost also predicted loss of valued alternatives. Interestingly, significant           dents who generally experienced more emotional cost than others may
+predictive effects of the different cost facets on students' competence               not experience higher levels of the other costs.
+beliefs, importance value, or interest value were limited to outside effort               The emergence of the two clusters at the within-person level, which
+cost: outside effort cost emerged as a significant negative predictor of              were largely unrelated, suggested that students' experiences of compe­
+students' competence beliefs, importance value, and interest value,                   tence and positively-valenced task values and their cost perceptions in a
+controlling for students' other cost beliefs. This suggests that students             given week are likely differentially shaped by situational characteristics
+who experienced a higher amount of outside effort cost compared to                    (e.g., situation-specific demands, performance feedback), highlighting
+their personal baseline in one week reported lower levels of competence               the importance of examining the role of such situational factors (Eccles
+beliefs, importance value, and interest value the next week. The only                 & Wigfield, 2020). This finding suggests the potential benefit of inter­
+exception was a positive forward influence of loss of valued alternatives             vening on multiple forms of motivation at a time - as change within one
+on students' competence beliefs.                                                      cluster may not travel to the other clusters. Indeed, our analysis of
+    Consequently, outside effort cost had the highest out-strength (see               strength centrality identified loss of valued alternatives cost and interest
+
+                                                                                  8
+P.N. Beymer et al.                                                                                              Learning and Individual Differences 100 (2022) 102233
+
+
+value as the most influential variables. By targeting both value and cost          situation-specific expectancies and subjective task values. Thus, outside
+simultaneously, and not only one specific facet of motivation (e.g.,               effort cost may be another potential candidate for intervention —
+utility value interventions; Harackiewicz & Priniski, 2018; cost reduc­            especially when the aim is to increase motivation one week later (vs.
+tion interventions; Rosenzweig, Wigfield, & Hulleman, 2020), students              within the same lesson); however, outside effort costs may be difficult to
+may see increased benefits of interventions. Future research should thus           intervene on. Outside effort cost may be the least understood dimension
+consider examining the effects of intervening on multiple SEVT-facets              of cost as researchers often do not assess this type of cost (Perez,
+(Rosenzweig, Wigfield, & Eccles, 2022).                                            Cromley, & Kaplan, 2014). Further, we assessed how much a student
+    Of note is the wording of items used in the diary surveys. That is,            feels that they don't have time to put into the class because of other
+when students were asked to report on positive facets of motivation, the           things that they do, but it is unclear what those other things are. More
+stem “Thinking about the work you did in [class] today, …” was used;               qualitative work is needed to understand the types of things students do
+however, the stem “After today's class, I feel like…” was used when                that take away from putting time into the focal class. If outside effort
+students were asked to report on their cost beliefs. These stems were              costs are largely driven by the workload of other classes, intervention
+kept due to researchers using them in prior research (Beymer, Rosen­               efforts may focus on intersections between courses and how the content
+berg, & Schmidt, 2020; Beymer, Ferland, & Flake, 2021; Schmidt et al.,             of one course could be beneficial for another (thus targeting both cost
+2018). Thus, the object of focus is slightly different between positive and        and utility value perceptions depending on which course is seen as the
+negative facets of motivation. That is, positive facets asked students to          focal course; see Wigfield & Eccles, 2020).
+reflect on “the work” from class, whereas negative facets asked students               In contrast to prior studies, we found no significant effects from
+to reflect on the class more broadly. This may be another factor                   students' competence beliefs on interest value or importance value in the
+contributing to the two largely unrelated clusters of positive and nega­           temporal network (e.g., Arens, Schmidt, & Preckel, 2019; Perez et al.,
+tive motivational beliefs that we found in the between-person and                  2019). If significant cross-lagged effects emerged in prior studies, these
+contemporaneous networks.                                                          effects were mostly limited to students' expectancy or competence-
+    Interestingly, the relation between loss of valued alternatives cost           related beliefs predicting later subjective task values. Instead, in the
+and interest value was negative within-person, but positive between-               present study, students' competence beliefs were significantly predicted
+person. Perhaps between-person, a student who is more interested                   by their prior importance value, outside effort cost, and loss of valued
+than the average student may generally be more interested in other                 alternatives cost. This discrepancy to prior research may be due to the
+classes as well and thus feel like they have to give up more for their             retrospective assessment of competence beliefs in our study compared to
+calculus course because of the time that is not available for other classes;       (future-oriented) expectancy beliefs or domain-specific self-concepts of
+however, within-person, a student who is more interested than usual in a           ability typically assessed in prior studies. Students who reported higher
+given week, may also believe that giving up other things is worth it and           valuing (e.g., perceived importance) of their calculus course in a given
+thus perceives lower loss of valued alternatives cost than usual. This             week may have been more engaged in class a week later, which in turn
+finding suggests the importance of disentangling between- and within-              may have affected their perceptions that they have learned something
+person motivational processes, which is especially important for                   that day. In contrast, students' competence beliefs in one week may not
+informing interventions.                                                           have affected their subjective task values a week later because the
+                                                                                   perception that they learned something in class on a given day may be
+4.2. Within-person temporal associations of students' motivational beliefs         limited to the specific material covered on that day and may not reflect
+in SEVT                                                                            their more global beliefs about how well they can do in their calculus
+                                                                                   course. More research using different types of assessments (e.g.,
+    On the temporal level, we found that all variables had positive                situation-specific vs. course-specific), as well as different time lags be­
+autoregressive loops, meaning that from one week to the next, variables            tween measurement points is needed to better understand the dynamic
+positively reinforced themselves, a finding in line with earlier research          relations of students' expectancies and task values across short time
+across two time points during a semester (Perez et al., 2019; Perez,               periods and whether these relations differ from long-term associations of
+Cromley, & Kaplan, 2014). Expectancy-value constructs thus seem to                 students' expectancies and task values.
+consistently positively reinforce themselves across longer time scales,
+such as weeks and even years (e.g., Arens, Schmidt, & Preckel, 2019;               4.3. Contributing to theory and practice through a network approach
+Perez et al., 2019; Perez, Cromley, & Kaplan, 2014; Weidinger, Spinath,
+& Steinmayr, 2020), whereas the same was not found for students' task                  As researchers continue to embrace complex dynamic systems in
+values on a shorter time scale from situation to situation within the same         motivation research (Eccles & Wigfield, 2020; Kaplan & Garner, 2020),
+lesson (Moeller et al., 2022). Indeed, Eccles (2005) has emphasized the            statistical approaches that allow for modeling of situationally sensitive
+importance of using the “right” time frame for measuring developmental             constructs are necessary. Whereas research has focused primarily on
+processes, which is critical when examining dynamic systems that are               between-person cross-sectional analysis, network approaches allow for
+dependent on context (McNeish & Hamaker, 2019; Vu et al., 2021). In                the within-person examination of many variables at a time (Tamura
+the present study, the “right” time frame for us to examine lagged re­             et al., 2022). Here, we provided new theoretical insights into SEVT by
+lations was week-to-week. The introductory calculus course that we                 examining differences in between-person, within-person contempora­
+examined was lecture-based, covering different topics each week, as                neous, and within-person temporal networks through a situative lens.
+many introductory college courses are. Therefore, we did not expect that               Practically, network analysis provides an exploratory model to aid
+there would be much change among motivation within the same day's                  researchers in exploring causal links between variables (Tamura et al.,
+lesson, but rather as a function of topic on a week-to-week basis.                 2022). In the current study, we found two relatively separate clusters of
+    Interestingly, outside effort cost emerged as the strongest predictor          variables (i.e., competence beliefs/values and costs), suggesting a
+of students' competence beliefs, positively-valenced task values, and              possible need to intervene on multiple variables at once. Intervening on
+other types of costs in the within-personal temporal network. This type            multiple motivational beliefs at the same time may increase the likeli­
+of cost likely reflects students' placement of the math course and its             hood of affecting multiple student outcomes (Rosenzweig, Wigfield, &
+contents within their personal hierarchies of expectancies and task                Eccles, 2022). For instance, students' competence beliefs are often the
+values (Eccles & Wigfield, 2020), that is, whether the math course is              strongest motivational predictor of their academic achievement,
+their top priority or whether other courses or personal obligations are            whereas students' values and costs more strongly predict their course-
+valued higher. Our results suggest that intra-individual comparisons               taking and retention in STEM (e.g., Perez, Cromley, & Kaplan, 2014;
+across different tasks and obligations play a role in shaping students'            Robinson et al., 2019). However, multiconstruct interventions require
+
+                                                                               9
+P.N. Beymer et al.                                                                                                       Learning and Individual Differences 100 (2022) 102233
+
+
+more instructional time and effort to be successfully implemented in                 and performance could be included in the networks. This would allow
+class (Rosenzweig, Wigfield, & Eccles, 2022); thus, it is important to               for the studying of pathways from motivation to achievement and even
+consider which motivational constructs to target. Our analyses suggest               reciprocal effects of motivational variables and achievement.
+that interventions focusing on students' values and costs may have the                   It is also likely that situational characteristics and students' back­
+largest impact on multiple motivational beliefs and may also be more                 ground characteristics affect their expectancy and task value beliefs. For
+likely to impact multiple student outcomes (e.g., achievement and                    example, a student's prior achievement in math or the performance
+retention in STEM). Future research should compare the effectiveness of              feedback they receive from a test may influence motivational beliefs
+a combined utility value and cost reduction intervention to interventions            week-to-week or day-to-day. Future research is needed to explore the
+that target only one motivational construct.                                         role of situational characteristics and students' background character­
+    Additionally, through the examination of centrality, we found that               istics in shaping their situated expectancies and task values.
+loss of valued alternatives cost and interest may be the most efficient                  Finally, we focused on a particular introductory calculus course.
+intervention targets for between- and within-person change; however,                 More research is needed to examine whether these networks are
+outside effort cost may be a promising target for intervention when                  generalizable both across settings (i.e., university and K-12), as well as
+seeking to impact student beliefs week-to-week. Researchers should                   across domains (i.e., course subjects). For example, contextual differ­
+consider developing and testing interventions to increase interest and               ences across college and K-12 courses may play a role in relations be­
+decrease cost (i.e., loss of valued alternatives and outside effort cost)            tween SEVT components, with high school students typically not
+simultaneously given their links to achievement and persistence in                   following a semester schedule that is often used in college settings.
+STEM (Benden & Lauermann, 2022; Perez, Cromley, & Kaplan, 2014;                      Further, students' SEVT beliefs in a college English course may differ
+Robinson et al., 2019).                                                              from a calculus course, mirroring differences of longitudinal relations
+                                                                                     between SEVT components and achievement (Clem et al., 2021) as well
+4.4. Limitations and future directions                                               as different SEVT components across high school subjects (Arens,
+                                                                                     Schmidt, & Preckel, 2019). Thus, a next step for future research would
+    Using network analysis with panel methods is still in its infancy. To            be to examine whether the identified networks and associations of stu­
+the best of our knowledge, no stability measures have been developed                 dents' expectancies, values, and costs across short time periods (i.e., one
+yet to examine centrality stability. As this analytic approach continues to          semester) can be replicated in similar math-intensive contexts in college
+develop, future researchers will need to replicate findings. Still, we               settings, where motivational declines are particularly likely and conse­
+employed the best current practices for network analysis using panel                 quential (e.g., Benden & Lauermann, 2022).
+methods (Epskamp, 2020). Moreover, the analytical methods used in the
+current study assume (local) stationarity (Epskamp, 2020; Epskamp                    4.5. Conclusion
+et al., 2018; Epskamp, Waldorp, Mõttus, & Borsboom, 2018), an
+assumption which may be problematic, especially when measuring the                       As proposed in Eccles and colleagues' SEVT, we examined students'
+same variable across longer periods of time (Rovine & Walls, 2006);                  situation-specific competence beliefs, values, and costs as a complex and
+however, considering that we examined the correlational structure of                 dynamic system of motivational beliefs. Using a novel psychometric
+variables across a relatively short time period (11 weeks), the statio­              network approach, we examined the associations of students' compe­
+narity assumption is feasible. Other estimation methods exist when                   tence beliefs and task values between-persons, within-situations, and
+stationarity cannot be assumed (see Jordan, Winer, & Salem, 2020, for                temporally. Our results suggest that SEVT constructs may function
+an overview).                                                                        differently across these three levels, having theoretical as well as prac­
+    In the networks that were examined, we included more variables                   tical implications. For example, students' competence beliefs and values
+measuring costs than positively-valenced variables. As strength cen­                 were relatively independent from their perceived costs within a given
+trality is the sum of the absolute values of all directly connected edges, it        situation, suggesting that motivational interventions are needed to
+represents the direct influence a node has on other edges (Barrat,                   target both positively and negatively-valenced task values. Though more
+Barthélemy, Pastor-Satorras, & Vespignani, 2004; Freeman, 1978;                     research is needed to replicate results across contexts, we believe that
+Opsahl, Agneessens, & Skvoretz, 2010). Thus, given the strong clusters               network analysis provides a fruitful avenue to identify potential inter­
+of positively- and negatively-valenced variables, having one more item               vention targets and to shed light on the dynamic relations of SEVT
+measuring cost likely influenced strength centrality. Future research                constructs over short periods of time.
+could counteract this imbalance by including a balanced number of task
+values and costs, for instance by including utility value and attainment             Declaration of competing interest
+value, along with interest value and competence beliefs. Moreover,
+while we only included one item per measure due to constraints imposed                   None.
+by the longitudinal nature of this study (e.g., survey fatigue; Martin
+et al., 2015), future research should replicate our findings using more              Acknowledgements
+items per measure. It should be noted though, that from a network
+perspective, inclusion of items should be theory-driven in contrast to the              We gratefully acknowledge Dr. Sacha Epskamp for his helpful input
+empirically driven approach needed in latent variable models (see                    concerning the analysis of the data.
+Borsboom, Mellenbergh, & van Heerden, 2003; Dalege et al., 2016).
+Although we focused on how task values and competence beliefs relate                 Appendix A. Supplementary data
+with one another across individuals, within situations, and across time
+points, the analytical methods applied in this study could be used to                   Supplementary data to this article can be found online at https://doi.
+answer other research questions in the context of SEVT as well. Eccles               org/10.1016/j.lindif.2022.102233.
+and Wigfield (2020) discuss the close relation between different moti­
+vational variables (e.g., interest and intrinsic motivation; competence              References
+beliefs and self-concept). The network approach can be used to map the
+relation between highly related motivation (and achievement) con­                    Aalbers, G., McNally, R. J., Heeren, A., de Wit, S., & Fried, E. I. (2019). Social media and
+structs to empirically test what differentiates constructs. This has been                depression symptoms: A network perspective. Journal of Experimental Psychology.
+                                                                                         General, 148(8), 1454–1462. https://doi.org/10.1037/xge0000528
+done for interest and curiosity (Tang et al., 2020) and has been discussed           APA. (2017). Ethical principles of psychologists and code of conduct. Retrieved from htt
+by Vu et al. (2021). Moreover, other variables such as task engagement                   ps://www.apa.org/ethics/code/ethics-code-2017.pdf.
+
+
+                                                                                10
+P.N. Beymer et al.                                                                                                                          Learning and Individual Differences 100 (2022) 102233
+
+Arens, A. K., Schmidt, I., & Preckel, F. (2019). Longitudinal relations among self-concept,                motivation. Contemporary Educational Psychology, 61. https://doi.org/10.1016/j.
+    intrinsic value, and attainment value across secondary school years in three                           cedpsych.2020.101859
+    academic domains. Journal of Educational Psychology, 111(4), 663–684. https://doi.                 Epskamp, S. (2020). Psychometric network models from time-series and panel data.
+    org/10.1037/edu0000313                                                                                 Psychometrika, 85(1), 206–231. https://doi.org/10.1007/s11336-020-09697-3
+Bar-Kalifa, E., & Sened, H. (2020). Using network analysis for examining interpersonal                 Epskamp, S. (2021). Psychonetrics: Structural equation modeling and confirmatory
+    emotion dynamics. Multivariate Behavioral Research, 55(2), 211–230. https://doi.                       network analysis. R package version 0.9. http://cran.r-project.org/package=psych
+    org/10.1080/00273171.2019.1624147                                                                      onetrics.
+Barrat, A., Barthélemy, M., Pastor-Satorras, R., & Vespignani, A. (2004). The architecture            Epskamp, S., Cramer, A. O. J., Waldorp, L. J., Schmittmann, V. D., & Borsboom, D.
+    of complex weighted networks. Proceedings of the National Academy of Sciences of the                   (2012). Qgraph: Network visualizations of relationships in psychometric data.
+    United States of America, 101, 3747–3752. https://doi.org/10.1073/                                     Journal of Statistical Software, 48(4), 1–18. https://doi.org/10.18637/jss.v048.i04
+    pnas.0400087101                                                                                    Epskamp, S., van Borkulo, C., van de Veen, D., Servaas, M., Isvoranu, A., Riese, H., &
+Benden, D. K., & Lauermann, F. (2022). Students’ motivational trajectories and academic                    Cramer, A. O. J. (2018). Personalized network modeling in psychopathology: The
+    success in math-intensive study programs: Why short-term motivational assessments                      importance of contemporaneous and temporal connections. Clinical Psychological
+    matter. Journal of Educational Psychology, 114(5), 1062–1085. https://doi.org/                         Science, 6(3), 416–427. https://doi.org/10.1177/2167702617744325
+    10.1037/edu0000708                                                                                 Epskamp, S., Waldorp, L. J., Mõttus, R., & Borsboom, D. (2018). The gaussian graphical
+Beymer, P. N., Ferland, M., & Flake, J. K. (2021). Validity evidence for a short scale of                  model in cross-sectional and time-series data. Multivariate Behavioral Research, 53(4),
+    college students' perceptions of cost. Current Psychology. https://doi.org/10.1007/                    453–480. https://doi.org/10.1080/00273171.2018.1454823
+    s12144-020-01218-w                                                                                 Faelens, L., Hoorelbeke, K., Soenens, B., Van Gaeveren, K., De Marez, L., De Raedt, R., &
+Beymer, P. N., Rosenberg, J. M., & Schmidt, J. A. (2020). Does choice matter or is it all                  Koster, E. H. W. (2021). Social media use and well-being: A prospective experience-
+    about interest? An investigation using an experience sampling approach in high                         sampling study. Computers in Human Behavior, 114, Article 106510. https://doi.org/
+    school science classrooms. Learning and Individual Differences, 78. https://doi.org/                   10.1016/j.chb.2020.106510
+    10.1016/j.lindif.2019.101812                                                                       Feldman Barrett, L. (2004). Feelings or words? Understanding the content in self-report
+Bolger, N., & Laurenceau, J. (2013). Intensive longitudinal methods: An introduction to diary              ratings of experienced emotion. Journal of Personality and Social Psychology, 87(2),
+    and experience sampling research. Guilford Press.                                                      266–281. https://doi.org/10.1037/0022-3514.87.2.266
+Bong, M., & Skaalvik, E. M. (2003). Academic self-concept and self-efficacy: How                       Flake, J. K., Barron, K. E., Hulleman, C., McCoach, B. D., & Welsh, M. E. (2015).
+    different are they really? Educational Psychology Review, 15, 1–40. https://doi.org/                   Measuring cost: The forgotten component of expectancy-value theory. Contemporary
+    10.1023/A:1021302408382                                                                                Educational Psychology, 41, 232–244. https://doi.org/10.1016/j.
+Borsboom, D. (2008). Psychometric perspectives on diagnostic systems. Journal of                           cedpsych.2015.03.002
+    Clinical Psychology, 64, 1089–1108. https://doi.org/10.1002/jclp.20503                             Freeman, L. C. (1978). Centrality in social networks conceptual clarification. Social
+Borsboom, D., & Cramer, A. O. J. (2013). Network analysis: An integrative approach to                      Networks, 1(3), 215–239. https://doi.org/10.1016/0378-8733(78)90021-7
+    the structure of psychopathology. Annual Review of Clinical Psychology, 9, 91–121.                 Gaspard, H., Dicke, A.-L., Flunger, B., Schreier, B., Häfner, I., Trautwein, U., &
+    https://doi.org/10.1146/annurev-clinpsy-050212-185608                                                  Nagengast, B. (2015). More value through greater differentiation: Gender differences
+Borsboom, D., Mellenbergh, G. J., & van Heerden, J. (2003). The theoretical status of                      in value beliefs about math. Journal of Educational Psychology, 107(3), 663–677.
+    latent variables. Psychological Review, 110, 203–219. https://doi.org/10.1037/0033-                    https://doi.org/10.1037/edu0000003
+    295X.110.2.203                                                                                     Goetz, T., Bieg, M., & Hall, N. C. (2016). Assessing academic emotions via the experience
+Bringmann, L. F. (2016). Dynamical networks in psychology: More than a pretty picture?                     sampling method. In M. Zembylas, & P. A. Schutz (Eds.), Methodological Advances in
+    University of Groningen. https://doi.org/10.13140/RG.2.2.28223.10404 (Doctoral                         Research on Emotion and Education (pp. 245–258). Springer. https://doi.org/
+    theses).                                                                                               10.1007/978-3- 319-29049-2_19.
+Bringmann, L. F., Vissers, N., Wichers, M., Geschwind, N., Kuppens, P., Peeters, F., &                 Gogol, K., Brunner, M., Goetz, T., Martin, R., Ugen, S., Keller, U., Fischbach, A., &
+    Tuerlinckx, F. (2013). A network approach to psychopathology: New in-sights into                       Preckel, F. (2014). ”My questionnaire is too long!” The assessments of motivational-
+    clinical longitudinal data. PLoS ONE, 8(4), Article e60188. https://doi.org/10.1371/                   affective constructs with three-item and single-item measures. Contemporary
+    journal.pone.0060188                                                                                   Educational Psychology, 39(3), 188–205. https://doi.org/10.1016/j.
+Cham, H., Reshetnyak, E., Rosenfeld, B., & Breitbart, W. (2017). Full information                          cedpsych.2014.04.002
+    maximum likelihood estimation for latent variable interactions with incomplete                     Guo, J., Parker, P. D., Marsh, H. W., & Morin, A. J. (2015). Achievement, motivation, and
+    indicators. Multivariate Behavioral Research, 52(1), 12–30. https://doi.org/10.1080/                   educational choices: A longitudinal study of expectancy and value using a
+    00273171.2016.1245600                                                                                  multiplicative perspective. Developmental Psychology, 51(8), 1163–1176. https://doi.
+Chen, X. (2013). STEM attrition: College students’ paths into and out of STEM fields.                      org/10.1037/a0039440
+    National Center for Education Statistics, Institute of Education Sciences, U.S.                    Harackiewicz, J. M., & Priniski, S. J. (2018). Improving student outcomes in higher
+    Department of Education. https://nces.ed.gov/pubs2014/2014001rev.pdf.                                  education: The science of targeted intervention. Annual Review of Psychology, 69,
+Clem, A. L., Hirvonen, R., Aunola, K., & Kiuru, N. (2021). Reciprocal relations between                    409–435. https://doi.org/10.1146/annurev-psych122216-011725
+    adolescents’ self-concepts of ability and achievement emotions in mathematics and                  Hektner, J. M., Schmidt, J. A., & Csikszentmihalyi, M. (2007). Experience sampling
+    literacy. Contemporary Educational Psychology, 65(101964). https://doi.org/                            method: Measuring the quality of everyday life. Sage Publications.
+    10.1016/j.cedpsych.2021.101964                                                                     Jiang, Y., Rosenzweig, E. Q., & Gaspard, H. (2018). An expectancy-value-cost approach
+Dalege, J., Borsboom, D., Van Harreveld, F., Van den Berg, H., Conner, M., & Van der                       in predicting adolescent students' academic motivation and achievement.
+    Maas, H. L. (2016). Toward a formalized account of attitudes: The causal attitude                      Contemporary Educational Psychology, 54, 139–152. https://doi.org/10.1016/j.
+    network (CAN) model. Psychological Review, 123(1), 2–22. https://psycnet.apa.org/d                     cedpsych.2018.06.005
+    oi/10.1037/a0039802.                                                                               Jordan, D. G., Winer, E. S., & Salem, T. (2020). The current status of temporal network
+Deserno, M. K., Sachisthal, M. S. M., Epskamp, S., & Raijmakers, M. E. J. (2021).                          analysis for clinical science: Considerations as the paradigm shifts? Journal of Clinical
+    A magnifying glass for the study of coupled developmental changes: Combining                           Psychology, 76(9), 1591–1612. https://doi.org/10.1002/jclp.22957
+    psychological networks and latent growth models. PsyArxIv. https://psyarxiv.com/                   Kaplan, A., & Garner, J. K. (2020). Steps for applying the complex dynamical systems
+    ngfxq/.                                                                                                approach in educational research: A guide for the perplexed scholar. The Journal of
+de Vos, S., Wardenaar, K. J., Bos, E. H., Wit, E. C., Bouwmans, M. E. J., & deJonge, P.                    Experimental Education, 88(3), 486–502. https://doi.org/10.1080/
+    (2017). An investigation of emotion dynamics in major depressive disorder patients                     00220973.2020.1745738
+    and healthy persons using sparse longitudinal networks. PLoS One, 12, Article                      Kosovich, J. J., Flake, J. K., & Hulleman, C. S. (2017). Short-term motivation trajectories:
+    e0178586. https://doi.org/10.1371/journal.pone.0178586                                                 A parallel process model of expectancy-value. Contemporary Educational Psychology,
+Dietrich, J., Moeller, J., Guo, J., Viljaranta, J., & Kracke, B. (2019). In-the-moment                     49, 130–139. https://doi.org/10.1016/j.cedpsych.2017.01.004
+    profiles of expectancies, task values, and costs. Frontiers in Psychology, 10, 1662.               Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., & Shin, Y. (1992). Testing the null
+    https://doi.org/10.3389/fpsyg.2019.01662                                                               hypothesis of stationarity against the alternative of a unit root. Journal of
+Dietrich, J., Viljaranta, J., Moeller, J., & Kracke, B. (2017). Situational expectancies and               Econometrics, 54, 159–178. https://doi.org/10.1016/0304-4076(92)90104-Y
+    task values: Associations with students' effort. Learning and Instruction, 47, 53–64.              Lauermann, F., Tsai, Y.-M., & Eccles, J. S. (2017). Math-related career aspirations and
+    https://doi.org/10.1016/j.learninstruc.2016.10.009                                                     choices within Eccles et al’.S expectancy-value theory of achievement-related
+Durik, A. M., Schwartz, J., Schmidt, J. A., & Shumow, L. (2018). Age differences in effects                behaviors. Developmental Psychology, 53(8), 1540–1559. https://doi.org/10.1037/
+    of self-generated utility among black and hispanic adolescents. Journal of Applied                     dev0000367
+    Developmental Psychology, 54, 60–68. https://doi.org/10.1016/j.                                    Marsh, H. W., Trautwein, U., Lüdtke, O., Köller, O., & Baumert, J. (2005). Academic self-
+    appdev.2017.11.004                                                                                     concept, interest, grades and standardized test scores: Reciprocal effects models of
+Eccles, J. S. (2005). Studying the development of learning and task motivation. Learning                   causal ordering. Child Development, 76, 397–416. https://doi.org/10.1111/j.1467-
+    and Instruction, 15, 161–171. https://doi.org/10.1016/j.learninstruct.2005.04.012                      8624.2005.00853.x
+Eccles, J. S.(. P.)., Adler, T. F., Futterman, R., Goff, S. B., Kaczala, C. M., Meece, J. L., &        Marsh, H. W., Pekrun, R., Parker, P. D., Murayama, K., Guo, J., Dicke, T., & Arens, A. K.
+    Midgley, C. (1983). Expectancies, values, and academic behaviors. In J. T. Spence                      (2019). The murky distinction between self-concept and self-efficacy: Beware of
+    (Ed.), Achievement and achievement motives (pp. 75–146). W. H. Freeman.                                lurking jingle-jangle fallacies. Journal of Educational Psychology, 111(2), 331–353.
+Eccles, J. S., & Wigfield, A. (1995). In the mind of the actor: The structure of adolescents’              https://doi.org/10.1037/edu0000281
+    achievement task values and expectancy-related beliefs. Personality and Social                     Martin, A. J., Papworth, B., Ginns, P., Malmberg, L.-E., Collie, R. J., & Calvo, R. A.
+    Psychology Bulletin, 21(3), 215–225. https://doi.org/10.1177/0146167295213003                          (2015). Real-time motivation and engagement during a month at school: Every
+Eccles, J. S., & Wigfield, A. (2020). From expectancy-value theory to situated expectancy-                 moment of every day for every student matters. Learning and Individual Differences,
+    value theory: A developmental, social cognitive, and sociocultural perspective on                      38, 26–35. https://doi.org/10.1016/j.lindif.2015.01.014
+
+
+
+
+                                                                                                  11
+P.N. Beymer et al.                                                                                                                          Learning and Individual Differences 100 (2022) 102233
+
+McNally, R. J. (2016). Can network analysis transform psychopathology? Behaviour                      Schmittmann, V. D., Cramer, A. O. J., Waldorp, L. J., Epskamp, S., Kievit, R. A., &
+    Research and Therapy, 86, 95–104. https://doi.org/10.1016/j.brat.2016.06.006                           Borsboom, D. (2013). Deconstructing the construct: A network perspective on
+McNeish, D., & Hamaker, E. L. (2019). A primer on two-level dynamic structural                             psychological phenomena. New Ideas in Psychology, 31(1), 43–53. https://doi.org/
+    equation models for intensive longitudinal data in Mplus. Psychological Methods, 25                    10.1016/j.newideapsych.2011.02.007
+    (5), 610–635. https://doi.org/10.31234/osf.io/j56bm                                               Seymour, E., & Hewitt, N. (1997). Talking about leaving: Why undergraduates leave the
+Moeller, J., Viljaranta, J., Tolvanen, A., Kracke, B., & Dietrich, J. (2022). Introducing the              sciences. Westview Press.
+    DYNAMICS framework of moment-to-moment development in achievement                                 Song, J., Howe, E., Oltmanns, J. R., & Fisher, A. J. (2022). Examining the concurrent and
+    motivation. Learning and Instruction, 81(101653). https://doi.org/10.1016/j.                           predictive validity of single items in ecological momentary assessments. Assessment.
+    learninstruct.2022.101653                                                                              https://doi.org/10.1177/10731911221113563
+Murayama, K., & Elliot, A. J. (2012). The competition–performance relation: A meta-                   Speyer, L. G., Ushakova, A., Hall, H. A., Luciano, M., Auyeung, B., & Murray, A. L.
+    analytic review and test of the opposing processes model of competition and                            (2021). Analysing dynamic change in Children’s socio-emotional development using the
+    performance. Psychological Bulletin, 138(6), 1035–1070. https://doi.org/10.1037/                       strengths and difficulties questionnaire in a large UK longitudinal study. PsyArXiv.
+    a0028324                                                                                               https://psyarxiv.com/wz9xc/.
+Opsahl, T., Agneessens, F., & Skvoretz, J. (2010). Node centrality in weighted networks:              Tamura, A., Ishii, R., Yagi, A., Fukuzumi, N., Hatano, A., Sakaki, M.Murayama, K., …
+    Generalizing degree and shortest paths. Social Networks, 32(3), 245–251. https://doi.                  (2022). Exploring the within-person contemporaneous network of motivational
+    org/10.1016/j.socnet.2010.03.006                                                                       engagement. Learning and Instruction, 101649. https://doi.org/10.1016/j.
+Parrisius, C., Gaspard, H., Zitzmann, S., Trautwein, U., & Nagengast, B. (2022). The                       learninstruc.2022.101649
+    “situative nature” of competence and value beliefs and the predictive power of                    Tang, X., Lee, H. R., Wan, S., Gaspard, H., & Salmela-Aro, K. (2022). Situating
+    autonomy support: A multilevel investigation of repeated observations. Journal of                      expectancies and subjective task values across grade levels, domains, and countries:
+    Educational Psychology, 114(4), 791–814. https://doi.org/10.1037/edu0000680                            A network approach. AERA Open, 8. https://doi.org/10.1177/23328584221117168
+Perez, T., Cromley, J. G., & Kaplan, A. (2014). The role of identity development, values,             Tang, X., Renninger, K. A., Hidi, S., Murayama, K., Lavonen, J., & Salmela-Aro, K. (2020).
+    and costs in college STEM retention. Journal of Educational Psychology, 106(1),                        The Differences and Similarities Between Curiosity and Interest: Meta-analysis and
+    315–329. https://doi.org/10.1037/a0034027                                                              Network Analyses. PsyArXiv. https://psyarxiv.com/wfprn/.
+Perez, T., Dai, T., Kaplan, A., Cromley, J. G., Brooks, W. D., White, A. C., Mara, K. R., &           Trautwein, U., Marsh, H. W., Nagengast, B., Lüdtke, O., Nagy, G., & Jonkmann, K.
+    Balsai, M. J. (2019). Interrelations among expectancies, task values, and perceived                    (2012). Probing for the multiplicative term in modern expectancy–value theory: A
+    costs in undergraduate biology achievement. Learning and Individual Differences, 72,                   latent interaction modeling study. Journal of Educational Psychology, 104(3),
+    26–38. https://doi.org/10.1016/j.lindif.2019.04.001                                                    763–777. https://doi.org/10.1037/a0027470
+R Core Team. (2021). R: A Language and Environments for Statistical Computing. R                      van der Maas, H. L. J., Dolan, C. V., Grasman, R. P. P. P., Wicherts, J. M.,
+    Foundation for Statistical Computing. https://www.R-project.org/.                                      Huizenga, H. M., & Raijmakers, M. E. J. (2006). A dynamical model of general
+Robinaugh, D. J., Hoekstra, R. H. A., Toner, E. R., & Borsboom, D. (2020). The network                     intelligence: The positive manifold of intelligence by mutualism. Psychological
+    approach to psychopathology: A review of the literature 2008–2018 and an agenda                        Review, 113(4), 842–861. https://doi.org/10.1037/0033-295X.113.4.842
+    for future research. Psychological Medicine, 50, 353–366. https://doi.org/10.1017/                Viljaranta, J., Tolvanen, A., Aunola, K., & Nurmi, J. E. (2014). The developmental
+    S0033291719003404                                                                                      dynamics between interest, self-concept of ability, and academic performance.
+Robinson, K. A., Lee, Y., Bovee, E. A., Perez, T., Walton, S. P., Briedis, D., & Linnenbrink-              Scandinavian Journal of Educational Research, 58(6), 734–756. https://doi.org/
+    Garcia, L. (2019). Motivation in transition: Development and roles of expectancy,                      10.1080/00313831.2014.904419
+    task values, and costs in early college engineering. Journal of Educational Psychology,           Voelkle, M. C., Oud, J. H., Davidov, E., & Schmidt, P. (2012). An SEM approach to
+    111(6), 1081–1102. https://doi.org/10.1037/edu0000331                                                  continuous time modeling of panel data: Relating authoritarianism and anomia.
+Rosenzweig, E. Q., Wigfield, A., & Eccles, J. S. (2022). Beyond utility value interventions:               Psychological Methods, 17(2), 176–192. https://doi.org/10.1037/a0027543
+    The why, when, and how for next steps in expectancy-value intervention research.                  Vu, T., Magis-Weinberg, L., Jansen, B. R., van Atteveldt, N., Janssen, T. W., Lee, N. C.
+    Educational Psychologist, 57(1), 11–30. https://doi.org/10.1080/                                       Meeter, M., … (2021). Motivation-achievement cycles in learning: A literature
+    00461520.2021.1984242                                                                                  review and research agenda. Educational Psychology Review, 1–33. https://doi.org/
+Rosenzweig, E. Q., Wigfield, A., & Hulleman, C. S. (2020). More useful or not so bad?                      10.1007/s10648-021-09616-7
+    Examining the effects of utility value and cost reduction interventions in college                Watt, H. M., Shapka, J. D., Morris, Z. A., Durik, A. M., Keating, D. P., & Eccles, J. S.
+    physics. Journal of Educational Psychology, 112(1), 166–182. https://doi.org/                          (2012). Gendered motivational processes affecting high school mathematics
+    10.1037/edu0000370                                                                                     participation, educational aspirations, and career plans: A comparison of samples
+Rovine, M. J., & Walls, T. A. (2006). Multilevel autoregressive modeling of                                from Australia, Canada, and the United States. Developmental Psychology, 48(6),
+    interindividual differences in the stability of a process. In T. A. Walls, & J. L. Schafer             1594–1611. https://doi.org/10.1037/a0027838
+    (Eds.), Models for intensive longitudinal data (pp. 124–147). Oxford, UK: Oxford                  Weidinger, A. F., Spinath, B., & Steinmayr, R. (2020). The value of valuing math:
+    University Press. https://doi.org/10.3389/fpsyg.2017.00262.                                            Longitudinal links between students’ intrinsic, attainment, and utility values and
+Sachisthal, M. S. M., Jansen, B. R. J., Dalege, J., & Raijmakers, M. E. J. (2020). Relating                grades in math. Motivation Science, 6(4), 413–422. https://doi.org/10.1037/
+    teenagers' science interest network characteristics to later science course enrolment:                 mot0000179
+    An analysis of australian PISA 2006 and longitudinal surveys of Australian youth                  Wigfield, A., & Eccles, J. S. (2020). 35 years of research on students' subjective task
+    data. The Australian Journal of Education, 64(3), 264–281. https://doi.org/10.1177/                    values and motivation: A look back and a look forward. In A. Elliot (Ed.), Advances in
+    0004944120957477                                                                                       motivation science (Vol. 7, pp. 161–198). Elsevier. https://doi.org/10.1016/bs.
+Sachisthal, M. S. M., Jansen, B. R. J., Peetsma, T. T. D., Dalege, J., van der Maas, H. L. J.,             adms.2019.05.002.
+    & Raijmakers, M. E. J. (2019). Introducing a science interest network model to reveal             Wigfield, A., Rosenzweig, E. Q., & Eccles, J. S. (2017). Achievement values: Interactions,
+    country differences. Journal of Educational Psychology, 111(6), 1063–1080. https://                    interventions, and future directions. In A. J. Elliot, C. S. Dweck, & D. S. Yeager (Eds.),
+    doi.org/10.1037/edu0000327                                                                             Handbook of Competence and Motivation: Theory and Application (Vol. 2, pp.
+Schmidt, J. A., Shumow, L., & Kackar-Cam, H. Z. (2017). Does mindset intervention                          116–134). The Guilford Press.
+    predict students' daily experience in classrooms? A comparison of seventh and ninth               Zirkel, S., Garcia, J. A., & Murphy, M. C. (2015). Experience-sampling research methods
+    graders' trajectories. Journal of Youth and Adolescence, 46(3), 582–602. https://doi.                  and their potential for education research. Educational Researcher, 44(1), 7–16.
+    org/10.1007/s10964-016-0489-z                                                                          https://doi.org/10.3102/0013189X14566879
+Schmidt, J. A., Rosenberg, J. M., & Beymer, P. N. (2018). A person-in-context approach                Zwicker, M. V., Nohlen, H. U., Dalege, J., Gruter, G. M., & van Harreveld, F. (2020).
+    to student engagement in science: Examining learning activities and choice. Journal                    Applying an attitude network approach to consumer behaviour towards plastic.
+    of Research in Science Teaching, 55(1), 19–43. https://doi.org/10.1002/tea.21409                       Journal of Environmental Psychology, 69, 101433. https://doi.org/10.1016/j.
+                                                                                                           jenvp.2020.101433
+
+
+
+
+                                                                                                 12
+

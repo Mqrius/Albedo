@@ -1,0 +1,1345 @@
+SOURCE: Is there an association between hot weather and poor mental health outcomes? A systematic review and meta-analysis (Liu 2021)
+FETCHED-FROM: https://researchmgt.monash.edu/ws/files/382374807/381823556_oa.pdf
+MATCHED-AS: Is there an association between hot weather and poor mental health outcomes? A systematic review and meta-analysis (2021) https://doi.org/10.1016/j.envint.2021.106533
+
+                                                                    Environment International 153 (2021) 106533
+
+
+                                                                      Contents lists available at ScienceDirect
+
+
+                                                                  Environment International
+                                                            journal homepage: www.elsevier.com/locate/envint
+
+
+Review article
+
+Is there an association between hot weather and poor mental health
+outcomes? A systematic review and meta-analysis
+Jingwen Liu a, Blesson M. Varghese a, Alana Hansen a, Jianjun Xiang a, b, Ying Zhang c,
+Keith Dear a, Michelle Gourley d, Timothy Driscoll c, Geoffrey Morgan c, Anthony Capon e,
+Peng Bi a, *
+a
+  School of Public Health, The University of Adelaide, Australia
+b
+  School of Public Health, Fujian Medical University, China
+c
+  Sydney School of Public Health, The University of Sydney, Australia
+d
+  Burden of Disease and Mortality Unit, Australian Institute of Health and Welfare, Australia
+e
+  Monash Sustainable Development Institute, Monash University, Australia
+
+
+
+
+A R T I C L E I N F O                                       A B S T R A C T
+
+Handling Editor: Paul Whaley                                Background: Mental health is an important public health issue globally. A potential link between heat exposure
+                                                            and mental health outcomes has been recognised in the scientific literature; however, the associations between
+Keywords:                                                   heat exposure (both high ambient temperatures and heatwaves) and mental health-related mortality and
+High temperature                                            morbidity vary between studies and locations.
+Heatwaves
+                                                            Objective: To fill gaps in knowledge, this systematic review aims to summarize the epidemiological evidence and
+Mental health
+                                                            investigate the quantitative effects of high ambient temperatures and heatwaves on mental health-related
+Systematic literature review
+Meta-analysis                                               mortality and morbidity outcomes, while exploring sources of heterogeneity.
+                                                            Methods: A systematic search of peer-reviewed epidemiological studies on heat exposure and mental health
+                                                            outcomes published between January 1990 and November 2020 was conducted using five databases (PubMed,
+                                                            Embase, Scopus, Web of Science and PsycINFO). We included studies that examined the association between high
+                                                            ambient temperatures and/or heatwaves and mental health-related mortality and morbidity (e.g. hospital ad­
+                                                            missions and emergency department visits) in the general population. A range of mental health conditions were
+                                                            defined using ICD-10 classifications. We performed random effects meta-analysis to summarize the relative risks
+                                                            (RRs) in mental health outcomes per 1 ◦ C increase in temperature, and under different heatwaves definitions. We
+                                                            further evaluated whether variables such as age, sex, socioeconomic status, and climate zone may explain the
+                                                            observed heterogeneity.
+                                                            Results: The keyword search yielded 4560 citations from which we identified 53 high temperatures/heatwaves
+                                                            studies that comprised over 1.7 million mental health-related mortality and 1.9 million morbidity cases in total.
+                                                            Our findings suggest associations between heat exposures and a range of mental health-related outcomes.
+                                                            Regarding high temperatures, our meta-analysis of study findings showed that for each 1 ◦ C increase in tem­
+                                                            perature, the mental health-related mortality and morbidity increased with a RR of 1.022 (95%CI: 1.015–1.029)
+                                                            and 1.009 (95%CI: 1.007–1.015), respectively. The greatest mortality risk was attributed to substance-related
+                                                            mental disorders (RR, 1.046; 95%CI: 0.991–1.101), followed by organic mental disorders (RR, 1.033; 95%CI:
+                                                            1.020–1.046). A 1 ◦ C temperature rise was also associated with a significant increase in morbidity such as mood
+                                                            disorders, organic mental disorders, schizophrenia, neurotic and anxiety disorders. Findings suggest evidence of
+                                                            vulnerability for populations living in tropical and subtropical climate zones, and for people aged more than 65
+                                                            years. There were significant moderate and high heterogeneities between effect estimates in overall mortality
+                                                            and morbidity categories, respectively. Lower heterogeneity was noted in some subgroups. The magnitude of the
+                                                            effect estimates for heatwaves varied depending on definitions used. The highest effect estimates for mental
+                                                            health-related morbidity was observed when heatwaves were defined as “mean temperature ≥90th percentile for
+                                                            ≥3 days” (RR, 1.753; 95%CI: 0.567–5.421), and a significant effect was also observed when the definition was
+                                                            “mean temperature ≥95th percentile for ≥3 days”, with a RR of 1.064 (95%CI: 1.006–1.123).
+
+
+
+    * Corresponding author at: School of Public Health, Faculty of Health and Medical Sciences, The University of Adelaide, South Australia 5005, Australia.
+      E-mail address: peng.bi@adelaide.edu.au (P. Bi).
+
+https://doi.org/10.1016/j.envint.2021.106533
+Received 21 November 2020; Received in revised form 12 March 2021; Accepted 16 March 2021
+Available online 30 March 2021
+0160-4120/© 2021 The Authors.             Published by Elsevier Ltd.       This is an open                        access   article   under   the   CC   BY-NC-ND    license
+(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+J. Liu et al.                                                                                                             Environment International 153 (2021) 106533
+
+
+                                                Conclusions: Our findings support the hypothesis of a positive association between elevated ambient temperatures
+                                                and/or heatwaves and adverse mental health outcomes. This problem will likely increase with a warming
+                                                climate, especially in the context of climate change. Further high-quality studies are needed to identify modifying
+                                                factors of heat impacts.
+
+
+
+
+1. Introduction                                                                   the Preferred Reporting Items for Systematic Reviews and Meta-
+                                                                                  Analyses (PRISMA) guidelines. The protocol has been registered in the
+    As one of the greatest challenges in the 21st century, climate change         PROSPERO International prospective register of systematic reviews
+has been reported to damage human health through multiple pathways                (http://www.crd.york.ac.uk/PROSPERO), CRD42020201511.
+(Patz et al., 2005). The associations between high temperatures, heat­                A summary of the Participants-Exposure-Comparisons-Outcome
+waves and adverse health outcomes have been well studied for a number             (PECO) framework (Morgan et al., 2018) is presented as follow:
+of diseases (Martiello and Giacchi, 2010; Åström et al., 2011). Mental
+health is being widely recognised as a public health challenge which can           • Participants: the general population
+often be accompanied by associated socioeconomic consequences                      • Exposure: high ambient temperatures, and heatwave events as
+(James et al., 2018). The 2017 Global Burden of Disease (GBD) study                  defined by the authors of the original studies
+estimated that more than one in ten people globally (792 million or                • Comparators: a comparable population unexposed to the same high
+10.7% of the global population) lived with a mental health disorder                  temperature or heatwaves or the same population at a time when it
+which accounted for around 5% of the global disease burden (James                    was not exposed to the same high temperature or heatwaves
+et al., 2018). The importance of environmental risk factors on mental              • Outcome: mental health-related mortality and morbidity, including
+health outcomes has attracted some attention (HM Government, 2018),                  ‘mental and behavioural disorders (MBDs)’, and ‘suicide and self-
+with growing evidence suggesting the negative impacts of extreme heat                harm’.
+exposure on mental health (Berry et al., 2010; Page and Howard, 2010).             • Study design: ecological observational studies
+However, when compared to other heat-related health outcomes (e.g.,
+cardiovascular, cerebrovascular, and respiratory diseases), mental
+health disorders have received relatively little attention (Berry et al.,         2.1. Databases and study selection
+2010; Ye et al., 2012).
+    In existing heat-health literature, health outcomes on days of                    A comprehensive search strategy (Supplementary I, Table S1) was
+increased ambient temperatures are often compared to other days of                used to search for studies in five electronic databases (PubMed, Embase,
+minimal risk, and those during heatwaves (where consecutive days of               Scopus, Web of Science and PsycINFO). After consultation with the
+high temperatures occur) compared to the health outcomes on non-                  University librarian and considering both the sensitivity and specificity,
+heatwave days. Some epidemiological studies have associated risks of              medical subject headings (MeSH) terms with explosion were used,
+a range of mental health-related outcomes with high temperatures                  together with Text Words (TW) terms. The keywords were ‘mental
+(Mullins and White, 2019); however, there are inconclusive findings on            illness’, or ‘suicide’ for mental health outcome terms, paired with
+the effects. For example, studies have found that mental-health related           climate terms: ‘climate change’, ‘weather’, ‘temperature’ or ‘heat’.
+hospital admissions and emergency department visits for conditions                Studies published in English between 1 January 1990 and 20 May 2020
+including affective disorders, anxiety, depressive disorders, schizo­             in peer-reviewed journals were identified. An update of the data search
+phrenia, and organic mental disorders increased with high temperatures            was performed in November 2020, in order to incorporate relevant
+(Zhang et al., 2020; Basu et al., 2017; Zhang et al., 2020). A previous           studies that might have been published shortly before the finalization of
+systematic review of 35 studies reported an increased risk of suicide and         the review. Epidemiological studies reporting quantitative associations
+self-harm during high temperatures; however, there was mixed evidence             between temperatures, heatwaves, and cause-specific, mortality and/or
+for a link with mania and depression (Thompson et al., 2018). In addi­            morbidity outcomes (i.e., hospitalisation, emergency presentation) were
+tion to this, several individual or contextual subgroup characteristics           considered in this review. The references of all included articles were
+leading to greater vulnerability have been documented in previous                 checked manually for additional relevant studies.
+research, including age (elderly), sex, socioeconomic factors (national               Retrieved articles were imported into the Endnote X8.2 reference
+income), and temperature zones (Åström et al., 2011; Gao et al., 2019).          management system (Clarivate Analytics, 2016), and duplicates were
+It is therefore important to quantify the effects of heat exposures on            removed before being loaded into Rayyan QCRI (an application for
+mental health-related mortality and morbidity, and assess heterogeneity           systematic reviews) (Mourad et al., 2016). Titles, abstracts and full-texts
+in the associations with respect to individual and contextual population          were screened in duplicate (by J.L. and B.V.) for fit against the eligibility
+characteristics, to fill the knowledge gaps. Hence, there is a need to            criteria (see Section 2.2). Selection decisions were made independently
+review current findings and synthesise results, and comprehensively               with disagreements (15%) resolved through discussions, and, when
+assessing the risk of bias, and the quality and strength of evidence              necessary, by consulting a third investigator (A.H.). Fig. 1 outlines the
+(Thompson et al., 2018).                                                          search strategy and selection procedure guided by the PRISMA (Moher
+    In this review and meta-analysis, the objectives were to (1) conduct a        et al., 2009).
+systematic and robust overview of epidemiological literature to sum­
+marize evidence and evaluate the quality of studies assessing the                 2.2. Eligibility criteria and data extraction
+quantitative association between high temperatures, and/or heatwaves
+and mental health-related mortality and/or morbidity; (2) assess                      Studies were included in the review if they explicitly assessed the
+vulnerability of mental health-related mortality and morbidity during             quantitative effects of high ambient temperatures and/or heatwaves on
+high temperatures and heatwaves with respect to contextual population             mental health outcomes, and met the following criteria: (1) original and
+characteristics, and (3) examine the sources of heterogeneity.                    peer-reviewed literature with an independent study population; (2)
+                                                                                  exposure was outdoor high ambient temperatures, heatwaves or hot
+2. Methods                                                                        weather; (3) observational studies reporting comparative risks over
+                                                                                  different time periods or different exposures. Studies were excluded if:
+     This systematic review and meta-analysis were conducted based on             (1) examining only at seasonal effects without explicitly considering
+
+                                                                              2
+J. Liu et al.                                                                                                         Environment International 153 (2021) 106533
+
+
+temperatures; (2) review and commentary research.                               Systematic Review Methodology (Woodruff and Sutton, 2014).
+   Details of each eligible study including author, publication year,           Accordingly, the risk of bias of individual studies was assessed according
+location, study period, analytical methods, measures of exposures and           to several key components: exposure assessment, outcome assessment,
+study findings, were separately extracted into a customised spreadsheet         confounding bias, selection/recruitment bias, incomplete outcome data,
+by two investigators (J.L. and B.V.).                                           selective reporting, conflict of interest, and other sources of bias. Each of
+                                                                                these were evaluated as “low”, “probably low”, “probably high”, or
+                                                                                “high” risk based on a pre-defined criterion (Supplementary I, Table S2).
+2.3. Quality and strength of evidence
+
+                                                                                2.3.2. Synthesis of evidence
+    Evidence provided by reviewed studies was assessed according to the
+                                                                                    Two approaches were applied to synthesise evidence from the
+Navigation Guide for systematic reviews of environmental exposures
+                                                                                studies; quantitatively (n = 41) and qualitatively (n = 12). A meta-
+(Woodruff and Sutton, 2014; Johnson et al., 2014), which provides
+                                                                                analysis was performed on studies that met our further restricted
+guidelines on the quality assessment of research, and systematic syn­
+                                                                                criteria (see Section 2.3.2.1) for quantitative synthesis. A narrative
+thesis of evidence specifically for observational human studies in envi­
+                                                                                synthesis was conducted of the remaining studies to summarize the
+ronmental health. Three stages of assessment were included: (1) risk of
+                                                                                results.
+bias assessment in each individual study, (2) assessment of quality of
+evidence across studies, and (3) rating the strength, or certainty of ev­
+idence across studies. Further details on these assessments are provided        2.3.2.1. Meta-analysis. Studies suitable to be included in the meta-
+in Sections 2.3.1 to 2.3.4. Briefly, studies were independently appraised       analysis were those where: (1) daily outcomes were mortality or
+by three investigators (J.L., B.V., and J.X.) to assess risk of bias and        morbidity (emergency presentations or hospital admissions) for MBDs
+quality of evidence. Each component rating was discussed by the three           and/or suicides; defined using the International Classification of Dis­
+investigators to reach an agreed rating. Where consensus could not be           eases (ICD-9: 290–319, or ICD-10: F00-F99; ICD-9: E950-E959, ICD-10:
+reached, there was consultation with A.H. and P.B. to determine final           X60-X84), or clinical diagnosis made by health professionals; (2) the
+ratings.                                                                        exposure of interest were ambient temperatures (minimum, maximum
+                                                                                or mean), and apparent temperatures (minimum, maximum or mean),
+2.3.1. Risk of bias assessment                                                  due to their strong correlation and that on average, they have similar
+   The risk of bias rating tool used in this study was modified from the        predictive ability (Barnett et al., 2010), or heat waves; (3) the effect
+Office of Health Assessment and Translation (OHAT) approach under               estimates were reported as relative risk (RR), odds ratio (OR), or inci­
+the National Institutes of Environmental Health Sciences-National               dence rate ratio (IRR) or the estimates could be converted to RR; (4)
+Toxicology Program (OHAT, 2015), and the Navigation Guide                       studies could be categorized as time-series (T-S), case-crossover (C-C) or
+
+
+
+
+                                           Fig. 1. PRISMA diagram outlining the procedure of study selection.
+
+                                                                            3
+J. Liu et al.                                                                                                            Environment International 153 (2021) 106533
+
+
+a case series design, given their comparable effect estimates for inves­            to the heatwave studies due to the low number of studies and different
+tigating temperature and mortality/morbidity associations (Lu and                   heatwave definitions used.
+Zeger, 2007).                                                                           In terms of sensitivity analysis, we conducted five analyses, i.e. an­
+    We used the method of DerSimonian and Laird (1986) for the meta-                alyses to pool the estimates based on different exposure metrics (mean
+analysis of study findings. This method which incorporates a random-                temperature, maximum temperature, apparent temperature) (Duval and
+effects model with inverse variance weighting, was used due to the                  Tweedie, 2000; Duval and Tweedie, 2000); the inclusion of studies using
+heterogeneity in exposures and outcome definitions, study populations,              weekly and monthly outcome variables; an analysis by study design (e.
+and prevalence of mental health-related outcomes (Gao et al., 2019; Luo             g., T-S, C-C); an analysis comparing studies rated “probably high risk of
+et al., 2019; Braithwaite et al., 2019). The meta-analysis was conducted            bias” versus studies rated “low” or “probably low risk of bias”; and leave-
+using three steps: (1) the pooled estimates were calculated for temper­             one-out analysis to assess robustness and variations in the pooled effect
+ature exposure using a random-effects model; (2) subgroup analysis was              sizes when each study was excluded one at a time (Hedges et al., 2010).
+performed based on the classifications of MBDs, population character­               Statistical analyses were carried out using the Meta and Metafor package
+istics, climate zone, and national income level of the study region (James          v. 2.4–0 in R statistical software, and metan in Stata (version 15.0).
+et al., 2018); and (3) sensitivity analyses were conducted to test the
+extent to which study designs and assumptions could have influenced                 2.3.3. Quality assessment of evidence across studies
+the association measures (Section 2.3.2.3).                                             We rated the overall quality of evidence across high temperature and
+    For studies reporting percent changes (PCs), or ORs of health out­              heatwave studies separately as high, moderate, or low following the
+comes per unit increase in temperature, the effect estimates were con­              method of Johnson et al. (2014). Consistent with the Navigation Guide
+verted to relative risks (RRs) using the equation: PC = (OR-1) × 100, and           approach, we initially rated the body of evidence as moderate due to the
+RR = OR/[(1-P0) + (P0 × OR)], where P0 = the incidence of the non-                  risk of unmeasured confounding in observational studies, and then
+exposed group. We assumed RR = OR in this review (Moghadamnia                       considered adjustments to downgrade or upgrade this rating. The
+et al., 2017). In order to convert estimates of increases in health out­            quality of evidence was downgraded based on five factors: (1) risk of
+comes corresponding to one-degree Celsius increase in temperature, or               bias across studies (the study ratings from the step 1 of the assessment),
+for studies reporting the effect of X degrees increase above a reference            (2) indirectness (evidence was not comparable to the question of interest
+temperature point, the effect size was divided by X (Moghadamnia et al.,            regarding our prespecified PECO of systematic review), (3) inconsis­
+2017). For studies reporting percentile-based RR estimates, we recorded             tency (effect estimates in similar populations were widely different), (4)
+the estimates per absolute change in temperature and calculated the log-            imprecision (sample size too low to conduct an adequately powered
+RR, assuming a log-linear relationship in the range of temperature                  study and with wide confidence intervals), (5) publication bias (results
+percentiles (Ma et al., 2014).                                                      of published studies are systematically different from results of unpub­
+    Following the Cochrane Collaboration guidelines (Higgins and                    lished studies, which was detected by visual inspection of the funnel plot
+Green, 2011), where multiple estimates were reported in a study, the                and confirmed using the Egger’s test). The quality of evidence was
+specified final model was selected; or, where a final model was not                 upgraded based on three factors: (1) a large magnitude of effect
+specified, the model with the highest number of relevant covariates was             (strength of the associations was unlikely to be explained by con­
+selected. When there was overlap in the study period and location, the              founding factors alone and substantially larger than the anticipated ef­
+longer study period (larger sample size) was selected. For studies that             fect of a significant unmeasured confounder), (2) evidence of a
+reported multiple estimates for different age- and sex- groups,                     dose–response relationship (consistent between dose and response
+percentile-based RR estimates, or outcomes (i.e. emergency department               across studies), and (3) possibility of confounding minimizing effect (the
+visits, hospital admissions), a meta-analysis was performed to yield one            pooled effect estimate was positive despite the consideration of all
+overall estimate using a fixed-effect model (Luo et al., 2019). However,            plausible residual confounders that would shift the results towards no
+if studies reported RRs that could not be assessed as being in the age              effect).
+groups <65 or ≥65, we did not include those estimates in the age-                       Statistical tests were performed to assess for inconsistency (i.e.,
+stratified meta-analysis. For studies reporting country and city-specific           heterogeneity) and publication bias mentioned in Sections 2.3.2.2 and
+estimates, country-specific estimates were used to compute the pooled               2.3.2.3. Quality of evidence was rated by two investigators (J.L. and B.
+effect estimates separated by specific MBDs to maximise the included                V.) independently, and then ratings were compared and any disagree­
+cases. Only the city/region-specific estimates were used to conduct the             ment resolved by discussion with other authors. Possible ratings were
+meta-analyses by climate zone considering the differences in geography              0 (no change from initial quality rating), − 1 (1 level downgrade) or − 2
+and climate within country.                                                         (2 level downgrade); +1 (1 level upgrade) or +2 (2 level upgrade). The
+                                                                                    downgrading and upgrading were conservative only if there was a
+2.3.2.2. Heterogeneity. Heterogeneity was investigated using Cochrane               compelling evidence to process the rating.
+Q (where p < 0.10 was deemed statistically significant); and Higgins I2
+statistics, where increasing values (ranging 0–100%) correspond to                  2.3.4. Assessment of strength/certainty of evidence across studies
+increasing heterogeneity (Higgins et al., 2003). The heterogeneity was                  We assessed the strength of evidence according to the body of evi­
+categorized as low (I2 ≤ 25%), moderate (25% < I2 < 75%), or high (I2               dence provided in reviewed papers based on four domains involving: (1)
+≥ 75%). Meta-analyses were performed to investigate the heterogeneity               quality of the body of evidence, rated from the previous stage of
+one step further, with stratification by disease classification, sex and age,       assessment (Section 2.3.3), (2) direction of effect estimates (i.e., con­
+predominant climate of the study region (defined following the Köppen-             sistency across studies on whether high temperatures and heatwaves
+Geiger climate classification (Peel et al., 2007), and income of the study          exposure suggests increased or decreased risks of mental health-related
+region (classified according to the Socio-demographic Index used in the             mortality and morbidity), (3) confidence in effect estimates (i.e., the
+Global Burden of Disease Study (GBD, 2017) (James et al., 2018).                    likelihood of new study with an effect estimate that would change the
+                                                                                    results of meta-analysis), and other compelling attributes of the data that
+2.3.2.3. Publication bias and sensitivity analysis. Funnel plots and                may influence certainty (OHAT, 2015). According to the definitions
+Egger’s tests were used to assess the potential publication bias (Egger             specified in the Navigation Guide, these considerations are used to
+et al., 1997). The Trim and Fill method (a tool to detect and adjust for            assign the overall strength rating evaluated as “sufficient evidence”,
+publication bias) was used to estimate and impute studies using high                “limited evidence”, “inadequate evidence” or “lack of evidence”
+temperature as the exposure. We did not apply the Trim and Fill method              (Johnson et al., 2014).
+
+
+                                                                                4
+J. Liu et al.                                                                                                             Environment International 153 (2021) 106533
+
+
+3. Results                                                                            heatwaves) obtained mortality and morbidity data from healthcare
+                                                                                      surveillance systems. Additionally, the International Classification of
+3.1. Study selection                                                                  Diseases and Health Problems (ICD) 9th revision and the ICD 10th
+                                                                                      revision codes were used to define specific causes of death and disease.
+    There were 4560 records imported into Endnote during the initial                  Only one study that we included in the systematic review was assigned a
+search as shown in Fig. 1. After removing duplicates, screening titles and            “probably high risk” for outcome assessment because the disease clas­
+abstracts, and reading the full-texts, 53 original studies met the overall            sification was assessed by a local specialist (Müller et al., 2011).
+inclusion criteria.                                                                       For confounding bias, we assessed the methods used to adjust for
+                                                                                      confounders in the statistical models used. Among these studies, 58%
+3.2. Study characteristics                                                            (25 out of 43 for high temperatures, 7 out of 12 for heatwaves) adjusted
+                                                                                      for the important well studied confounding factors (i.e. seasonality, time
+    The characteristics of the included studies are presented in Table 1.             trends, day of week and relative humidity (Basu et al., 2017; Ding et al.,
+Among the 53 studies (containing more than 1.7 million deaths and 1.9                 2016) that are likely to change and introduce bias when examining
+million disease cases), 41 studies examined the effects of high ambient               short-term health effects of heat exposure (Bhaskaran et al., 2013). Air
+temperatures on mental health outcomes (Basu et al., 2017; Zhang et al.,              pollution, which may be a moderator of the association between high
+2020; Grjibovski et al., 2013; Luan et al., 2019; Chan et al., 2018; Kim              temperatures and mental health outcomes (Braithwaite et al., 2019;
+et al., 2011; Wang et al., 2014; Peng et al., 2017; Wang et al., 2018;                Wang et al., 2018; Pan et al., 2019), was accounted for in 49% of studies
+Williams et al., 2012; Kim et al., 2015; Müller et al., 2011; Schneider               (n = 20 for high temperatures; n = 6 for heatwaves).
+et al., 2020; Lee et al., 2018; Vida et al., 2012; Page et al., 2007; Sung                The results of the risk of bias assessment in individual studies are
+et al., 2011; Trang et al., 2016; Linares et al., 2017; Almendra et al.,              summarised in Fig. 2. When we synthesised the risk of bias among key
+2019; Kim et al., 2016; Page et al., 2012; Gasparrini et al., 2012; Ho and            components (i.e., exposure assessment, outcome assessment, con­
+Wong, 2019; Fernández-Niño et al., 2018; Carlsen et al., 2019; Sung                 founding bias), the majority of studies was rated as “probably low risk”
+et al., 2013; Min et al., 2019; Kim et al., 2019; Liu et al., 2020; da Silva          or “low risk” (n = 33 for high temperatures; n = 9 for heatwaves)
+et al., 2020; Niu et al., 2020; Qi et al., 2015; Burke et al., 2018; Qi et al.,       (Fig. 3).
+2014; Bando et al., 2017; Pan et al., 2019; Marion et al., 1999; Wei et al.,
+2019; Yi et al., 2019), 9 examined the effects of heatwaves (Hu et al.,               3.4. Synthesis of findings
+2020; Khalaj et al., 2010; Wilson et al., 2013; Liu et al., 2019; Hansen
+et al., 2008; Xu et al., 2019; Vaneckova and Bambrick, 2013; Wang et al.,             3.4.1. Quantitative synthesis using meta-analysis
+2012; Åström et al., 2015), and 3 examined both (Sherbakov et al.,                       A random-effects meta-analysis was conducted on studies where the
+2018; Rocklöv et al., 2014; Trang et al., 2016). Of the 26 mortality and             number of studies was equal or more than 2. Table 2 shows estimates for
+30 morbidity papers included in this review (4 studies focused on both                mental health-related mortality and morbidity outcomes for exposures
+mortality and morbidity). Those deemed suitable for the meta-analysis                 of high ambient temperatures. The overall pooled results indicated that
+included 17 mortality (high ambient temperatures, n = 15; heatwaves,                  every 1 ◦ C increase in temperature was significantly associated with a
+n = 3) and 26 morbidity (heatwaves, n = 8; high ambient temperatures,                 2.2% increase in overall mental health-related mortality (RR = 1.022;
+n = 21) studies. The study locations (Supplementary II, Fig. S1) varied               95%CI: 1.015–1.029) and 0.9% increase in morbidity (RR = 1.009; 95%
+widely from Asia, Oceania, Europe, North and South America, and                       CI: 1.007–1.015). Forest plots showing the overall and cause-specific
+included 106 city/region-specific estimates. The studies fell into four               pooled results of the meta-analysis are displayed in Fig. S2 and Fig. S3
+Köppen–Geiger climate zones: “A” and “B” climate- Tropical and Arid,                 (Supplementary II).
+“C” climate- Temperate climates (i.e., Mediterranean, Oceanic climate,                    For heatwave exposures, the definitions varied by temperature
+and Subtropical climate), and “D” climate- Continental (Peel et al.,                  metrics (i.e., maximum and mean temperatures), threshold tempera­
+2007). Studies used various forms of ambient temperatures as the                      tures, and duration. Hence, the random-effects meta-analyses were
+exposure, with the mean daily temperature being the most widely used                  performed where there were more than two studies using the same
+heat metric (34 studies). Details of the contextual characteristics are               heatwave definition. The pooled estimates show increases in the risk of
+listed in Supplementary I, Table S3.                                                  mental-health related morbidity during heatwaves. Where heatwaves
+                                                                                      were defined as 3 or more consecutive days when daily mean temper­
+3.3. Risk of bias assessment                                                          ature reached or exceeded 95th percentiles of mean temperature the
+                                                                                      results were statistically significant (RR = 1.064; 95%CI:1.006–1.123).
+    The risk of bias and quality of the studies were appraised according              Information specific to the heatwave definitions used in the studies is
+to the key components of exposure, outcome, and confounding bias.                     summarised in Table 3.
+Assessment summaries for each study are available in detail in Table S4
+(Supplementary I).                                                                    3.4.1.1. Mental diseases’ classifications. Pooled RRs for cause-specific
+    The exposure parameter (i.e., temperature data) in all included                   MBDs and suicide in mortality and morbidity were computed for
+studies was sourced from official weather data stations. The exposure                 every 1-degree Celsius increase in temperature. The strongest effects for
+monitoring was considered sufficiently consistent in this regard. How­                mortality were attributable to substance-related mental disorders (RR =
+ever, as the studies were generally ecological in nature they often relied            1.046, 95%CI: 0.991–1.101); however, this is not at the level of statis­
+on exposure metrics from either one weather station or averaged from                  tically significant. Statistically significant positive associations were
+several local weather stations (Luo et al., 2019). According to the pre-              found for organic mental disorders (i.e., conditions caused by the
+defined criterion listed in Supplementary I, Table S2, the exposure                   gradual decrease in the functioning of the brain) (RR = 1.033, 95%CI:
+bias of included studies ranged from “low risk” when satellite data was               1.020–1.046), and suicides and self-harm (RR = 1.012, 95%CI:
+used to “probably high risk” when one weather station was used for high               1.003–1.021). For morbidity outcomes, the greatest effects were
+temperatures. For heatwaves studies, the risk of bias ranged from                     observed for mood disorders (RR = 1.011, 95%CI: 1.003–1.018), fol­
+“probably low risk” to “probably high risk”.                                          lowed by organic mental disorders (RR = 1.008, 95%CI: 1.001–1.015),
+    For outcome bias assessment, we focussed on diagnostic misclassi­                 schizophrenia (RR = 1.007, 95%CI: 1.002–1.011), and neurotic and
+fication (Wang et al., 2014; Peng et al., 2017; Page et al., 2007). The               anxiety disorders (RR = 1.007, 95%CI: 1.001–1.013) (Table 2).
+comparability across the studies was judged sufficiently, given the ma­
+jority of studies (41 out of 43 for high temperatures, 11 out of 12 for
+
+                                                                                  5
+J. Liu et al.                                                                                                          Environment International 153 (2021) 106533
+
+
+Table 1
+Characteristics of included studies.
+  Author, year        ID     Location               Study period   Study    Exposure    Resolution   Mortality/   Outcomes (ICD codea); and ages        Income
+                                                                   design                            morbidity                                          group
+
+  Studies included in random effect meta-analysis
+  Grjibovski et al.     1     Astana, Kazakhstan    2005–2010      T-S      Tmean       Daily        Mortality    Suicides (X60-X84); All ages          High-
+    2013 (                                                                                                                                              Middle
+    Grjibovski
+    et al., 2013)
+  Luan et al. 2019 (    2     31 cities, China      2008–2013      T-S      Tmean       Daily        Mortality    Suicides (X60-X84); All ages          High-
+    Luan et al.,                                                                                                                                        Middle
+    2019)
+  Chan et al. 2018 (    3     Hong Kong, China      2002–2011      T-S      Tmean       Daily        Morbidity    Mental disorders (290–319); All       High
+    Chan et al.,                                                                                                  ages
+    2018)
+  Kim et al. 2011 (     4     South Korea           2001–2005      T-S      Tmean       Daily        Mortality    Suicides (X60-X84); All ages          High
+    Kim et al.,
+    2011)
+  Wang et al. 2014 (    5     Toronto, Canada       2002–2010      T-S      Tmean       Daily        Morbidity    Mental disorders (F00-F99); All       High
+    Wang et al.,                                                                                                  ages
+    2014)
+  Sherbakov et al.      6     California            1999–2009      T-S      Heatwave/   Daily        Morbidity    Mental disorders (290–319); All       High
+    2018 (                                                                  Tmean                                 ages
+    Sherbakov
+    et al., 2018)
+  Peng et al. 2017 (    7     Shanghai, China       2008–2015      T-S      Tmean       Daily        Morbidity    Mental disorders (F00-F99); All       High-
+    Peng et al.,                                                                                                  ages                                  Middle
+    2017)
+  Wang et al. 2018 (    8     Hefei, China          2005–2014      T-S      Tmean       Daily        Morbidity    Schizophrenia (F00-F29); All ages     High-
+    Wang et al.,                                                                                                                                        Middle
+    2018)
+  Williams et al.       9     Adelaide, Australia   1993–2009      T-S      Tmax        Daily        Morbidity    Mental disorders (F00-F99); All       High
+    2012 (Williams                                                                                                ages
+    et al., 2012)
+  Kim et al. 2015 (     10    Seoul, South Korea    1992–2009      T-S      Tmax        Daily        Mortality    Mental disorders (F00-F99); All       High
+    Kim et al.,                                                                                                   ages
+    2015)
+  Muller et al. 2011    11    Mittelfranken,        1998–2005      T-S      Tmean       Daily        Mortality    Suicides (X60-X84); All ages          High
+    (Müller et al.,           Germany
+    2011)
+  Schneider et al.      12    Southern Germany      1990–2006      C-C      Tmean       Daily        Mortality    Suicides (X60-X84); All ages          High
+    2020 (
+    Schneider
+    et al., 2020)
+  Lee et al. 2018 (     13    South Korea           2003–2013      T-S      Tmean       Daily        Morbidity    Mental disorders (F00-F99); All       High
+    Lee et al., 2018)                                                                                             ages
+  Vida et al. 2012 (    14    3 regions, Canada     1995–2008      T-S      Tmean       Daily        Morbidity    Mental and psychosocial diseases;     High
+    Vida et al.,                                                                                                  15–64, ≥65
+    2012)
+  Page et al. 2007 (    15    England and Wales     1993–2003      T-S      Tmean       Daily        Mortality    Suicides (X60–X84, Y10–Y34            High
+    Page et al.,                                                                                                  (excluding Y33.9); All ages
+    2007)
+  Sung et al. 2011 (    16    Taiwan                1996–2007      T-S      Tmean       Daily        Morbidity    Schizophrenia (295); All ages         High
+    Sung et al.,
+    2011)
+  Trang et al. 2016a    17    Hanoi, Vietnam        2008–2012      T-S      Tmean       Daily        Morbidity    Mental disorders (F00-F99); All       Middle
+    (Trang et al.,                                                                                                ages
+    2016)
+  Linares et al.        18    Madrid, Spain         2001–2009      T-S      Tmax        Daily        Morbidity    Dementia (290–294); All ages          High
+    2017 (Linares
+    et al., 2017)
+  Almendra et al.       19    Lisbon, Portugal      2008–2014      T-S      Tmean       Daily        Morbidity    Mental disorders (291–293,            High-
+    2019 (                                                                                                        295–298, 300, 307.1, 307.4, 307.5,    Middle
+    Almendra et al.,                                                                                              307.8, 303–305, 308–309, 311,
+    2019)                                                                                                         316) (E95); All ages
+  Rocklov et al.        20    Sweden                1990–2002      C-C      Heatwave/   Daily        Mortality    Mental disorders (290–319); All       High
+    2014 (Rocklöv                                                          Tmax                                  ages
+    et al., 2014)
+  Kim et al. 2016 (     21    6 cities, South       1992–2010;     C-C      Tmean       Daily        Mortality    Suicides (X60-X84); All ages          High
+    Kim et al.,               Korea; 6 cities,      1972–2010;
+    2016)                     Japan; 2 cities,      1994–2007
+                              China
+  Page et al. 2012 (    22    9 regions, England    1998–2007      T-S      Tmean       Daily        Mortality    Psychosis, dementia and substance     High
+    Page et al.,                                                                                                  misuse; All ages
+    2012)
+  Gasparrini et al.     23    England and Wales     1993–2006      T-S      Tmax        Daily        Mortality    Mental disorders (F00-F99); All       High
+    2012 (                                                                                                        ages
+                                                                                                                                          (continued on next page)
+
+
+
+                                                                               6
+J. Liu et al.                                                                                                            Environment International 153 (2021) 106533
+
+
+Table 1 (continued )
+  Author, year          ID   Location              Study period      Study    Exposure    Resolution   Mortality/   Outcomes (ICD codea); and ages         Income
+                                                                     design                            morbidity                                           group
+
+    Gasparrini
+    et al., 2012)
+  Ho & Wong 2019        24   Hong Kong, China      2007–2014         T-S      Tmean       Daily        Mortality    Mental disorders (F00-F99); All        High
+    (Ho and Wong,                                                                                                   ages
+    2019)
+  Fernandez-Nino        25   Colombia              2005–2015         T-S      Tmean       Daily        Mortality    Suicides (X60-X84); All ages           Middle
+    et al. 2018 (
+    Fernández-
+    Niño et al.,
+    2018)
+  Carlsen et al.        26   Sweden                2012–2017         C-C      Tmean       Daily        Morbidity    Psychiatric emergencies visits; All    High
+    2019 (Carlsen                                                                                                   ages
+    et al., 2019)
+  Sung et al. 2013 (    27   Taiwan                1996–2007         T-S      Tmean       Daily        Morbidity    Bipolar disorder (296.0, 296.1,        High
+    Sung et al.,                                                                                                    296.4–296.8); All ages
+    2013)
+  Min et al. 2019 (     28   Yancheng, China       2014–2017         T-S      Tapparent   Daily        Morbidity    Mental disorders (F00-F99); All        High-
+    Min et al.,                                                                                                     ages                                   Middle
+    2019)
+  Basu et al. 2017 (    29   California            2005–2013         T-S      Tapparent   Daily        Morbidity    Mental disorders (290–319); All        High
+    Basu et al.,                                                                                                    ages
+    2017)
+  Kim et al. 2019 (     30   12 countries          Different         C-C      Tmean       Daily        Mortality    Suicides (X60-X84); All ages           Middle/
+    Kim et al.,                                    periods between                                                                                         High
+    2019)                                          1973 and 2013
+  Liu et al. 2020 (     31   Hong Kong, China      2006–2016         T-S      Tmean       Daily        Mortality    Mental disorders (F00-F99); All        High
+    Liu et al., 2020)                                                                                               ages
+  Zhang et al. 2020     32   3 cities, China       2013–2018         C-C      Tmean       Daily        Morbidity    Depressive disorders (F32-F33),        High-
+    (Zhang et al.,                                                                                                  organic mental disorders (F00-         Middle
+    2020)                                                                                                           F09), anxiety (F40-F41), affective
+                                                                                                                    disorders F30-F31, F34-F39), and
+                                                                                                                    schizophrenia (F20-F29); All ages
+  Da Silva et al.       33   Curitiba, Brazil      2010–2016         T-S      Tmean       Daily        Morbidity    Mental disorders (F00-F99); All        Middle
+    2020 (da Silva                                                                                                  ages
+    et al., 2020)
+  Niu et al. 2020 (     34   Beijing, China        2016–2018         T-S      Tapparent   Daily        Morbidity    Mental disorders (F00-F99); All        High
+    Niu et al.,                                                                                                     ages
+    2020)
+  Trang et al.          35   Northern Vietnam      2008–2012         T-S      Heatwave/   Daily        Morbidity    Mental disorders (F00-F99); All        Middle
+    2016b (Trang                                                              Tmean                                 ages
+    et al., 2016)
+  Hu et al. 2020 (      36   Shenzhen, China       2013–2017         T-S      Heatwave    Daily        Morbidity    Suicides (X60-X84); All ages           High-
+    Hu et al., 2020)                                                                                                                                       Middle
+  Khalaj et al. 2010    37   New South Wales,      1998–2006         C-S      Heatwave    Daily        Morbidity    Mental disorders (F00-F99); All        High
+    (Khalaj et al.,          Australia                                                                              ages
+    2010)
+  Wilson et al. 2013    38   Greater               1997–2007;        C-C      Heatwave    Daily        Both         Mental disorders (F00-F99); All        High
+    (Wilson et al.,          Metropolitan          1997–2010                                                        ages
+    2013)                    Sydney Region,
+                             Australia
+  Liu et al. 2019 (    39    Jinan, China           June-July 2010   C-C      Heatwave    Daily        Morbidity    Mental disorders (F00-F99); All        High-
+    Liu et al., 2019)                                                                                               ages                                   Middle
+  Hansen et al.        40    Adelaide, Australia    1993–2006        T-S      Heatwave    Daily        Both         Mental disorders (F00-F99); All        High
+    2008 (Hansen                                                                                                    ages
+    et al., 2008)
+  Xu et al. 2019 (Xu   41    Queensland,            2013–2015        T-S      Heatwave    Daily        Morbidity    Mental disorders (F00-F99); All        High
+    et al., 2019)            Australia                                                                              ages
+  Studies excluded from random effect meta-analysis
+  Qi et al. 2015 (Qi   42b   8 cities, Australia    1985–2005        T-S      Tmean       Monthly      Mortality    Suicides (X60-X84); All ages           High
+    et al., 2015)
+                          b
+  Burker et al. 2018   43    US; Mexico             1968–2004;       T-S      Tmean       Monthly      Mortality    Suicides (X60-X84); All ages           High;
+    (Burke et al.,                                  1990–2010                                                                                              Middle
+    2018)
+  Qi et al. 2014 (Qi   44b   Australia              1996–2005        T-S      Tmean       Monthly      Mortality    Suicides (X60-X84); All ages           High
+    et al., 2014)
+  Bando et al. 2017    45b   São Paulo, Brazil     1996–2007        T-S      Tmin        Weekly       Mortality    Suicides (X60-X84); All ages           High-
+    (Bando et al.,                                                                                                                                         Middle
+    2017)
+  Mullins et al.       46b   The United States      1960–2016        T-S      Tmean       Monthly      Both         Mental disorders (F00-F99),            High
+    2019 (Mullins                                                                                                   Suicides (X60-X84); All ages
+    and White,
+    2019)
+  Pan et al. 2019 (    47    Hefei, China           2005–2014        T-S      Tmean       Daily        Morbidity    Schizophrenia (F20); All ages          High-
+    Pan et al.,                                                                                                                                            Middle
+    2019)
+                                                                                                                                             (continued on next page)
+
+
+                                                                                 7
+J. Liu et al.                                                                                                                      Environment International 153 (2021) 106533
+
+
+Table 1 (continued )
+  Author, year          ID     Location              Study period      Study      Exposure       Resolution   Mortality/      Outcomes (ICD codea); and ages       Income
+                                                                       design                                 morbidity                                            group
+
+  Marion et al.         48     British Columbia      1981–1991         T-S        Tmean          Monthly      Mortality       Suicides (X60-X84); All ages         High
+    1999 (Marion
+    et al., 1999)
+  Wei et al. 2019 (     49     New England           2001–2011         S-A        Tmean          Daily        Morbidity       Dementia (290); ≥65                  High
+    Wei et al.,
+    2019)
+  Yi et al. 2019 (Yi    50     Hefei, China          2005–2014         T-S        Tapparent      Daily        Morbidity       Schizophrenia (F00-F29); All ages    High-
+    et al., 2019)                                                                                                                                                  Middle
+  Vaneckova 2013 (      51     Sydney, Australia     1991–2009         C-C        Heatwave       Daily        Morbidity       Mental disorders (290–319); All      High
+    Vaneckova and                                                                                                             ages
+    Bambrick,
+    2013)
+  Wang et al. 2012 (    52     Brisbane, Australia   1996–2005         C-C        Heatwave       Daily        Both            Mental disorders (F00-F99); All      High
+    Wang et al.,                                                                                                              ages
+    2012)
+  Astrom et al.         53     Rome, Italy and       2000–2008         T-S        Heatwave       Daily        Mortality       Psychiatric disorders (F20-F22,      High
+    2015 (Åström              Stockholm, Sweden                                                                              F31, F32, F34, F43) (291–299,
+    et al., 2015)                                                                                                             300.4, 301.1, 309.0, 309.1, 311);
+                                                                                                                              ≥50
+  a
+      ICD code refers to ICD-9 and ICD-10. T-S, time series. C-C, case-crossover. C-S, case-series. S-A, survival analysis.
+  b
+      Studies included in sensitive analysis.
+
+
+
+
+Fig. 2. Summary of the results of the risk of bias assessment in individual studies a) high temperatures, and b) heatwaves studies. * Refer to Table 1 for details.
+
+
+3.4.1.2. Sex and age. In the subgroup analysis by sex and age, the male                   3.4.1.3. Climate zone and national income level. Regarding the analyses
+group showed statistically significant positive associations in both                      of climate zone on city/region-specific estimates, there was an observed
+mental health-related mortality (RR = 1.020, 95%CI: 1.002–1.038) and                      variation of effects per one-degree increase in temperature across
+morbidity (RR = 1.007, 95%CI: 1.003–1.011). Slightly lower risk was                       climate zones. The highest significant pooled RR was found in the
+observed in females (RR = 1.006, 95%CI: 1.004–1.008) than males in                        tropical climate zone for mental health-related mortality (RR = 1.037,
+morbidity outcomes. Moderate heterogeneity in studies was observed                        95%CI: 1.013–1.060), while no study was found in this climate zone for
+for both sex in mortality and morbidity outcomes.                                         morbidity outcomes. Nevertheless, relatively high pooled RRs were
+    Additionally, people aged 65 and over (mortality: RR = 1.025, 95%                     observed in the subtropical climate zone for both mortality (RR = 1.028,
+CI: 1.015–1.035; morbidity: RR = 1.010, 95%CI: 1.005–1.008) were                          95%CI: 1.014–1.042) and morbidity (RR = 1.012, 95%CI: 1.006–1.018)
+more vulnerable to increased temperatures than people aged < 65                           outcomes. The lowest significant pooled RRs (number of studies >2)
+(mortality: RR = 1.017, 1.005–1.028; morbidity: RR = 1.005, 95%CI:                        were found in the continental zone for mental health-related mortality
+1.003–1.006).                                                                             (RR = 1.023, 95%CI: 1.009–1.038) and morbidity (RR = 1.008, 95%CI:
+                                                                                          1.002–1.014). In addition to this, using study estimates from the
+                                                                                          northern-hemisphere, we observed higher minimum mortality
+
+                                                                                      8
+J. Liu et al.                                                                                                                Environment International 153 (2021) 106533
+
+
+                   a) Studies associated high ambient temperatures and mental health-related mortality (n=21)
+
+
+
+
+                   b) Studies associated high ambient temperatures and mental health-related morbidity (n=24)
+
+
+
+
+                   c) Studies associated heatwaves and mental health-related mortality (n=5)
+
+
+
+
+                   d) Studies associated heatwaves and mental health-related morbidity (n=9)
+
+
+
+
+Fig. 3. Synthesis of the risk of bias assessment across studies in review, including a) high ambient temperatures and mental health-related mortality, b) high ambient
+temperatures and mental health-related morbidity, c) heatwaves and mental health-related mortality, and d) heatwaves and mental health-related morbidity. * The
+traffic-light plots were created using the Risk of Bias Visualisation (ROBVIS) tool (McGuinness and Higgins, 2020).
+
+
+temperatures (MMTs) in populations living in lower latitudes (Fig. 4).                four and seven mental health-related mortality and morbidity study
+   Regarding national income level, the majority of studies were con­                 estimates were imputed, respectively. The funnel plots with imputed
+ducted in countries categorized as high and high-middle income level.                 studies are displayed in Fig. S5 (Supplementary II). The imputed pooled
+The increased in pooled RR estimates was observed in mortality out­                   RR estimates for every 1 ◦ C increase in temperature were 1.016 (95%CI:
+comes with the lowest pooled RR in countries of high national income                  1.009–1.023) for mental health-related mortality and 1.007 (95%CI:
+level (RR = 1.015, 95%CI: 1.008–1.022), and the highest pooled RR in                  1.005–1.009) for morbidity. After accounting for the potential publi­
+countries with middle national income (RR = 1.032, 95%CI:                             cation bias, the ‘adjusted’ pooled RR estimates suggested a lower RR
+1.018–1.046) (Table 2).                                                               than the original pooled RR estimates, while still indicated a positive
+                                                                                      association between increases in temperature and the mental health-
+3.4.1.4. Publication bias and sensitivity analysis. Asymmetric funnel                 related mortality (MBDs: adjusted RR = 1.016, 1.000–1.010; Suicides
+plots were observed for both mental health related mortality (MBDs,                   and self-harm: adjusted RR = 1.014, 1.011–1.017) and morbidity
+Egger test p-value = 0.007; Suicides and self-harm, Egger test p-value =              (MBDs: adjusted RR = 1.007, 1.004–1.010).
+0.9743) and morbidity (MBDs, Egger test p-value = 0.002) of high                          The sensitivity analysis (i.e., restriction of studies using mean tem­
+temperature effects (Supplementary II, Fig. S4). The Trim and Fill results            perature metric, studies rated as “low” and “probably low” risk of bias,
+show that the funnel plots were symmetric about the effect size, after                studies using time-series design, and inclusion of studies in weekly and
+
+
+                                                                                  9
+J. Liu et al.                                                                                                                  Environment International 153 (2021) 106533
+
+
+Table 2
+Random-effects meta-analyses on the relationships between high temperatures and mental health morbidity and mortality outcomes in different groups.
+                                                 Morbidity                                                     Mortality
+                                                                                               2
+                                                 Est.   RR (95%CI);             Heterogeneity(I , p-value)     Est.   RR (95%CI);           Heterogeneity(I2, p-value)
+
+  Overall                                        18     1.009 (1.007–1.012)     87.1%, p = 0.000               12     1.022 (1.015–1.029)   73.3%, p = 0.000
+  Cause specific
+  Mental and behavioural disorders (F00-F99)     12     1.007 (1.005–1.009)     81.5%, p = 0.000               5      1.031 (1.011–1.052)   71.5%, p = 0.007
+  Schizophrenia (F20-F29)                        7      1.007 (1.002–1.011)     80.3%, p = 0.000               2      1.008 (0.968–1.048)   0.0%, p = 0.907
+  Organic mental disorders (F00-F09)             5      1.008 (1.001–1.015)     79.8%, p = 0.001               3      1.033 (1.020–1.046)   0.0%, p = 0.913
+  Substance related mental-disorders (F10-F19)   3      1.008 (0.996–1.021)     69.9%, p = 0.036               4      1.046 (0.991–1.101)   88.0%, p = 0.000
+  Mood disorders (F30-F39)                       6      1.011 (1.003–1.018)     87.3%, p = 0.000               –      –                     –
+  Neurotic and anxiety disorders (F40-F48)       6      1.007 (1.001–1.013)     79.7%, p = 0.000               –      –                     –
+  Other non-specified mental outcomes            3      1.005 (1.001–1.009)     17.6%, p = 0.297               1      1.050 (1.020–1.080)   –
+  Suicides and self-harm (X60-X84)               1      1.010 (1.008–1.012)     –                              7      1.012 (1.003–1.021)   79.9%, p = 0.000
+  Sex
+  Male                                           7      1.007 (1.003–1.011)     73.0%, p = 0.001               3      1.020 (1.002–1.038)   72.8%, p = 0.025
+  Female                                         7      1.006 (1.004–1.008)     39.0%, p = 0.132               3      1.022 (0.998–1.046)   73.4%, p = 0.023
+  Age (years)
+  <65                                            9      1.005 (1.003–1.006)     53.6%, p = 0.028               6      1.017 (1.005–1.028)   79.9%, p = 0.000
+  ≥65                                            5      1.010 (1.005–1.008)     66.6%, p = 0.018               6      1.025 (1.015–1.035)   76.1%, p = 0.001
+  Climate zone (Köppen classification)
+  Group A-Tropical                               –      –                       –                              2      1.037 (1.013–1.060)   33.4%, p = 0.221
+  Group B- Dry                                   –      –                       –                              1      1.017 (0.990–1.045)   –
+  Group C- Mediterranean                         5      1.010 (1.004–1.017)     90.2%, p = 0.000               –      –                     –
+  Group C- Oceanic                               1      1.003 (1.002–1.004)     –                              5      1.026 (1.013–1.040)   66.2%, p = 0.019
+  Group C- Subtropical                           8      1.012 (1.006–1.018)     91.4%, p = 0.000               5      1.028 (1.014–1.042)   82.4%, p = 0.000
+  Group D- Continental                           4      1.008 (1.002–1.014)     79.4%, p = 0.002               4      1.023 (1.009–1.038)   74.2%, p = 0.009
+  National income level*
+  High                                           12     1.010 (1.007–1.012)     90.8%, p = 0.000               9      1.015 (1.008–1.022)   65.4%, p = 0.003
+  High-middle                                    5      1.007 (1.002–1.012)     82.1%, p = 0.001               2      1.023 (1.007–1.039)   66.6%, p = 0.084
+  Middle                                         2      1.010 (0.993–1.027)     75.6%, p = 0.043               2      1.032 (1.018–1.046)   0.0%, p = 0.462
+
+Note: Sex differences in mortality only included cause of suicides. Est., number of specific risk estimates.
+
+
+monthly time resolution), showed relatively stable changes in the                       observational studies (Johnson et al., 2014), we began with a baseline of
+pooled RRs among overall mortality and morbidity, as well as by sub­                    moderate for the quality of body of evidence. For the risk of bias domain,
+category (Supplementary II, Table S1). In addition, the pooled RRs                      since the majority of studies had “low” and “probably low” risk of bias
+remained consistent by repeatedly fitting the model (18 times for mor­                  (as mentioned in Section 3.3), and we considered that there was no
+tality, 12 times for morbidity), leaving out one study at a time (mor­                  indication of substantial difference between studies with “low”/
+tality: RR, 1.019–1.025; morbidity: RR, 1.008–1.010).                                   “probably low” versus “high” risk of bias; we did not downgrade the
+                                                                                        evidence for this factor in each exposure-outcome combination.
+3.4.2. Narrative synthesis                                                              Regarding associations between high temperatures and mental health-
+    We conducted a narrative synthesis of 12 studies that were excluded                 related mortality (MBDs and suicides) and morbidity (MBDs), we
+from the meta-analysis (Table 1). Among the 12 studies, nine described                  downgraded the overall quality of the evidence due to the criteria of
+the relationship between high temperature and different mental health                   inconsistency, given moderate to high heterogeneities were observed in
+outcomes. A positive association was reported between increasing                        mortality (MBDs, I2 = 71.5%, p = 0.007; Suicides, I2 = 79.9%, p = 0.000)
+temperature and suicides (Mullins and White, 2019; Marion et al., 1999;                 and morbidity (MBDs, I2 = 78.4%, p = 0.000) studies, respectively;
+Qi et al., 2015; Burke et al., 2018; Qi et al., 2014; Bando et al., 2017),              while we upgraded for dose response categories as most of the studies
+and mental health emergency department visits (Marion et al., 1999).                    suggested an exposure response gradient. Statistical analysis was able to
+Two studies focused on temperature impacts on hospitalizations for                      be conducted to assess the potential publication bias using evidence in
+schizophrenia reported the acute effects of high AT, especially in males                these studies. Funnel plots and Egger’s tests suggest potential publica­
+and those over 40 years old (Pan et al., 2019; Yi et al., 2019). A study                tion bias for both MBDs mortality and morbidity. The Trim and Fill re­
+which was conducted in New England reported a greater risk of                           sults showed lower but positive pooled effect estimates after adjusted for
+dementia-associated hospital admissions during cooler-than average                      small study bias (as concluded in Section 3.4.1.4); therefore, we did not
+temperatures and higher temperatures variability (Wei et al., 2019). For                downgrade the quality of evidence for potential risk of publication bias.
+studies examining the effects of heatwaves on mental health outcomes                        For studies examining the effects of heatwave exposures, we did not
+(n = 3), a positive association was observed in two studies with greater                downgrade or upgrade factors for each of the domains to change the
+effects reported for psychoses admission (Vaneckova and Bambrick,                       initial rating for reasons listed in Table 4. Due to the limited number of
+2013), and higher vulnerability during extreme heat among people with                   heatwaves studies, we were not able to utilize the statistical methods (i.
+underlying mental and behavioural disorders (Åström et al., 2015). On                  e., funnel plot and Eggers’ test) to assess publication bias, and no
+the other hand, no statistically significant effects were found in a study              trimming was performed for these studies. In summary, the resulting
+in Brisbane (Wang et al., 2012) using emergency hospital admission and                  rating of the overall quality of evidence across studies of high temper­
+mortality data.                                                                         atures and/or heatwaves as a risk factor for mental health-related
+                                                                                        mortality and morbidity outcomes was moderate (based on criteria in
+                                                                                        Section 2.3.3).
+3.5. Quality of the evidence
+
+    The assessment of the overall quality of evidence on heat exposures                 3.6. Strength of the evidence
+(high temperature, and heatwaves) as a risk factor for mental health-
+related mortality and morbidity was summarised in Table 4. As rec­                         We summarised the rating of the strength of the overall body of
+ommended elsewhere regarding the strength of evidence sourced from                      evidence regarding the impacts of high temperatures on MBDs or
+
+                                                                                   10
+J. Liu et al.                                                                                                                      Environment International 153 (2021) 106533
+
+
+Table 3                                                                                      Table 3 (continued )
+Relationships between heatwaves and mental health-related morbidity and                       Duration        Heatwave criteria      Study      Relative risks (95%CI)
+mortality based on different heatwave definitions. Random-effects meta-analysis               (days)                                 (ID*)
+was conducted when k (number of specific risk estimates) ≥ 2 under the same
+                                                                                                                                                (0.99–1.58)
+heatwave definitions.
+                                                                                                                                                ≥75 years of age: 1.52
+  Duration       Heatwave criteria           Study       Relative risks (95%CI)                                                                 (1.06–2.16)
+  (days)                                     (ID*)                                                                                              Pooled (fixed-effect):
+                                                                                                                                                ≥50 years of age: 1.25
+  Heatwave definitions used in the existing literature (Morbidity)
+                                                                                                                                                (1.12–1.39)
+  1             Maximum temperatures           38         1.01 (0.98–1.04)
+                                                                                                                                                50–74 years of age: 1.21
+                ≥ 95th percentile
+                                                                                                                                                (1.02–1.45)
+  1             Maximum temperatures           37         37: 1.04 (0.99–1.10)
+                                                                                                                                                ≥75 years of age: 1.27
+                ≥ 99th percentile              38         38: 1.08 (0.97–1.20)
+                                                                                                                                                (1.11–1.46)
+                                                          Pooled (Random-effect):
+                                                          1.048 (0.999–1.098); I2 =           *
+                                                                                                  Refer to Table 1 for details.
+                                                          0.0%; p = 0.533
+  2             Maximum temperatures           52         0.86 (0.70–1.07)
+                ≥ 37 ◦ C for ≥ 2 days
+  3             Maximum temperatures           39         39: 1st: 2.23 (1.44–3.47)
+                ≥ 35 ◦ C for ≥ 3 days                     2nd: 2.84 (1.78–4.53)
+                                                          3rd: 3.18 (2.00–5.06)
+                                                           4th: 2.99 (2.16–4.14)
+                                                          Pooled (fixed-effect): 2.81
+                                               40         (2.29–3.45)
+                                                          40: 1.07 (1.02–1.13)
+                                                          Pooled (Random-effect):
+                                                          1.727 (0.672–4.437); I2 =
+                                                          98.7%; p < 0.001
+  3             Maximum temperatures           37         1.07 (1.00–1.15)
+                ≥ 99th percentile for ≥
+                3 days
+  1             Mean temperatures ≥            51         1.02 (1.00–1.03)
+                95th percentile
+  1             Mean temperatures ≥            51         1.01 (0.98–0.92)
+                95th percentile
+  2             Mean temperatures ≥            6          6: 0.98 (0.92–1.04)
+                95th percentile for ≥ 2                                                      Fig. 4. Mental health-related minimum mortality temperature (MMT) against
+                days                                                                         latitude*. * Values derived from studies using mental health-related MMT as
+  3             Mean temperatures ≥            35         35: 1.15 (1.01–1.31)               threshold reference. All studies were conducted in the northern hemisphere.
+                90th percentile for ≥ 3        36         36: 3.85 (1.04–14.23)
+                days                                      Pooled (Random-effect):
+                                                          1.753 (0.567–5.421); I2 =          suicides mortality, and MBDs morbidity, as well as the effects of heat­
+                                                          69.2%; p = 0.072                   wave exposures on mental health-related mortality and morbidity. The
+  3             Mean temperatures ≥            41         41: 1.06 (1.00–1.12)               following considerations were made for the strength of the evidence.
+                95th percentile for ≥ 3        35         35: 1.13 (0.92–1.38)
+                                                                                             The quality of the body of evidence was moderate for studies on each
+                days                                      Pooled (Random-effect):
+                                                          1.064 (1.006–1.123);               exposure-outcome combination as concluded above (Section 3.5). The
+                                                          0.0%; p = 0.564                    direction of effect estimates indicated that the risk of mental health-
+  3             Mean temperatures ≥            35         0.84 (0.53–1.35)                   related mortality and morbidity increased with higher temperatures,
+                99th percentile for ≥ 3                                                      and with more intense or frequent heatwave episodes. In addition, for
+                days
+                                                                                             high temperatures studies, sensitivity analysis showed subtle changes in
+  Heatwave definitions used in the existing literature (Mortality)                           the pooled effect estimates among overall mortality and morbidity, and
+  1            Minimum temperatures        20          <65 years of age: 1.05                in subcategories separated by MBDs and suicides; thus, we considered
+               ≥ 17.4 ◦ C of the warm                  (0.90–1.23)                           that future studies are less likely to have effect estimates that would shift
+               season                                  ≥65 years of age: 1.10
+                                                                                             the effects to null. However, for heatwaves studies, the interpretation of
+                                                       (1.03–1.18)
+                                                       Pooled (fixed-effect): 1.09           and comparison of effect estimates between studies can be hampered by
+                                                       (1.03–1.16)                           differences in heatwave definitions and contexts, and more studies are
+  1            Maximum temperatures        38          1.10 (0.95–1.27)                      needed to conduct sensitivity analyses. Other compelling attributes of
+               ≥ 95th percentile                                                             the data that may influence certainty including heat event characteris­
+  1            Maximum temperatures        38          0.88 (0.64–1.20)
+               ≥ 99th percentile
+                                                                                             tics (differences in definitions of threshold temperatures and heat­
+  2            Maximum temperatures        52          0.82 (0.22–3.06)                      waves), population vulnerability, and heat response may make the
+               ≥ 37 ◦ C for ≥ 2 days                                                         interpretation less certain.
+  3            Maximum temperatures        40          2.08 (1.05–4.14)                          We concluded that there was sufficient strength in the body evidence
+               ≥ 35 ◦ C for ≥ 3 days
+                                                                                             for studies on high temperatures included in this review, and limited
+  2            Maximum apparent            53          Rome:
+               temperature ≥ 95th                      ≥50 years of age: 1.21                strength in the body evidence for studies on heatwave exposures as risk
+               percentile for ≥ 2 days                 (1.06–1.38)                           factors for adverse mental health outcomes. The descriptions associated
+                                                       50–74 years of age: 1.17              with this analysis, together with explanations of the rationale behind the
+                                                       (0.90–1.52)                           judgements made can be seen in Table 5.
+                                                       ≥75 years of age: 1.23
+                                                       (1.05–1.42)
+                                                       Stockholm:                            4. Discussion
+                                                       ≥50 years of age: 1.33
+                                                       (1.10–1.61)
+                                                                                             4.1. Key findings
+                                                       50–74 years of age: 1.25
+
+                                                                                                  To the best of our knowledge, this is the first systematic literature
+
+                                                                                        11
+J. Liu et al.                                                                                                                         Environment International 153 (2021) 106533
+
+
+Table 4
+Quality of evidence in studies investigating the association between heat exposure (i.e. high temperatures, and heatwaves) and mental health-related outcomes
+(mortality and morbidity), for each exposure-outcome pair.
+  Exposure-     Risk of bias     Indirectness     Inconsistency    Imprecision        Publication        Large            Dose-            Confounding          Overall
+  Outcome       across                                                                bias               magnitude        response         minimises effect     quality of
+                studies                                                                                  of effect                                              evidence
+
+  Initial       Downgrade considerations                                                                 Upgrade considerations
+  rating:
+  Moderate
+
+  High temperature
+    Mortality
+  -MBDs       (0)                (0)              (− 1)            (0)                (0)                (0)              (+1)             (0)                  Moderate
+              We have            Mental           Moderate         Most studies       Although           We did not       Most of the      Time series study    Downgrading/
+              found              health-          heterogeneity    are                funnel pots and    consider the     studies          control the          upgrading
+              majority of        related          was found        representative     egger’s tests      estimated        showed           potential            kept the
+              the studies        deaths were      across the       of appropriate     suggest            effects large,   evidence of a    confounders by       overall quality
+              (5/6) have         identified       studies          proportion of      potential          as overall       dose-response    statistical          of body of
+              low or             under            I2 ¼ 71.5%,      population of      publication        effect           relationship,    modelling, while     evidence to
+              probably low       standard         with the         interest across    bias, the          magnitude        with             case-crossover by    moderate.
+              risk of bias,      definitions in   heterogeneity    different years    pooled RR          (pooled RR)      statistically    study design. We
+              with one           most studies,    ranged from      of time. We        adjusted for       was below 2.     significant      identified and
+              study rated as     with direct      low to high in   judged the 95%     small study                         increase risk    acknowledged
+              high risk of       measures of      the subgroup     CIs of the meta-   bias using the                      of MBDs          that some studies
+              bias in            exposure.        analysis.        analysis are       Trim and Fill                       mortality with   might have
+              overall                                              sufficiently       method                              the rise in      residual
+              domain. We                                           narrow.            showed little                       high             confounding
+              judged there                                                            change in                           temperatures     because they did
+              is no                                                                   effect estimate                     within certain   not adjust for all
+              substantial                                                             (RR, 1.02; 95%                      range.           important well
+              risk of bias                                                            CI: 1.00–1.03).                                      studied
+              across most                                                             Therefore, we                                        confounders.
+              studies.                                                                did not                                              However, we did
+                                                                                      downgrade the                                        not expect that
+                                                                                      quality of                                           omission of any
+                                                                                      evidence for                                         of these
+                                                                                      potential risk                                       confounders
+                                                                                      of publication                                       would have led to
+                                                                                      bias.                                                underestimating
+                                                                                                                                           our pooled
+                                                                                                                                           estimate.
+  -Suicides     (0)              (0)              (− 1)            (0)                (0)                (0)              (+1)             (0)                  Moderate
+                Half of the      Mental           High             Most studies       Funnel plot        We did not       Most of the      Time series study    Downgrading/
+                studies (6/      health-          heterogeneity    are                and egger’s test   consider the     studies          control the          upgrading
+                12) have low     related          was found        representative     (p ¼ 0.9743)       estimated        showed           potential            kept the
+                or probably      deaths were      across the       of appropriate     suggest no         effects large,   evidence of a    confounders by       overall quality
+                low risk of      identified       studies          proportion of      potential          as overall       dose-response    statistical          of body of
+                bias, with no    under            I2 ¼ 79.9%.      population of      publication        effect           relationship,    modelling, while     evidence to
+                study rated as   standard                          interest across    bias.              magnitude        with             case-crossover by    moderate.
+                high risk of     definitions in                    different years                       (pooled RR)      statistically    study design. We
+                bias in          most studies,                     of time. We                           was below 2.     significant      identified and
+                overall          with direct                       judged the 95%                                         increase risk    acknowledged
+                domain. We       measures of                       CIs of the meta-                                       of suicides      that some studies
+                judged there     exposure.                         analysis are                                           with the rise    might have
+                is no                                              sufficiently                                           in high          residual
+                substantial                                        narrow.                                                temperatures     confounding
+                risk of bias                                                                                              within certain   because they did
+                across most                                                                                               range.           not adjust for all
+                studies.                                                                                                                   important well
+                                                                                                                                           studied
+                                                                                                                                           confounders.
+                                                                                                                                           However, we did
+                                                                                                                                           not expect that
+                                                                                                                                           omission of any
+                                                                                                                                           of these
+                                                                                                                                           confounders
+                                                                                                                                           would have led to
+                                                                                                                                           underestimating
+                                                                                                                                           our pooled
+                                                                                                                                           estimate.
+
+  Morbidity
+  -MBDs         (0)              (0)              (− 1)            (0)                (0)                (0)              (+1)             (0)                  Moderate
+                We have          Mental           High             Most studies       Although           We did not       Most of the      We identified and    Downgrading/
+                found            health-          heterogeneity    are                funnel pots and    consider the     studies          acknowledged         upgrading
+                majority of      related          was found        representative     egger’s tests      estimated        showed           that some studies    kept the
+                the studies      diseases were    across the       of appropriate     suggest            effects large,   evidence of a    might have           overall quality
+                (18/21) have     identified       studies          proportion of      potential          as overall       dose-response    residual             of body of
+                                                                                                                                                        (continued on next page)
+
+
+                                                                                      12
+J. Liu et al.                                                                                                                         Environment International 153 (2021) 106533
+
+
+Table 4 (continued )
+  Exposure-     Risk of bias      Indirectness     Inconsistency    Imprecision        Publication        Large          Dose-             Confounding          Overall
+  Outcome       across                                                                 bias               magnitude      response          minimises effect     quality of
+                studies                                                                                   of effect                                             evidence
+
+  Initial       Downgrade considerations                                                                  Upgrade considerations
+  rating:
+  Moderate
+
+                low or            under            I2 ¼ 78.4%,      population of      publication        effect         relationship,     confounding          evidence to
+                probably low      standard         with the         interest across    bias, the          magnitude      with              because they did     moderate.
+                risk of bias,     definitions in   heterogeneity    different years    pooled RR          (pooled RR)    statistically     not adjust for all
+                with no study     most studies,    ranged from      of time. We        adjusted for       was below 2.   significant       important well
+                rated as high     with direct      low to high in   judged the 95%     small study                       increase risk     studied
+                risk of bias in   measures of      the subgroup     CIs of the meta-   bias using the                    of MBDs           confounders.
+                overall           exposure.        analysis.        analysis are       Trim and Fill                     morbidity         However, we did
+                domain. We                                          sufficiently       method                            with the rise     not expect that
+                judged there                                        narrow.            showed little                     in high           omission of any
+                is no                                                                  change in                         temperatures      of these
+                substantial                                                            effect estimates                  within certain    confounders
+                risk of bias                                                           (RR, 1.006;                       range.            would have led to
+                across most                                                            95%CI:                                              underestimating
+                studies.                                                               1.004–1.008).                                       our pooled
+                                                                                       Therefore, we                                       estimate.
+                                                                                       did not
+                                                                                       downgrade the
+                                                                                       quality of
+                                                                                       evidence for
+                                                                                       potential risk
+                                                                                       of publication
+                                                                                       bias.
+  Heatwave
+   Mortality (n ¼ 5)
+               (0)                (0)              (0)              (0)                (0)                (0)            (0)               (0)                  Moderate
+               We have            Mental           Effect           Most studies       Number of          Effect         Dose-response     We identified and    There were no
+               found              health-          estimates        are                studies            magnitude      relationship is   acknowledged         upgraded or
+               “probably          related          varied under     representative     included in the    over 2 times   difficult to      that some studies    downgraded
+               high risk of       deaths were      different        of appropriate     systematic         increase in    compare           might have           to change
+               bias” rather       identified       heatwave         proportion of      review and         the outcome    across studies    residual             quality from
+               than high risk     under            definitions,     population of      meta-analysis      prevalence     due to            confounding          the initial
+               of bias in         standard         with I2 ranged   interest across    were               was shown      differences in    because they did     rating.
+               60% of             definitions in   from low to      different time.    insufficient for   in one study   contexts and      not adjust for all
+               studies in         most studies,    high             Wide               a statistical      (ID 40).       heatwave          important well
+               overall            with direct      heterogeneity    confidence         evaluation of      However,       definitions.      studied
+               domain;            measures of      where meta-      interval was       potential          evidence                         confounders.
+               therefore, we      exposure.        analysis was     found in some      publication        was not                          However, we
+               have not                            warranted.       studies and        bias.              sufficient                       found no
+               downgraded                          However,         results of meta-                      enough to                        evidence to
+               the rating                          variations       analysis, but                         upgrade the                      suggest that
+               based on risk                       likely because   based on                              quality of                       possible residual
+               of bias                             of differing     comparison                            evidence for                     confounders
+               assessment.                         contexts.        between few                           large                            would shift the
+                                                                    settings.                             magnitude                        effect to null.
+                                                                                                          of effect.
+  Morbidity (n ¼ 10)
+               (0)                (0)              (0)              (0)                (0)                (0)            (0                (0)                  Moderate
+               Only one           Mental           Effect           Most studies       Number of          Effect         Dose-response     We identified and    There were no
+               study was          health-          estimates        are                studies            magnitude      relationship is   acknowledged         upgraded or
+               rated              related          varied under     representative     included in the    over 2 times   difficult to      that some studies    downgraded
+               “probably          diseases were    different        of appropriate     review were        increase in    compare           might have           to change
+               high risk of       identified       heatwave         proportion of      insufficient for   the outcome    across studies    residual             quality from
+               bias” in           under            definitions,     population of      an evaluation      prevalence     due to            confounding          the initial
+               overall            standard         study settings   interest across    of potential       was shown      differences in    because they did     rating.
+               domain. We         definitions in   and sub-         different time.    publication        in two study   contexts and      not adjust for all
+               judged there       most studies,    populations.     Wide               bias.              (ID 36 and     heatwave          important well
+               is no              with direct                       confidence                            39).           definitions.      studied
+               substantial        measures of                       interval was                          However,                         confounders.
+               risk of bias       exposure.                         found in some                         evidence                         However, we
+               across most                                          studies, but                          was not                          found no
+               studies                                              based on                              sufficient                       evidence to
+                                                                    comparison                            enough to                        suggest that
+                                                                    between few                           upgrade the                      possible residual
+                                                                    settings.                             quality of                       confounders
+                                                                                                          evidence for                     would shift the
+                                                                                                          large                            effect to null.
+                                                                                                          magnitude
+                                                                                                          of effect.
+
+*MBDs, Mental and behavioural disorders.
+
+
+
+
+                                                                                       13
+J. Liu et al.                                                                                                             Environment International 153 (2021) 106533
+
+
+review to investigate the effect of high ambient temperatures and                  A meta-analysis of observational studies has shown that a pre-existing
+heatwaves on mental health-related mortality and morbidity incorpo­                psychiatric illness tripled the mortality risk when compared to other
+rating a meta-analysis to quantify the effect sizes. The findings from the         pre-existing conditions during heatwaves (Bouchama et al., 2007). A
+53 studies (comprising over 1.7 million mental health-related mortality            similar notion may be applicable for the increased risk in other mental
+and 1.9 million morbidity cases) published between January 1990 and                conditions such as psychological disorders including schizophrenia.
+November 2020, showed evidence of a positive association between                   Failure to gain relief from the heat may also exacerbate mental stress
+elevated ambient temperatures (and heatwaves) and adverse mental                   and depression; and may trigger risk behaviours such as alcohol and/or
+health outcomes. The meta-analysis found that for every 1 ◦ C increase in          substance consumption, intentional self-harm including suicides (Page
+temperature there is an associated 2.2% (RR = 1.022, 95%CI:                        et al., 2007).
+1.015–1.029) increase in mental health-related mortality and 0.9% (RR                  Indeed, previous literature has provided convincing evidence in
+= 1.009, 95%CI: 1.007–1.015) increase in morbidity. High ambient                   terms of the high temperature effects on suicide (Gao et al., 2019).
+temperature is associated with an increase in the risk across most cause-          Studies generally suggested an elevated risk of suicide in men compared
+specific mental health related morbidity outcomes and some mortality               with women perhaps because of greater exposure to high temperatures
+outcomes. Regarding heatwave exposure, most studies reported a sig­                (i.e., outdoor workers) (Thompson et al., 2018; Gao et al., 2019).
+nificant increase in mental health-related mortality and morbidity dur­            However, given mixed results have been observed in studies describing
+ing heatwave days despite differences in heatwave definitions.                     risk by sex (the RRs was higher in males in four of the eight cities in
+However, “low” to “high” heterogeneity among the heatwave studies                  Australia (Study ID 42) (Qi et al., 2015), and 12 of the 31 cities in China
+was detected during the meta-analysis. A significant increase in risk was          (Study ID 2) (Luan et al., 2019), more studies should be carried out
+observed in mental-health related morbidity in studies where heatwaves             based on the context of local characteristics, such as the difference in
+were defined as ≥3 days with a mean temperature ≥95th percentile for               education levels between males and females (Mullins and White, 2019;
+the study location.                                                                Kim et al., 2011).
+    A previous systematic review of mental health impacts associated                   Further subgroup analyses for high temperature exposure identified
+with high ambient temperatures and heatwaves by Thompson et al.                    that people aged 65 years and over were more vulnerable to increased
+(2018), commented on quality and variation of prior studies on this                temperatures than younger people (aged < 65 years). The strongest
+topic, as well as the importance of incorporating temperature thresholds           significant effect was observed in populations living in the tropical
+(i.e., the point at which the risk of mental health outcome of interest            climate zone and the subtropical climate zone for mental health-related
+increased) into hot weather-warning systems for public health action               mortality and morbidity outcomes, respectively. In addition, an expo­
+(Basu et al., 2017). Our study offers an updated search of the literature          sure–response gradient was observed in the mortality outcomes by
+to fill emerging gaps in knowledge about the quantitative estimates of             countries of different national income level, with the lower the national
+the association between temperature and mental health-related mor­                 income level having a higher pooled risk estimate per 1 ◦ C increase in
+tality and morbidity via meta-analysis. Our review also provides a                 temperature. The possible reason is those who live in poor countries
+comprehensive systematic assessment of the risk of bias in individual              often lack access to cooling equipment (i.e., air conditioning) to reduce
+studies, as well as a summary of the quality, strength, and certainty of           heat stress. However, there was significant between-study heterogeneity
+the evidence across studies. Additionally, we identified a relationship            in high income group studies and few studies from low- and middle-
+between latitude and temperature thresholds for mental health-related              income countries, further research is required to better understand
+mortality, with lower minimum mortality temperatures observed in                   how the health risks vary for such groups.
+higher latitudes, suggesting possible physiological adaptation in high
+temperature regions (Yin et al., 2019).                                            4.3. Potential biological mechanisms
+    We found significantly moderate and high between-study heteroge­
+neity in the pooled results for overall mental health-related mortality (I2            The negative impacts of heat exposure on mental health are evident
+= 73.3%, p = 0.000) and morbidity (I2 = 87.1%, p = 0.000) (Table 2).               from our findings, however the underlying physiological mechanisms
+Although I2 over 75% indicates considerable heterogeneity, this refer­             are complex. The plausible etiological pathways may be explained in
+ence point is considered more suited to study designs of experimental              part by the pathophysiological effects on the neurological system. High
+epidemiology rather than observational studies in population health                temperature has been reported to affect the levels and balance of the
+(Åström et al., 2011). Furthermore, previous meta-analyses of                     neuro-transmitters serotonin and dopamine in the brain that have roles
+temperature-health relationships have generally reported moderate to               in mood, cognitive function, and complex task performance (Mullins
+high between-study heterogeneity (Gao et al., 2019; Moghadamnia                    and White, 2019; Taylor et al., 2016; Pilcher et al., 2002; Sarrias et al.,
+et al., 2017; Bunker et al., 2016).                                                1989). Also, when high temperatures are sustained for several days or
+                                                                                   weeks, individuals’ physiological and behavioural adaptation strategies
+4.2. Subgroup analyses                                                             can be challenged (Ye et al., 2012; Taylor et al., 2016), and irritability
+                                                                                   and psychological distress (including risky behaviours such as substance
+    In the subgroup analysis of disease categories, the highest RR of              abuse and alcohol consumption), aggression, violence, and suicides are
+statistically significant was found for organic mental disorders and mood          more common (Basu et al., 2017; Page et al., 2007). Evidence from
+disorders for mental health-related mortality and morbidity, respec­               human experimental studies have shown that high temperature expo­
+tively. In terms of organic mental syndrome (i.e., conditions related to           sure has a profound adverse impact on cognitive function, mood state,
+gradual decrease in the functioning of the brain), heat exposure can               and mental performance (Cian et al., 2001; McMorris et al., 2006;
+cause an increase in central body and brain temperature, which can link            Hämäläinen et al., 2012), which may explain reported increases in
+to changes in the brain’s processing capacity or sensation of environ­             hospitalizations for dementia during heatwaves (Linares et al., 2017;
+mental factors (Mullins and White, 2019). Demented patients and/or                 Hansen et al., 2008).
+elderly with diminished cognitive function, coping ability, and lower                  In addition, neuro-inflammation which can occur because of heat
+stress threshold, may have greater difficulties in managing stressful              stress, may play a role in mental disorders such as depression, psychosis
+environmental situations, which in turn can exacerbate mental health               and cognitive impairment (including poor retention in memory tasks)
+conditions, and hence increase risk of premature mortality (Cornali                (Liu et al., 2012; Barron et al., 2017; Yirmiya and Goshen, 2011). In
+et al., 2004). Some studies have also reported the influence of changes in         animal studies, Lee et al. (2015) reported significant neuro-
+the environment and temperatures on emotional state, and regulation of             inflammatory responses and neuronal cell death in the hippocampus
+emotion and behaviours (Mullins and White, 2019; Hansen et al., 2008).             in the brain because of heat exposure (Lee et al., 2015). Similarly, neuro-
+
+                                                                              14
+                                                                                                                                                                                                                                                         J. Liu et al.
+     Table 5
+     Summary of findings and strength of evidence in studies investigating the association between heat exposure (i.e. high temperatures, and heatwaves) and mental health-related outcomes (mortality and morbidity), for
+     each exposure-outcome pair.
+      Exposure-Outcome          Direction of effect           Confidence in effect estimate                    Other compelling aspects                                           Overall strength of evidence
+                                estimate
+      Quality of evidence:
+      Moderate
+
+      High temperature
+      Mortality
+      -MBDs                     MBDs-related deaths           No substantial changes were observed in          Variation in threshold temperatures, contextual factors,           Sufficient
+                                increased with increasing     sensitivity analysis; thus, an effect estimate   including population vulnerability, and exposure level, any        We found that there is a positive association between high
+                                exposure to high              from a new study is less likely to shift the     intervention or preventative response vary across studies may      temperatures, and MBDs related mortality. The available
+                                temperatures.                 pooled effect estimate to null.                  make interpretation less certain, as well as the residual          evidence includes results from large proportion of studies in
+                                                                                                               confounding factors.                                               well-designed and well-conducted; therefore, we believe that
+                                                                                                                                                                                  our conclusion is less likely to be strongly affected by the results
+                                                                                                                                                                                  of future studies.
+      -Suicides                 Mortality due to suicides     No substantial changes were observed in          Variation in threshold temperatures, contextual factors,           Sufficient
+                                increased with increasing     sensitivity analysis; thus, an effect estimate   including population vulnerability, and exposure level, any        We found that there is a positive association between high
+                                exposure to high              from a new study is less likely to shift the     intervention or preventative response vary across studies may      temperatures, and mortality due to suicides. The available
+                                temperatures.                 pooled effect estimate to null.                  make interpretation less certain, as well as the residual          evidence includes results from one or more studies of well-
+                                                                                                               confounding factors.                                               designed and well-conducted; therefore, we believe that our
+                                                                                                                                                                                  conclusion is less likely to be strongly affected by the results of
+                                                                                                                                                                                  future studies.
+      Morbidity
+15
+
+
+
+
+      -MBDs                     MBDs-related mortality        No substantial changes were observed in          Variation in threshold temperatures, contextual factors,           Sufficient
+                                increased with increasing     sensitivity analysis; thus, an effect estimate   including population vulnerability, and exposure level, any        We found that there is a positive association between high
+                                exposure to high              from a new study is less likely to shift the     intervention or preventative response vary across studies may      temperatures, and mortality due to MBDs. The available
+                                temperatures.                 pooled effect estimate to null.                  make interpretation less certain, as well as the residual          evidence includes results from large proportion of studies in
+                                                                                                               confounding factors.                                               well-designed and well-conducted; therefore, we believe that
+                                                                                                                                                                                  our conclusion is less likely to be strongly affected by the results
+                                                                                                                                                                                  of future studies.
+
+      Heatwave
+      Mortality                 Mental health-related         Effect estimate relate to varying contexts,      Heat event characteristics (heatwave definitions), contextual      Limited
+                                mortality increased with      intensity and duration of heatwave. New          factors, including population vulnerability, and exposure level,   Based on our analysis and interpretation of the evidence, we
+                                increasing during heatwave.   studies might show different estimates with      any intervention or preventative response vary across studies      concluded that increased risk of mental health-related
+                                                              different heatwave definitions.                  may make interpretation less certain, as well as the residual      mortality during heatwave exposure is likely. However,
+                                                                                                               confounding factors.                                               evidence is limited because of the insufficient number of studies
+                                                                                                                                                                                  to facilitate comparison across studies in different heatwave
+                                                                                                                                                                                  definitions.
+
+
+
+
+                                                                                                                                                                                                                                                         Environment International 153 (2021) 106533
+      Morbidity                 Mental health-related         Effect estimate relate to varying contexts,      Heat event characteristics (heatwave definitions), contextual      Limited
+                                morbidity increased with      intensity and duration of heatwave. New          factors, including population vulnerability, and exposure level,   Based on our analysis and interpretation of the evidence, we
+                                increasing during heatwave.   studies might show different estimates with      any intervention or preventative response vary across studies      concluded that increased risk of mental health-related
+                                                              different heatwave definitions.                  may make interpretation less certain, as well as the residual      morbidity during heatwave exposure is likely. However,
+                                                                                                               confounding factors.                                               evidence is limited because of the insufficient number of studies
+                                                                                                                                                                                  to facilitate comparison across studies in different heatwave
+                                                                                                                                                                                  definitions.
+
+     *MBDs, Mental and behavioural disorders.
+J. Liu et al.                                                                                                                 Environment International 153 (2021) 106533
+
+
+inflammation has also been shown to occur in the hypothalamus region                  some exposure estimates were assigned from adjacent weather stations
+of the brain (which is involved in, among other things, body temperature              or interpolated with geographic information techniques leading to the
+regulation) in heat-exposed rats (Chauhan et al., 2017). Studies have                 underestimate of spatial differences in temperature. Hence, the exposure
+suggested that a single episode of hyperthermia can lead to short-term                measurements cannot be used to accurately gauge the temperature
+neurological dysfunction which in some cases may have prolonged ef­                   exposure at an individual level and the link to high indoor temperatures
+fects in attention, memory, or personality (Walter and Carraretto, 2016).             (Thompson et al., 2018). Finally, while the scope of this review was to
+These inherent changes in the brain may reduce people’s cognitive                     investigate the relationship between hot weather and mental health
+awareness of the environment, and their ability to undertake adaptive                 outcomes, it should be acknowledged that other unaccounted for envi­
+behaviours (i.e., appropriate wearing of clothing and fluid intake),                  ronmental exposures correlated with high temperatures (such as solar
+which in turn contributes to their increased vulnerability to heat stress.            radiation and high ozone concentrations) may adversely affect mental
+Hence, those with mental illness or neurological diseases such as Alz­                health (Thompson et al., 2018; Qi et al., 2015; Bernardini et al., 2019).
+heimer’s disease (although not included in this review) may be sus­                   Therefore, we could not exclude other potential unlisted confounding
+ceptible to the effects of high temperatures (Lee et al., 2018; Hansen                factors that might be associated with both high temperatures and mental
+et al., 2008).                                                                        health outcomes.
+    From the perspectives of heat induced sleep disruptions, evidence
+suggests that sleeping problems are associated with nearly all mental                 4.5. Implications for future research
+illness or psychiatric disorders (i.e., dementia, affective disorders, ad­
+dictions, schizophrenia etc.) (Lõhmus, 2018). Several studies have re­                   Although previous studies have assessed the impacts of heatwaves on
+ported that high night temperatures can be associated with sleep                      population health (Gasparrini and Armstrong, 2011; Campbell et al.,
+disturbances and sleep deprivation, particularly among the elderly                    2018), knowledge gaps still exist in relation to effects of heatwave on
+(Okamoto-Mizuno and Mizuno, 2012; Buguet, 2007). In addition, sleep                   mental health. Future research needs to be conducted as heatwave
+loss has also been associated with increased irritability, frustration, and           definitions can vary in terms of temperature thresholds, the use of
+negative emotions (Scott et al., 2017). This may explain the exacerba­                different temperature metrics, and the duration of heatwaves. The
+tion of the mental health-related conditions during heatwaves, with                   exposure–response relationship between temperature and the risk of
+consecutive hot day- and night-time temperatures. Overall, there is ev­               mental health-related outcomes, could also be researched further in
+idence for the bio-plausibility of the temperature-mental health rela­                different geographical regions and latitudes, with threshold tempera­
+tionship that can aid in the understanding and interpretation of the                  tures detected so tailored interventions could be developed (Luo et al.,
+study findings.                                                                       2019).
+                                                                                          In addition, although most studies controlled for relevant con­
+4.4. Strengths and limitations                                                        founders, more covariates could be considered in the future. Future
+                                                                                      studies may wish to incorporate factors that may be an effect modifier in
+    A key strength of this review is that it is the first systematic review of        the relationship assessment, these could include but not be limited to
+the literature investigating the association between increases in tem­                solar radiation, precipitation, greenspace, and air pollution. There
+perature, (and heatwaves), and mental health-related mortality and                    should also be consideration of the regional contextual and socio­
+morbidity, that also includes a meta-analysis to quantify the association.            demographic characters (ethnicity, religion, socioeconomic status, and
+We also assessed some possible sources of heterogeneity, and identified               pre-existing health conditions) (Misra et al., 2019; Cianconi et al.,
+vulnerable subgroups, which may be useful for health authorities and                  2020).
+relevant stakeholders in informing effective prevention measures. We
+adhered to an a priori protocol (PRISMA and PROSPERO) and frame­                      5. Conclusions
+work (the Navigation Guide) to ensure the quality and robustness of this
+review. The sources of evidence were reliable according to our assess­                    The findings of this systematic review and meta-analysis showed
+ment of underlying risk of bias, as the mental health data used in the                evidence of a positive association between elevated ambient tempera­
+studies were from the official health departments or the national juris­              tures and heatwaves, and adverse mental health outcomes. The associ­
+dictional statistics departments. For the meta-analysis, we restricted                ation between high temperature and mental health-related mortality
+studies to those using daily data (Thompson et al., 2018; Gao et al.,                 and morbidity were proved to be stable through a number of sensitivity
+2019), and calculated RRs associated with a one-degree increase above                 analyses, which enhance the validity of the conclusions presented here.
+the reference temperature points used, which allowed comparison and                   Although the needed fundamental evidence on vulnerable subgroups
+reduced heterogeneity between studies (Luo et al., 2019). Furthermore,                remains incomplete, this study observed that populations living in
+sensitivity analysis indicated little changes to the pooled RRs reported in           tropical and subtropical climate zones, and people aged 65 and over may
+this review, adding to the reliability of the results.                                be particularly vulnerable to temperature increase. It is therefore
+    Nevertheless, some limitations must be noted. First, grey literature              important to design relevant public health actions. In the context of
+and publications in languages other than English were not included,                   global warming, it would be useful for local health authorities and ser­
+although our summary results would not be substantially affected as                   vice providers to incorporate mental health impacts into their heatwave
+mentioned above. Second, the higher pooled RR found in middle-income                  warning systems, and to have public health policies and guidelines
+countries need to be interpreted carefully given the limited number of                addressing preventable heat-related mental health mortality and
+studies in such countries. A call has been made by the Lancet series to               morbidity (Kay et al., 2000).
+close gaps in the low- and middle-income countries for mental health-
+related research and programmes given the higher burden of mental-                    Funding
+health conditions (World Health Organization, 2001; Barbui et al.,
+2017). Additionally, the studies reviewed may not be an indication of                    J.L is supported by the Adelaide University China Fee Scholarships
+the true prevalence of clinically significant mental disorders which may              (China Scholarship Council), and this project is part of an Australian
+be underestimated worldwide due to the constraints of current diag­                   Research Council Discovery Program (DP200102571).
+nostic criteria (Kessler et al., 2009), and the under-investigated complex
+aetiology of mental health problems (Page and Howard, 2010; Vigo                      Declaration of Competing Interest
+et al., 2016). Third, although there were consistent sources of temper­
+ature exposure across studies, concerns should not be ruled out that                     The authors declare that they have no known competing financial
+
+                                                                                 16
+J. Liu et al.                                                                                                                                        Environment International 153 (2021) 106533
+
+
+interests or personal relationships that could have appeared to influence                             Egger, M., Smith, G.D., Schneider, M., et al., 1997. Bias in meta-analysis detected by a
+                                                                                                           simple, graphical test. BMJ 315, 629–634.
+the work reported in this paper.
+                                                                                                      Fernández-Niño, J.A., Flórez-García, V.A., Astudillo-García, C.I., et al., 2018. Weather
+                                                                                                           and suicide: a decade analysis in the five largest capital cities of Colombia. Int. J.
+Appendix A. Supplementary material                                                                         Environ. Res. Public Health 15, 1313.
+                                                                                                      Gao, J., Cheng, Q., Duan, J., et al., 2019. Ambient temperature, sunlight duration, and
+                                                                                                           suicide: a systematic review and meta-analysis. Sci. Total Environ. 646, 1021–1029.
+   Supplementary data to this article can be found online at https://doi.                             Gasparrini, A., Armstrong, B., 2011. The impact of heat waves on mortality.
+org/10.1016/j.envint.2021.106533.                                                                          Epidemiology. 22, 68–73.
+                                                                                                      Gasparrini, A., Armstrong, B., Kovats, S., et al., 2012. The effect of high temperatures on
+                                                                                                           cause-specific mortality in England and Wales. J. Occup. Environ. Med. 69, 56–61.
+References                                                                                            Grjibovski, A.M., Kozhakhmetova, G., Kosbayeva, A., et al., 2013. Associations between
+                                                                                                           air temperature and daily suicide counts in Astana, Kazakhstan. Medicina. 49, 59.
+Almendra, R., Loureiro, A., Silva, G., et al., 2019. Short-term impacts of air temperature            Hämäläinen, P., Ikonen, A., Romberg, A., et al., 2012. The effects of heat stress on
+    on hospitalizations for mental disorders in Lisbon. Sci. Total Environ. 647, 127–133.                  cognition in persons with multiple sclerosis. Mult. Scler. J. 18, 489–497.
+Åström, D.O., Bertil, F., Joacim, R., 2011. Heat wave impact on morbidity and mortality              Hansen, A., Bi, P., Nitschke, M., et al., 2008. The effect of heat waves on mental health in
+    in the elderly population: a review of recent studies. Maturitas 69, 99–105.                           a temperate Australian city. Environ. Health Perspect. 116, 1369–1375.
+Åström, D.O., Schifano, P., Asta, F., et al., 2015. The effect of heat waves on mortality in         Hedges, L.V., Tipton, E., Johnson, M.C., 2010. Robust variance estimation in meta-
+    susceptible groups: a cohort study of a mediterranean and a northern European City.                    regression with dependent effect size estimates. Res. Synth. Methods. 1, 39–65.
+    Environ. Health. 14, 30.                                                                          Higgins, J.P., Green, S., 2011. Cochrane Handbook for Systematic Reviews of
+Bando, D.H., Teng, C.T., Volpe, F.M., et al., 2017. Suicide and meteorological factors in                  Interventions Version 5.1.0. (Eds.), London, Cochrane.
+    Sao Paulo, Brazil, 1996–2011: a time series analysis. Braz. J. Psychiatry. 39,                    Higgins, J.P., Thompson, S.G., Deeks, J.J., et al., 2003. Measuring inconsistency in meta-
+    220–227.                                                                                               analyses. BMJ 327, 557–560.
+Barbui, C., Purgato, M., Churchill, R., et al., 2017. Cochrane for global mental health.              HM Government, 2018. A green future: our 25 year plan to improve the environment. htt
+    Lancet Psychiatry. 4, e6.                                                                              ps://assets.publishing.service.gov.uk/government/uploads/system/uploa
+Barnett, A.G., Tong, S., Clements, A.C., 2010. What measure of temperature is the best                     ds/attachment_data/file/693158/25-year-environment-plan.pdf (accessed 16
+    predictor of mortality? Environ. Res. 110 (6), 604–611.                                                August 2020).
+Barron, H., Hafizi, S., Andreazza, A.C., et al., 2017. Neuroinflammation and oxidative                Ho, H.C., Wong, M.S., 2019. Urban environmental influences on the
+    stress in psychosis and psychosis risk. Int. J. Mol. Sci. 18, 651.                                     temperature–mortality relationship associated mental disorders and
+Basu, R., Gavin, L., Pearson, D., et al., 2017. Examining the association between apparent                 cardiorespiratory diseases during normal summer days in a subtropical city. Environ.
+    temperature and mental health-related emergency room visits in California. Am. J.                      Sci. Pollut. Res. 26, 24272–24285.
+    Epidemiol. 187, 726–735.                                                                          Hu, J., Wen, Y., Duan, Y., et al., 2020. The impact of extreme heat and heat waves on
+Bernardini, F., Attademo, L., Trezzi, R., 2019. Air pollutants and daily number of                         emergency ambulance dispatches due to external cause in Shenzhen, China. Environ.
+    admissions to psychiatric emergency services: evidence for detrimental mental                          Pollut. 261, 114156.
+    health effects of ozone. Epidemiol. Psychiatr. Sci. 29, e66.                                      James, S.L., Abate, D., Abate, K.H., et al., 2018. Global, regional, and national incidence,
+Berry, H.L., Bowen, K., Kjellstrom, T., 2010. Climate change and mental health: a causal                   prevalence, and years lived with disability for 354 diseases and injuries for 195
+    pathways framework. Int. J. Public Health. 55, 123–132.                                                countries and territories, 1990–2017: a systematic analysis for the Global Burden of
+Bhaskaran, K., Gasparrini, A., Hajat, S., et al., 2013. Time series regression studies in                  Disease Study 2017. Lancet 392, 1789–1858.
+    environmental epidemiology. Int. J. Epidemiol. 42 (4), 1187–1195.                                 Johnson, P.I., Sutton, P., Atchley, D.S., et al., 2014. The navigation guide evidence-based
+Bouchama, A., Dehbi, M., Mohamed, G., et al., 2007. Prognostic factors in heat wave                        medicine meets environmental health: systematic review of human evidence for
+    related deaths: a meta-analysis. Arch. Intern. Med. 167, 2170–2176.                                    PFOA effects on fetal growth. Environ. Health Perspect. 122, 1028–1039.
+Braithwaite, I., Zhang, S., Kirkbride, J.B., et al., 2019. Air pollution (particulate matter)         Kay, D., Prüss, A., Corvalan, C., 2000. Methodology for Assessment of Environmental
+    exposure and associations with depression, anxiety, bipolar, psychosis and suicide                     Burden of Disease: Report on the ISEE Session on Environmental Burden of Disease.
+    risk: a systematic review and meta-analysis. Environ. Health Perspect. 127, 126002.                    https://www.who.int/quantifying_ehimpacts/publications/methodoly/en/
+Buguet, A., 2007. Sleep under extreme environments: effects of heat and cold exposure,                     (accessed 17 August 2020).
+    altitude, hyperbaric pressure and microgravity in space. J. Neurol. Sci. 262,                     Kessler, R.C., Aguilar-Gaxiola, S., Alonso, J., et al., 2009. The global burden of mental
+    145–152.                                                                                               disorders: an update from the WHO World Mental Health (WMH) surveys.
+Bunker, A., Wildenhain, J., Vandenbergh, A., et al., 2016. Effects of air temperature on                   Epidemiol. Psichiatr. Soc. 18, 23.
+    climate-sensitive mortality and morbidity outcomes in the elderly; a systematic                   Khalaj, B., Lloyd, G., Sheppeard, V., et al., 2010. The health impacts of heat waves in five
+    review and meta-analysis of epidemiological evidence. EBioMedicine. 6, 258–268.                        regions of New South Wales, Australia: a case-only analysis. Int. Arch. Occup.
+Burke, M., González, F., Baylis, P., et al., 2018. Higher temperatures increase suicide                   Environ. Health 83, 833–842.
+    rates in the United States and Mexico. Nat. Clim. Change 8, 723–729.                              Kim, Y., Kim, H., Kim, D.S., 2011. Association between daily environmental temperature
+Campbell, S., Remenyi, T.A., White, C.J., et al., 2018. Heatwave and health impact                         and suicide mortality in Korea (2001–2005). Psychiatry Res. 186, 390–396.
+    research: a global review. Health Place. 53, 210–218.                                             Kim, Y., Kim, H., Honda, Y., et al., 2016. Suicide and ambient temperature in East Asian
+Carlsen, H.K., Oudin, A., Steingrimsson, S., et al., 2019. Ambient temperature and                         countries: a time-stratified case-crossover analysis. Environ. Health Perspect. 124,
+    associations with daily visits to a psychiatric emergency unit in Sweden. Int.                         75–80.
+    Environ. Res. Public Health. 16, 286.                                                             Kim, Y., Kim, H., Gasparrini, A., et al., 2019. Suicide and ambient temperature: a multi-
+Chan, E.Y., Lam, H.C., So, S.H., et al., 2018. Association between ambient temperatures                    country multi-city study. Environ. Health Perspect. 127, 117007.
+    and mental disorder hospitalizations in a subtropical city: a time-series study of                Kim, C.T., Lim, Y.H., Woodward, A., et al., 2015. Heat-attributable deaths between 1992
+    Hong Kong special administrative region. Int. J. Environ. Res. 15, 754.                                and 2009 in Seoul, South Korea. PLoS One. 10, e0118577.
+Chauhan, N.R., Kapoor, M., Singh, L.P., et al., 2017. Heat stress-induced neuro-                      Lee, S., Lee, H., Myung, W., et al., 2018. Mental disease-related emergency admissions
+    inflammation and aberration in monoamine levels in hypothalamus are associated                         attributable to hot temperatures. Sci. Total Environ. 616, 688–694.
+    with temperature dysregulation. Neuroscience 358, 79–92.                                          Lee, W., Moon, M., Kim, H.G., et al., 2015. Heat stress-induced memory impairment is
+Cian, C., Barraud, P.A., Melin, B., et al., 2001. Effects of fluid ingestion on cognitive                  associated with neuroinflammation in mice. J. Neuroinflammation. 12, 1–13.
+    function after heat stress or exercise-induced dehydration. Int. J. Psychophysiol. 42,            Linares, C., Culqui, D., Carmona, R., et al., 2017. Short-term association between
+    243–251.                                                                                               environmental factors and hospital admissions due to dementia in Madrid. Environ.
+Cianconi, P., Betrò, S., Janiri, L., 2020. The impact of climate change on mental health: a               Res. 152, 214–220.
+    systematic descriptive review. Front. Psychiatry 11.                                              Liu, J., Hansen, A., Varghese, B., et al., 2020. Cause-specific mortality attributable to cold
+Clarivate Analytics, 20EndNote X8 .2 (Bld 13302). Web of Science Group. http://downlo                      and hot ambient temperatures in Hong Kong: a time-series study, 2006–2016.
+    ad.endnote.com/updates/18.0/EndNoteX82UpdateInstaller.zip.                                             Sustain. Cities Soc. 102131.
+Cornali, C., Franzoni, S., Riello, R., et al., 2004. Effect of high climate temperature on the        Liu, Y., Ho, R.C.M., Mak, A., 2012. Interleukin (IL)-6, tumour necrosis factor alpha (TNF-
+    behavioral and psychological symptoms of dementia. J. Am. Med. Dir. Assoc. 5,                          α) and soluble interleukin-2 receptors (sIL-2R) are elevated in patients with major
+    161–166.                                                                                               depressive disorder: a meta-analysis and meta-regression. J. Affect. Disord. 139,
+da Silva, I., de Almeida, D.S., Hashimoto, E.M., Martins, L.D., 2020. Risk assessment of                   230–239.
+    temperature and air pollutants on hospitalizations for mental and behavioral                      Liu, X., Liu, H., Fan, H., et al., 2019. Influence of heat waves on daily hospital visits for
+    disorders in Curitiba, Brazil. Environ. Health. 19 (1), 79.                                            mental illness in Jinan, China - a case-crossover study. Int. J. Environ. Res. Public
+DerSimonian, R., Laird, N., 1986. Meta-analysis in clinical trials. Control. Clin. Trials 7,               Health 16, 87.
+    177–188.                                                                                          Lõhmus, M., 2018. Possible biological mechanisms linking mental health and heat—a
+Ding, N., Berry, H.L., Bennett, C.M., 2016. The importance of humidity in the                              contemplative review. Int. J. Environ. Res. Public Health 15, 1515.
+    relationship between heat and population mental health: evidence from Australia.                  Lu, Y., Zeger, S.L., 2007. On the equivalence of case-crossover and time series methods in
+    PLoS ONE 11, e0164190.                                                                                 environmental epidemiology. Biostatistics. 8, 337–344.
+Duval, S., Tweedie, R., 2000. Trim and fill: a simple funnel-plot–based method of testing             Luan, G., Yin, P., Wang, L., et al., 2019. Associations between ambient high temperatures
+    and adjusting for publication bias in meta-analysis. Biometrics 56, 455–463.                           and suicide mortality: a multi-city time-series study in China. Environ. Sci. Pollut.
+Duval, S., Tweedie, R., 2000. A nonparametric “trim and fill” method of accounting for                     Res. 26, 20377–20385.
+    publication bias in meta-analysis. J. Am. Stat. Assoc. 95, 89–98.
+
+
+
+
+                                                                                                 17
+J. Liu et al.                                                                                                                                      Environment International 153 (2021) 106533
+
+Luo, Q., Li, S., Guo, Y., et al., 2019. A systematic review and meta-analysis of the                 Schneider, A., Hampel, R., Ladwig, K.H., et al., 2020. Impact of meteorological
+    association between daily mean temperature and mortality in China. Environ. Res.                     parameters on suicide mortality rates: a case-crossover analysis in Southern
+    173, 281–299.                                                                                        Germany (1990–2006). Sci. Total Environ. 707, 136053.
+Ma, W., Chen, R., Kan, H., 2014. Temperature-related mortality in 17 large Chinese                   Scott, A.J., Webb, T.L., Rowse, G., 2017. Does improving sleep lead to better mental
+    cities: how heat and cold affect mortality in China. Environ. Res. 134, 127–133.                     health? A protocol for a meta-analytic review of randomised controlled trials. BMJ
+Marion, S.A., Agbayewa, M.O., Wiggins, S., et al., 1999. The effect of season and weather                Open. 7, e016873.
+    on suicide rates in the elderly in British Columbia. Can. J. Public Health 90,                   Sherbakov, T., Malig, B., Guirguis, K., et al., 2018. Ambient temperature and added heat
+    418–422.                                                                                             wave effects on hospitalizations in California from 1999 to 2009. Environ. Res. 160,
+Martiello, M.A., Giacchi, M.V., 2010. High temperatures and health outcomes: a review                    83–90.
+    of the literature. Scand J. Public Health. 38, 826–837.                                          Sung, T.I., Chen, M.J., Lin, C.Y., et al., 2011. Relationship between mean daily ambient
+McGuinness, L.A., Higgins, J.P.T., 2020. Risk-of-bias VISualization (robvis): An R                       temperature range and hospital admissions for schizophrenia: results from a national
+    package and Shiny web app for visualizing risk-of-bias assessments. Res Syn Meth.                    cohort of psychiatric inpatients. Sci. Total Environ. 410, 41–46.
+    1–7 https://doi.org/10.1002/jrsm.1411.                                                           Sung, T.I., Chen, M.J., Su, H.J., 2013. A positive relationship between ambient
+McMorris, T., Swain, J., Smith, M., et al., 2006. Heat stress, plasma concentrations of                  temperature and bipolar disorder identified using a national cohort of psychiatric
+    adrenaline, noradrenaline, 5-hydroxytryptamine and cortisol, mood state and                          inpatients. Soc. Psychiatry Psychiatr. Epidemiol. 48, 295–302.
+    cognitive performance. Int. J. Psychophysiol. 61, 204–215.                                       Taylor, L., Watkins, S.L., Marshall, H., et al., 2016. The impact of different environmental
+Min, M., Shi, T., Ye, P., et al., 2019. Effect of apparent temperature on daily emergency                conditions on cognitive function: a focused review. Front. Physiol. 6, 372.
+    admissions for mental and behavioral disorders in Yancheng, China: a time-series                 Thompson, R., Hornigold, R., Page, L., et al., 2018. Associations between high ambient
+    study. Environ. Health. 18, 98.                                                                      temperatures and heat waves with mental health outcomes: a systematic review.
+Misra, S., Stevenson, A., Haroz, E.E., et al., 2019. ‘Global mental health’: systematic                  Public Health. 161, 171–191.
+    review of the term and its implicit priorities. BJPsych. Open. 5.                                Trang, P.M., Rocklöv, J., Giang, K.B., et al., 2016. Heatwaves and hospital admissions for
+Moghadamnia, M.T., Ardalan, A., Mesdaghinia, A., et al., 2017. Ambient temperature                       mental disorders in northern Vietnam. PLoS ONE 11, e0155609.
+    and cardiovascular mortality: a systematic review and meta-analysis. PeerJ 5, e3574.             Trang, P.M., Rocklöv, J., Giang, K.B., et al., 2016. Seasonality of hospital admissions for
+Moher, D., Liberati, A., Tetzlaff, J., et al., 2009. Preferred reporting items for systematic            mental disorders in Hanoi. Vietnam. Glob. Health Action. 9, 32116.
+    reviews and meta-analyses: the PRISMA statement. PLoS Med. 6, e1000097.                          Vaneckova, P., Bambrick, H., 2013. Cause-specific hospital admissions on hot days in
+Morgan, R.L., Whaley, P., Thayer, K.A., Schünemann, H.J., 2018. Identifying the PECO: a                  Sydney, Australia. PLoS One. 8, e55459.
+    framework for formulating good questions to explore the association of                           Vida, S., Durocher, M., Ouarda, T.B., et al., 2012. Relationship between ambient
+    environmental and other exposures with health outcomes. Environ. Int. 121(Pt 1):                     temperature and humidity and visits to mental health emergency departments in
+    1027–1031, PMID: 30166065, https://doi.org/10.1016/j.envint.2018.07.015.                             Québec. Psychiatr. Serv. 63, 1150–1153.
+Mourad, O., Hossam, H., Zbys, F., et al., 2016. Rayyan — a web and mobile app for                    Vigo, D., Thornicroft, G., Atun, R., 2016. Estimating the true global burden of mental
+    systematic reviews. Syst. Rev. 5, 210. https://doi.org/10.1186/s13643-016-0384-4.                    illness. Lancet Psychiatry. 3, 171–178.
+Müller, H., Biermann, T., Renk, S., et al., 2011. Higher environmental temperature and               Walter, E.J., Carraretto, M., 2016. The neurological and cognitive consequences of
+    global radiation are correlated with increasing suicidality—a localized data analysis.               hyperthermia. Crit. Care 20, 1–8.
+    Chronobiol. Int. 28, 949–957.                                                                    Wang, X.Y., Barnett, A.G., Yu, W., et al., 2012. The impact of heatwaves on mortality and
+Mullins, J.T., White, C., 2019. Temperature and mental health: evidence from the                         emergency hospital admissions from non-external causes in Brisbane, Australia.
+    spectrum of mental health outcomes. J. Health Econ. 68, 102240.                                      J. Occup. Environ. Med. 69, 163–169.
+Niu, Y., Gao, Y., Yang, J., et al., 2020. Short-term effect of apparent temperature on daily         Wang, X., Lavigne, E., Ouellette-kuntz, H., et al., 2014. Acute impacts of extreme
+    emergency visits for mental and behavioral disorders in Beijing, China: a time-series                temperature exposure on emergency room admissions related to mental and
+    study. Sci. Total Environ. 733, 139040.                                                              behavior disorders in Toronto, Canada. J. Affect. Disord. 155, 154–161.
+OHAT (Office of Health Assessment and Translation). Division of the National Toxicology              Wang, S., Zhang, X., Xie, M., et al., 2018. Effect of increasing temperature on daily
+    Program. National Institute of Environmental Health Sciences, 2015. Handbook for                     hospital admissions for schizophrenia in Hefei, China: a time-series analysis. Public
+    conducting a literature-based health assessment using OHAT approach for                              Health. 159, 70–77.
+    systematic review and evidence integration. https://ntp.niehs.nih.gov/ntp/ohat/p                 Wei, Y., Wang, Y., Lin, C.K., et al., 2019. Associations between seasonal temperature and
+    ubs/handbookmarch2019_508.pdf (accessed 16 August 2020).                                             dementia-associated hospitalizations in New England. Environ. Int. 126, 228–233.
+Okamoto-Mizuno, K., Mizuno, K., 2012. Effects of thermal environment on sleep and                    Williams, S., Nitschke, M., Sullivan, T., et al., 2012. Heat and health in Adelaide, South
+    circadian rhythm. J. Physiol. Anthropol. 31, 14.                                                     Australia: assessment of heat thresholds and temperature relationships. Sci. Total
+Page, L.A., Hajat, S., Kovats, R.S., et al., 2012. Temperature-related deaths in people with             Environ. 414, 126–133.
+    psychosis, dementia and substance misuse. Br. J. Psychiatry 200, 485–490.                        Wilson, L.A., Morgan, G.G., Hanigan, I.C., et al., 2013. The impact of heat on mortality
+Page, L.A., Howard, L.M., 2010. The impact of climate change on mental health (but will                  and morbidity in the Greater Metropolitan Sydney Region: a case crossover analysis.
+    mental health be discussed at Copenhagen?). Psychol. Med. 40, 177–180.                               Environ. Health. 12, 98.
+Page, L.A., Hajat, S., Kovats, R.S., 2007. Relationship between daily suicide counts and             Woodruff, T.J., Sutton, P., 2014. The Navigation Guide systematic review methodology:
+    temperature in England and Wales. Br. J. Psychiatry 191, 106–112.                                    a rigorous and transparent method for translating environmental health science into
+Pan, R., Zhang, X., Gao, J., et al., 2019. Impacts of heat and cold on hospitalizations for              better health outcomes. Environ. Health Perspect. 122, 1007–1014.
+    schizophrenia in Hefei, China: an assessment of disease burden. Sci. Total Environ.              World Health Organization, 2001. Mental disorders affect one in four people. NMH
+    694, 133582.                                                                                         Communications. https://www.who.int/whr/2001/media_centre/press_release/en/
+Patz, J.A., Campbell-Lendrum, D., Holloway, T., et al., 2005. Impact of regional climate                 (accessed 17 August 2020).
+    change on human health. Nature 438, 310–317.                                                     Xu, Z., FitzGerald, G., Guo, Y., et al., 2019. Assessing heatwave impacts on cause-specific
+Peel, M.C., Finlayson, B.L., McMahon, T.A., 2007. Updated world map of the Köppen-                      emergency department visits in urban and rural communities of Queensland,
+    Geiger climate classification. Hydrol. Earth Syst. Sci. 11, 1633–1644.                               Australia. Environ. Res. 168, 414–419.
+Peng, Z., Wang, Q., Kan, H., Chen, R., et al., 2017. Effects of ambient temperature on               Ye, X., Wolff, R., Yu, W., et al., 2012. Ambient temperature and morbidity: a review of
+    daily hospital admissions for mental disorders in Shanghai, China: a time-series                     epidemiological evidence. Environ. Health Perspect. 120, 19–28.
+    analysis. Sci. Total Environ. 590, 281–286.                                                      Yi, W., Zhang, X., Gao, J., et al., 2019. Examining the association between apparent
+Pilcher, J.J., Nadler, E., Busch, C., 2002. Effects of hot and cold temperature exposure on              temperature and admissions for schizophrenia in Hefei, China, 2005–2014: a time-
+    performance: a meta-analytic review. Ergonomics 45, 682–698.                                         series analysis. Sci. Total Environ. 672, 1–6.
+Qi, X., Hu, W., Mengersen, K., et al., 2014. Socio-environmental drivers and suicide in              Yin, Q., Wang, J., Ren, Z., et al., 2019. Mapping the increased minimum mortality
+    Australia: Bayesian spatial analysis. BMC Public Health. 14, 1–10.                                   temperatures in the context of global climate change. Nat. Commun. 10, 1–8.
+Qi, X., Hu, W., Page, A., et al., 2015. Associations between climate variability,                    Yirmiya, R., Goshen, I., 2011. Immune modulation of learning, memory, neural plasticity
+    unemployment and suicide in Australia: a multicity study. BMC Psychiatry. 15, 114.                   and neurogenesis. Brain Behav. Immun. 25, 181–213.
+Rocklöv, J., Forsberg, B., Ebi, K., et al., 2014. Susceptibility to mortality related to            Zhang, S., Yang, Y., Xie, X., et al., 2020. The effect of temperature on cause-specific
+    temperature and heat and cold wave duration in the population of Stockholm                           mental disorders in three subtropical cities: a case-crossover study in China. Environ.
+    County, Sweden. Glob. Health Action. 7, 22737.                                                       Int. 143, 105938.
+Sarrias, M.J., Artigas, F., Martínez, E., et al., 1989. Seasonal changes of plasma serotonin         Zhang, S., Li, H., Qian, Z.M., et al., 2020. Short-term effects of air pollution on cause-
+    and related parameters: correlation with environmental measures. Biol. Psychiatry                    specific mental disorders in three subtropical Chinese cities. Environ. Res. 191,
+    26, 695–706.                                                                                         110214.
+
+
+
+
+                                                                                                18
+

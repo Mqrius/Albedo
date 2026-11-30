@@ -1,0 +1,345 @@
+SOURCE: Temperature, Crime, and Violence: A Systematic Review and Meta-Analysis (Choi 2024)
+FETCHED-FROM: PMC 11477092
+MATCHED-AS: Temperature, Crime, and Violence: A Systematic Review and Meta-Analysis (2024) https://doi.org/10.1289/ehp14300
+
+pmc PMC11477092PMC11477092.111477092114770923940482510.1289/EHP14300EHP143001ReviewTemperature, Crime, and Violence: A Systematic Review and Meta-Analysis
+
+https://orcid.org/0000-0002-0622-8554ChoiHayon Michelle
+1
+
+2
+HeoSeulkee
+1
+FooDamien
+1
+SongYimeng
+1
+StewartRory
+1
+SonJiyoung
+1
+BellMichelle L.
+1
+
+3
+
+1School of the Environment, Yale University, New Haven, Connecticut, USA
+2Harvard T.H. Chan School of Public Health, Harvard University, Boston, Massachusetts, USA
+3 School of Health Policy and Management, College of Health Sciences, Korea University, Seoul, South KoreaAddress correspondence to Hayon Michelle Choi. Email: hayonmichelle.choi@yale.edu15102024102024132104719221060011311202319920241992024151020241510202408022026https://ehp.niehs.nih.gov/about-ehp/licenseEHP is an open-access journal published with support from the National Institute of Environmental Health Sciences, National Institutes of Health. All content is public domain unless otherwise noted.Background:
+
+Heat is known to affect many health outcomes, but more evidence is needed on the impact of rising temperatures on crime and/or violence.
+
+Objectives:
+
+We conducted a systematic review with meta-analysis regarding the influence of hot temperatures on crime and/or violence.
+
+Methods:
+
+In this systematic review and meta-analysis, we evaluated the relationship between increase in temperature and crime and/or violence for studies across the world and generated overall estimates. We searched MEDLINE and Web of Science for articles from the available database start year (1946 and 1891, respectively) to 6 November 2023 and manually reviewed reference lists of identified articles. Two investigators independently reviewed the abstracts and full-text articles to identify and summarize studies that analyzed the relationship between increasing temperature and crime, violence, or both and met a priori eligibility criteria. PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines were used to extract information from included articles. Some study results were combined using a profile likelihood random-effects model for meta-analysis for a subset of outcomes: violent crime (assault, homicide), property crime (theft, burglary), and sexual crime (sexual assault, rape). This review is registered at PROSPERO, CRD42023417295.
+
+Results:
+
+We screened 16,634 studies with 83 meeting the inclusion criteria. Higher temperatures were significantly associated with crime, violence, or both. A 10°C (18°F) increase in short-term mean temperature exposure was associated with a 9% [95% confidence interval (CI): 7%, 12%] increase in the risk of violent crime (I2=30.93%; eight studies). Studies had differing definitions of crime and/or violence, exposure assessment methods, and confounder assessments.
+
+Discussion:
+
+Our findings summarize the evidence supporting the association between elevated temperatures, crime, and violence, particularly for violent crimes. Associations for some categories of crime and/or violence, such as property crimes, were inconsistent. Future research should employ larger spatial/temporal scales, consistent crime and violence definitions, advanced modeling strategies, and different populations and locations. https://doi.org/10.1289/EHP14300
+
+pmc-status-qastatus0pmc-status-liveyespmc-status-embargonopmc-status-releasedyespmc-prop-open-accessyespmc-prop-olfnopmc-prop-manuscriptnopmc-prop-legally-suppressednopmc-prop-has-pdfyespmc-prop-has-supplementyespmc-prop-pdf-onlynopmc-prop-suppress-copyrightnopmc-prop-is-real-versionnopmc-prop-is-scanned-articlenopmc-prop-preprintnopmc-prop-in-epmcyesConclusions and opinions are those of the individual authors and do not necessarily reflect the policies or views of EHP Publishing or the National Institute of Environmental Health Sciences.
+
+Supplemental Material is available online (https://doi.org/10.1289/EHP14300).
+
+Michelle L. Bell has received honorariums for grant review, editorial duties, and committees (e.g., NIH, IOP, EPA); grant funding (e.g., NIH, HEI, Wellcome Trust, EPA); travel reimbursement (e.g., AJPH, Colorado State University); and consultant fees (e.g., Clinique, ToxiMap).
+
+Note to readers with disabilities:
+EHP strives to ensure that all journal content is accessible to all readers. However, some figures and Supplemental Material published in EHP articles may not conform to 508 standards due to the complexity of the information being presented. If you need assistance accessing journal content, please contact ehpsubmissions@niehs.nih.gov. Our staff will work with you to assess and meet your accessibility needs within 3 working days.
+
+Introduction
+
+Violence and crime are worldwide problems and are currently on the rise.1 While crime and violence are affected by complex, interconnected social, cultural, economic, and health systems,2,3 extreme temperatures could be a contributing factor.4–6 One study suggested that long-term temperature increases could contribute to 35,000 murders in the US over the next 90 years.7 Many studies have provided evidence for the relationship between temperature and crime and/or violence, including elevated rates of violent crime,6,8,9 assaults,10–12 robberies,13–15 property crime,14,16,17 and sexual crime.18–20 If high temperature is associated with crime and violence, rising overall temperatures and heat extremes from climate change could result in a larger public health burden than anticipated.
+
+Previous studies identified different risk factors of sociodemographic variables (e.g., age, sex, race, income) that are related to crime rates in communities.21,22 However, temperature may also play a role. Various hypotheses have been proposed to explain the association between temperature and crime and/or violence. First, the routine activity theory suggests that the weather affects an individual’s activities, attracting people to public spaces and fostering social interactions, which might lead to criminal behavior.17,23 The heat–aggression hypothesis posits that heat serves as a fundamental factor contributing to violence and crime. According to this theory, elevated temperatures induce physiological discomfort and intolerance in humans, thereby intensifying tendencies toward aggression.24 Furthermore, the economic theory of rational criminal behavior posits that one compares the benefit of violating the law with the possible cost.25 For instance, property crimes decreased as the daylight hours increased, likely due to the higher possibility of being witnessed or caught during the daytime.26
+
+The temperature–crime relationship has been examined in many ways, comparing different seasons, years, months, and locations with studies in different cities and countries. Hsiang et al.27 synthesized 60 studies regarding human conflict for time periods spanning from 10,000 BCE to the present day. Their meta-analysis estimated that one standardized deviation change in temperature was estimated to correspond to a 14% change in intergroup conflict and a 4% change in interpersonal violence.27 However, comparing results among different studies is challenging, since most previous studies focused on the temperature–crime association for one city or one specific type of crime or violence. Previous studies on other impacts of heat indicate different associations by location and population.28–30 Further, the definition of a particular type of crime or violent act may not be perfectly consistent across location, time, and study. A systematic analysis of the scientific evidence on how high temperature affects risk of crime and/or violence is needed to inform assessments of the health burden of climate change and to examine how impacts differ across location and population. Such information could also inform strategies (e.g., heat action plans) to address the public health burden of high temperatures and add communities in addressing crime and violence.
+
+We conducted a systematic review and meta-analyses of epidemiological studies examining the relationship between increased temperatures and the risk of various types of crime and violence. Through this review, we seek to inform future research directions and policymakers with insights into the characteristics and potential magnitude of health effects arising from the interplay of temperature, crime, and violence.
+
+Methods
+
+Search Strategy
+
+We conducted literature searches through Ovid MEDLINE (1 January 1946 to 6 November 2023) and Web of Science (1 January 1891 to 6 November 2023) databases for English-language papers. The specific search strategies are indicated in Table S1. A combination of terms related to crime or violence [e.g., homicide, burglary, intimate partner violence (IPV)] and increased temperature (e.g., extreme heat) were used for the literature search. See Table S1 for the full list of search terms. The reference lists of identified papers were examined for the studies published up through November 2023 and added to the list of potential studies.
+
+This review was prospectively registered (PROSPERO CRD42023417295), and the systematic literature search was conducted with PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines.31
+
+Inclusion and Exclusion Criteria
+
+The studies included met the following inclusion criteria grouped according to the population–exposure–comparator–outcome (PECO) framework32,33:
+Population: human, population-based studies with no restriction on sex, age, or study location.
+
+Exposures: studies of short-term (daily) or long-term (monthly, yearly) temperature exposures, including maximum, mean, minimum, heat index, or extreme temperatures.
+
+Comparators: observational and analytical studies reporting the effect estimates [e.g., odds ratio (OR), relative risk (RR), percent change] by comparing the risk in different exposure levels (e.g., 75th percentile vs. 99th percentile, 1°C increase).
+
+Outcomes: studies reporting crime or violence, or both, such as robbery, gunshot, and sexual assault.
+
+Studies published in a peer-reviewed journal with full text available and written in English.
+
+Studies with the following descriptions were excluded:
+Population: nonhuman studies (e.g., animal studies).
+
+Exposures: studies focused only on the seasonal effect of the outcome.
+
+Comparators: studies without direct comparative risk effect estimates.
+
+Outcomes: studies without assessment of human related crime or violence.
+
+Nonprimary studies (e.g., commentaries, books, or reviews) were excluded.
+
+Study Selection and Data Extraction
+
+The titles, abstracts, and full-text articles were independently reviewed by two investigators (i.e., dual-reviewed). Conflicts were resolved through discussion among the investigators. Investigators independently dual extracted the following data from each article at full-text screening: a) study information including the study location, study year, study design, statistical method, factors adjusted, mechanisms used to explain the relationship between the exposure and outcome, and the main findings; b) characteristics of the exposure used in the study, exposure method, and exposure as linear or nonlinear; and c) crime and/or violence outcomes considered, including the source of data on crime and/or violence, effect size [e.g., relative risk (RR)], uncertainty of the effect size [e.g., confidence interval (CI)], and risk increment [e.g., 1°C, interquartile range (IQR) increase]. All of the information was extracted directly from the publications, and there was no contact with the authors. Discrepancies were resolved through consensus after discussion with a third reviewer.
+
+Study Quality Assessment
+
+For each identified study, quality was assessed using risk of bias (ROB), which is an adapted tool of Office of Health Assessment and Translation (OHAT) Risk of Bias Rating Tool for Human and Animal Studies.34 There are various methods to evaluate the risk of bias in observational studies, and the OHAT method is based on the Grading of Recommendations Assessment, Development and Evaluation (GRADE). The GRADE framework35 is employed in experimental designs, particularly in randomized controlled trials, and penalizes observational study designs. However, studies on the association of temperature and crime and/or violence are observational in nature, not randomized controlled trials. OHAT is the revised version of the GRADE approach to include observational human studies. It could be independently applied to human data, particularly in the context of epidemiological studies.36 In total, eight categories were assessed: Three key criteria (exposure assessment, outcome assessment, and confounding bias) and five other criteria (selection bias, attrition/exclusion bias, selective reporting bias, conflict of interest, and other sources of bias) were evaluated for each study. For each category, the risk was rated and graded (scale of 1 to 4 with higher score indicating higher risk of bias) based on the specific guidelines of the following design characteristics that were met [low risk of bias (score 1) if all conditions met, probably low risk of bias (score 2) if most of the conditions met, probably high risk of bias (score 3) if a few conditions met, and high risk of bias (score 4) if none of the conditions met]. Specifically, we considered the reliability of the exposure and outcome assessment (e.g., is the dataset from a reliable source) and the overall study design (e.g., did the study account for temporal trend, season, day of week, and other important confounders); selection bias (e.g., was the study population selected without bias and representative of the group); attrition/exclusion bias (e.g., did the study appropriately handle missing data); selective reporting bias (e.g., did the study report all of the study estimates); conflict of interest (e.g., what were the sources of funding); and other sources of bias. The specific details are shown in Table S2.
+
+Statistical Analysis
+
+Measures of the relationship between hot temperature and crime and/or violence from studies were combined using meta-analysis to obtain the summary estimates. We conducted a meta-analysis for each crime and/or violence category with five or more effect estimates.33 The definition and the categorization of crime and violence are different by city/country and study. However, most studies grouped crime and violence into three broad categories: a) violent crime including aggravated assault, simple assault, robbery, murder, and homicide; b) property crime including burglary/trespassing, motor vehicle theft, and other types of theft; and c) sexual crime including rape, sexual assault, and intimate partner violence.37–39 The specific details of the definition for each type of crime and/or violence differed by study location and the dataset used; however, when crime and violence was categorized into the three categories, the general characteristics and definition of crime and/or violence were similar. We reviewed all of the included studies with caution and extracted the outcomes with the most similarities among the studies: violent crime, property crime, assault, and homicide.
+
+For the meta-analysis, we extracted the effect estimates from studies with a) the same type of crime or violent outcome, b) the same exposure (mean temperature), and c) effect estimates derived from a regression model adjusting for confounding variables. The point effect estimates were represented as the relative risk for a 10°C (18°F) increase, and the 95% confidence interval (CI) was derived. We converted Fahrenheit to Celsius temperature and calculated the estimated risk for 10°C (18°F) increase before converting into the relative risk. If the risk estimate compared two percentiles (e.g., 99th vs. 75th percentile) and the specific temperature value [e.g., 99th percentile as 30°C (86°F) and 75th percentile as 23°C (73.4°F)] is shown in the study, we calculated the estimated risk for a 10°C (18°F) increase accordingly. We considered studies examining temperature and crime and/or violence as a linear or nonlinear association. Studies reporting the effect estimates within a limited temperature range (e.g., crime or violence risk above a certain temperature) were excluded in the meta-analysis due to inability to compare between different temperature ranges.
+
+The relative risks were combined using a profile likelihood random-effects model to account for variation among studies.40 The statistical heterogeneity among studies was assessed using the I2 statistic.40 Studies not reporting a quantitative association between temperature and risk of crime or violence (e.g., beta coefficient, RR, and percent change in effect) were excluded from the meta-analysis.
+
+Sensitivity analysis was conducted by excluding each study for each outcome to explore the robustness of the overall effect estimates for each temperature–violence and/or crime association. Forest plot and contour-enhanced funnel plots were generated to differentiate publication bias by examining the asymmetry of the funnel plot.41 Also, the Egger’s test of the intercept for statistical precision was conducted to assess publication bias,42 where if there is no publication bias, the regression intercept is expected to be zero.
+
+Analyses were performed in R studio (version 4.3.0). All significance testing was two-sided, and the results were considered statistically significant if p<0.05.
+
+Results
+
+A total of 14,741 unique published papers were screened after removing the duplicates (6,724 papers from Ovid MEDLINE, 11,254 papers from Web of Science, and five additional records found by the reference lists). After we excluded the duplicates and then screened the titles and abstracts, 147 papers qualified for full-text screening (Figure S1). Excluded studies did not address crime or violence as the outcome, did not consider temperature in the study, or did not assess the relationship between temperature and crime and/or violence. In total, 83 studies were eligible for inclusion in our review and 25 studies were eligible for meta-analysis.
+
+The basic characteristics of the included 83 studies are described in Table 1. Studies were mostly conducted in North America (n=39, 46%), Asia (n=15, 18%), and Africa (n=10, 12%). Included studies mostly had study timeframes of 5 to 9 years (n=27, 32%), and about 48% of the studies (n=40) focused on a study period after 2010. Most of the studies explored a single city (n=41, 49%) or considered multiple cities from one country (n=23, 27%), and more than half of the study was based on the daily temporal scale (n=50, 60%). Approximately 53% of the studies (n=44) considered temperature as only the linear function when exploring the temperature–crime and/or violence relationship. More than half of the studies focused on violent crime (n=64, 55%), followed by property crime (n=27, 23%) and sexual crime (n=14, 12%).
+
+Table 1Basic characteristics of the included studies on temperature and crime or violence (n=83).
+
+Study characteristics | n (%) | 
+
+Temperature linearity | 
+
+ Linear | 44 (53.01) | 
+
+ Nonlinear | 25 (30.12) | 
+
+ Both (linear and nonlinear) | 5 (6.02) | 
+
+ Not mentioned | 9 (10.84) | 
+
+Crime and/or violence typea | 
+
+ Violent crime | 64 (55.17) | 
+
+ Property crime | 27 (23.28) | 
+
+ Sexual crime | 14 (12.06) | 
+
+ Otherb | 11 (9.48) | 
+
+Length of study | 
+
+ <5 years | 14 (16.87) | 
+
+ 5–9 years | 27 (32.53) | 
+
+ 10–14 years | 14 (16.87) | 
+
+ 15–19 years | 9 (10.84) | 
+
+ ≥20 years | 17 (20.48) | 
+
+ Elsec | 2 (2.41) | 
+
+Median year of the study period | 
+
+ <1990 | 7 (8.43) | 
+
+ 1990–1999 | 12 (14.46) | 
+
+ 2000–2009 | 22 (26.51) | 
+
+ ≥2010 | 40 (48.19) | 
+
+ Elsec | 2 (2.41) | 
+
+Spatial scale | 
+
+ Multicity from one country | 23 (27.71) | 
+
+ Multicity from multicountry | 12 (14.46) | 
+
+ One city | 41 (49.39) | 
+
+ One country | 7 (6.02) | 
+
+Temporal scale | 
+
+ Daily | 50 (60.24) | 
+
+ Weekly | 1 (1.20) | 
+
+ Monthly | 17 (20.48) | 
+
+ Quarterly | 1 (1.20) | 
+
+ Annual | 14 (16.87) | 
+
+Study continent | 
+
+ Africa | 10 (12.05) | 
+
+ Asia | 15 (18.07) | 
+
+ Europe | 7 (8.43) | 
+
+ North America | 39 (46.98) | 
+
+ Oceania | 7 (8.43) | 
+
+ South America | 1 (1.20) | 
+
+ Otherd | 4 (4.82) | 
+
+ The geographical location and the specific crime and/or violence type are shown in Table 2. If the study had more than one study result (e.g., separate results from violent crime and property crime in one study), those findings were considered separately. Most of the study locations focused only on violent crimes [60% (6 out of 10 studies) of studies in Africa, 20% (3/15) of studies in Asia, 43% (3/7) of studies in Europe, 46% (18/39) of studies in North America, and 57% (4/7) of studies in Oceania], and most focused on a single city [30% (3/10) of studies in Africa, 46% (7/15) of studies in Asia, 57% (4/7) of studies in Europe, 56% (22/39) of studies in North America, and 57% (4/7) of studies in Oceania]. The detailed summary results for all 83 studies are summarized in Table S3. The majority of the included studies focused on all seasons throughout the year [96.3% (80/83)]. The spatial and temporal resolution of the exposure varied from hourly to annual. Most of the studies assessed daily exposures [59% (49/83)]. Annual temperature exposure was the most used exposure timeframe for studies with multiple cities or multiple countries. Modeled or satellite temperature exposure was used in 26.5% (22/83) of studies, whereas 73.5% (61/83) used monitoring stations (Table S3).
+
+Table 2The geographical location and specific crime and/or violence used as outcomes for the included studies (n=83).
+
+Study continent | Number of studies | Total crime | Violent crime | Property crime | Sexual crime | Othera | 
+
+Africa | 10 | 1 | 8 | 2 | 2 | 3 | 
+
+ Multicity, multicountry | 5 | 0 | 3 | 0 | 0 | 2 | 
+
+ Single country | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ Multicity, single country | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ Single city | 3 | 1 | 3 | 2 | 2 | 1 | 
+
+Asia | 15 | 2 | 12 | 8 | 3 | 4 | 
+
+ Multicity, multicountry | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ One country | 2 | 1 | 2 | 2 | 0 | 0 | 
+
+ Multicity, single country | 5 | 0 | 3 | 3 | 2 | 3 | 
+
+ Single city | 7 | 1 | 6 | 3 | 1 | 1 | 
+
+Europe | 7 | 0 | 4 | 2 | 3 | 0 | 
+
+ Multicity, multicountry | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ Single country | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ Multicity, single country | 1 | 0 | 0 | 1 | 1 | 0 | 
+
+ Single city | 4 | 0 | 2 | 1 | 2 | 0 | 
+
+North America | 39 | 3 | 31 | 16 | 6 | 7 | 
+
+ Multicity, multicountry | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ Single country | 2 | 0 | 1 | 0 | 0 | 2 | 
+
+ Multicity, single country | 14 | 0 | 11 | 8 | 4 | 3 | 
+
+ Single city | 22 | 3 | 18 | 8 | 2 | 2 | 
+
+Oceania | 7 | 1 | 6 | 3 | 0 | 2 | 
+
+ Single country | 1 | 1 | 1 | 1 | 0 | 0 | 
+
+ Multicity, single country | 2 | 0 | 2 | 1 | 0 | 0 | 
+
+ Single city | 4 | 0 | 3 | 1 | 0 | 2 | 
+
+South America | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+ One city | 1 | 0 | 1 | 0 | 0 | 0 | 
+
+Otherb | 4 | 0 | 3 | 0 | 0 | 1 | 
+
+ Most of the study results indicated a positive association between temperature and crime and/or violence (Table S4). Table S4 describes the included articles, divided into different types of crime and/or violence and summarizes the studies’ findings for temperature–crime and/or violence associations. Most studies observed a positive relationship between violence/crime and temperature, and most of the positive associations were statistically significant. Most studies considered mean temperature for the exposure index, although other metrics such as maximum temperature were also examined. The most commonly studied type of crime and/or violence was homicide, for which 12 estimates (from eight studies) out of 19 estimates (from 12 studies) identified statistically significant positive results.43–50 Eight studies investigated property crime in general, with different groupings of the various property crimes by study.19,28,29,51–55 Burglary and rape were the most investigated crimes in the categories of property crime and sexual crime, respectively.
+
+Among the included studies, there were a total of 188 study estimate results, and about 70% (132/188) of the quantitative study estimates indicated a positive relationship between temperature and crime with p-values of <0.05 (Table S5). Approximately 50% (93/188) of the included estimates were from North America, and about 63% (59/93) of those from North America showed a positive association between temperature and crime (p-value <0.05). Forty-nine estimates were from Asia, and more than 80% (40/49) showed positive results (p-value <0.05). Estimates from Africa (20/188) mostly focused on violent crimes (7/20) or conflicts (5/20).
+
+The ROB assessment for the included studies is shown in Table S6 and Table S7. The heat map is shown in Table S6 for eight different categories (key criteria: exposure assessment, outcome assessment, and confounding bias; other criteria: selection bias, attrition/exclusion bias, selective reporting bias, conflict of interest, and other source of bias), mentioned in Table S2. ROB was scored with a scale of 1 to 4, with higher scores indicating higher risk of bias. The specific reasons and criteria for the grading are indicated in Table S7. Some studies had high risk of bias for exposure and outcome assessment categories. Various types of crime and/or violence was examined by the included studies. Some studies examined crime and/or violence as a grouped outcome (e.g., violent crime, property crime, sexual crime), and other studies examined a more specific type of crime and/or violence (e.g., homicide, burglary, intimate partner violence). Due to different exposure/outcome assessments, we grouped studies by the timeframe of the exposure: short-term (daily or weekly scale) exposure on an acute outcome (lag day 0) and long-term (monthly or yearly scale exposure) and an incident outcome.
+
+Association between Crime and/or Violence and Temperature
+
+There were eight studies focusing on the association between temperature and total crime in general.16,29,52,54–58 The meta-analysis for the eight studies was not conducted due to variations in the total crime definitions, aggregating the violent crime and/or property crime as a whole. While looking at the individual study results, all of the study results indicated a positive relationship between total crime (aggregating various crimes in one category) and temperature. One study in Vietnam estimated a 10.1% (95% CI: 3.7, 16.8) increase in all crime types for a 5°C (9°F) increase in daily mean temperature from 2013 to 2019.52 A study in Malaysia suggested a positive association between long-term temperature exposure and crime, and this was the only study looking at the long-term temperature exposure.58 A 1°C (1.8°F) increase in monthly maximum temperature was associated with an additional 22.811 crime incidents per million people in Virginia, USA.55
+
+The association between short-term temperature exposure (e.g., daily or monthly) and violent crime was assessed by 22 studies, and eight studies were included in the meta-analysis: five studies from the US,9,45,51,59,60 one study from Vietnam,52 one study from South Africa,29 and one study from Taiwan.53 The meta-analysis using the eight studies indicated that a 10°C (18°F) increase in short-term mean temperature was associated with violent crime risk [1.09 (95% CI: 1.07, 1.11), heterogeneity 30.93% I2] compared to no temperature increase (Figure 1). The pooled relative risk was robust to sensitivity analysis by excluding each effect estimate in turn (Table S8). The funnel plot (Figure S2A) and Egger’s regression test (p=0.3279) indicated statistically insignificant asymmetry. Many studies suggested a long-term relationship between temperature and violent crime. In St. Louis, a 0.56°C (1°F) increase in monthly temperature was associated with a 0.689% increase in violent crime57; and in Virginia, a 1°C (1.8°F) increase in average monthly maximum temperature was associated with an additional 1.146 violent crime incidents per million people.55
+
+Figure 1.Meta-analysis of studies (n=83) on the association between mean temperature (short-term: daily or weekly scale exposure) and violent and property crime. Crime or violence risk for 10°C (18°F) increase.
+
+Figure 1 is a forest plot, plotting Study, ranging as (bottom to top) Overall, including heterogeneity uppercase i squared equals 68.48 percent, lowercase p less than 0.01; Property crime: short term, including Baryshnikova, Davidson and others 2022; Berman, Bayham and others 2020; Le, Berman and others 2022; Potgieter, Fabris-Rotelli and others 2022; Yu, Mu and others 2017; Overall, including heterogeneity uppercase i squared equals 30.93 percent, lowercase p less than 0.01; Violent crime: short term: Baryshnikova, Davidson and others 2022; Berman, Bayham and others 2020; Cruz, D’Alessio and others 2023; Le, Berman and others 2022; Potgieter, Fabris-Rotelli and others 2022; Wesselbaum 2022; and Yu, Mu and others 2017 (y-axis) across Estimate, ranging from 0 to 1 in unit increments and 1 to 7 in increments of 2 (x-axis) for relative risk (95 percent confidence intervals).There were a total of 16 studies examining property crime, and five studies were included in the meta-analysis assessing the relationship between short-term temperature exposure (e.g., daily or monthly) and property crime.28,29,51–53 The meta-analysis results using the five studies suggested that a 10°C (18°F) increase in short-term temperature exposure was associated with the risk of 1.01 (0.97, 1.05) for property crime (e.g., daily or monthly) (Figure 1). Statistically insignificant asymmetry was found by funnel plot (Figure S2B) and Egger’s regression test (p=0.6772). In the long-term temperature exposure (e.g., annual) and property crime relationship, an additional 16.235 per million events were associated with a 1°C (1.8°F) increase in monthly maximum temperature in Virginia, USA,55 and 0.56°C (1°F) increase was associated with a 0.309% increase in property crime in St. Louis, Missouri.57
+
+Three studies examined the association between sexual crime and temperature.18,20,29 All of these studies focused on short-term temperature exposure, and most of the study results had a p-value of <0.05. One study found that a 1°C (1.8°F) increase in daily maximum temperature was associated with a 3.4% (95% CI: 2.8, 9.7) increase in sexual assault.18
+
+Association between Specific Crime and/or Violence and Temperature
+
+There were 21 studies examining the relationship between short-term temperature exposure and assault, of which eight studies were analyzed for meta-analysis assessing the short-term temperature exposure and assault.12,44,53,60–64 The meta-analysis results including the eight studies suggest that a 10°C (18°F) increase in temperature was associated with a relative risk of 1.23 (0.91, 1.63) in assault (Figure 2). The pooled risk for the sensitivity analysis was robust (Table S8). The funnel plot is shown in Figure S3A and the Egger’s regression test (p=0.2445) exhibited statistically insignificant asymmetry. Eight studies focused on the association between long-term temperature exposure and assault.7,10,55,57,65–68 When exploring the individual study results for the eight studies, a 1°C (1.8°F) increase in monthly maximum temperature was associated with an additional 1.257 and 5.43 events per million people in the rates of aggravated assault and simple assault, respectively, in Virginia.55 Another study in the US found a 1°C (1.8°F) increase above the expected monthly temperature was associated with a 1.42% increase in monthly assault levels.68 However, there are conflicting results from one study in the US, which found that for temperatures below 9.4°C (49°F), the assaults increased after temperatures decreased.7 Different cities in British Columbia have examined both positive and negative associations between temperature and assault.67
+
+Figure 2.Meta-analysis of studies (n=83) on the association between mean temperature (short-term: daily or weekly scale exposure and long-term: monthly or yearly scale exposure) and assault and homicide. Crime or violence risk for 10°C (18°F) increase.
+
+Figure 2 is a forest plot, plotting Study, ranging as (bottom to top) Overall, including heterogeneity uppercase i squared equals 99 percent, lowercase p less than 0.01; Homicide: Long-term, including Algahtany, Kumar and others 2022 lowercase a; Algahtany, Kumar and others 2022 lowercase b; Li, Feng and others 2023; Lynch, Stretesky and others 2020 lowercase a; Lynch, Stretesky and others 2020 lowercase b; Mares and Moffett 2016; Wei, Shao and others 2022; Overall, including heterogeneity uppercase i squared equals 94.55 percent, lowercase p less than 0.01; Homicide-Short-term, including Gates, Klein and others 2019; Mapou, Shendell and others 2017; Michel, Wang and others 2016; Rahman, Lorenzo and others 2023; Trujillo and Howley 2021; Wesselbaum 2022; Xu, Xiong and others 2020; Overall, including heterogeneity uppercase i squared equals 99.75 percent, lowercase p less than 0.01; and Assault: Short-term, including Jung, Kim and others 2020; Lemon and Patridge 2017; Mapou, Shendell and others 2017; Rotton and Cohn 2000; Stevens, Beggs and others 2019; Stevens, Graham and others 2021; Williams, Hill and others 2015; Yu, Mu and others 2017 (y-axis) across Estimate, ranging from 0 to 1 in unit increments and 1 to 5 in increments of 2 (x-axis) for relative risk (95 percent confidence intervals).A total of 20 studies assessed the relationship between homicide and temperature (10 studies for short-term temperature exposure and 10 studies for long-term temperature exposure).9,10,43–50,57,68–73 For the meta-analysis to examine the effect of short-term temperature exposure (e.g., daily or monthly) and homicide, seven out of 10 studies were included.9,43–47,49 Among the 10 studies examining long-term temperature exposure (e.g., annual) and homicide, five studies were included in the meta-analysis for the association of long-term temperature exposure and homicide.10,48,50,72,73 We extracted seven effect estimates from the five studies; if a study included an effect estimate from more than one city or location or if the study results indicated the total effect, we used the aggregated effect for the meta-analysis. For the meta-analysis results, a 10°C (18°F) temperature increase was associated with an increased risk of homicide [1.12 (95% CI: 1.02, 1.22) and 1.34 (95% CI: 0.90, 1.68) for the short-term and long-term temperature exposure, respectively] (Figure 2). The robustness of the meta-analysis is shown in Table S8, which was similar for both short-term (ranging from 1.06 to 1.15) and long-term (ranging from 1.33 to 1.47) temperature exposure for the homicide outcome. There was a statistically insignificant asymmetry for Egger’s regression test (p=0.163 and p=0.1634 for short-term and long-term, respectively), and funnel plots are shown in Figure S3B and Figure S3C.
+
+Twenty-seven studies focused on other specific violent crimes including armed violence,45,74–77 murder,7–9,55,66 and robbery.7,11,13–15,17,20,44,53,55,57,66–68,70,71,78–81 Most of the study results showed a positive relationship between temperature and these other violent crimes. Specifically, five studies explored the relationship between temperature and armed violence. The temperature-attributable risk of shootings was 6.85% (95% CI: 6.09, 7.46) for 100 US cities.75 Studies showed a suggestive positive association between temperature and murder; in Virginia, a 1°C (1.8°F) increase in monthly maximum temperature was associated with an additional 0.027 events per million people.55 There were conflicting study results for the relationship between temperature and robbery. There was a significant positive impact of temperature on robbery counts, and in Philadelphia,13 an IQR increase in temperature was associated with a 12% (95% CI: −21, 59) increased risk of robbery in four US cities (Chicago, Houston, Philadelphia, and Seattle).44 However, other studies found that an increase in monthly temperature was associated with reduced robbery,55 and negatively associated below a temperature of 15°C (59°F).7
+
+There were studies focusing on burglary, vehicle theft, theft, larceny, and arson for other property crimes. Fourteen studies focused on the association between temperature and burglary were included in this study.7,15,17,44,53,55,57,66,68,70,71,79–81 One study in Virginia found that a 1°C (1.8°F) increase in monthly maximum temperature was associated with lower risk of robbery by 0.358 events per million people.55 The maximum daily temperature and burglary were negatively associated with temperatures below 9.4°C (49°F); however, they were positively associated with temperatures above 9.4°C (49°F). A study in the US found that each degree Celsius increase above expected temperature was associated with a 0.73% increase in robbery.68
+
+There were 10 studies on vehicle theft7,16,44,53,55,57,66–68,70 with varying study results. Some studies found a positive relationship between temperature and vehicle theft; a 1°C (1.8°F) increase in monthly maximum temperature was associated with an additional 1.425 vehicle thefts per million people55 and a 1°C increase above the mean temperature was associated with a 0.59% increase in motor vehicle theft.68 A study conducted in four US cities indicated a negative association, a one IQR increase in temperature [18.6°C (33.48°F)] was associated with 0.26 (95% CI: 0.17, 0.39) times the risk of vehicle theft compared to no increase in temperature.44 Eight studies on theft showed a mostly positive relationship10,15,17,44,62,79,81,82; study results indicate that for every 1°C (1.8°F) increase in temperature, there were an estimated 23 more incidents of theft per month62 and a risk ratio of 1.58 (95% CI: 1.17, 2.14) for every IQR increase in temperature [18.6°C (33.48°F)].44 Other specific property crimes such as larceny7,55,57,68,70 and arson66,72,83 also were positively associated with temperature.
+
+Rape was the most frequently studied sexual crime,7,8,11,53,55,68,70–72 followed by intimate partner violence (IPV),19,84,85 sexual assault,10,66 and sexual offenses.79 Most of the studies indicated a positive relationship between other sexual crimes and temperature. A 1°C (1.8°F) average monthly maximum temperature increase is expected to increase the number of rape incidents by 0.281 per million people,55 with positive effect above a temperature of 21.1°C (70°F),7 and a 1.5% increase in rape for each 1°C increase above the mean temperature level.68 IPV prevalence was associated with a 4.49% (95% CI: 4.1, 4.78) increase for a 1°C (1.8°F) increase in annual mean temperature in South Asian countries.85
+
+Other crimes and/or violence were also explored in the included studies: abduction,66 criminal behavior led by alcohol abuse,10 assault deaths,86 break and enter,16,67,82 conflict,87–93 criminal arrest,94 criminal damage,79,81 domestic disputes,82 domestic violence,19,95,96 drug,10 fraud,62 interpersonal violence,46 manslaughter,7 minimal violent robbery (MVR),11,71 mischief,16 nonviolent crime,52 police calls or fire calls,97,98 political violence,99 theft from vehicle,16 angry tweet with violent behavior implied messages,4,64 urban crime,5 and violent mortality.100
+
+Discussion
+
+Based on our analysis of the 83 studies in this systematic review and meta-analysis, we have seen various association between temperature and different types of crime and violence, where most of the relationships have shown positive associations. Based on the meta-analysis results, increased temperature had a significantly positive relationship with violent crime, assault, and homicide across different study regions, time periods, and temperature ranges.
+
+The World Health Assembly announced violence as a major public health issue in 1996.101 In 2002, the World Health Organization (WHO) released the “World Report on Violence and Health,” analyzing various types of violence and how they differ by cultural, social, and economic contexts.102 Public health approaches to violence often focus on prevention by addressing potential factors that influence the likelihood of violence. Attention to violence prevention in the public health era has increased since the 1970s. The number of publications on violence increased by 550% comparing the 1970s to 1990s.101 Recognizing violence as a health problem is based on the understanding that violent behavior arises from behavioral, biological, environmental, and social stressors.103 Every interaction within the health care system is an opportunity to prevent violence and implement strategies to reduce and eliminate violence. Developing a public health model including the potential risk and protective factors (e.g., influence of environmental factors) affecting crime or violence among the individual or a certain population group is crucial. Currently, many countries focus on the immediate action after the crime or violence occurs,104 whereas it needs to be accompanied with the primary prevention of crime or violence before it occurs. To fully understand the effect of crime or violence, various individual (e.g., age, sex), socioeconomic (e.g., income, cultural factors), and environmental (e.g., temperature, greenspace) factors could be the point for intervention. Incorporating all of these factors could help provide valuable guidance in reducing crime or violence.
+
+The current study results could be explained through multiple theories. Within the same country, the association between temperature and crime and/or violence differed by city. Positive associations were observed for maximum daily temperature and frequency of violent crime occurring outdoors in Cleveland, Ohio,59 as well as a positive relationship between daily maximum temperature and crime rates in Los Angeles, California.19 However, in New York there was a negative relationship between mean hourly temperature and violent crime.9 Different socioeconomic status and environmental settings may influence people’s activity, prompting them to engage in outdoor activities or stay indoors. The study results shown in different regions could be related to different climate zones. Most of the study results for locations in Asia showed a positive association between temperature and crime or violence, which was not the case for most studies of other continents. The Asia study locations examined were Saudi Arabia,10 Taiwan,53 Vietnam,52 Malaysia,105 Tangshan,71 and Beijing14 from China, which are part of the tropical, subtropical, and humid climate zones. Studies from North America included cities in Canada16,67,82,83 and the US,4,5,8,9,15,17,19,28,44,45,47,49,51,55,57,59,60,68,70,72,74,75,77,80,81,97,98,106–109 which are mostly in temperate climate zones with only a few cities in humid subtropical climate zones (e.g., Dallas, Los Angeles). When examining the individual studies, the regions in tropical and humid climate zones (e.g., Saudi Arabia, Taiwan) have reported mostly positive associations between daily or monthly or annual mean temperature and crime, violence, or both (e.g., criminal arrest, homicide, assault, robbery, burglary), whereas studies focusing on countries from the temperate climate zones (e.g., some cities in the US and Canada) have shown positive, negative, or both relationships between daily or monthly or annual mean or maximum temperature and crime, violence, or both. These differences in estimated associations may partially be explained by the heat–aggression theory.24 Furthermore, the comparatively low risk of property crime compared to other crimes could partially be explained by the economic theory of rational criminal behavior.110 Property crimes may be less susceptible to impulse control and aggression compared to other crimes. However, further investigation is needed to explain the association between hot temperatures and specific crimes. Violence exists everywhere and affects human health directly and indirectly.104,111 Our study results yield to several different explorations of the temperature and crime and/or violence relationship. Exposure to violence could vary by different life spans, different racial/ethnic characteristics, sex, and occupation. The US homicide rate is higher in black adults than in white adults,112 low-income neighborhoods have a higher occurrence of crime compared to high-income neighborhoods,113 and all ages from children114 to the elderly115 are exposed to violence. Some of these sociodemographic patterns also relate to environmental exposures, such as higher temperatures in urban settings due to the urban heat island effect, which is a phenomenon when the heat is accumulated within the urban areas and result in higher urban temperature compared to the surrounding rural area temperature.116 Additionally, climate adaptations, such as the use of indoor air conditioning and the availability of public spaces, can influence the levels of environmental exposure experienced by an individual. Exposure to violence is associated with an increased risk of mental health issues, detrimental health-related behaviors (alcohol abuse), chronic diseases (hypertension, cancer, and stroke), and premature mortality.117 Investigating the complex interplay of factors that could contribute to an increase in crime and violence risk is critical for future studies.104,118 Previous studies have found that higher country-level income inequality has shown to be related to higher rates of homicide and self-reported assaults.118 Also, other studies reported individual factors, such as underage smoking and drinking to be associated with violent behaviors.119,120 However, there are limited studies considering diverse socioeconomic and environmental factors at both the individual and country levels which could potentially affect the incidence of crime and violence. Furthermore, focusing on the incidence among different types of crime or violence would result in a better understanding of the complex dynamics influencing crime and violence and avoid misinterpretation of the results. The nature of crime and violence, and therefore the association between temperature and crime and/or violence, could differ by community or country. Interpretation biases should be considered while interpretating temperature and crime associations, as further research is needed to better understand these relationships.121
+
+Our analysis included studies that examined the association between hot temperatures and crime, violence, or both for different timeframes of exposure: daily, weekly, or long term. Our study results indicate that increases in daily mean or maximum temperature are associated with higher incidences of violent crimes, which accounts for the near immediate reactions or actions from the preceding day temperatures. Notably, a majority of studies did not account for the day of the event, overlooking potential lag effects of temperature, which warrants further investigation. Recent research also focused on environmental hazards influencing individual criminal behavior in the short term,122,123 yet there are limited studies examining hourly effects of temperature on crime. The high hourly variability of crime within a day could be influenced by the immediate physical environment, such as temperature or air pollution. Also, the long-term effects of temperature on crime and/or violence were explored in some studies. An ordinary least squares regression model with annual or monthly crime counts was used in some studies focusing on long-term effects.
+
+Due to the limited availability of data on long-term temperature–crime relationships, the conclusions remain unclear. However, our results indicate that long-term temperature exposures are associated with higher risks of crime compared to short-term temperature exposures. This could be explained by the short-term exposures, including parts of the long-term effects, which might result in a smaller effect size compared to the long-term effects.124 In contrast, the long-term effect reflects cumulative effects that increase the effects of highly exposed subgroup populations, such as those with disadvantaged characteristics.125 This finding aligns with mortality studies that found different risk effects for long-term and short-term temperature exposures.124,126,127 Most of the research done currently primarily focuses on the effects of short-term temperature exposures, but our evidence suggests that this approach may cause bias in the associated risks. While short-term temperature exposures have traditionally been the primary measure for assessing human health, our study highlights the importance of also considering long-term exposures.
+
+The pathways through which temperature influences crime may differ between short-term and long-term exposures, although such a determination is beyond the scope of this study and was not illuminated by the identified studies. Most existing studies focused on the short-term effects of temperature on crime. Short-term temperature exposure can directly impact population behavior (e.g., more time indoors) and influence physiological responses to temperature (e.g., intolerance).128 Conversely, there is limited evidence on how long-term temperature exposures affect crime. Regardless of the mechanism, the patterns of the association observed in this study and previous studies support the importance of long-term temperature exposure on human health. Recent reviews showed that long-term temperature exposure was associated with a wide range of adverse health outcomes.126,129 To bridge the gap between short- and long-term temperature effects, future work should focus on comprehensive data collection, statistical methods analyzing the immediate and cumulative impacts, and various factors and mechanisms interacting with human health.
+
+There are various factors influencing the temperature and crime and/or violence association. A study in Los Angeles, California, found higher rates of gun-related violent crimes and adverse health outcomes with a reduction in the use of outdoor park space.130 Also, higher neighborhood crime rates were associated with increased odds of adverse pregnancy outcomes in Chicago.131 Another study found that individuals exposed to gun violence had significantly higher levels of depression and suicidal ideation compared to those not exposed. The association between gun violence and depression was stronger among Latin persons and those of “other” races relative to white persons.132
+
+Violence is not attributed to a single factor, but the causes are complex and occur at various levels. Violence prevention involves interaction between different sectors of society and organizations, and less is known about the potential impact of environmental conditions such as heat compared to other influences. The lack of largescale datasets regarding violence and crime hinders research, and many of the studies that we identified were based on single locations, although studies are needed across multiple locations as the weather conditions, populations, and socioeconomic and cultural systems impacting crime may differ.101,104 Further, the definitions and categorizations of various types of violence differed across countries and cities, which challenges comparison of results.101 Future studies regarding the prevention of violence and its contribution to health are needed.
+
+This study had several strengths; this work included a comprehensive literature search with focused eligibility criteria, inclusion of studies from around the world, assessment of individual study quality and overall strength of evidence for each outcome, and use of adjusted estimates from individual studies to estimate overall associations. Also, the contour-enhanced funnel plot analysis suggests that the review was not subjected to publication bias in which studies with negative or null results were not included because they were not published. While the true impact of publication bias cannot be fully known, the identified studies include results that were not statistically significant with null or negative results.
+
+This study has several limitations. Firstly, only articles in English were included, which might have excluded some studies. Second, several other factors could affect the temperature–crime relationship, such as race/ethnicity, socioeconomic factors, gender, and age, although fewer studies have been published on these relationships. Third, this review was limited in scope in terms of the types of violence and/or crime considered, and the meta-analysis included only assault from the various crime and violence outcomes. This was due to the different definitions of outcome, methods of exposure assessment, and risk estimates presented which may cause biased results.133 The studies used different definitions and data sources for various crimes and violence, with some studies using government or police department data sources with a variety of formats and variables. Studies with insufficient information in calculating the risk for a 10°C (18°F) increase, different temperature metrics, or different assessment for exposure or outcome (e.g., daily, weekly, annually) could not be combined in meta-analysis. Considering these differences, the study results used in the meta-analysis were selected for the most commonly examined crime and/or violence categories and examined separately for short-term and long-term exposures. Violent crime, property crime, assault, and homicide are some of the most common crimes in the US and worldwide.134 Specifically, for short-term exposure to temperature and crime, we assessed violent and/or property crime in general; most of the studies were from cities in the US and used the same definitions for crime and from other countries (Africa, Taiwan, and Vietnam) that applied the same category for defining violent and property crimes. For these studies, the temperature exposure was assessed through monitoring stations or modeled dataset on a daily scale. For long-term temperature and homicide, most of the studies were global with a definition of homicide from the World Bank,135 and some studies were from Asia, North America, and Europe using the annual exposure assessment. Different statistical methods were applied in the included studies; however, most used linear regression models and considered temperature as a linear function. Results were combined based on the change in the risk of crime and/or violence per 10°C (1.8°F) increase. Most of the studies considered temperature and crime and/or violence as a linear relationship; however, recent studies have shown nonlinear relationships. Some studies showed crime risk decreases in extreme heat and higher crime risks in moderate–high temperature levels.52,136 Despite the similarities between studies combined in the meta-analysis, some heterogeneity could exist in the methods, outcomes, study populations, study locations, and the association between temperature and crime and/or violence. Location-specific studies for a range of different populations, locations, and types of exposures are needed. While we note that observed associations are statistically significant, such findings should be interpreted with caution given the known challenges of such assessments. Moreover, the study results do not suggest that violence is an extension of heat, resembling environmental determinism, but rather should be interpreted within the broader socioeconomic and demographic contexts.137
+
+Conclusions
+
+There exists heterogeneity in the results by different crime and violence types; however, the evidence leans toward a positive relationship between short-term increased temperature exposure and the crime or violence risk. Overall, increased short-term temperature exposure was significantly associated with increased violent crime, whereas the evidence was weak for property crimes. It is important to note several research gaps, notably the considerable disparities in the definition of different crime and violence categories across countries and cities, as well as variations in modeling approaches and study designs observed in prior studies. To advance our understanding of the influence of temperature on crime and violence in the context of climate change, more extensive research, conducted on geographically and temporally larger scales and encompassing multiple crime and violence types, is needed.
+
+Supplementary Material
+
+Acknowledgments
+
+This work was supported by the US Environmental Protection Agency (No. RD83587101) and National Institute on Minority Health and Health Disparities of the National Institutes of Health (No. R01MD012769 and No. R01MD016054).
+
+This publication was financially supported by the US Environmental Protection Agency (Assistance Agreement No. RD83587101 to Yale University). It has not been formally reviewed by EPA. The views expressed in this document are solely those of the authors and do not necessarily reflect those of the Agency. EPA does not endorse any products or commercial services mentioned in this publication. Research reported in this publication was also supported by the National Institute on Minority Health and Health Disparities of the National Institutes of Health under Award Numbers R01MD012769 and R01MD016054. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.
+
+For more information on funding, please contact the corresponding author.
+
+Data is available upon request to the corresponding author.

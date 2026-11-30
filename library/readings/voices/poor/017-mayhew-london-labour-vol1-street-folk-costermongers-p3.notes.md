@@ -1,0 +1,11 @@
+# Footer: 017-mayhew-london-labour-vol1-street-folk-costermongers-p3
+
+Read the whole chunk (1617 lines). 58 records; checker reports 0 quote failures and 0 ref failures.
+
+**Skimmed or could not tell.** The price tables and money sums (the "1_s._" and "16_d._" markup) were skipped because the quotes would need the transcriber's markup. Several of the long statistical passages (earnings by month, capital, hire) are represented by one or two frame records only. I could not tell how much of the coster girl's narrative is verbatim: Mayhew says it was "given as it was spoken", but the dialect is clearly a rendering, and the interview questions are removed. I did not find any speech by a child in its own voice; children appear only as objects of the costers' talk or as reported by adults.
+
+**Where the editor's voice shapes the wording.** Mayhew's frame is present throughout: "Curious and extravagant", "I never yet beheld", "Verily the acted philosophy of the poor", and the sums that discount "the tales of individual want" as fiction. The interview is cut to answers, so the girl's "as one told me" is the only trace of a question. The 1607, 1530, 1562 and 1694 laws are quoted at length in their own spelling, and Mayhew's irony ("in the good old times!") is the only judgement on them.
+
+**Schema notes.** The `kind` list has no value for an interview frame or for a narrator who certifies a speaker's words; I used `other` and said so in `doesnt_fit`. The `agency` rule (first non-householder group) gives odd results when the speaker is a householder mother or a fishmonger tagged both poor and ruler. `layers` takes only the nine words, so the money and food points went to `precondition`, as the addendum asks.
+
+**Most surprising.** The strongest records are the ones where the trade's own people speak against the narrator's frame. The costers say the shopkeepers' removal is what ruins them, and a fruit-seller says he would rather not be a pauper; then the same chapter's arithmetic declares most of their accounts of want to be fiction, and its capital table leaves out every wife and child who works the stall. Women and children appear across the chunk as the labour the men's trade depends on, and as the people the narrator counts out of the books.

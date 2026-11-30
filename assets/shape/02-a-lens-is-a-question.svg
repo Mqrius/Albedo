@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d">
+<title id="t">A lens is a question</title>
+<desc id="d">The same five numbers, 2, 3, 3, 4 and 9, go through three different questions: the average gives 4.2, the largest gives 9, the middle one gives 3. Each answer is made by the question asked.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15263f"/><stop offset="1" stop-color="#0a1322"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8fa3b8"/></marker>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#dbe5f1}
+.cap{font-size:11px;letter-spacing:2.2px;fill:#8fa3b8}
+.q{font-size:14px}
+.sm{font-size:12.5px;fill:#9fb2c7}
+.big{font-size:30px;font-weight:600}
+</style></defs>
+<rect width="900" height="360" rx="18" fill="url(#bg)"/>
+<text class="cap" x="40" y="46">THE SAME MATERIAL, THREE QUESTIONS</text>
+<rect x="40" y="92" width="170" height="176" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#8fa3b8" stroke-opacity=".4"/>
+<text class="sm" x="125" y="118" text-anchor="middle">the same material</text>
+
+<circle cx="70" cy="180" r="12" fill="#dbe5f1" fill-opacity=".14" stroke="#dbe5f1" stroke-opacity=".6"/><text x="70" y="185" text-anchor="middle" style="font-size:13px">2</text>
+<circle cx="98" cy="180" r="12" fill="#dbe5f1" fill-opacity=".14" stroke="#dbe5f1" stroke-opacity=".6"/><text x="98" y="185" text-anchor="middle" style="font-size:13px">3</text>
+<circle cx="126" cy="180" r="12" fill="#dbe5f1" fill-opacity=".14" stroke="#dbe5f1" stroke-opacity=".6"/><text x="126" y="185" text-anchor="middle" style="font-size:13px">3</text>
+<circle cx="154" cy="180" r="12" fill="#dbe5f1" fill-opacity=".14" stroke="#dbe5f1" stroke-opacity=".6"/><text x="154" y="185" text-anchor="middle" style="font-size:13px">4</text>
+<circle cx="182" cy="180" r="12" fill="#dbe5f1" fill-opacity=".14" stroke="#dbe5f1" stroke-opacity=".6"/><text x="182" y="185" text-anchor="middle" style="font-size:13px">9</text>
+<path d="M212,180 C270,180 300,95 355,95" fill="none" stroke="#8fa3b8" stroke-opacity=".55" stroke-width="1.5"/>
+<g transform="translate(400,95)"><path d="M0,-30 Q13,0 0,30 Q-13,0 0,-30 Z" fill="#f2c46b" fill-opacity=".22" stroke="#f2c46b" stroke-width="2.4"/></g>
+<path d="M420,95 L640,95" stroke="#f2c46b" stroke-opacity=".7" stroke-width="2" marker-end="url(#ah)"/>
+<text class="q" x="440" y="83">what is the average?</text>
+<text class="big" x="690" y="106" style="fill:#f2c46b">4.2</text>
+<path d="M212,180 C270,180 300,180 355,180" fill="none" stroke="#8fa3b8" stroke-opacity=".55" stroke-width="1.5"/>
+<g transform="translate(400,180)"><path d="M0,-30 Q13,0 0,30 Q-13,0 0,-30 Z" fill="#5fd3c4" fill-opacity=".22" stroke="#5fd3c4" stroke-width="2.4"/></g>
+<path d="M420,180 L640,180" stroke="#5fd3c4" stroke-opacity=".7" stroke-width="2" marker-end="url(#ah)"/>
+<text class="q" x="440" y="168">what is the largest?</text>
+<text class="big" x="690" y="191" style="fill:#5fd3c4">9</text>
+<path d="M212,180 C270,180 300,265 355,265" fill="none" stroke="#8fa3b8" stroke-opacity=".55" stroke-width="1.5"/>
+<g transform="translate(400,265)"><path d="M0,-30 Q13,0 0,30 Q-13,0 0,-30 Z" fill="#9b8cf0" fill-opacity=".22" stroke="#9b8cf0" stroke-width="2.4"/></g>
+<path d="M420,265 L640,265" stroke="#9b8cf0" stroke-opacity=".7" stroke-width="2" marker-end="url(#ah)"/>
+<text class="q" x="440" y="253">which one is in the middle?</text>
+<text class="big" x="690" y="276" style="fill:#9b8cf0">3</text>
+<text class="sm" x="40" y="322">Each answer is made by the question asked. None is wrong, and none is the whole picture.</text></svg>

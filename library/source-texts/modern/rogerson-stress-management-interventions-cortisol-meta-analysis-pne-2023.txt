@@ -1,0 +1,760 @@
+SOURCE: Effectiveness of stress management interventions to change cortisol levels: a systematic review and meta-analysis (Rogerson 2023)
+FETCHED-FROM: https://eprints.whiterose.ac.uk/205257/1/1-s2.0-S0306453023003931-main.pdf
+MATCHED-AS: Effectiveness of stress management interventions to change cortisol levels: a systematic review and meta-analysis (2023) https://doi.org/10.1016/j.psyneuen.2023.106415
+
+                                                                   Psychoneuroendocrinology 159 (2024) 106415
+
+
+                                                                     Contents lists available at ScienceDirect
+
+
+                                                                 Psychoneuroendocrinology
+                                                            journal homepage: www.elsevier.com/locate/psyneuen
+
+
+
+
+Effectiveness of stress management interventions to change cortisol levels:
+a systematic review and meta-analysis
+Olivia Rogerson a, *, Sarah Wilding a, Arianna Prudenzi b, Daryl B. O’Connor a, *
+a
+    School of Psychology, University of Leeds, UK
+b
+    Department of Psychology, University of Sheffield, UK
+
+
+
+
+A R T I C L E I N F O                                        A B S T R A C T
+
+Keywords:                                                    Stress has a damaging impact on our mental and physical health, and as a result, there is an on-going demand for
+Stress                                                       effective stress management interventions. However, there are no reviews or meta-analyses synthesising the
+Mindfulness                                                  evidence base of randomised controlled trials testing the effectiveness of psychological interventions on changing
+Meditation
+                                                             cortisol levels (the stress hormone) in non-patient groups. Therefore, the primary aim of this systematic review
+Talking therapies
+Relaxation
+                                                             and meta-analysis was to address this gap. Six databases (Medline, PsychInfo, Embase, CINAHL, Cochrane and
+HPA axis                                                     Web of Science) were searched (1171 studies identified) with 58 studies (combined N = 3508) included in the
+                                                             meta-analysis. The interventions were coded into one of four categories; mind body therapies, mindfulness,
+                                                             relaxation or talking therapies. A random effects meta-analysis on cortisol as measured in blood, saliva or hair
+                                                             found that stress management interventions outperformed pooled control conditions with a medium positive
+                                                             effect size (g = 0.282). The studies that utilised cortisol awakening measures (g = 0.644) revealed larger effects of
+                                                             stress management interventions than those that measured diurnal cortisol (g = 0.255). Mindfulness and
+                                                             meditation (g = 0. 345) and relaxation (g = 0. 347) interventions were most effective at changing cortisol levels,
+                                                             while mind body therapies (g = 0. 129) and talking therapies (g = 0.107) were shown to have smaller and non-
+                                                             significant effect sizes. Additionally, studies that utilised an active control group (g = 0. 477) over passive control
+                                                             group (g = 0.129) were found to have stronger effects. Length of the intervention, study quality, risk of bias, age
+                                                             and gender did not influence the effectiveness of interventions and there was no evidence of publication bias.
+                                                             Overall, the current findings confirm that stress management interventions can positively influence cortisol
+                                                             levels. Future research should investigate the longer term implications for health and health outcomes.
+
+
+
+
+1. Introduction                                                                                metabolic to immune systems (Lupien et al., 2009; Sapolsky et al.,
+                                                                                               2000). The dysregulation of the HPA axis is well documented to have
+    Stress is a profound public health concern and an important mech­                          links with negative health outcomes: the chronic over-activation of the
+anism through which the social and physical environment can impact                             HPA axis through experiencing acute stress or stressful life events can
+later health outcomes (O’Connor et al., 2021). It is well established that                     lead to allostatic load (McEwen, 1998). Most recently, allostatic overload
+experiencing stressful life events and reporting greater perceived stress                      was conceptualised referring to the detrimental impacts of stress on the
+over sustained periods of time are associated with poorer mental and                           body’s biological systems when stress mediators, such as cortisol, are
+physical health (Epel et al., 2018; O’Connor et al., 2021). Additionally,                      released to respond to stress in one’s environment but their excessive
+experiencing traumatic life events across one’s life have also been                            and prolonged use, as well as dysregulation, leads to tissue damage
+consistently found to be associated with poorer health outcomes                                (McEwen and Rasgon, 2018). Collectively, stress, and by part, cortisol,
+(Howarth et al., 2020; Liu and Miller, 2014).                                                  impacts psychological and physical body functioning; subsequently
+    A key mechanism regulating how the environment impacts the stress                          implicated in mental and physical health outcomes, suggesting cortisol
+process is the stress hormone – cortisol. Cortisol is a product of the                         regulation plays a key mediating role in the relationship between stress
+hypothalamic-pituitary adrenal (HPA) axis system which plays an                                exposure and later negative health outcomes (Adam et al., 2017;
+essential role in regulating the body’s biological systems - from                              Chrousos and Gold, 1992; O’Connor et al., 2021).
+
+
+
+    * Corresponding authors.
+      E-mail addresses: psolpr@leeds.ac.uk (O. Rogerson), d.b.oconnor@leeds.ac.uk (D.B. O’Connor).
+
+https://doi.org/10.1016/j.psyneuen.2023.106415
+Received 21 August 2023; Accepted 9 October 2023
+Available online 11 October 2023
+0306-4530/© 2023 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+O. Rogerson et al.                                                                                                                           Psychoneuroendocrinology 159 (2024) 106415
+
+
+1.1. The stress response and health outcomes                                                     cortisol? How do they perform in randomised controlled trials? For
+                                                                                                 example, some of the most increasingly popular intervention approaches
+    Low and high cortisol responses to stress may be associated with poor                        are mindfulness based (Khoury et al., 2013). A previous systematic re­
+health outcomes; research has emerged to suggest that smaller increases,                         view reported varied success for mindfulness-based interventions on
+or a blunted cortisol response, to stress may be indicative of current ill-                      changing cortisol outcomes, finding mindfulness-based interventions
+health or future health risks (Lovallo, 2016). Lower cortisol stress                             had limited effectiveness but that they were more effective when
+reactivity has been shown to be associated with the risk of obesity and                          standardised measures of cortisol were assessed such as the CAR and
+with symptoms of depression and anxiety (de Rooij, 2013). In other                               diurnal slope, instead of unstandardised measures such as averages of
+research it was found that individuals who had previously made a sui­                            raw cortisol concentrations (Sanada et al., 2016). A recent meta-analysis
+cide attempt exhibited low levels of cortisol in response to an acute                            found that meditation interventions were effective at lowering cortisol
+stressor compared to control participants (O’Connor et al., 2017).                               levels but only in highly stress samples that assessed cortisol in blood
+Moreover, the results of a meta-analysis found evidence of an associa­                           (Koncz et al., 2021). There is also evidence that psychological in­
+tion between early-life adversity and a blunted cortisol response to so­                         terventions can influence cortisol levels in patients with cancer, psy­
+cial stress (Bunea et al., 2017). Conversely, literature exists whereby                          chiatric conditions and other health issues (e.g., Antoni et al., 2023,
+heightened cortisol responses are associated with poorer health out­                             Saban et al., 2022). However, there are no reviews or meta-analyses
+comes. Specifically, in trauma participants, it has been shown that there                        synthesising the evidence base of randomised controlled trials testing
+is an increase in cortisol to a stressor (Heim et al., 2000). Additionally, in                   the effectiveness of psychological interventions on changing cortisol
+another study, an elevated cortisol response to a stressor increased the                         levels in non-patient groups.
+odds of experiencing hypertension and progression to coronary artery                                 Therefore, the primary aim of the current systematic review and
+calcification 3 years later (Hamer and Steptoe, 2012). Collectively, ev­                         meta-analysis was to examine the effectiveness of psychological in­
+idence points towards both heightened and blunted cortisol responses                             terventions to reduce cortisol levels in healthy adults that used rando­
+being associated with poorer health outcomes in the future.                                      mised controlled trial designs. The secondary aim was to investigate the
+                                                                                                 heterogeneity of any observed effects in terms of the type of cortisol
+1.2. Cortisol across the day                                                                     measurement (in blood, hair or saliva), control group, (active, inactive,
+                                                                                                 waitlist or active/passive) and intervention together with exploring the
+    The cortisol awakening response (CAR) is also implicated in later                            moderating effects of sample size, study quality and risk of bias.
+health status; linked to an array of health outcomes as confirmed in a
+meta-analysis whereby enhanced CAR is linked to job stress and general                           2. Methods
+life stress. Conversely, reduced CAR has also been found to be associated
+with fatigue, exhaustion and burnout (Chida and Steptoe, 2009). The                              2.1. Protocol and registration
+natural cortisol fluctuations throughout the day also play an important
+role in relation to later health. A flatter diurnal slope represented by low                         The inclusion and exclusion criteria, methods for analysis and pro­
+morning and high evening levels has also been suggested to be indicative                         tocol for the current systematic review and meta-analysis were prereg­
+of HPA dysregulation. Flatter diurnal cortisol slopes across the waking                          istered on PROSPERO with the following registration number:
+day may be one mechanism by which stress influences negative health                              CRD42019120066. Meta-analyses data are available on the Open Sci­
+outcomes (Adam and Kumari, 2009). A number of studies have found                                 ence Framework (https://rb.gy/tkrfp).
+that there is an association between a flatter cortisol slope and negative
+health outcomes such as depression, cardiovascular disease, obesity and                          2.2. Eligibility criteria
+suicide attempt (Matthews et al., 2006; O’Connor et al., 2020; Ruttle
+et al., 2013). This is synthesised in a meta-analysis that found consistent                         To be included in the review, studies had to have utilised a rando­
+evidence that flatter cortisol slopes were associated with numerous poor                         mised controlled trial design to investigate the effectiveness of a psy­
+health outcomes, from cancer, to depression and even obesity (Adam                               chological intervention(s) on cortisol outcomes and to have measured
+et al., 2017).                                                                                   cortisol at baseline and post-intervention in order to determine the
+                                                                                                 change in cortisol from pre- to post-intervention. The full study inclusion
+1.3. Stress management interventions                                                             and exclusion criteria (PICOS) are outlined in Table 1.
+
+
+    Therefore, taken together, it is clear that stress can be damaging for                       2.3. Search
+our mental and physical health, and as a result, there is an on-going
+demand for effective stress management interventions. An abundance                                  The search was completed across six electronic databases: Medline,
+of stress management interventions exist, however, which type of                                 PsychInfo, Embase, CINAHL, Cochrane and Web of Science. The key
+intervention is most effective? Is there evidence that they can influence                        terms such as “cortisol”, “stress management intervention” were used.
+
+Table 1
+Outline of the study selection criteria.
+                     Inclusion criteria                                                           Exclusion criteria
+
+  Population         Healthy adult subjects (aged > 18 years). Subjects can be stressed or        Patients with cancer, diseases, obese, pregnancy, psychiatric or other health issues.
+                     not stressed prior to the study.
+  Interventions      Any psychological stress-management interventions: including,                Other pharmacological interventions
+                     mindfulness, CBT.
+  Control group      Waitlist control or other intervention                                       No control group
+  Outcome            Cortisol level measures in blood, saliva and hair. Cortisol can be           Heart rate, blood pressure, only stress test assessments.
+                     measured with and without out an acute stress test.
+  Studies            RCTs. Published in English language, journal articles, humans,               Non-RCTs, open trials with a pre-post analysis. Published in other languages, reviews,
+                     published any year                                                           posters, presentations, case reports, dissertations, letters.
+
+Note: RCT = randomised controlled trial, CBT = cognitive behaviour therapy
+
+
+
+                                                                                             2
+O. Rogerson et al.                                                                                                                   Psychoneuroendocrinology 159 (2024) 106415
+
+
+Table 2                                                                                         2.5. Data collection process and coding procedure
+Search strategy for Embase.
+  1.    "adult" or "adulthood" or "man" or "men" or "women" or "woman" or "young                    A data extraction table was used for extracting key information from
+        adult" or "worker" or "employee"                                                        the studies, this was based upon the Cochrane collaborative data
+  2.    "mindfulness" or "mindfulness-based stress reduction" or "MBSR" or "meditation"         collection template form (Cochrane Training, 2014). Additional com­
+        or "stress management" or "cognitive behavioural stress management" or "CBSM"
+                                                                                                ponents were added to the table, taken from O’Connor et al. (2016), to
+        or "stress management training" or "stress management intervention" or
+        "internet-based CBSM" or "IB-CBSM" or "internet-based stress management                 ensure data was extracted specific to cortisol measurement. In any
+        intervention" or "internet-based stress management" or "IBSM" or "iSMI" or              instance of study information for data extraction not being clear, study
+        "stress inoculation training" or "time management training" or "progressive             authors were contacted to ask for more detail.
+        muscle relaxation" or "biofeedback" or "guided imagery"                                     In instances when the mean age was not available in a study paper,
+  3.    "cortisol" or "cortisol response" or "cortisol awakening response" or "awakening
+                                                                                                the mean age was calculated from the age range information (e.g.,
+        cortisol response" or "saliva" or "salivary" or "hair cortisol" or "hypothalamic-
+        pituitary-adrenal axis" or "HPA axis" or "salivary free cortisol response" or           Christopher et al., 2018; MacLean et al., 1997; Tsiouli et al., 2014). For
+        "diurnal cortisol" or "diurnal"                                                         some studies, overall mean age was calculated through taking the
+  4.    "random allocation" or "randomised" or "randomized" or "RCT" or "random*                average of the intervention and control groups (Bottaccioli et al., 2020;
+        trial" or "random* control trial" or "pilot study"
+                                                                                                Danucalov et al., 2013; Feicht et al., 2013; MacDonald and Minahan,
+  5.    1 AND 2 AND 3 AND 4
+  6.    Limit 5 limits for abstracts, human, English language, clinical trial (RCT),            2018).
+        human age groups (adult 18–64 and 65 +), source types (journal), publication                For some included studies, the standard error (SE) was presented.
+        types (article)                                                                         The standard deviation was calculated from SE and sample size using the
+  7.    Limit 6 dc = 20230317–20230324                                                                                    √̅̅̅̅
+                                                                                                following formula (SE x N; Cochrane, 2014). This formula was utilised
+                                                                                                for the following papers: Domes et al. (2019), Fan et al. (2014), MacLean
+                                                                                                et al. (1997), Nyklíček et al. (2013) and Rosenkranz et al. (2013).
+                                                                                                Although for Rosenkranz et al. (2013) the average SE was first calculated
+                                                                                                across the 5 measures. In one included study the 95% confidence in­
+                                                                                                tervals were presented (e.g., Laudenslager 2015). Therefore the SD was
+                                                                                                                                                √̅̅̅̅
+                                                                                                calculated using the following formula: SD = N x (upper limit – lower
+                                                                                                limit) / 3.92.
+                                                                                                    The current meta-analysis prioritised diurnal measures of cortisol
+                                                                                                over single measures. If the diurnal mean was possible to be calculated
+                                                                                                from the data included in a study, this was done using the following
+                                                                                                formula: sum of the mean at each time point/number of time points. for
+                                                                                                the following studies: Fotiou et al. (2016); Oken et al. (2010); Rose­
+                                                                                                nkranz et al. (2013). To calculate the standard deviation when the
+                                                                                                diurnal mean was produced, this was done using the following formula:
+                                                                                                SQRT((sum of the SD at each time point^2 + b + c)/k). As one study,
+                                                                                                Rosenkranz et al. (2013), provided SEM so this was converted to SD first
+                                                                                                then the above formula was used to produce the SD in relation to the
+                                                                                                diurnal mean calculation.
+                                                                                                    For studies whereby the sample was not clear if N represented par­
+                                                                                                ticipants who completed both baseline and post-intervention, the author
+                                                                                                was contacted in the first instance. If we could not obtain additional
+                                                                                                information, the smaller of the two sample sizes was chosen to avoid
+                                                                                                overestimation of the effect size. For instance, Fendel et al. (2021) we
+                                                                                                took the T2 sample size as the intervention/control group size. For
+                                                                                                Jensen et al. (2012), for the mindfulness group, n = 14 was taken.
+                                                                                                Finally, Jensen et al. (2015) was contacted and responded regarding
+Fig. 1. PRISMA study flow diagram of studies retained in the review. Reasons                    cortisol sample (n = 47).
+for exclusion included.
+                                                                                                    In the current meta-analysis, there were three crossover trials. In
+                                                                                                these instances, we inflated the sample size – for instance, in Benvenutti
+Table 2 provides an example of the search strategy used in Embase. The                          et al. (2017) they had a sample size of 24 who all completed the inter­
+search was regularly updated to ensure all relevant articles were                               vention and control conditions - therefore we inflated the total sample
+included. The date of the last search was 06/04/23. Additionally,                               size to 48.
+Google Scholar was used to thoroughly search through all studies citing                             In cases of studies that had multiple active or passive control groups,
+the included studies.                                                                           we included both groups and divided the intervention sample size by the
+    Fig. 1 shows the selection of studies throughout the meta-analysis.                         number of control groups to prevent inflation of the effect size and allow
+                                                                                                comparison against a variety of controls. The meta-analytic software
+2.4. Study Selection                                                                            used to conduct the analysis, Comprehensive Meta-Analysis (CMA),
+                                                                                                takes the average of the effect sizes in one study as these are not inde­
+    A total of 1171 studies were identified during the searches and 3                           pendent from each other before calculating a grand average.
+additional papers through Google Scholar. Title and abstract screening                              When studies had more than one intervention group, the main psy­
+were completed for eligibility by OR and a 20% overlap completed by                             chological intervention was used in the meta-analysis and we treated the
+SW. Duplicates were detected and removed through Endnote library.                               remaining intervention as a control condition because we were
+Full text screening was done by OR and 20% overlap completed by SW.                             exploring determinants of effectiveness (as per Michie et al. (2009). This
+Any disagreements were resolved by consensus and if an agreement                                was the case for both studies by Bowden et al. (2012) and Brinkmann
+could not be reached, a third researcher was required (DO’C). The inter-                        et al. (2020) who had two intervention groups; Bowden et al. (2012)
+rater reliability on study selection was calculated to indicate a high level                    compared brain wave vibration and mindfulness compared to yoga. The
+of agreement (K = 0.76, p < .001).
+
+                                                                                            3
+O. Rogerson et al.                                                                                                       Psychoneuroendocrinology 159 (2024) 106415
+
+
+meta-analysis compared mindfulness to two comparison groups – brain                 between the intervention and comparator group. By utilising the
+wave vibration and yoga. Whereas Brinkmann et al. (2020) investigated               standardised mean difference it permitted us to summarise evidence
+the effects of biofeedback and mindfulness compared to waitlist con­                when studies used a variety of sampling strategies; from single measure,
+trols. The current meta-analysis considered mindfulness as the inter­               cortisol awakening response to diurnal cortisol. Following the procedure
+vention only.                                                                       of Koncz et al. (2021) we devised a hierarchy of cortisol reporting,
+                                                                                    should different indices be available in a study; selecting the AUCg
+2.6. Risk of bias and study quality                                                 measure first, followed by the mean of multiple measures then choosing
+                                                                                    a single measurement. Additionally, if a study reported more than one
+    The Cochrane Collaborations tool for assessing risk of bias in RCTs             control condition we included both contrasts (for instance, Errazuriz
+was used (RoB2; (Sterne et al., 2019a). The first reviewer covered all              et al., 2022 utilised an active and waitlist control group). CMA software
+studies, whilst the second reviewer (AP) reviewed 50% of the studies.               takes an average of multiple effects sizes in one study, as these are not
+Kappa coefficients were calculated for the all items in the RoB2 and                independent of one another, before calculating a grand average. The
+indicated a moderate level of agreement (K = 0.60 p < .001). Following              current meta-analysis utilised the random effects model and Hedges g as
+the assessment, the discrepancies lay in cortisol assessment criteria and           a measure of effect size; the magnitude of the effect is interpreted using
+these were resolved through discussion.                                             the following parameters where a low effect size is approximately 0.20,
+    Since there is no validated rating scale available assessing the                medium is 0.50 and large is 0.80 (Cohen, 2013).
+consideration of confounding influences during measurement of cortisol                  When considering the direction of effect, a positive effect size in­
+concentrations, we utilised a cortisol quality index from the existing              dicates favouring the intervention condition, shown by a larger
+literature (Laufer et al., 2018). This scale consists of several items which        decrease, or a smaller increase, in change in cortisol levels from pre- to
+influence the measurement, and accuracy, of cortisol measurement                    post-test. As the included studies employed varied in the samples, in­
+dependent on whether it is measured in saliva or blood. We applied the              terventions, control conditions and cortisol sampling approaches,
+scale to also consider hair cortisol in this instance. Items can be allocated       average effect sizes and corresponding 95% confidence intervals were
+to one of four categories: report of sampling design; reported strategies           calculated based on the random-effects model, which accounts for
+enhancing accuracy of sampling; consideration of confounders on the                 between-study variances (Borenstein et al., 2009).
+particular sampling day ("state covariates"; Stalder et al., 2016),                     Funnel plots were inspected to determine the degree of publication
+consideration of confounders with regard to sociodemographic and                    bias whereby we can visually plot how the inherent difficulties of pub­
+health variables ("trait covariates"; Stalder et al., 2016). Items include          lishing non-significant results can lead to an overrepresentation of sig­
+whether cortisol was measured over consecutive days, if authors                     nificant findings in the literature. We also utilised Egger’s regression
+considered time of awakening and even the use of oral contraception in              coefficient to identify publication bias (Egger et al., 1997) and Duval and
+female samples. For each item, it is rated as either ‘0 – not considered’, ‘1       Tweedie’s trim and fill analysis to understand the number of missing
+– considered’ or N/A as not all items are applicable to the study,                  studies to the left and the right of the mean (Duval and Tweedie, 2000).
+depending on how cortisol was measured. The term ‘considered’ was                       Lastly, sensitivity analyses were also performed by removing each
+indicated if the study addressed the potential confounder in one of the             study from the analyses one at a time. Further subgroup analyses
+following: sampling instructions, a covariate in the analyses, reported in          investigated the effectiveness of types of intervention relative to control
+the descriptive statistics or included in the exclusion criteria of the study       conditions (active, inactive and waitlist controls, as well as broader
+sample. The sum scores for each of the four categories were calculated              active/passive control groups), types of cortisol sampling (blood, saliva,
+and divided by the maximum score the study could achieve in that                    hair), intervention group (mindfulness, relaxation, mind body therapy
+category, based on the modality of cortisol. This created a percentage              and talking therapy; see below), length of intervention (short, medium
+used to rate consideration as good consideration (100–66.1%), moder­                and long), study quality (low, average and high), stress risk (low risk,
+ate consideration (66–33.1%) or low consideration (33–0%).                          high risk), risk of bias (low, some concerns, high) and cortisol mea­
+                                                                                    surement (awakening, diurnal). Meta-regressions were also conducted
+2.7. Data extraction plan                                                           to identify moderating variables (time elapsed between the end of the
+                                                                                    intervention and post-intervention cortisol measure and sample
+    The following data was extracted from each study: number of par­                demographics)).
+ticipants analysed with cortisol, the number of participants in the
+intervention and control group(s), the mean age of the entire sample and            3. Results
+separate intervention/control groups (if available). The percentage of
+females in the study, the included control conditions (active, inactive,            3.1. Study characteristics
+waitlist), pooled control conditions (active/passive), type of interven­
+tion, broad intervention category, length of intervention in absolute                   Of the 59 studies, 56 were RCTs and 3 were crossover trials (Benve­
+minutes (if available), an interpretation of length of intervention (as             nutti et al., 2017; Bittman et al., 2001; Lai and Li, 2011). 57 studies
+short (0 – 250 minutes), medium (251 − 800 minutes), long >801 mi­                  provided a baseline and post-intervention measure, 2 studies provided
+nutes), type of cortisol sampling (blood/saliva/hair), categorisation of            the pre-post intervention change in cortisol. In total, there were 3508
+cortisol measurement (awakening/diurnal), number of days cortisol was               participants who were included in the meta-analysis, with the individual
+measured on, number of times per day cortisol measured, timing of                   study sample size ranging from 12 to 154. There were 1648 participants
+cortisol measurement (AM/PM/AM – PM), study quality (as described                   allocated to the intervention condition and 1860 allocated to the control
+above) and whether the sample was stressed or non-stressed.                         condition. Collectively, there was a mean age of 35.84 years and the
+                                                                                    proportion of included females was 64.84%. The average intervention
+2.8. Meta-analytic procedure                                                        length was 19 hours in length across the studies but this ranged from
+                                                                                    20 minutes to 4560 minutes (see Supplementary Table 1 for study char­
+   All analyses were conducted using the Comprehensive Meta-Analysis                acteristics). A total of 15 studies included samples with individuals
+4.0 (CMA) software (Borenstein, 2022). The aim of the meta-analysis                 considered to be at a stress risk; including samples of caregivers,
+was to determine the effectiveness of stress management interventions               healthcare workers and individuals who reported prolonged stress. The
+on the change in cortisol levels from pre-intervention to                           remaining 44 studies were considered to have samples with no stress risk.
+post-intervention; meaning the dependent variable was the standardised              For the type of cortisol measured, 13 were in blood, 43 were in saliva and
+mean difference change in cortisol from pre- to post-intervention                   3 were in hair. We also characterised the cortisol measurements in
+
+                                                                                4
+O. Rogerson et al.                                                                                                         Psychoneuroendocrinology 159 (2024) 106415
+
+
+relation to the time the cortisol measurement was taken; in the morning              may confound effectiveness of the interventions utilised. Notably the
+only (AM), in the afternoon/evening only (PM) or taken both in the                   lack of reporting of state confounders that could influence cortisol
+morning and the afternoon (AM and PM). Moreover, we characterised the                measurement, such as time of day the measurement was taken,
+cortisol measurements as awakening or diurnal cortisol.                              consideration of medication or menstrual phase in female samples were
+    We conceptualised the control comparison groups as active, inactive              the most frequent indicators of poorer cortisol sampling. See Supple­
+or passive. We also followed previous meta-analyses (e.g. Koncz et al.,              mentary Table 1 for a summary of the study characteristics.
+2021) to look at whether collapsing the inactive and waitlist groups into
+a larger, passive control group made a difference to understanding                   3.2. Categorising the interventions
+subgroup differences in explaining the heterogeneity of our results.
+    When considering the risk of bias, a large proportion of the included                There was a great variety of interventions included in the meta-
+studies were categorised as ‘some concerns’, with six studies being ‘high            analysis. For the purpose of analyses, and to improve understanding of
+risk’. As seen in Fig. 4 below, the greatest risk of bias stemmed from the           differential effectiveness of different broad types of interventions, we
+category ‘missing outcome data’; often due to participants dropping out              summarised the underlying concepts of the interventions and this
+of the study. There was also a greater risk derived from lack of detail in           allowed us to categorise each intervention into one of four broad cate­
+relation to the method of cortisol sampling and failure to conduct                   gories to allow meaningful comparison of key intervention components
+sensitivity analyses in the included studies to understand if the findings           (see Fig. 2).
+were biased by missing data. Additionally, there was a lack of clarity                   We conceptualised four categories of intervention: 1) mindfulness and
+regarding the category ‘selection of the reported result’ where despite a            meditation, incorporating any mindfulness meditation, mindfulness
+standardised cortisol collection procedure being implemented, the study              based therapy, including mindfulness based stress reduction and mind­
+did not make clear whether the study personnel were aware of group                   fulness based cognitive therapy where the central core of the interven­
+allocation.                                                                          tion is to gain a greater awareness of one’s physical, mental and
+    As the outcome of interest was cortisol, as measured in either saliva,           emotional condition; 2) talking therapies included psychological in­
+blood or hair, it was essential to recognise the variability of the quality of       terventions involving talking one-to-one, in a group, online, over the
+cortisol measurement across studies and its potential impact on deter­               phone or with friends, family or co-workers, an example of talking
+mining the effectiveness of interventions in the changes in cortisol. The            therapy being cognitive behavioural therapy; 3) relaxation, included any
+current meta-analysis utilised the cortisol quality tool as devised by               intervention specifying muscle relaxation, biofeedback assisted relaxa­
+(Laufer et al., 2018), we adapted this measure to additionally be used for           tion and breathing exercises; 4) mind body training, incorporated yoga
+hair cortisol; previously this tool was used in saliva and blood only. The           and biofeedback where there was an awareness of bodily movement to
+cortisol quality measure uncovered patterns in the cortisol sampling that            influence mental state.
+
+
+
+
+                                         Fig. 2. An alluvial diagram mapping the categorisation of study interventions.
+
+                                                                                 5
+O. Rogerson et al.                                                                                                              Psychoneuroendocrinology 159 (2024) 106415
+
+
+3.3. Grand meta-analysis                                                                   mindfulness (g = 0.345, SE = 0.085, p < .001) and relaxation (g = 0.347,
+                                                                                           SE = 0.125, p = .005). We observed much smaller, non-significant, ef­
+    This analysis is based on 58 studies that investigated the effect of                   fect sizes for mind body therapies (g = 0.129, SE = 0.187, p = .492) and
+stress management interventions on cortisol (as measured in blood, hair                    talking therapies (g = 0.107, SE = 0.162, p = .510). Overall, there was
+or saliva). The meta-analysis excluded one study, Danucalov et al.                         no evidence that the effect sizes varied as a function of the type of
+(2013), due to being identified as an outlier with inflated effect sizes.                  intervention received (Q = 2.643, p = .450).
+The grand meta-analysis found that stress management interventions led
+to a small-to-medium, and heterogeneous, positive effect on cortisol                       3.5.3. Comparison group
+levels (g = 0.282, 95% CI = 0.166, 0.398, Z = 4.749, p < 0.001; I2 =                           In this subgroup analysis we only included studies with one control
+60.3%, Q(57) = 143.603, p < 0.001) reflecting a favourable outcome for                     group; for instance, a study that had two control groups would be
+the psychological intervention compared to the control condition. See                      excluded (e.g. Errazuriz et al., 2022). In studies where the intervention
+Supplementary Fig. 1 for the high resolution plot of effect sizes.                         group was compared against an active control group, we observed a
+                                                                                           large, significant, effect size (g = 0.477, SE = 0.109, p < .001). In
+3.4. Publication bias and sensitivity analysis                                             studies where the intervention was compared against a passive control
+                                                                                           group there was a much smaller, non-significant, effect observed (g =
+    Egger’s regression coefficient did not indicate presence of publica­                   0.129, SE = 0.076, p = .093). Additionally, the effect sizes varied as a
+tion bias when all studies were considered together (see Fig. 3; intercept                 function of the type of comparison group the intervention was compared
+= 1.284, df = 56, p = .082). Duval and Tweedie’s trim and fill analyses                    against and was significantly different across conditions. The analyses
+indicated there were no missing studies either side of the mean. Sensi­                    indicated that when the stress management interventions were
+tivity analyses were performed to determine the impact of removing                         compared against an active control group the effect sizes were much
+each study from the analyses, one at a time. These analyses did not                        larger and significantly different than when compared to a passive
+detect any studies that had a significant independent impact on the                        control group (Q = 6.967, p = .009). The same pattern emerged when
+overall effect size at post-intervention (effect sizes (hedges g) ranged                   the comparison groups were classified into active, inactive and waitlist
+from 0.250 to 0.298).                                                                      categories (for main effects of each control group, see Supplementary
+                                                                                           material Table 2).
+
+3.5. Subgroup analyses                                                                     3.5.4. Awakening or diurnal
+                                                                                               Next, analyses were conducted to explore whether the effectiveness
+3.5.1. Cortisol measurement type                                                           of interventions on cortisol varied based on the type of cortisol measure –
+    To compare the effectiveness of the interventions in studies utilising                 awakening or diurnal cortisol. The analyses found a large, significant
+different cortisol outcomes, as measured in blood, hair or saliva, a                       effect when studies utilised awakening measures of cortisol (g = 0.644,
+subgroup analysis was conducted. As outlined earlier, there were only 3                    SE = 0.153, p < .001), and smaller, but also significant, effects when
+studies utilising hair cortisol, therefore, this category was omitted from                 using diurnal measures of cortisol (g = 0.225, SE = 0.063, p < .001).
+the analysis as there were too few studies to have adequate power to                       Moreover, the magnitude of effect was significantly different in studies
+conduct the analysis. There was a main effect of the interventions, when                   that assessed the awakening response compared to diurnal levels, indi­
+compared to controls, in blood (g = 0.331, SE = 0.136, p = .015) and                       cating that the interventions were more effective at changing cortisol in
+saliva (g = 0.284, SE = 0.074, p < .001). However, there was no evi­                       the morning awakening measures compared to diurnal cortisol measures
+dence that the effect sizes varied as a function of cortisol outcome                       (Q = 6.37, p = .012).
+measure (Q = 0.093, p = .761).
+                                                                                           3.5.5. Length of intervention
+3.5.2. Types of intervention                                                                   One study was excluded from this subgroup analysis as it did not
+    We explored whether the type of intervention impacted the effec­                       provide detail on the length of the intervention (Johansson and Unes­
+tiveness of stress management interventions (see Supplementary Table                       tåhl, 2006). When considering the length of intervention, categorised as
+2). The interventions were grouped into one of four categories; mind                       short, medium or long in length, there was a significant effect for long
+body therapies, mindfulness, relaxation or talking therapies. The sub­                     interventions (more than 801 min; g = 0.348, SE = 0.093, p < .001) as
+group analysis revealed the largest, significant effect sizes for
+
+
+                                                                  Funnel Plot of Standard Error by Hedges's g
+                                              0.0
+
+
+                                              0.1
+
+
+                                              0.2
+                             Standard Error
+
+
+
+
+                                              0.3
+
+
+                                              0.4
+
+
+                                              0.5
+
+
+                                              0.6
+
+                                                    -3       -2             -1              0              1              2             3
+
+                                                                                       Hedges's g
+
+                                                         Fig. 3. Funnel plot based on Hedge’s g, 95% CI’s for cortisol.
+
+                                                                                       6
+O. Rogerson et al.                                                                                                         Psychoneuroendocrinology 159 (2024) 106415
+
+
+well as for short interventions (less than 250 min; g = 0.306, SE = 0.084,            3.6.2. Demographics
+p < .001). However, no significant effect was found for medium length                     When considering whether the total number of participants included
+interventions (251 – 800 min; g = 0.150, SE = 0.147, p = .308). Overall,              in the study influenced the observed effect sizes, there was no significant
+there was no significant difference on the effectiveness of the inter­                effect of total sample size on the observed effect (B = − 0.002, SE =
+vention based on the length of the intervention (Q = 1.299, p = .522).                0.002, p = .273). Second, when considering the demographics of the
+                                                                                      samples, the meta-regressions were conducted on the 28 studies which
+3.5.6. Study quality                                                                  reported the demographics for the participants providing cortisol sam­
+   We conducted subgroup analysis to determine the effect of study                    ples, as opposed to the total study sample. There was no significant effect
+quality on the effectiveness of interventions on change in cortisol. For              of age (B = 0.012, SE = 0.074, 95% CI − 0.0025, 0.0264]. p = .1048) or
+studies with moderate study quality we observed significant effects (g =              gender (B =.0002, SE = 0.0029, p = .955) on the effect sizes of the
+0.346, SE = 0.080, p < .001). However, high study quality was not                     observed studies.
+significant (g = 0.212, SE = 0.130, p = .103) and low study quality had
+the smallest effect size but also non-significant (g = 0.195, SE = 0.144,             4. Discussion
+p = 0.178). Overall, we found no difference in effect sizes based on study
+quality (Q = 1.272, p = 0.529).                                                           The current systematic review and meta-analysis explored the
+                                                                                      effectiveness of stress management interventions in changing cortisol
+3.5.7. Risk of bias                                                                   levels and considered moderators influencing the effectiveness of the
+   We explored the impact of risk of bias on the observed effect sizes.               interventions. There was clear evidence that stress management in­
+For studies with ‘low risk’ of bias, we observed significant effect sizes (g          terventions had a positive effect in improving cortisol levels from pre- to
+= 0.295, SE = 0.100, p = .003) and studies categorised as ‘some risk of               post-intervention. The review was comprehensive; considering healthy
+bias’ observed a similar effect size (g = 0.303, SE = 0.087, p < .001).               individuals with no reported pre-existing health conditions, yet inclu­
+However, for studies with high risk of bias there were smaller, non-                  sive of samples that may experience periods of short- or long-term stress
+significant effects (g = 0.207, SE = 0.186, p = .267). Overall there                  where it is imperative to have effective stress management in­
+were no significant differences in effect sizes according to the risk of bias         terventions. Previous reviews of the effectiveness of stress management
+categorisation (Q = 0.224, p = 0.894). A summary of the evaluation of                 interventions on cortisol levels have focussed on a singular form of
+the risk of bias across studies can be seen in Fig. 4.                                intervention, such as meditation (Koncz et al., 2021). However, a
+                                                                                      plethora of stress management interventions exist and the effects of
+3.5.8. Stress risk                                                                    these interventions could vary. In the current review and meta-analysis
+    When considering the stress risk of the participants in the included              we considered the array of interventions available to reflect the het­
+studies, we explored whether having a ‘stress risk’ sample influenced the             erogeneity of stress management interventions, aiming to provide a
+effectiveness of the interventions on change in cortisol. We found that               more comprehensive overview of the effects of stress management in­
+the interventions were effective in non-stressed samples, shown by a                  terventions on cortisol levels.
+medium sized significant effect (g = 0.351, SE = 0.075, p < .001).                        The current meta-analysis acknowledges potential moderating vari­
+However, in samples experiencing stress, the interventions were much                  ables influencing the effectiveness of stress management interventions,
+less effective and this was shown by a smaller, non-significant effect size           such as: cortisol sampling strategies (diurnal, awakening), cortisol out­
+(g = 0.135, SE = 0.098, p = .169). Overall, there was no significant                  comes (blood, hair, saliva), control conditions (active, passive), quality
+differences of the stress risk of the sample on the effectiveness of the              of cortisol measurement, risk of bias within studies and sample de­
+intervention on cortisol (Q = 3.078, p = .079).                                       mographics. Specifically we found that mindfulness and relaxation in­
+                                                                                      terventions appeared most effective at changing cortisol levels. We also
+3.6. Meta-regressions                                                                 found interventions that compared against an active control group,
+                                                                                      rather than a passive control group, were also more effective at reducing
+3.6.1. Time elapsed between end of intervention and cortisol measurement              cortisol levels. This is consistent with previous literature whereby
+    This analysis was conducted on the 45 studies which provided detail               mindfulness-based interventions were slightly superior to other active
+on the time elapsed between the end of the intervention and post-                     controls in adults when analysing a variety of health outcomes,
+intervention cortisol measure. There were no significant relationships                including stress (Goldberg et al., 2022). Additionally, studies that
+between the time elapsed after the intervention and post-intervention                 measured awakening cortisol revealed greater effectiveness of in­
+measure (B = − 0.0002, SE = 0.001, 95% CI [ − 0.002, 0.001], p = .734).               terventions in changing cortisol levels than those measuring diurnal
+                                                                                      cortisol. However, the type of intervention, length of the intervention,
+                                                                                      study quality, and risk of bias did not appear to influence the
+
+
+
+                                                              Risk of bias assessment
+                                        Randomisa�on process
+                     Devia�ons from the intended interven�ons
+                                         Missing outcome data
+                                 Measurement of the outcome
+                                Selec�on of the reported result
+                                                        Overall
+
+                                                                  0%   10%      20%     30%    40%    50%   60%    70%    80%    90% 100%
+
+                                                                       High     Some       Low
+
+                                                       Fig. 4. A summary of risk of bias across studies.
+
+                                                                                7
+O. Rogerson et al.                                                                                                        Psychoneuroendocrinology 159 (2024) 106415
+
+
+effectiveness of interventions. The findings emphasise the need to                  effectiveness depending on whether participants were at stress risk or
+recognise the diversity of interventions, and cortisol measurement,                 not. It is also important to recognise that the "stress risk” grouping in the
+especially when interpreting the disparate findings observed in previous            Koncz et al. (2021) review differed slightly from the stress risk samples
+literature regarding the success of stress management interventions.                in the current meta-analysis. For example, the stress risk groups in
+    To our knowledge, this is the first meta-analysis to compare the                previous research included low-income family members, dementia
+effectiveness of different types of interventions for cortisol changes from         caregivers, cancer survivors or cancer patients, while the stressed sam­
+pre- to post-intervention in a single statistical model. It is apparent from        ples in the current meta-analysis were comprised of caregivers, health­
+our analysis that there is no clear indication of one intervention being            care workers, and people who reported prolonged stress. The key
+more effective than another intervention when directly compared, per                difference being the current meta-analysis did not include anyone with a
+se. However, we can conclude that mindfulness and meditation and                    diagnosed somatic or mental illness. These differential findings are
+relaxation were the only statistically significant effective interventions          difficult to reconcile and highlight the need for more careful consider­
+and yielded the largest effect sizes. It is worth noting that mindfulness,          ation of how samples are classified as stress risk versus no stress as this
+meditation and relaxation studies also represent the largest study groups           may not be a useful arbitrary distinction. It is likely there is a large
+and generally were longer interventions, therefore, we cannot rule out              amount of variability within and across groupings and samples. Future
+the possibility that as the number of studies increase, that these con­             research ought to consider this issue further.
+clusions may need to change. Nevertheless, the question remains as to                   The current meta-analysis also found stronger evidence for inter­
+what is the underlying driver of these differential findings? Is it the             vention effectiveness when studies utilised the cortisol awakening
+intervention content, length, delivery, or sample size that is driving the          response compared to a diurnal cortisol measure. The smaller effects for
+observed effects. The current findings provide further evidence for the             diurnal cortisol measures highlight potential divergence in the sensi­
+effectiveness of mindfulness and meditation-based interventions. For                tivity of different diurnal cortisol indices to training effects. The diurnal
+example, a recent meta-analysis found that mindfulness-based in­                    cortisol measures were still significantly influenced by interventions,
+terventions had beneficial effects on cortisol in healthy adults but also           although the effects being smaller could be due to one of many factors
+recognised the heterogeneity in delivery of studies and what is the true            such as the varied and inconsistent quantification of diurnal cortisol
+driver of the effect (Sanada et al., 2016). These congruent findings open           utilised, differences in the number and timing of daily samples across the
+opportunities to understand the extent to which third wave in­                      day as well as variation in daily lifestyle factors. Whereas cortisol levels
+terventions that include mindfulness, such as Acceptance Commitment                 measured after awakening may be less confounded by the diverse in­
+Therapy, could influence cortisol levels (Prudenzi et al., 2021). Further           fluences of the day (e.g., food intake, exercise), and thus are less ‘noisy’
+research is needed to understand the nuanced effects of different                   measures (Engert et al., 2023). It could be said that if studies were better
+interventions.                                                                      controlled and quality checked, different effects may emerge. Although,
+    Contrary to expectations, the results of this meta-analysis suggest             when conducting further analysis we did not find any significant dif­
+that stress management interventions were more effective when                       ference in intervention effectiveness based on study quality, nor a
+compared to active controls, as opposed to passive controls. There are              relationship between study quality and type of cortisol measurement.
+several possible explanations for this pattern of results. One possibility is           Two quality assessment tools were used, the RoB2 and a cortisol
+that the studies with active control conditions were of higher quality and          quality assessment tool (Laufer et al., 2018; Sterne et al., 2019).
+this was reflected in enhanced intervention delivery and fidelity leading           Determining the quality of the cortisol measurements in the included
+to improved outcomes. Of course, the converse may also be true, the                 studies was imperative to consider because the methods of cortisol
+studies with passive control conditions may have had inferior inter­                collection are likely to impact study findings of intervention effective­
+vention delivery and fidelity. This finding is somewhat surprising when             ness (Adam et al., 2017). It is apparent from the study quality assess­
+considering previous meta-analyses found studies with inactive controls             ments that studies lack true consideration of state covariates such as
+had larger effect sizes than active (Witarto et al., 2022) and larger               time of day, psychotropic medication, oral contraceptives and somatic
+magnitude of effects specific to mindfulness interventions were when                disease and there is room for improvement in this area especially
+compared to passive controls, with smaller, yet still significant effects           considering these factors greatly influence cortisol measurement
+when compared to some active controls (Goldberg et al., 2022). None­                (Stalder et al., 2016). We found studies with the poorest study quality,
+theless, it is noteworthy that only with an appropriate active control              and greatest risk of bias, to have the smallest effect sizes and these main
+group can we attribute differential improvements to the potency of the              effects were not significant suggesting that poorer controlled studies fail
+stress management intervention and it is a more rigorous test of inter­             to determine the true effectiveness of stress management interventions.
+vention efficacy as to whether these interventions should be considered             However, there were no significant differences between categories of
+for stress reduction. For example, if an active control group receives an           study quality or risk of bias groups; this could be attributed partially to
+evidence-based intervention, then we can be more confident that the                 the heterogeneity of the sampling procedures across the included
+change in cortisol levels seen in the stress management intervention                studies. Nevertheless, the current findings highlight the importance for
+group is due to the specific components of that intervention, rather than           researchers in this area to ensure that their intervention studies are
+simply the fact that participants were receiving any intervention at all.           designed to be of the highest quality in order to robustly and accurately
+Additionally, unless the design of the study is a double-blind design, the          test the effectiveness of their interventions.
+true effectiveness of an intervention cannot be concluded (Boot et al.,                 There are inevitable shortcomings to any research including the
+2013). Future research should use appropriate active control groups and             current meta-analysis. First, due to the heterogeneity of the included
+double-blind designs to more accurately assess the effectiveness of stress          participant samples, psychological interventions and cortisol measure­
+management interventions.                                                           ment procedures; there was a great variety in frequency, timings, pro­
+    The meta-analysis also found interventions to be more effective in              cedures and measures of cortisol which may have caused further
+“no stress” risk samples than in “stress risk” samples; contrary to pre­            confounding of the true effectiveness of the included interventions.
+vious research only yielding significant effects for stress risk samples,           Second, we recognise the small number of hair cortisol studies available
+with no significant effects in non-stressed samples, when considering               in the current meta-analysis which prevented us from comparing
+blood cortisol (Koncz et al., 2021). However, the lack of statistical power         effectiveness of the interventions against studies that utilised blood and
+in previous research meant that direct comparisons between stressed                 saliva samples. The studies utilising hair cortisol are more recent pub­
+and non-stressed groups could not be conducted. The current study was               lications, possibly represent better controlled studies and it is hoped that
+able to conduct analyses to directly compare stress and no stress risk              further research continues to utilise this measurement parameter in the
+groups, finding no statistically significant differences in intervention            future. Third, when categorising the stress management interventions it
+
+                                                                                8
+O. Rogerson et al.                                                                                                                             Psychoneuroendocrinology 159 (2024) 106415
+
+
+is inevitably vulnerable to a degree of subjectivity therefore it may be                              results of a randomized controlled study. Explor. (N. Y., N. Y. ) 16 (3), 189–198.
+                                                                                                      https://doi.org/10.1016/j.explore.2019.10.006.
+that others may consider the interventions to reflect different inter­
+                                                                                                  Bowden, D., Gaudry, C., An, S.C., Gruzelier, J., 2012. A comparative randomised
+vention mechanisms. However, we ensured a second screener indepen­                                    controlled trial of the effects of brain wave vibration training, iyengar yoga, and
+dently categorised a proportion of the interventions and reached                                      mindfulness on mood, well-being, and salivary cortisol. Evid. -Based Complement.
+consensus with the first reviewer prior to categorisation. Lastly, the                                Altern. Med.: ECAM 2012, 234713. https://doi.org/10.1155/2012/234713.
+                                                                                                  Brinkmann, A.E., Press, S.A., Helmert, E., Hautzinger, M., Khazan, I., Vagedes, J., 2020.
+scope of the review focussed exclusively on healthy participants which                                Comparing effectiveness of HRV-biofeedback and mindfulness for workplace stress
+limits our conclusions to a degree. Future research is needed to confirm                              reduction: a randomized controlled trial. Appl. Psychophysiol. Biofeedback 45 (4),
+these findings and to identify the most effective interventions for                                   307–322. https://doi.org/10.1007/s10484-020-09477-w.
+                                                                                                  Bunea, I.M., Szentágotai-Tătar, A., Miu, A.C., 2017. Early-life adversity and cortisol
+reducing cortisol levels stratified by different populations.                                         response to social stress: a meta-analysis. Article 12 Transl. Psychiatry 7 (12).
+    Overall, the current systematic review and meta-analysis found a                                  https://doi.org/10.1038/s41398-017-0032-3.
+positive effect of stress management interventions on cortisol, with                              Chida, Y., Steptoe, A., 2009. Cortisol awakening response and psychosocial factors: a
+                                                                                                      systematic review and meta-analysis. Biol. Psychol. 80 (3), 265–278. https://doi.
+robust conclusions for blood and saliva cortisol. Interventions were                                  org/10.1016/j.biopsycho.2008.10.004.
+more effective when compared to active control groups than passive                                Christopher, M.S., Hunsinger, M., Goerling, L.R.J., Bowen, S., Rogers, B.S., Gross, C.R.,
+control groups and more effective at changing the cortisol awakening                                  Dapolonia, E., Pruessner, J.C., 2018. Mindfulness-based resilience training to reduce
+                                                                                                      health risk, stress reactivity, and aggression among law enforcement officers: a
+response measures compared to diurnal cortisol measures. There was no                                 feasibility and preliminary efficacy trial. Psychiatry Res. 264, 104–115. https://doi.
+significant difference in the effectiveness of interventions based on the                             org/10.1016/j.psychres.2018.03.059.
+type of cortisol measurement (blood, saliva, or hair) nor for the length of                       Chrousos, G.P., Gold, P.W., 1992. The concepts of stress and stress system disorders.
+                                                                                                      Overv. Phys. Behav. Homeost. JAMA 267 (9), 1244–1252.
+the intervention. Mindfulness and meditation and relaxation in­
+                                                                                                  Cohen, J., 2013. Statistical Power Analysis for the Behavioral Sciences. Academic Press.
+terventions were found to be most effective yielding the largest effect                           Danucalov, M.A.D., Kozasa, E.H., Ribas, K.T., Galduróz, J.C.F., Garcia, M.C., Verreschi, I.
+sizes, while mind body therapies and talking therapies were shown to                                  T.N., Oliveira, K.C., Romani De Oliveira, L., Leite, J.R., 2013. A yoga and compassion
+have smaller and non-significant effect sizes. The current findings                                   meditation program reduces stress in familial caregivers of alzheimer’s disease
+                                                                                                      patients. Evid. -Based Complement. Altern. Med. 2013, 1–8. https://doi.org/
+confirm that stress management interventions can positively influence                                 10.1155/2013/513149.
+cortisol levels. Future research should investigate the longer term im­                           Domes, G., Stächele, T., von Dawans, B., Heinrichs, M., 2019. Effects of internet-based
+plications for health and health outcomes.                                                            stress management on acute cortisol stress reactivity: preliminary evidence using the
+                                                                                                      trier social stress test for groups (TSST-G). Psychoneuroendocrinology 105, 117–122.
+                                                                                                      https://doi.org/10.1016/j.psyneuen.2018.12.001.
+Declaration of Competing Interest                                                                 Duval, S., Tweedie, R., 2000. Trim and fill: a simple funnel-plot-based method of testing
+                                                                                                      and adjusting for publication bias in meta-analysis. Biometrics 56 (2), 455–463.
+                                                                                                  Egger, M., Davey Smith, G., Schneider, M., Minder, C., 1997. Bias in meta-analysis
+    The authors have no declaration of interests to declare.                                          detected by a simple, graphical test. BMJ: Br. Med. J. 315 (7109), 629–634.
+                                                                                                  Engert, V., Hoehne, K., Singer, T., 2023. Specific reduction in the cortisol awakening
+                                                                                                      response after socio-affective mental training. Mindfulness 14 (3), 681–694. https://
+Acknowledgements                                                                                      doi.org/10.1007/s12671-023-02074-y.
+                                                                                                  Epel, E.S., Crosswell, A.D., Mayer, S.E., Prather, A.A., Slavich, G.M., Puterman, E.,
+   Research completed as partial fulfilment of first authors PhD funded                               Mendes, W.B., 2018. More than a feeling: a unified view of stress measurement for
+                                                                                                      population science. Front. Neuroendocrinol. 49, 146–169. https://doi.org/10.1016/
+by the Economic and Social Research Council (Grant number: ES/                                        j.yfrne.2018.03.001.
+P000745/1).                                                                                       Errazuriz, A., Schmidt, K., Undurraga, E.A., Medeiros, S., Baudrand, R., Cussen, D.,
+                                                                                                      Henriquez, M., Celhay, P., Figueroa, R.A., 2022. Effects of mindfulness-based stress
+                                                                                                      reduction on psychological distress in health workers: a three-arm parallel
+Appendix A. Supporting information                                                                    randomized controlled trial. J. Psychiatr. Res. 145, 284–293. https://doi.org/
+                                                                                                      10.1016/j.jpsychires.2020.11.011.
+   Supplementary data associated with this article can be found in the                            Fan, Y., Tang, Y.-Y., Posner, M.I., 2014. Cortisol level modulated by integrative
+                                                                                                      meditation in a dose-dependent fashion. Stress Health.: J. Int. Soc. Investig. Stress 30
+online version at doi:10.1016/j.psyneuen.2023.106415.                                                 (1), 65–70. https://doi.org/10.1002/smi.2497.
+                                                                                                  Feicht, T., Wittmann, M., Jose, G., Mock, A., von Hirschhausen, E., Esch, T., 2013.
+References                                                                                            Evaluation of a seven-week web-based happiness training to improve psychological
+                                                                                                      well-being, reduce stress, and enhance mindfulness and flourishing: a randomized
+                                                                                                      controlled occupational health study. Evid. -Based Complement. Altern. Med.: ECAM
+Adam, E.K., Kumari, M., 2009. Assessing salivary cortisol in large-scale, epidemiological
+                                                                                                      2013, 676953. https://doi.org/10.1155/2013/676953.
+    research. Psychoneuroendocrinology 34 (10), 1423–1436. https://doi.org/10.1016/
+                                                                                                  Fendel, J.C., Aeschbach, V.M., Schmidt, S., Göritz, A.S., 2021. The impact of a tailored
+    j.psyneuen.2009.06.011.
+                                                                                                      mindfulness-based program for resident physicians on distress and the quality of
+Adam, E.K., Quinn, M.E., Tavernier, R., McQuillan, M.T., Dahlke, K.A., Gilbert, K.E.,
+                                                                                                      care: a randomised controlled trial. J. Intern. Med. 290 (6), 1233–1248. https://doi.
+    2017. Diurnal cortisol slopes and mental and physical health outcomes: a systematic
+                                                                                                      org/10.1111/joim.13374.
+    review and meta-analysis. Psychoneuroendocrinology 83, 25–41. https://doi.org/
+                                                                                                  Fotiou, C., Vlastarakos, P.V., Bakoula, C., Papagaroufalis, K., Bakoyannis, G., Darviri, C.,
+    10.1016/j.psyneuen.2017.05.018.
+                                                                                                      Chrousos, G., 2016. Parental stress management using relaxation techniques in a
+Antoni, M.H., Moreno, P.I., Penedo, F.J., 2023. Stress management interventions to
+                                                                                                      neonatal intensive care unit: a randomised controlled trial. Intensive Crit. Care Nurs.
+    facilitate psychological and physiological adaptation and optimal health outcomes in
+                                                                                                      32, 20–28. https://doi.org/10.1016/j.iccn.2015.08.006.
+    cancer patients and survivors. Annu. Rev. Psychol. 74, 423–455. https://doi.org/
+                                                                                                  Goldberg, S.B., Riordan, K.M., Sun, S., Davidson, R.J., 2022. The Empirical status of
+    10.1146/annurev-psych-030122-124119.
+                                                                                                      mindfulness-based interventions: a systematic review of 44 meta-analyses of
+Benvenutti, M.J., Alves, E., da, S., Michael, S., Ding, D., Stamatakis, E., Edwards, K.M.,
+                                                                                                      randomized controlled trials. Perspect. Psychol. Sci.: A J. Assoc. Psychol. Sci. 17 (1),
+    2017. A single session of hatha yoga improves stress reactivity and recovery after an
+                                                                                                      108–130. https://doi.org/10.1177/1745691620968771.
+    acute psychological stress task – a counterbalanced, randomized-crossover trial in
+                                                                                                  Hamer, M., Steptoe, A., 2012. Cortisol responses to mental stress and incident
+    healthy individuals. Complement. Ther. Med. 35, 120–126. https://doi.org/10.101
+                                                                                                      hypertension in healthy men and women. J. Clin. Endocrinol. Metab. 97 (1), E29–34.
+    6/j.ctim.2017.10.009.
+                                                                                                      https://doi.org/10.1210/jc.2011-2132.
+Bittman, B.B., Berk, L.S., Felten, D.L., Westengard, J., Simonton, O.C., Pappas, J.,
+                                                                                                  Heim, C., Newport, D.J., Heit, S., Graham, Y.P., Wilcox, M., Bonsall, R., Miller, A.H.,
+    Ninehouser, M., 2001. Composite effects of group drumming music therapy on
+                                                                                                      Nemeroff, C.B., 2000. Pituitary-adrenal and autonomic responses to stress in women
+    modulation of neuroendocrine-immune parameters in normal subjects. Altern. Ther.
+                                                                                                      after sexual and physical abuse in childhood. JAMA 284 (5), 592–597. https://doi.
+    Health Med. 7 (1), 38–47.
+                                                                                                      org/10.1001/jama.284.5.592.
+Boot, W.R., Simons, D.J., Stothart, C., Stutts, C., 2013. The pervasive problem with
+                                                                                                  Howarth, E.J., O’Connor, D.B., Panagioti, M., Hodkinson, A., Wilding, S., Johnson, J.,
+    placebos in psychology: why active control groups are not sufficient to rule out
+                                                                                                      2020. Are stressful life events prospectively associated with increased suicidal
+    placebo effects. Perspect. Psychol. Sci.: A J. Assoc. Psychol. Sci. 8 (4), 445–454.
+                                                                                                      ideation and behaviour? A systematic review and meta-analysis. J. Affect. Disord.
+    https://doi.org/10.1177/1745691613491271.
+                                                                                                      266, 731–742. https://doi.org/10.1016/j.jad.2020.01.171.
+Borenstein, M., 2022. Comprehensive Meta-Analysis Software. Systematic Reviews in
+                                                                                                  Jensen, C.G., Vangkilde, S., Frokjaer, V., Hasselbalch, S.G., 2012. Mindfulness training
+    Health Research. John Wiley & Sons, Ltd, pp. 535–548. https://doi.org/10.1002/
+                                                                                                      affects attention—Or is it attentional effort. J. Exp. Psychol. Gen. 141 (1), 106–123.
+    9781119099369.ch27.
+                                                                                                      https://doi.org/10.1037/a0024931.
+Borenstein, M., Hedges, L., Rothstein, H., 2009. Introd. Meta-Anal.
+                                                                                                  Jensen, C.G., Lansner, J., Petersen, A., Vangkilde, S.A., Ringkøbing, S.P., Frokjaer, V.G.,
+Bottaccioli, A.G., Bottaccioli, F., Carosella, A., Cofini, V., Muzi, P., Bologna, M., 2020.
+                                                                                                      Adamsen, D., Knudsen, G.M., Denninger, J.W., Hasselbalch, S.G., 2015. Open and calm
+    Psychoneuroendocrinoimmunology-based meditation (PNEIMED) training reduces
+    salivary cortisol under basal and stressful conditions in healthy university students:
+
+
+                                                                                              9
+O. Rogerson et al.                                                                                                                                 Psychoneuroendocrinology 159 (2024) 106415
+
+     – a randomized controlled trial evaluating a public stress reduction program in                     Psychoneuroendocrinology 75, 183–191. https://doi.org/10.1016/j.
+     Denmark. BMC Public Health 15, 1245. https://doi.org/10.1186/s12889-015-2588-2.                     psyneuen.2016.10.019.
+Johansson, B., Uneståhl, L.-E., 2006. Stress reducing regulative effects of integrated               O’Connor, D.B., Gartland, N., O’Connor, R.C., 2020. Stress, cortisol and suicide risk. Int.
+     mental training with self-hypnosis on the secretion of dehydroepiandrosterone                       Rev. Neurobiol. 152, 101–130. https://doi.org/10.1016/bs.irn.2019.11.006.
+     sulfate (DHEA-S) and cortisol in plasma: a pilot study. Contemp. Hypn. 23 (3),                  O’Connor, D.B., Thayer, J.F., Vedhara, K., 2021. Stress and health: a review of
+     101–110. https://doi.org/10.1002/ch.314.                                                            psychobiological processes. Annu. Rev. Psychol. 72 (1), 663–688. https://doi.org/
+Khoury, B., Lecomte, T., Fortin, G., Masse, M., Therien, P., Bouchard, V., Chapleau, M.-                 10.1146/annurev-psych-062520-122331.
+     A., Paquin, K., Hofmann, S.G., 2013. Mindfulness-based therapy: a comprehensive                 Oken, B.S., Fonareva, I., Haas, M., Wahbeh, H., Lane, J.B., Zajdel, D., Amen, A., 2010.
+     meta-analysis. Clin. Psychol. Rev. 33 (6), 763–771. https://doi.org/10.1016/j.                      Pilot controlled trial of mindfulness meditation and education for dementia
+     cpr.2013.05.005.                                                                                    caregivers. J. Altern. Complement. Med. 16 (10), 1031–1038. https://doi.org/
+Koncz, A., Demetrovics, Z., Takacs, Z.K., 2021. Meditation interventions efficiently                     10.1089/acm.2009.0733.
+     reduce cortisol levels of at-risk samples: a meta-analysis. Health Psychol. Rev. 15 (1),        Prudenzi, A., Graham, C.D., Clancy, F., Hill, D., O’Driscoll, R., Day, F., O’Connor, D.B.,
+     56–84. https://doi.org/10.1080/17437199.2020.1760727.                                               2021. Group-based acceptance and commitment therapy interventions for improving
+Lai, H.-L., Li, Y.-M., 2011. The effect of music on biochemical markers and self-perceived               general distress and work-related distress in healthcare professionals: a systematic
+     stress among first-line nurses: a randomized controlled crossover trial. J. Adv. Nurs.              review and meta-analysis. J. Affect. Disord. 295, 192–202. https://doi.org/10.1016/
+     67 (11), 2414–2424. https://doi.org/10.1111/j.1365-2648.2011.05670.x.                               j.jad.2021.07.084.
+Laufer, S., Engel, S., Knaevelsrud, C., Schumacher, S., 2018. Cortisol and alpha-amylase             de Rooij, S.R., 2013. Blunted cardiovascular and cortisol reactivity to acute psychological
+     assessment in psychotherapeutic intervention studies: a systematic review. Neurosci.                stress: a summary of results from the Dutch Famine Birth Cohort Study. Int. J.
+     Biobehav. Rev. 95, 235–262. https://doi.org/10.1016/j.neubiorev.2018.09.023.                        Psychophysiol. 90 (1), 21–27. https://doi.org/10.1016/j.ijpsycho.2012.09.011.
+Liu, R.T., Miller, I., 2014. Life events and suicidal ideation and behavior: a systematic            Rosenkranz, M.A., Davidson, R.J., Maccoon, D.G., Sheridan, J.F., Kalin, N.H., Lutz, A.,
+     review. Clin. Psychol. Rev. 34 (3), 181–192. https://doi.org/10.1016/j.                             2013. A comparison of mindfulness-based stress reduction and an active control in
+     cpr.2014.01.006.                                                                                    modulation of neurogenic inflammation. Brain, Behav., Immun. 27 (1), 174–184.
+Lovallo, W.R. (2016). Stress and Health: Biological and Psychological Interactions. Thousand             https://doi.org/10.1016/j.bbi.2012.10.013.
+     Oaks, CA: SAGE. 3rd ed. https://books.google.co.uk/books?hl=e                                   Ruttle, P.L., Javaras, K.N., Klein, M.H., Armstrong, J.M., Burk, L.R., Essex, M.J., 2013.
+     n&lr=&id=G6GXBgAAQBAJ&oi=fnd&pg=PP1&ots=bYGW64ZI                                                    Concurrent and longitudinal associations between diurnal cortisol and body mass
+     sn&sig=H517zv0T1YNE2SsSM8uU3lNLcic&redir_esc=y#v=onepage&q&f=false.                                 index across adolescence. J. Adolesc. Health 52 (6), 731–737. https://doi.org/
+Lupien, S.J., McEwen, B.S., Gunnar, M.R., Heim, C., 2009. Effects of stress throughout                   10.1016/j.jadohealth.2012.11.013.
+     the lifespan on the brain, behaviour and cognition. Nat. Rev. Neurosci., 10(6), Artic.          Saban, K.L., Collins, E.G., Mathews, H.L., Bryant, F.B., Tell, D., Gonzalez, B.,
+     6. https://doi.org/10.1038/nrn2639.                                                                 Bhoopalam, S., Chroniak, C.P., Janusek, L.W., 2022. Impact of a mindfulness-based
+MacDonald, L.A., Minahan, C.L., 2018. Mindfulness training attenuates the increase in                    stress reduction program on psychological well-being, cortisol, and inflammation in
+     salivary cortisol concentration associated with competition in highly trained                       women veterans. J. Gen. Intern. Med. 37 (Suppl 3), 751–761. https://doi.org/
+     wheelchair-basketball players. J. Sports Sci. 36 (4), 378–383. https://doi.org/                     10.1007/s11606-022-07584-4.
+     10.1080/02640414.2017.1308001.                                                                  Sanada, K., Montero-Marin, J., Alda Díez, M., Salas-Valero, M., Pérez-Yus, M.C.,
+MacLean, C.R.K., Walton, K.G., Wenneberg, S.R., Levitsky, D.K., Mandarino, J.P.,                         Morillo, H., Demarzo, M.M.P., García-Toro, M., García-Campayo, J., 2016. Effects of
+     Waziri, R., Hillis, S.L., Schneider, R.H., 1997. Effects of the transcendental                      mindfulness-based interventions on salivary cortisol in healthy adults: a meta-
+     meditation program on adaptive mechanisms: changes in hormone levels and                            analytical review. Front. Physiol. 7, 471. https://doi.org/10.3389/
+     responses to stress after 4 months of practice. Psychoneuroendocrinology 22 (4),                    fphys.2016.00471.
+     277–295. https://doi.org/10.1016/S0306-4530(97)00003-6.                                         Sapolsky, R.M., Romero, L.M., Munck, A.U., 2000. How do glucocorticoids influence
+Matthews, K., Schwartz, J., Cohen, S., Seeman, T., 2006. Diurnal cortisol decline is                     stress responses? Integrating permissive, suppressive, stimulatory, and preparative
+     related to coronary calcification: CARDIA study. Psychosom. Med. 68 (5), 657–661.                   actions. Endocr. Rev. 21 (1), 55–89. https://doi.org/10.1210/edrv.21.1.0389.
+     https://doi.org/10.1097/01.psy.0000244071.42939.0e.                                             Stalder, T., Kirschbaum, C., Kudielka, B.M., Adam, E.K., Pruessner, J.C., Wüst, S.,
+McEwen, B.S., 1998. Protective and damaging effects of stress mediators. N. Engl. J. Med.                Dockray, S., Smyth, N., Evans, P., Hellhammer, D.H., Miller, R., Wetherell, M.A.,
+     338 (3), 171–179. https://doi.org/10.1056/NEJM199801153380307.                                      Lupien, S.J., Clow, A., 2016. Assessment of the cortisol awakening response: Expert
+McEwen, B.S., Rasgon, N.L., 2018. The brain and body on stress: Allostatic load and                      consensus guidelines. Psychoneuroendocrinology 63, 414–432. https://doi.org/
+     mechanisms for depression and dementia. In Depression as a systemic illness. Oxford                 10.1016/j.psyneuen.2015.10.010.
+     University Press, pp. 14–36.                                                                    Sterne, J.A.C., Savović, J., Page, M.J., Elbers, R.G., Blencowe, N.S., Boutron, I., Cates, C.
+Michie, S., Abraham, C., Whittington, C., McAteer, J., Gupta, S., 2009. Effective                        J., Cheng, H.-Y., Corbett, M.S., Eldridge, S.M., Emberson, J.R., Hernán, M.A.,
+     techniques in healthy eating and physical activity interventions: a meta-regression.                Hopewell, S., Hróbjartsson, A., Junqueira, D.R., Jüni, P., Kirkham, J.J., Lasserson, T.,
+     Health Psychol. 28 (6), 690–701. https://doi.org/10.1037/a0016136.                                  Li, T., Higgins, J.P.T., 2019a. RoB 2: a revised tool for assessing risk of bias in
+Nyklíček, I., Mommersteeg, P.M.C., Van Beugen, S., Ramakers, C., & Van Boxtel, G.J.                     randomised trials. BMJ (Clin. Res. Ed. ) 366, l4898. https://doi.org/10.1136/bmj.
+     (2013). Mindfulness-based stress reduction and physiological activity during acute                  l4898.
+     stress: A randomized controlled trial. Health Psychology: Official Journal of the               Tsiouli, E., Pavlopoulos, V., Alexopoulos, E.C., Chrousos, G., Darviri, C., 2014. Short-
+     Division of Health Psychology, American Psychological Association, 32(10),                          term impact of a stress management and health promotion program on perceived
+     1110–1113. https://doi.org/10.1037/a0032200.                                                        stress, parental stress, health locus of control, and cortisol levels in parents of
+O’Connor, D.B., Ferguson, E., Green, J.A., O’Carroll, R.E., O’Connor, R.C., 2016. Cortisol               children and adolescents with diabetes type 1: a pilot randomized controlled trial.
+     levels and suicidal behavior: a meta-analysis. Psychoneuroendocrinology 63,                         Explor. (N. Y., N. Y. ) 10 (2), 88–98. https://doi.org/10.1016/j.explore.2013.12.004.
+     370–379. https://doi.org/10.1016/j.psyneuen.2015.10.011.                                        Witarto, B.S., Visuddho, V., Witarto, A.P., Bestari, D., Sawitri, B., Melapi, T.A.S.,
+O’Connor, D.B., Green, J.A., Ferguson, E., O’Carroll, R.E., O’Connor, R.C., 2017. Cortisol               Wungu, C.D.K., 2022. Effectiveness of online mindfulness-based interventions in
+     reactivity and suicidal behavior: Investigating the role of hypothalamic-pituitary-                 improving mental health during the COVID-19 pandemic: a systematic review and
+     adrenal axis responses to stress in suicide attempters and ideators.                                meta-analysis of randomized controlled trials. PloS One 17 (9), e0274177. https://
+                                                                                                         doi.org/10.1371/journal.pone.0274177.
+
+
+
+
+                                                                                                10
+

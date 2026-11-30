@@ -1,0 +1,919 @@
+SOURCE: vogel-et-al-socio-economic-conditions-for-satisfying-human-needs-2021
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+                               Global Environmental Change 69 (2021) 102287
+                                  Contents lists available at ScienceDirect
+
+                       Global Environmental Change
+
+                     journal homepage: www.elsevier.com/locate/gloenvcha
+
+Socio-economic conditions for satisfying human needs at low energy use:
+An international analysis of social provisioning
+
+Jefim Vogel a,*, Julia K. Steinberger b,a, Daniel W. O’Neill a, William F. Lamb c,a,
+Jaya Krishnakumar d
+
+a Sustainability Research Institute, School of Earth and Environment, University of Leeds, UK
+b Institute of Geography and Sustainability, Faculty of Geosciences and Environment, University of Lausanne, Switzerland
+c Mercator Research Institute on Global Commons and Climate Change, Berlin, Germany
+d Institute of Economics and Econometrics, Geneva School of Economics and Management, University of Geneva, Switzerland
+
+ARTICLE INFO         ABSTRACT
+
+Keywords:            Meeting human needs at sustainable levels of energy use is fundamental for avoiding catastrophic climate change
+Sustainability       and securing the well-being of all people. In the current political-economic regime, no country does so. Here, we
+Well-being           assess which socio-economic conditions might enable societies to satisfy human needs at low energy use, to
+Human needs          reconcile human well-being with climate mitigation.
+Energy use
+Social provisioning     Using a novel analytical framework alongside a novel multivariate regression-based moderation approach and
+Human development    data for 106 countries, we analyse how the relationship between energy use and six dimensions of human need
+                     satisfaction varies with a wide range of socio-economic factors relevant to the provisioning of goods and services
+                     (’provisioning factors’). We find that factors such as public service quality, income equality, democracy, and
+                     electricity access are associated with higher need satisfaction and lower energy requirements (‘beneficial
+                     provisioning factors’). Conversely, extractivism and economic growth beyond moderate levels of affluence are
+                     associated with lower need satisfaction and greater energy requirements (‘detrimental provisioning factors’). Our
+                     results suggest that improving beneficial provisioning factors and abandoning detrimental ones could enable
+                     countries to provide sufficient need satisfaction at much lower, ecologically sustainable levels of energy use.
+
+                        However, as key pillars of the required changes in provisioning run contrary to the dominant political-
+                     economic regime, a broader transformation of the economic system may be required to prioritise, and orga­
+                     nise provisioning for, the satisfaction of human needs at low energy use.
+
+1. Introduction                                                             and what configurations of these factors might enable societies to meet
+                                                                            human needs within sustainable levels of energy use.
+    Limiting global warming to 1.5 ◦C without relying on negative
+emissions technologies requires not only rapid decarbonisation of global        While these questions are poorly understood and empirically
+energy systems but also deep reductions in global energy use (Grubler       understudied (Brand Correa and Steinberger, 2017; Lamb and Stein­
+et al., 2018; IPCC, 2018). At the same time, billions of people around the  berger, 2017; O’Neill et al., 2018; Roberts et al., 2020), the corner pieces
+globe are still deprived of basic needs, and current routes to sufficient   of the research puzzle are largely in place. We roughly know the
+need satisfaction all seem to involve highly unsustainable levels of        maximum level of final energy use (~27 GJ/cap) that can be globally
+resource use (O’Neill et al., 2018). The way societies design their         rendered ecologically ‘sustainable’ (compatible with avoiding 1.5 ◦C of
+economies thus seems misaligned with the twin goals of meeting ev­          global warming without relying on negative emissions technologies)
+eryone’s needs and remaining within planetary boundaries (O’Neill           with deep transformations of energy systems (Grubler et al., 2018; IPCC,
+et al., 2018; Raworth, 2017). This study addresses this issue by empir­     2018). We understand what defines and characterises human needs, and
+ically assessing how the relationship between energy use and need           what levels of which goods, services and conditions generally satisfy
+satisfaction varies with the configurations of key socio-economic factors,  these needs (Doyal and Gough, 1991; Max-Neef, 1991; Millward-
+                                                                            Hopkins et al., 2020; Rao and Min, 2018a).
+
+  * Corresponding author.
+     E-mail address: jefim@posteo.de (J. Vogel).
+
+https://doi.org/10.1016/j.gloenvcha.2021.102287
+Received 26 July 2020; Received in revised form 27 April 2021; Accepted 7 May 2021
+Available online 29 June 2021
+0959-3780/© 2021 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+J. Vogel et al.                                                                 Global Environmental Change 69 (2021) 102287
+
+    We also know the basic characteristics of the cross-country rela­           countries. Furthermore, Lamb et al. (2014) explore the cross-country
+tionship between energy use and a wide range of needs satisfaction in­          relationship between life expectancy and carbon emissions in light of
+dicators, including life expectancy, mortality, nourishment, education,         socio-economic drivers of emissions, but do not quantitatively assess
+and access to sanitation and drinking water (Burke, 2020; Lambert et al.,       how life expectancy is related to carbon emissions nor to socio-economic
+2014; Mazur and Rosa, 1974; Rao et al., 2014; Steinberger and Roberts,          emissions drivers. Quantitative empirical cross-country analyses of the
+2010). While at low levels of energy use, these need satisfaction in­           issue thus remain entirely absent.
+dicators strongly improve with increasing energy use, they generally
+saturate at internationally moderate levels of energy use (ibid.). Beyond           We address these research gaps by making three contributions. First,
+that saturation level, need satisfaction improvements with additional           we develop a novel analytical approach for empirically assessing the role
+energy use quickly diminish, reflecting the satiability of needs (Doyal         of socio-economic factors as intermediaries moderating the relationship
+and Gough, 1991).                                                               between energy use (as a means) and need satisfaction (as an end), thus
+                                                                                analytically separating means, ends and intermediaries (Fig. 1). For this
+    How much energy use is required to provide sufficient need satis­           purpose, we adapt and operationalise a novel analytical framework
+faction is only scarcely researched, and the few existing estimates are         proposed by O’Neill et al. (2018) which centres on provisioning systems
+broadly scattered (Rao et al., 2019). Empirical cross-national estimates        as intermediaries between biophysical resource use and human well-
+include 25–40 GJ/cap primary energy use for life expectancy and lit­            being (Fig. 1A). Second, we apply this approach and framework for
+eracy (Steinberger and Roberts, 2010), or 22–58 GJ/cap final energy use         the first time, using data for 19 indicators and 106 countries to empir­
+for life expectancy and composite basic needs access (Lamb and Rao,             ically analyse how the relationships between energy use and six di­
+2015). Empirically-driven bottom-up model studies estimate the final            mensions of human need satisfaction vary with a range of political,
+energy footprints of sufficient need satisfaction in India, South Africa        economic, geographic and infrastructural ‘provisioning factors’
+and Brazil to range between 12 and 25 GJ/cap (Rao et al., 2019), based          (Fig. 1B). Third, we assess which socio-economic conditions (i.e. which
+on Rao and Min’s (2018a) definition of ‘Decent Living Standards’ that           configurations of provisioning factors) might enable countries to pro­
+meet human needs. Global bottom-up modelling studies involving                  vide sufficient need satisfaction within sustainable levels of energy use.
+stronger assumptions of technological efficiency and equity, respec­            Specifically, we address the following research questions:
+tively, suggest that by 2050, Decent Living Standards could be inter­
+nationally provided with 27 GJ/cap (Grubler et al., 2018) or even just          1) What levels of energy use are associated with sufficient need satis­
+13–18 GJ/cap final energy use (Millward-Hopkins et al., 2020).                      faction in the current international provisioning regime?
+Together, these studies demonstrate that meeting everyone’s needs at
+sustainable levels of energy use is theoretically feasible with known           2) How does the relationship between energy use and human need
+technology.                                                                         satisfaction vary with the configurations of different provisioning
+                                                                                    factors?
+    What remains poorly understood, however, is how the relationship
+between human need satisfaction and energy use (or biophysical                  3) Which configurations of provisioning factors are associated with
+resource use) varies with different socio-economic factors (Lamb and                socio-ecologically beneficial performance (higher achievements in, and
+Steinberger, 2017; O’Neill et al., 2018; Steinberger et al., 2020). A small         lower energy requirements of, human need satisfaction), and which
+number of studies offer initial insights. The environmental efficiency of           ones are associated with socio-ecologically detrimental performance
+life satisfaction, presented as a measure of sustainability, follows an             (lower achievements in, and greater energy requirements of, need
+inverted-U-shape with Gross Domestic Product (GDP), increases with                  satisfaction)?
+trust, and decreases with income inequality (Knight and Rosa, 2011).
+The carbon or environmental intensities of life expectancy, understood          4) To what extent could countries with beneficial configurations of key
+as measures of unsustainability, increase with income inequality (Jor­              provisioning factors achieve sufficient need satisfaction within sus­
+genson, 2015), urbanisation (McGee et al., 2017) and world society                  tainable levels of energy use?
+integration (Givens, 2017). They furthermore follow a U-shape with
+GDP internationally (Dietz et al., 2012), though increasing with GDP in             The remainder of this article is structured as follows. We introduce
+all regions but Africa (Jorgenson, 2014; Jorgenson and Givens, 2015),           our analytical framework and outline our analytical approach in Section
+and show asymmetric relationships with economic growth and recession            2. We describe our variables and data in Section 3, and detail our
+in ‘developed’ vs. ‘less developed’ countries (Greiner and McGee, 2020).        methods in Section 4. We present the results of our analysis in Section 5,
+Their associations with uneven trade integration and exchange vary              and discuss them in Section 6. We summarise and conclude our analysis
+with levels of development (Givens, 2018). Democracy is not signifi­            in Section 7.
+cantly correlated with the environmental efficiency of life satisfaction
+(Knight and Rosa, 2011) nor with the energy intensity of life expectancy        2. Analytical framework and approach
+(Mayer, 2017). All of these studies either combine need satisfaction
+outcomes from societal activity and biophysical means to societal activity          Building on the work of O’Neill et al. (2018), our analytical frame­
+into a ratio metric, or analyse residuals from their regression. Hence,         work (Fig. 1A) conceptualises the provisioning of human needs satis­
+they do not specify how these socio-economic factors interact with the          faction in an Ends–Means spectrum (Daly, 1973). Our framework
+highly non-linear relationship between need satisfaction and biophysical        considers energy use as a means, and need satisfaction as an end, with
+resource use, or with the ability of countries to reach targets simulta­        provisioning factors as intermediaries that moderate the relationship
+neously for need satisfaction and energy (or resource) use.                     between means and ends. We thus operationalise O’Neill et al.’s (2018)
+                                                                                framework by reducing the sphere of biophysical resource use to energy
+    The socio-economic conditions for satisfying human needs at low             use (for analytical focus), and reducing the sphere of human well-being
+energy use have been highlighted as crucial areas of research (Brand            to human need satisfaction (for analytical coherence). Our operation­
+Correa and Steinberger, 2017; Lamb and Steinberger, 2017; O’Neill               alisation of human need satisfaction follows Doyal and Gough’s (1991)
+et al., 2018; Roberts et al., 2020), but remain virtually unstudied. While      Theory of Human Need, reflecting a eudaimonic understanding of well-
+the theoretical understanding of this issue has seen important advances         being as enabled by the satisfaction of human needs, which can be
+(Bohnenberger, 2020; Hickel, 2020; Stratford, 2020; Stratford and               evaluated based on objective measures (Brand Correa and Steinberger,
+O’Neill, 2020; Gough, 2017; Kallis et al., 2020; Parrique, 2019),               2017; Lamb and Steinberger, 2017).
+empirical studies are almost entirely absent. Lamb (2016a, 2016b)
+qualitatively discusses socio-economic factors in enabling low-energy               The main advancement of our framework consists in operationalising
+(or low-carbon) development, but only for a small number of                     the concept of provisioning systems (Brand Correa and Steinberger,
+                                                                                2017; Fanning et al., 2020; Lamb and Steinberger, 2017; O’Neill et al.,
+                                                                                2018) by introducing the concept of ‘provisioning factors’.
+
+                                                                             2
+J. Vogel et al.                                                                  Global Environmental Change 69 (2021) 102287
+
+Fig. 1. (A) Analytical framework for the provisioning of human need satisfaction. Building on the framework by O’Neill et al. (2018), our framework conceptualises
+provisioning factors as intermediaries that moderate the relationship between energy use and need satisfaction. (B) Qualitative depiction of our analysis. We assess
+how the relationship between energy use and need satisfaction (B.1) varies with different provisioning factors (B.2, B.3), and which provisioning factors are
+associated with socio-ecologically beneficial performance (higher achievements in, and lower energy requirements of, need satisfaction; B.2) or socio-ecologically
+detrimental performance (lower achievements in, and greater energy requirements of, need satisfaction; B.3).
+
+    Provisioning factors comprise all factors that characterise any element      multivariate regression analysis (Section 4.3). While these are established
+realising, or any aspect influencing, the provisioning of goods and ser­         statistical techniques, the way we apply them to our analytical frame­
+vices. This includes economic, political, institutional, infrastructural,        work and research questions is novel. Our approach allows us to
+geographic, technical, cultural and historical characteristics of provi­         coherently assess and compare the interactions of a broad range of
+sioning systems (or the provisioning process), spanning the spheres of           provisioning factors, not just with need satisfaction or its ratio with
+extraction, production, distribution, consumption and disposal. In other         energy use, but with the relationship between need satisfaction and en­
+words, provisioning factors encompass all factors that affect how energy         ergy use, across the international spectrum.
+and resources are used to meet human needs (and other ends). For
+example, it matters whether provisioning caters to consumers with equal              The variables assessed in our analytic framework (listed in Fig. 1A
+or unequal purchasing power, whether it occurs in an urban or rural              and detailed in Tables 1 and 2) capture key dimensions of human need,
+context, in a growing or shrinking economy, whether electricity is               key categories of provisioning (state provision, political economy,
+available, and what transport infrastructure is in place. Provisioning           physical infrastructure and geography) as well as total final energy use.
+factors are intermediaries that moderate the relationship between en­            Based on our understanding of human need theory (Doyal and Gough,
+ergy use and need satisfaction. Whereas provisioning systems are broad           1991; Max-Neef, 1991) and provisioning systems (Brand Correa and
+conceptual constructs that are difficult to measure, provisioning factors        Steinberger, 2017; Gough, 2019; O’Neill et al., 2018; Fanning et al.,
+are tangible and measureable, and as such operational: provisioning              2020), we analyse electricity access, democratic quality and income
+factors characterise provisioning systems (or the provisioning process).         equality as provisioning factors (intermediaries) rather than as in­
+                                                                                 dicators of human need satisfaction (outcomes).
+    While interactions between energy use, provisioning factors and
+social outcomes may in principle go in all directions (Fanning et al.,           3. Data
+2020; O’Neill et al., 2018), our focus here is on the role of provisioning
+factors for countries’ socio-ecological performance, i.e. their achievements     3.1. Variables and data sources
+in, and energy requirements of, human need satisfaction (Fig. 1A). We
+use regression-based moderation analysis (Section 4.2) to assess how the             We operationalise energy use in terms of total final energy use per
+relationship between energy use and need satisfaction varies with                capita, need satisfaction in terms of six key dimensions of human need
+different provisioning factors, and subsequently model that relationship         (Table 1), and provisioning factors in terms of 12 diverse political,
+for different configurations of each provisioning factor (Fig. 1B). We           economic, geographic, and infrastructural factors (Table 2). Due to
+further estimate how multiple provisioning factors jointly interact with         limited data availability, the assessed variables provide only a partial
+the relationship between need satisfaction and energy use, using                 operationalisation of each of the three analytic domains, and are
+
+                                                                              3
+J. Vogel et al.                                                                                            Global Environmental Change 69 (2021) 102287
+
+Table 1                                                                                Table 2
+Human need satisfaction variables used in the analysis.                                Provisioning factor variables used in the analysis.
+
+Variable name Description and [units]                  Sufficiency  Indicator          Variable name       Description and [units]            Trans-       Indicator
+                                                       threshold    source                                                                    formation    source
+                                                                                                                                              applied      WB WDI
+Healthy life     Average healthy life expectancy       65 years     IHME GBD                                                                               2017
+  expectancy     at birth [years]                      95%                             Electricity access  Percentage of population with      Saturation   WB WDI
+                 Percentage of population                           WB WDI             Access to clean     access to electricity [%]          Saturation   2017
+Sufficient       meeting dietary energy                95%          2020                                   Percentage of population with      Identity     WB WDI
+  nourishment    requirements [%], calculated as       95%                               fuels             access to non-solid fuels [%]      Identity     2017
+                 the reverse of Prevalence of          score of 75  WB WDI             Trade &             Quality of trade and transport-    Identity
+Drinking water   undernoursihment, rescaled onto a     95%          2017                                   related infrastructure [score],                 WB WDI
+  access         scale from 0 to 100%                                                    transport         component of the Logistics         Identity     2017
+                 Percentage of population with                      WB WDI               infrastructure    performance index                               WB WGI
+Safe sanitation  access to improved water source                    2017               Urban               Percentage of population           Saturation
+  access         [%]                                                                     population        living in urban areas [%]                       WB WDI
+                 Percentage of population with                      UNDP               Public service      Quality of public services, civil  Saturation   2017
+Basic            access to improved sanitation                      HDR                  quality           service, and policy                Identity
+  education      facilities [%]                                     WB WDI                                 implementation [score],                         WB WGI
+                 Education index [score]                            2020               Public health       calculated as Government           Logarithmic
+Minimum                                                                                  coverage          effectiveness, rescaled onto a     Logarithmic  SWIID
+  income         Absence of income shortfall                                                               scale from 1 to 6                  Identity
+                 below $3.20/day [%], calculated                                       Democratic          Percentage of total health                      WB WDI
+                 as the reverse of the Poverty gap at                                    quality           expenditure covered by                          2017
+                 $3.20 a day (2011 PPP)                                                                    government, non-
+                                                                                       Income equality     governmental organisations,                     WB WDI
+Saturation transformations are applied to all need satisfaction variables (see                             and social health insurance                     2017
+Supplementary Materials Section C.4.2). Indicator sources are: the Global              Economic            funds [%]                                       WB WDI
+Burden of Disease Study (IHME GBD; Institute for Health Metrics and Evalua­              growth            Ability to participate in                       2017
+tion, 2017), the World Development Indicators (WB WDI; World Bank, 2017,                                   selecting government,
+2020), and the Human Development Report 2013 (UNDP HDR; UNDP, 2013).                   Extractivism        freedom of expression and                       WB WDI
+                                                                                                           association, free media                         2020
+somewhat confined to variables reflecting a Western-industrial under­                  Foreign direct      [score], calculated as Voice
+standing of development (which have better data availability).                           investments       and accountability, rescaled
+Following O’Neill et al. (2018), we define a threshold value for ‘suffi­                                   onto a scale from 1 to 6
+cient’ need satisfaction as a minimum societal goal for each assessed                  Trade               Equality in household
+need (listed in Table 1 and discussed in Supplementary Materials Section                 penetration       disposable income [score],
+C.1). Our energy data, sourced from the International Energy Agency                                        calculated as the reverse of the
+(2015), provide a ‘production-based’ account of total final energy use,                                    Gini index
+and hence do not account for the energy footprints of imported goods                                       3-year (2010–2012) average
+and services or international travel, due to poorer international coverage                                 percentage annual growth rate
+of consumption-based energy indicators. Data sources for our need                                          of GDP per capita in constant
+satisfaction and provisioning factor variables are detailed in Tables 1                                    2011 $ PPP [%], calculated
+and 2, respectively.                                                                                       based on Gujarati, 1995, pp.
+                                                                                                           169–171
+3.2. Data sample                                                                                           Share of total value generation
+                                                                                                           obtained from total natural
+    To ensure consistency and comparability, we use the same sample of                                     resource rents [% of GDP]
+countries throughout the analysis. Our sample, determined as the largest                                   Share of foreign direct
+possible set of countries with data available for all selected variables,                                  investments (net inflow) in
+comprises 106 countries that together account for about 90% of the                                         total value generation [% of
+global population, 89% of global total final energy use, and 92% of                                        GDP]
+global GDP. We perform a cross-sectional analysis, using 2012 as our                                       Share of total value generation
+basic year of analysis. However, we fill data gaps for 2012 in some cases                                  that is traded [% of GDP],
+by drawing on surrounding years for trade and transport infrastructure                                     calculated as |Import value| +
+(2010–2014), income inequality (2009–2015), and minimum income                                             |Export value|
+(2009–2015; 2008 for Japan).
+                                                                                       Indicator sources are: the World Development Indicators (WB WDI; World Bank,
+                                                                                       2017, 2020), the Worldwide Governance Indicators (WB WGI; World Bank,
+                                                                                       2018; Kaufmann et al., 2011), and the Standardized World Income Inequality
+                                                                                       Database v6.2 (SWIID; Solt, 2020).
+
+4. Methods                                                                             satisfaction (mathematically: ∂ÑS/∂Ẽ NU), indicating the change in need
+                                                                                       satisfaction ΔÑS one would expect for a unit change in Ẽ NU (not
+4.1. Bivariate relationship between need satisfaction and energy use                   necessarily a causal effect). In what follows, our use of the term ‘mar­
+                                                                                       ginal effect’ should be interpreted in the above sense.
+    To assess the relationship between need satisfaction (NS) and energy
+use (ENU) across countries i, we perform bivariate linear ordinary least                   Throughout our analysis, all regressions are performed on trans­
+squares regressions, separately for each need satisfaction variable.                   formed and standardised variables (denoted by a t̃ ilde). For each vari­
+                                                                                       able, we determine a single ‘best-suited’ transformation (Supplementary
+ÑSi = a + b Ẽ NUi + ei                                                       (1)     Materials Section C.4) which we use consistently throughout our anal­
+                                                                                       ysis. On that basis, we use logarithmic transformations for our energy
+    The regression estimates the coefficient b which describes the sta­
+tistical association between energy use and need satisfaction. In this                                   ⏞̅⏟⏟̅⏞
+case, b can be interpreted as the marginal effect of energy use on need                use variable ( ENU i = log(ENUi)), and saturation transformations (as in
+                                                                                       Steinberger and Roberts, 2010) for all need satisfaction variables
+                                                                                        ⏞⏟⏟⏞
+                                                                                       ( NS i = log(NSsat − NSi)), with saturation asymptotes NSsat detailed in
+                                                                                       Table C.1 in the Supplementary Materials.
+
+                                                                                    4
+J. Vogel et al.                                                                             Global Environmental Change 69 (2021) 102287
+
+4.2. Single provisioning factors as moderators of the relationship between      the most instructive and most comparable single measure of how the
+need satisfaction and energy use                                                relationship between energy use and need satisfaction varies with a
+                                                                                given provisioning factor, for a given level of energy use (which feeds
+    Based on our method to determine the best-suited variable trans­            into NSi,pred). Pooling this metric across all need satisfaction variables
+formations (Supplementary Materials Section C.4), we apply different            provides a high-level indication of the dominant direction, strength,
+types of transformations (identity, logarithmic, or saturation) to              consistency and overall significance of the statistical effects of each
+different provisioning factor variables (listed in Table 2).                    provisioning factor. Acknowledging that the different dimensions of
+                                                                                human need satisfaction are non-substitutable and incommensurable
+    To assess how the relationship between need satisfaction and energy         (Doyal and Gough, 1991), the pooled overall statistical effects metric
+use varies with different provisioning factors, we analyse each provi­          should be taken primarily as a qualitative indication, not as an exact
+sioning factor separately as a moderator of the relationship between            quantitative indication.
+energy use and a given need satisfaction variable. In this case, moder­
+ation can be statistically estimated based on a multivariate regression of      4.3. Joint statistical effects of multiple provisioning factors on the
+need satisfaction on energy use, a provisioning factor (PF), and their          relationship between need satisfaction and energy use
+interaction term (product), as joint predictors.
+
+ÑSi = a+b1 Ẽ NUi +b2 P̃Fi +b3 Ẽ NUi*P̃Fi +ei                        (2)          To investigate how several provisioning factors jointly interact with
+                                                                                the relationship between energy use and needs satisfaction, we perform
+    Due to the interaction term (Ẽ NU*P̃F), the marginal effect of energy      a different set of multiple regressions of need satisfaction on energy use
+use on need satisfaction is, in this case, a function of the provisioning       and three different provisioning factors as joint predictors (multiple
+factor (∂ÑS/∂Ẽ NU = b1 + b3 P̃F), and the marginal effect of the provi­       provisioning factor regression).
+sioning factor on need satisfaction depends on the level of energy use
+(∂ÑS/∂P̃F = b2 + b3 Ẽ NU). This approach allows us to compare the rela­       ÑSi = ̂a + ̂b1 Ẽ NUi + ̂b2 P̃F1,i + ̂b3 P̃F2,i + ̂b4 P̃F3,i + ei      (5)
+tionship between energy use and need satisfaction (and its significance)
+for different values of each provisioning factor, and conversely, to assess         Due to our relatively small sample (N = 106), some level of corre­
+the marginal effect of each provisioning factor (and its significance) for      lation between the predictor variables, and the associated limits to
+different levels of energy use.                                                 precision and statistical power of regression estimates, we refrain from
+                                                                                joint assessment of all provisioning factors and their interactions with
+    As we are interested in the marginal effects of energy use and each         energy use and each other. Our selection of the three provisioning fac­
+provisioning factor, we adopt Brambor et al.’s (2006) approach to               tors used for this joint analysis is elaborated in Section 5.3.
+analyse the significances of the respective marginal effects of energy use
+( ∂ÑS/∂Ẽ NU) and a given provisioning factor (∂ÑS/∂P̃F) rather than          4.3.1. Modelled relationship between need satisfaction and energy use for
+analysing the significances of the individual coefficients (b1, b2, b3). We     alternative configurations of multiple provisioning factors
+thus calculate the standard errors of the marginal effects and determine
+their significances based on their confidence intervals (Supplementary              To assess which joint configurations of key provisioning factors
+Materials Section C.2). We also use the confidence intervals to estimate        might be consistent with sufficient need satisfaction at low energy use,
+the maximum and minimum levels of the provisioning factor at which              we model need satisfaction outcomes for stylised scenarios of ‘median
+the marginal effect of energy use on need satisfaction is significant           provisioning’ and ‘jointly beneficial provisioning’ configurations
+(P̃Fmin** , P̃Fmax**) as well as the energy use intervals over which the        (detailed in Section 5.3). We then apply the coefficients (̂b1, ̂b2, ̂b3, ̂b4)
+marginal effect of the provisioning factor is significant (Supplementary        obtained from the regressions (Eq. (5)) to model need satisfaction out­
+Materials Section C.3).                                                         comes for alternative provisioning configurations c.
+
+                                                                                ÑSpred,c,i = ̂a + ̂b1 Ẽ NUi + ̂b2 P̃F1,c + ̂b3 P̃F2,c + ̂b4 P̃F3,c    (6)
+
+4.2.1. Modelled relationship between need satisfaction and energy use for           Finally, we estimate confidence intervals for the modelled need
+                                                                                satisfaction outcomes based on delete-five jackknife resampling analysis
+alternative configurations of single provisioning factors                       (Friedl and Stampfer, 2006) with a resample size of 1000.
+
+We apply the coefficients (b1, b2, b3) obtained from the regressions
+
+(Eq. (2)) to model need satisfaction outcomes for observed energy use
+
+and different provisioning factor values (observed, mean, minimum
+
+significant, and maximum significant, with the latter exemplified in            4.4. Testing validity and power of the regression models
+
+Equation (3)).
+
+(                )                                                                  For all regression models, we compute heteroscedasticity-robust
+                                                                                standard errors (using the ‘HC2′ method in the software package R),
+ÑSpred,i P̃Fmax** = a + b1 Ẽ NUi + b2 P̃Fmax** + b3 Ẽ NUi*P̃Fmax**  (3)      check the normality of the residuals (Kolmogorov-Smirnov test, using
+                                                                                p > 0.05), and assess multi-collinearity among the individual predictors
+4.2.2. Overall statistical effects of single provisioning factors               based on Variance Inflation Factors (using VIF > 5 as a criterion for
+                                                                                critical variance inflation). For the multiple provisioning factor models,
+Finally, to assess and compare the overall statistical effects and              we further perform a post-hoc analysis of the statistical power of the
+                                                                                coefficients, using the WebPower package in R (Zhang and Yuan, 2018)
+relevance of each provisioning factor, we pool the statistical effects of       and calculating effect sizes based on Cohen (1988). Details of these tests
+                                                                                are given in Supplementary Materials Section C.5.
+each provisioning factor across all need satisfaction variables and all
+
+observed energy use values for which the marginal effect of the provi­
+
+sioning factor is significant. For this purpose, we formulate the stand­
+
+ardised statistical effect of a provisioning factor as the difference in
+
+predicted need satisfaction for the maximum vs. minimum significant             5. Results
+
+values of the provisioning factor, expressed as a fraction of the respec­
+
+tive empirical need satisfaction range.                                         5.1. The cross-country relationship between need satisfaction and energy
+                                                                                use
+                    (  )                 (       )
+
+          ( ) NSi,pred P̃Fmax** − NSi,pred P̃Fmin**                                 Only 29 countries (28%) in our sample reach sufficient levels in all
+ΔNSpred,i ΔP̃F = NSmax − NSmin (4)                                              need satisfaction dimensions assessed here (health, nutrition, drinking
+                                                                                water access, safe sanitation, education, minimum income). Each of
+                                                                       ()
+
+We consider this standardised statistical effect metric ΔNSpred,i ΔP̃F
+
+                                                                             5
+J. Vogel et al.                                                                                                                     Global Environmental Change 69 (2021) 102287
+
+these need-satisfying countries uses at least double, many even             energy use. Across multiple dimensions of human need, the relationship
+quadruple, the 27 GJ/cap deemed the maximum level of energy use that        between need satisfaction and energy use varies significantly and sys­
+could be globally rendered sustainable (Grubler et al., 2018).              tematically with the configuration of certain provisioning factors
+                                                                            (Fig. 3). Without accounting for provisioning factors, the dependence of
+    Our bivariate regression analysis confirms that while energy use is     need satisfaction on energy use is generally overestimated.
+significantly correlated with need satisfaction, high levels of energy use
+seem neither necessary nor particularly beneficial for need satisfaction.       Where the marginal effect of a provisioning factor is significant, both
+Whereas at low levels of energy use, need satisfaction steeply increases    the level of need satisfaction associated with a particular level of energy
+with energy use, need satisfaction improvements with additional energy      use (vertical offsets in Fig. 3) and the extent to which need satisfaction
+use quickly diminish at moderate levels of energy use and virtually vanish  outcomes depend on energy use (slopes in Fig. 3) vary with the value of
+at high levels of energy use (Fig. 2). In other words, need satisfaction    the provisioning factor. Both of these aspects shape the energy re­
+saturates with energy use. Based on the international trend (regressions),  quirements of sufficient need satisfaction.
+all assessed needs could be sufficiently met at 60 GJ/cap of final energy
+use. Beyond that level, additional energy use comes with little to no im­       Based on these associations, we distinguish three types of provi­
+provements in need satisfaction (Supplementary Materials Section A.1): a    sioning factors. Beneficial provisioning factors are associated with socio-
+doubling in energy use is associated with less than a 5% increase in need   ecologically beneficial performance (higher achievements in, and lower
+satisfaction (10% for basic education). However, only 70% of the coun­      energy requirements of, human need satisfaction). Countries with high
+tries with energy use above 60 GJ/cap currently achieve sufficient need     values of a beneficial provisioning factor tend to achieve higher levels of
+satisfaction (75% for 80 GJ/cap). Thus, high energy use alone is not        need satisfaction at a given level of energy use, and tend to reach a
+sufficient to meet human needs. At low to moderate levels of energy use,    particular level of need satisfaction with lower levels of energy use,
+there is a large spread in observed need satisfaction outcomes (vertical    compared to countries with median values of the provisioning factor.
+spread in Fig. 2), which cannot be explained by energy use alone.           Detrimental provisioning factors are associated with socio-ecologically
+                                                                            detrimental performance (lower achievement in, and greater energy re­
+5.2. Variation of the relationship between need satisfaction and energy     quirements of, human need satisfaction). Countries with high values of a
+use with different configurations of single provisioning factors            detrimental provisioning factor tend to exhibit lower need satisfaction at
+                                                                            a given level of energy use, and tend to reach a particular level of need
+    We find that need satisfaction outcomes are statistically better        satisfaction only at higher levels of energy use, compared to countries
+explained when a relevant provisioning factor is included as an inter­      with median values of the provisioning factor. Lastly, non-significant
+mediary that moderates the relationship between need satisfaction and       provisioning factors do not show significant interactions with the rela­
+                                                                            tionship between energy use and need satisfaction.
+
+Fig. 2. Most human needs are currently not sufficiently met within sustainable levels of energy use. Cross-country relationships between different need satisfaction
+variables (y) and total final energy use (x) are shown as black lines, with data shown as grey dots. The green dashed line illustrates the 27 GJ/cap deemed the
+maximum level of energy use that can globally be rendered sustainable (Grubler et al., 2018). Thresholds for sufficient need satisfaction are shown by the dotted blue
+lines. R2_adj is the coefficient of determination, adjusted for the number of predictors.
+
+                                                                                                                          6
+J. Vogel et al.  Global Environmental Change 69 (2021) 102287
+
+Fig. 3. The relationship between need satisfaction and energy use improves with beneficial provisioning factors (upward arrows) and deteriorates with detrimental
+provisioning factors (downward arrows). Each panel illustrates how the relationship between energy use (x) and a selected need satisfaction variable (y, columns)
+changes with different values (coloured dashed lines) of a selected provisioning factor (rows). Modelled need satisfaction outcomes are shown for maximum sig­
+nificant (yellow line), median (orange line), minimum significant (blue line) values and the status quo distribution (pink crosses) of each provisioning factor, and for
+the bivariate energy-only model without provisioning factor (black line). Energy use levels for which the marginal effect of a provisioning factor is not significant (p
+> 0.05) are shown by grey areas. All curves reflect saturation relationships (as shown in Fig. 2) but are shown here on a logarithmic x-axis.
+
+                                                                                                                          7
+J. Vogel et al.                                                                                                                           Global Environmental Change 69 (2021) 102287
+
+    Examples of how these interrelations manifest themselves in the               5.3. Variation of the relationship between need satisfaction and energy
+relationship between energy use and need satisfaction are shown in                use with joint configurations of multiple provisioning factors
+Fig. 3. Public service quality, income equality, and electricity access can
+be identified as beneficial provisioning factors (upward arrows, green                To assess how the relationship between energy use and need satis­
+rows), whereas extractivism and economic growth can be identified as              faction varies with joint configurations of multiple provisioning factors,
+detrimental provisioning factors (downward arrows, red rows). Taking              we assess public service quality, income equality and extractivism
+healthy life expectancy as a need satisfaction variable and public service        jointly as predictors of need satisfaction, along with energy use. We
+quality as a provisioning factor (1st row, 1st column in Fig. 3), for             select this particular set of provisioning factors for two reasons. First,
+example, we find life expectancy outcomes for high public service                 they are theoretically very relevant. Public services and income equality
+quality (yellow curve) to be significantly higher and less dependent on           have been suggested as important factors for sustainable welfare and a
+energy use than life expectancy outcomes for median (orange curve) or             broad range of social outcomes (Bohnenberger, 2020; Büchs and Koch,
+low public service quality (blue curve). Taking extractivism as a provi­          2017; Jorgenson, 2015; Wilkinson and Pickett, 2010). Extractivism has
+sioning factor (4th row) instead, we find life expectancy outcomes for            been identified as a key impediment to human development and human
+high levels of extractivism (yellow curve) are substantially lower and            well-being in the context of environmental conflict (Martinez-Alier and
+more dependent on energy use than they are for lower levels of                    Walter, 2016) and the ‘resource curse’ (Enriquez et al., 2019). Moreover,
+extractivism (blue curve).                                                        extractivism constitutes a major form of economic rent extraction which
+                                                                                  has been identified as a major threat to sustainable need satisfaction
+    We find that the marginal effects of each provisioning factor are             (Stratford, 2020; Stratford and O’Neill, 2020) through what Fanning
+consistent in direction (beneficial or detrimental) across different need         et al. (2020) call ‘appropriating systems’. Second, these provisioning
+satisfaction variables, but vary substantially in magnitude and signifi­          factors all show significant interactions with the relationship between
+cance. For most need satisfaction variables, the marginal effects of a            energy use and need satisfaction, while differing in the directions and
+given provisioning factor also change with the level of energy use, with          strengths of their statistical effects (Figs. 3, 4 and B.2, B.5 in the Sup­
+the strongest marginal effects prevailing at low energy use. Particularly         plementary Materials).
+strong marginal effects are found for public service quality, income
+equality, extractivism, and electricity access (for the latter, this is only          Our joint analysis of these three provisioning factors underlines that
+partly visible in Fig. 3 because the difference between the minimum and           each of them is significant for multiple and different human needs
+maximum significant levels of electricity access is small). The marginal          (Table 3). Conversely, for each need satisfaction variable, at least one of
+effect of economic growth is generally not significant at low levels of           the three provisioning factors is significant. The marginal effects of these
+energy use, and the marginal effect of income equality is generally not           provisioning factors analysed jointly are overall consistent with their
+significant at very high levels of energy use, as illustrated by the grey         marginal effects found in the single provisioning factor moderation
+boxes in Fig. 3 and Fig. B.2 in the Supplementary Materials.                      analysis, with slightly smaller magnitudes (as expected for a joint
+                                                                                  analysis) but importantly, consistent directions for all significant co­
+    Both higher-than-average values of beneficial provisioning factors            efficients (p < 0.05). In other words, the statistical effects of these pro­
+and lower-than-average values of detrimental provisioning factors are             visioning factors qualitatively hold in the context of multiple
+associated with socio-ecologically beneficial performance, and hence              provisioning factors.
+both constitute beneficial provisioning configurations. Conversely, both
+lower-than-average values of beneficial provisioning factors and higher-              Our results suggest that countries that simultaneously possess high
+than-average values of detrimental provisioning factors are associated            public service quality, high levels of income equality, and low levels of
+with socio-ecologically detrimental performance, and thus constitute              extractivism are likely to achieve a socio-ecologically beneficial per­
+detrimental provisioning configurations. The more beneficial a country’s          formance across all assessed needs. To compare the relationship be­
+provisioning factor configuration is, the better its socio-ecological per­        tween need satisfaction and energy use for different joint configurations
+formance tends to be – and conversely, the more detrimental the former,           of these provisioning factors, we model need satisfaction outcomes for
+the worse the latter. Indeed, the weakest observed need satisfaction              observed energy use values and three stylised joint provisioning factor
+outcomes are linked to detrimental configurations of key provisioning             configurations: ‘status quo provisioning’ (using each country’s currently
+factors, in particular to insufficient access to electricity and clean fuels,     observed provisioning factor values); ‘median provisioning’ (using the
+poor trade and transport infrastructure, low public service quality, weak         international median of each provisioning factor for all countries); and
+democracy, and the proliferation of extractivism (Fig. 3 and Supple­              ‘jointly beneficial provisioning’ (using the 90th percentile values of
+mentary Materials Fig. B.1–4). Our findings suggest that if such poorly           public service quality and income equality, and the 10th percentile
+performing countries had better configurations of these and other pro­            value of extractivism, for all countries). We find that modelled need
+visioning factors, their need satisfaction outcomes would likely be               satisfaction outcomes for the jointly beneficial provisioning configura­
+significantly better, even without higher energy use.                             tion are much better than outcomes modelled for a median provisioning
+                                                                                  configuration, and for most countries also much better than outcomes
+    Finally, summarising all significant cases across all need satisfac­          predicted for their status-quo provisioning configurations (Fig. 5).
+tion variables, we find that the statistical effects of each provisioning
+factor are highly consistent. Based on our analysis, each provisioning                The differences in modelled need satisfaction are particularly stark
+factor can be unambiguously categorised as either consistently beneficial         for countries with low energy use, where need satisfaction outcomes
+(beneficial in some or all cases but never detrimental); consistently             modelled for a median provisioning configuration are already substan­
+detrimental (detrimental in some or all cases but never beneficial); or           tially better than outcomes modelled for their status-quo provisioning
+overall not significant (predominantly not significant). Our analysis             configuration. For countries with high energy use, it is the other way
+identifies public service quality, democratic quality, income equality,           around. These results reflect that countries with high energy use tend to
+electricity access, access to clean fuels, trade and transport infra­             have overall beneficial provisioning configurations, whereas countries
+structure, and public health coverage as consistently beneficial provi­           with low energy use tend to have overall detrimental ones. While
+sioning factors (Fig. 4). Extractivism and economic growth, on the                beneficial provisioning configurations thus show some level of correla­
+other hand, are identified as consistently detrimental provisioning               tion with energy use, there is no critical multi-collinearity (VIF < 5),
+factors. Foreign direct investments and trade penetration are overall             implying that marginal effects can still be reasonably estimated. Indeed,
+not significant.                                                                  all significant coefficients (p < 0.05) display high statistical powers
+
+                                                                               8
+J. Vogel et al.  Global Environmental Change 69 (2021) 102287
+
+Fig. 4. Most assessed provisioning factors are consistently associated with either beneficial (green) or detrimental (red) socio-ecological performance. For each
+provisioning factor (titles), the relative frequency (y) of cases for which higher values of the provisioning factor are associated with different degrees of need
+satisfaction improvement (x) is shown, based on model outcomes pooled across all need satisfaction variables. ‘Need satisfaction improvement’ is the difference
+between modelled need satisfaction for the maximum significant value of each provisioning factor and modelled need satisfaction for the corresponding minimum
+significant value, expressed as a percentage of the range of the need satisfaction variable. The disaggregated data underlying these histograms are shown in Sup­
+plementary Materials Figure B.5. The ranges on the x- and y-axes are chosen for best illustration on a common axis, with a small number of data points (~2%) falling
+outside of the x-range, and one value falling outside of the y-range (the relative frequency of the second bin of electricity access is 59%).
+
+                                                                                                                          9
+J. Vogel et al.                                                                                                         Global Environmental Change 69 (2021) 102287
+
+Table 3
+Need satisfaction improves with public service quality and income equality but deteriorates with extractivism.
+
+                        Healthy life expectancy  Sufficient nourishment  Drinking water access  Safe sanitation access  Basic education  Minimum income
+
+Total final energy use    0.31***                  0.54***                 0.43***                0.41***                 0.60***          0.64***
+Public services           0.34***                  0.13                    0.24**                 0.27**                  0.30***        − 0.02
+Income equality         − 0.04                     0.23**                  0.07                   0.13*                   0.09
+Extractivism            − 0.30***                − 0.10                  − 0.29***              − 0.22**                − 0.03             0.20**
+                                                                                                                                         − 0.19**
+R2adj                     0.62                     0.72                    0.76                   0.75                    0.83
+                                                                                                                                           0.71
+
+Results from multiple provisioning factor models each regressing a different need satisfaction variable (columns) on the same four predictor variables (rows). The
+coefficients are directly comparable (in terms of standardised international variability), with positive coefficients indicating a positive association with need satis­
+faction. Significance levels are: * p < 0.05, ** p < 0.01, *** p < 0.001, using heteroscedasticity-robust p-values. Coefficients with statistical powers > 0.8 are
+underlined. R2adj is the coefficient of determination, adjusted for the number of predictors.
+
+Fig. 5. With a ‘jointly beneficial provisioning’ configuration (high public service quality, high income equality and low extractivism), all human needs assessed in
+this study could likely be sufficiently satisfied within sustainable levels of energy use. Modelled need satisfaction outcomes (y) are shown for observed energy use (x)
+and three provisioning factors (public service quality, income equality, extractivism) in alternative joint configurations (detailed in text): ‘jointly beneficial provi­
+sioning’ (green dashed line), ‘median provisioning’ (orange dashed line; using international median provisioning factor values for all countries), and ‘status-quo
+provisioning’ (pink crosses; using each country’s current provisioning factor values). 95% confidence intervals are shown as shaded green and orange areas. The
+vertical green dotted lines indicate the maximum level of energy use deemed sustainable (~27 GJ/cap). The horizontal blue dotted lines represent the respective
+thresholds for sufficient need satisfaction.
+
+                                                                                                                          10
+J. Vogel et al.                                                                                                                           Global Environmental Change 69 (2021) 102287
+
+(1 − β > 0.8), with one exception (the coefficient for income equality            by changes in socio-ecological performance broadly in line with the
+on safe sanitation access). The correlations of each provisioning factor          statistical associations presented here (so long as these associations
+with energy use are accounted for in the single provisioning factor               themselves do not significantly change over time). Improvements in
+moderation analysis.                                                              provisioning configurations would likely have socio-ecologically bene­
+                                                                                  ficial consequences. Thus, the associations we find between provisioning
+    Our models reproduce our empirical finding that no country with               factor configurations and socio-ecological performance may suggest
+levels of energy use deemed sustainable (<27 GJ/cap) sufficiently sat­            promising new policy strategies for countries to pursue in order to
+isfies all needs (most do not sufficiently satisfy any need), based on their      reconcile ecological sustainability and human well-being.
+status-quo provisioning configurations (pink crosses in Fig. 5). For a
+median provisioning configuration (orange curves), modelled need                      For most provisioning factors, our results provide a clear case as to
+satisfaction outcomes at or below sustainable levels of energy use                what kind of configuration is likely amenable to socio-ecologically
+remain well below the sufficiency threshold for several needs. By                 beneficial performance: all but two provisioning factors are identified
+contrast, for a jointly beneficial provisioning configuration (green              as either consistently beneficial or consistently detrimental. The mar­
+curves), modelled outcomes for all need satisfaction variables reach the          ginal effects found for each provisioning factor individually maintain
+respective sufficiency thresholds within sustainable levels of energy use.        their directions and tend to maintain their significances in the context of
+While the levels of energy use associated with sufficient need satisfac­          multiple provisioning factors, while the marginal effects of different
+tion for the jointly beneficial provisioning configuration may seem fairly        provisioning factors tend to complement each other, based on the
+low (from < 5 GJ/cap to ~ 27 GJ/cap), they are broadly in line with               explored cases (Figures 3, 4, B.2, B.3 and Tables 3, B.1, B.2). While scope
+bottom-up estimates of the energy requirements of sufficient need                 and computational limitations preclude analysis of all possible provi­
+satisfaction (Rao et al., 2019; Millward-Hopkins et al., 2020). In sum­           sioning factor combinations, the assessed cases suggest that a greater
+mary, our model results suggest that for beneficial configurations of key         number of beneficially configured provisioning factors is associated with
+provisioning factors, the energy requirements of need satisfaction are            a greater likelihood of socio-ecologically beneficial performance.
+significantly reduced, such that high levels of need satisfaction could in
+principle be achieved within sustainable levels of energy use.                    6.2. The potential and importance of low-energy need satisfaction
+
+6. Discussion                                                                         Our model results suggest that for many countries where needs are
+                                                                                  currently not met, reaching sufficient need satisfaction without im­
+    Our findings suggest that the satisfaction of fundamental human               provements in provisioning configurations would require very large
+needs does not only depend on energy use, but also on a broad range of            increases in energy use. Much of this additional energy use could
+provisioning factors that act as intermediaries between need satisfaction         potentially be avoided if these countries significantly improved key
+and energy use. Need satisfaction outcomes and their energy re­                   provisioning factors in pursuit of sufficient need satisfaction. By
+quirements vary substantially with the configuration of key provisioning          contrast, many countries that currently achieve sufficient need satis­
+factors. Accounting for provisioning factors allows us to statistically           faction already exhibit fairly beneficial provisioning configurations, and
+explain a significant share of international need satisfaction outcomes           could thus likely pursue substantial reductions in energy use without
+and their relation to energy use, whereas not accounting for provision­           compromising sufficient need satisfaction – in particular if they further
+ing factors generally leads to overestimating the importance of energy            improved their provisioning configurations. Countries reaching highly
+use. We thus find that human need satisfaction is generally less depen­           beneficial configurations of multiple provisioning factors could poten­
+dent on energy use than previous empirical studies have suggested. At             tially achieve sufficient need satisfaction within sustainable levels of
+the same time, high energy use alone is not sufficient to meet human              energy use. These findings are consistent with bottom-up model esti­
+needs. Both the social outcomes and the ecological sustainability of              mates suggesting that all countries could in principle provide the ma­
+human development pathways are tightly linked to the configurations of            terial requirements of sufficient need satisfaction at low levels of energy
+key provisioning factors. A focus on provisioning factors may hence be            use (13–18 GJ/cap), in a scenario of equitable, sufficient, technically
+crucial for achieving the twin goals of meeting everyone’s needs and              efficient and largely collective provisioning (Millward-Hopkins et al.,
+remaining within planetary boundaries – goals which sit at the heart of           2020). Furthermore, our assessment for currently deprived countries is
+the Sustainable Development Goals, but which are incompatible with                corroborated by a household-level analysis for Nepal, Vietnam and
+current development pathways (Gough, 2017; O’Neill et al., 2018;                  Zambia, which suggests that basic need satisfaction does not necessarily
+Raworth, 2017).                                                                   require increased energy use but could be achieved through improved
+                                                                                  collective provisioning (Baltruszewicz et al., 2021).
+6.1. The significance of provisioning configurations for socio-ecological
+performance                                                                           Reducing energy use in affluent countries – without compromising
+                                                                                  sufficient need satisfaction – is crucial for both climate and social justice.
+    The associations we find between provisioning factor configurations           Globally, large reductions in energy use are required to limit global
+and socio-ecological performance suggest what level of need satisfaction          warming to 1.5 ◦C without relying on negative emissions technologies
+a country is likely to reach at a given level energy use, and at what level       (Grubler et al., 2018; IPCC, 2018; Haberl et al., 2020). Considerations of
+of energy use it could likely achieve a particular level of need satisfac­        equity, capability and historical responsibility suggest that affluent
+tion, depending on its provisioning configuration. Countries with                 countries should carry more than their pro-rata share of the global
+beneficial provisioning configurations are likely to achieve higher need          climate mitigation challenge (Anderson et al., 2020; Holz et al., 2018;
+satisfaction at a given level of energy use, and could likely reach a             Jackson, 2019; van den Berg et al., 2019). While a large share of the
+particular level of need satisfaction with less energy use, compared to           energy footprints of affluent countries appears to be unnecessary for
+the international trend. The better a country’s provisioning configura­           need satisfaction (see also Chitnis et al., 2014; Druckman and Jackson,
+tion is, the better its socio-ecological performance tends to be. While not       2010; Oswald et al., 2020), they use up a substantial share of the
+making any causal claims, our analysis suggests that changes in the               dwindling global carbon budget which would be required for others to
+configurations of key provisioning factors are likely to be accompanied           meet their basic needs (Gough, 2015, 2017; Lamb and Rao, 2015). So
+                                                                                  long as fossil fuels have a high share in the total energy mix, energy use
+
+                                                                              11
+J. Vogel et al.                                                                 Global Environmental Change 69 (2021) 102287
+
+above sustainable levels thus exacerbates climate and social injustice.         economic growth exhibits no significant association with need satis­
+Reducing energy use is also key for facilitating a faster decarbonisation       faction. Joint analysis with other provisioning factors corroborates the
+of the energy system, and also seems desirable from the perspective of          adverse outcomes associated with economic growth (Supplementary
+energy security and energy sovereignty (in particular for the transition        materials Table B.2). These findings run contrary to the near-universal
+to renewable energy).                                                           policy goal of fostering economic growth. Due to our novel approach
+                                                                                of analysing economic growth as a provisioning factor, our results
+6.3. Obstacles to low-energy need satisfaction?                                 analytically integrate multiple critiques of growth: the social limits and
+                                                                                detriments of growth (Hirsch, 1976; Kallis, 2019; Mishan and Mishan,
+    In contemporary economies, reasonably beneficial provisioning               1967; O’Neill, 2015); the ecological unsustainability of growth (Dietz
+configurations are found, if anywhere, only in countries with high en­          and O’Neill, 2013; Jackson, 2017; Kallis, 2018, 2019); and the in­
+ergy use. This observation is neither surprising nor inconsistent with our      compatibility of growth with limiting global warming to 1.5 ◦C (Anto­
+analysis: while our findings suggest that countries with beneficial pro­        nakakis et al., 2017; D’Alessandro et al., 2020; Haberl et al., 2020;
+visioning configurations likely could sufficiently meet human needs at          Hickel and Kallis, 2020). Abandoning the pursuit of economic growth
+relatively low energy use, this does not mean they would necessarily            beyond moderate levels of affluence thus appears ecologically necessary
+limit themselves to low energy use. Excess energy use is at least in part       and socially desirable. Rendering a non-growing economy socially sus­
+driven by factors other than need satisfaction, such as lock-in and             tainable will require a fundamental political-economic transformation
+escalation of energy-intensive needs satisfiers and provisioning modes          to remove structural and institutional growth dependencies (Hickel,
+(Brand Correa et al., 2020), luxury consumption and inequality in               2020; Hinton, 2020; Kallis et al., 2020; Parrique, 2019; Stratford, 2020;
+consumption levels (Oswald et al., 2020), planned obsolescence (Guil­           Stratford and O’Neill, 2020).
+tinan, 2009), overproduction and overconsumption (Pirgmaier, 2020),
+profit making (Hinton, 2020), and expansion of production to keep up                Our findings also add new perspectives to the controversial debate on
+with financial pressures from debt and rent extraction (Hickel, 2020;           how income (in)equality relates to energy use and carbon emissions
+Stratford, 2020; Stratford and O’Neill, 2020). Reducing the energy re­          (Grunewald et al., 2017; Jorgenson et al., 2016; Oswald et al., 2021; Rao
+quirements of need satisfaction is a crucial step for reducing energy use,      and Min, 2018b). By assessing income equality as a provisioning factor,
+but getting affluent countries back within sustainable levels of energy         our analysis integrates previous findings related to both biophysical
+use additionally requires tackling these and other drivers of excess en­        resource use and social outcomes. The positive association we find be­
+ergy use.                                                                       tween income equality and socio-ecological performance supports
+                                                                                claims that improving income equality is compatible with rapid climate
+    While the ‘jointly beneficial provisioning’ configuration we explore        mitigation (D’Alessandro et al., 2020; Oswald et al., 2021; Rao and Min,
+(high public service quality, high income equality and low extractivism)        2018b), beneficial for social outcomes (Wilkinson and Pickett, 2010)
+may seem fairly ambitious, it is neither implausible nor out of reach:          and favourable (Jorgenson, 2015; Knight and Rosa, 2011; Oswald et al.,
+Belgium already meets (and surpasses) these conditions, while Austria,          2021) or even required (Gough, 2017) for reconciling human well-being
+Germany, Switzerland, Iceland, and Malta all come close. Furthermore,           with ecological sustainability. These findings are particularly important
+we find that high public service quality, high income equality, and low         as inequality is on the rise in many countries (Piketty and Saez, 2014),
+extractivism are all correlated (Pearson’s r of 0.49 for public service         and as efforts to limit resource use could lead to escalating inequality
+quality and income equality, − 0.61 for public service quality and              through intensified economic rent extraction (Stratford, 2020). Taken
+extractivism, and − 0.38 for income equality and extractivism). In other        together, these analyses provide a strong case for redistributive policies
+words, they tend to go together — a tendency that could lend itself             that establish both minimum and maximum income and/or consump­
+particularly well for potential policy packages.                                tion levels (Alexander, 2014; Fuchs and Di Giulio, 2016; Gough, 2020).
+
+    In countries with low energy use, provisioning configurations are           6.5. Implications for the broader political-economic regime and specific
+generally far from beneficial. However, we argue there is nothing               policy proposals
+inherent in beneficial provisioning configurations that would require
+high levels of energy use or categorically prevent rapid improvements.              Given that no country is even close to achieving sufficient need
+Detailed bottom-up analysis for Brazil, India and South Africa suggests         satisfaction within sustainable levels of energy use, the inadequacy of
+rather low energy requirements (<5 GJ/cap) for rollout of the infra­            provisioning systems is not a country-specific issue, but ultimately a
+structure and physical capital required to provide sufficient need satis­       systemic issue. It appears to be an issue of the economic system and the
+faction (Rao et al., 2019). Similarly low energy requirements for               overarching political-economic regime per se. The political-economic
+infrastructure rollout have been suggested for countries across the in­         regime fundamentally shapes how societies organise their economies
+ternational spectrum (Millward-Hopkins et al., 2020). Operating a               and their provisioning systems, and hence their propensities to pursue
+strong democracy does not inherently require high energy use, as cases          and abilities to reach beneficial provisioning factor configurations. Ul­
+like Costa Rica and Uruguay suggest (Lamb, 2016a, 2016b; Lehoucq,               timately, the socio-ecological performance of countries is thus highly
+2010). Greater income equality would not substantially increase energy          contingent upon the broader political-economic regime. In the empirical
+use (Oswald et al., 2021). Moving away from extractivism and scaling            reality of the dominant political-economic regime, detrimental provi­
+back extractive industries would likely reduce energy use (Krausmann            sioning factors like economic growth and extractivism are actively
+et al., 2018).                                                                  pursued, whereas beneficial factors like income equality, public services
+                                                                                and democracy are often sidelined or undermined (Chomsky and Bar­
+6.4. Paradigmatic provisioning factors: Economic growth and (in)equality        samian, 2017). Our findings may thus imply that the dominant political-
+                                                                                economic regime is unsuitable for meeting the needs of all people at
+    Our findings challenge the influential claim that economic growth is        sustainable levels of energy use (as argued by Gough, 2017). Hence,
+beneficial to human well-being. In fact, our results suggest that at            changes in provisioning systems may need to be embedded in a more
+moderate or high levels of energy use, economic growth is associated            fundamental transformation of the political-economic regime that
+with socio-ecologically detrimental performance (lower achievements             would repurpose and reorganise the economy to prioritise providing
+in, and greater energy requirements of, need satisfaction). Given the           sufficient need satisfaction within sustainable levels of energy use. Po­
+close coupling between economic activity and energy use (Steinberger            tential pillars of such a transformation have been elaborated in recent
+et al., 2020), these findings imply that economic growth beyond mod­            literature on Doughnut-economics (Stratford and O’Neill, 2020), sus­
+erate levels of affluence is socio-ecologically detrimental. At low levels      tainable welfare (Gough, 2017) and Degrowth (Chertkovskaya et al.,
+of energy use (currently corresponding to low levels of affluence),
+
+                                                                            12
+J. Vogel et al.                                                                   Global Environmental Change 69 (2021) 102287
+
+2019; Hickel, 2020; Kallis et al., 2020; Liegey and Nelson, 2020; Parri­          with the twin goals of meeting human needs and ensuring ecological
+que, 2019).                                                                       sustainability: in 77 of the 106 countries we analysed, people are
+                                                                                  significantly deprived of fundamental human needs, whereas the 29
+    A range of policy proposals map onto our analysis of what changes in          countries in which these needs are sufficiently met all feature highly
+provisioning would likely be suitable for sufficient need satisfaction at         unsustainable levels of energy use. Based on a novel analytical frame­
+low energy use. An important proposal is the idea of providing Universal          work and approach, we find that differences in the relationship between
+Basic Services (Coote and Percy, 2020), including universal access to             energy use and need satisfaction are linked to the configurations of a
+electricity and clean fuels (Gough, 2019). Proposals of minimum and               wide range of provisioning factors. For beneficial configurations of
+maximum income thresholds as well as higher taxes on wealth and in­               provisioning factors, need satisfaction outcomes tend to be significantly
+heritance could also establish greater equality of purchasing power               better, and substantially less dependent on energy use. For detrimental
+(Alexander, 2014; Parrique, 2019). Modal shifts in need satisfiers (e.g.          configurations of provisioning factors, it is the other way around: need
+from an animal-based to a plant-based diet, from space heating to                 satisfaction outcomes are significantly impaired and associated with
+insulation) and their provision (e.g. from individual to collective               higher levels of energy use.
+transport, from motorised to active travel) could provide the same level
+of need satisfaction with much lower energy use (Brand Correa et al.,                 Our analysis suggests that countries with beneficial configurations of
+2020; Creutzig et al., 2018). Sortition-based citizens’ assemblies with           key provisioning factors are more likely to reach high levels of need
+implementation powers could strengthen democracy by re-rooting it in              satisfaction at low levels of energy use. Countries with highly beneficial
+inclusive deliberation, insulated from vested interests (Smith, 2009).            configurations of several key provisioning factors could potentially
+More broadly, the way societies understand and measure progress and               achieve sufficient need satisfaction within sustainable levels of energy
+development should move away from the primacy of GDP and economic                 use. Improvements in relevant provisioning factors may thus be crucial
+growth to prioritising equitable human well-being and ecological sus­             for ending human deprivation in currently underproviding countries
+tainability (Dietz and O’Neill, 2013; Raworth, 2017; Gough, 2017).                without exacerbating ecological crises, and for tackling the ecological
+                                                                                  overshoot of currently needs-satisfying countries without compromising
+6.6. Limitations and future research                                              sufficient need satisfaction.
+
+    A number of limitations apply to our analysis. First, as no country               On that basis, we suggest that countries should pursue the provi­
+achieves sufficient need satisfaction at low energy use, we explore               sioning configurations that our analysis identifies as beneficial, in
+configurations with no direct empirical precedent. Second, our analysis           particular, providing high-quality public services, strengthening de­
+is one of statistical association and moderation, and neither makes               mocracy, establishing greater income equality, ensuring universal ac­
+causal claims nor relies on causal assumptions. Third, while our analysis         cess to electricity and clean fuels, improving trade and transport
+allows us to estimate at what level of energy use a particular level of           infrastructure, increasing public health coverage, minimising extractive
+need satisfaction could likely be reached for a given provisioning                industries and abandoning economic growth beyond moderate levels of
+configuration, it does not allow us to estimate likely levels of energy use       affluence. Given the dependence of provisioning systems on the broader
+per se. Fourth, while we analyse how the relationship between need                political-economic regime, and the tight coupling between energy use
+satisfaction and energy use varies with the configurations of provision­          and economic growth (a central pillar of the dominant regime), a
+ing factors, these associations could potentially change over time. Fifth,        fundamental transformation of the political-economic regime may be
+by necessity (data availability, scope, statistical and computational             necessary to prioritise and realise the provisioning of sufficient need
+limits), we explore only a limited variety of conceivable provisioning            satisfaction within sustainable levels of energy use.
+factors, possible combinations and potential interactions between them.
+While we analyse two kinds of international interactions as provisioning              Our findings have important implications for development dis­
+factors (trade penetration and foreign direct investments), other                 courses, climate mitigation, and poverty eradication. They are particu­
+potentially relevant international interactions such as unequal ex­               larly relevant for efforts to achieve the Sustainable Development Goals,
+change, transnational corporations, or debt and aid flows are not                 Green New Deal programmes, ‘Doughnut economics’, and initiatives to
+included in our analysis, highlighting an important topic for further             ‘build back better’ after the Covid-19 crisis. Our analysis provides
+exploration. Future research could also pursue longitudinal and dy­               empirical support for transformative policies including Universal Basic
+namic analyses of the associations under consideration (see also Stein­           Services, a minimum and maximum income, citizens’ assemblies, and
+berger et al., 2020), account for energy embodied in imports and                  for moving away from the pursuit of economic growth and extractivism
+exports, and explore broader sets of both need satisfaction variables and         towards a prioritisation of human needs and ecological sustainability.
+provisioning factors, including measures related to power, commons,
+and material stocks such as infrastructure, machinery and buildings                   Overall, this study offers and informs a new way of understanding
+(Fanning et al., 2020). Sixth, we cannot rule out the possibility that our        the link between human development (in terms of need satisfaction) and
+variables act to some extent as proxies for other correlated variables            ecological sustainability (in terms of energy use), and the role of the
+(although this would not change our high-level results). Finally, the             economy and key provisioning factors in reconciling these twin goals.
+findings of our cross-national study are of a general nature: while they          Further research is needed to better understand the mechanisms un­
+have important general implications, implementations for specific                 derpinning the role of provisioning factors, to inform the design of
+countries need to be context-sensitive.                                           policies to act on them, and to guide the design of and transition to an
+                                                                                  economic system that is aligned with human needs, equity and ecolog­
+7. Conclusions                                                                    ical sustainability.
+
+    This study set out to address a crucial yet unstudied issue at the heart      CRediT authorship contribution statement
+of the challenge to meet the needs of all people while remaining within
+planetary boundaries: how does the relationship between energy use                    Jefim Vogel: Conceptualization, Methodology, Data curation,
+and need satisfaction vary with different provisioning factors, and what          Investigation, Formal analysis, Software, Visualization, Writing - orig­
+configurations of these factors are suitable for sufficient need satisfac­        inal draft, Writing - review & editing. Julia K. Steinberger: Concep­
+tion within sustainable levels of energy use?                                     tualization, Methodology, Supervision, Writing - review & editing.
+                                                                                  Daniel W. O’Neill: Conceptualization, Methodology, Supervision,
+    Our analysis suggests that the way countries operate their economies          Writing - review & editing. William F. Lamb: Conceptualization,
+in the current political-economic regime is fundamentally misaligned              Methodology, Data curation, Software, Visualization, Supervision,
+                                                                                  Writing - review & editing. Jaya Krishnakumar: Methodology, Writing
+                                                                                  - review & editing.
+
+                                                                              13
+J. Vogel et al.                                                                                                                                           Global Environmental Change 69 (2021) 102287
+
+Declaration of Competing Interest                                                                 Daly, H.E., 1973. Towards A Steady-State Economy. Freeman, San Francisco, W.H.
+                                                                                                  Dietz, R., O’Neill, D.W., 2013. Enough Is Enough: Building a Sustainable Economy in a
+    The authors declare that they have no known competing financial
+interests or personal relationships that could have appeared to influence                              World of Finite Resources. Routledge.
+the work reported in this paper.                                                                  Dietz, T., Rosa, E.A., York, R., 2012. Environmentally efficient well-being: Is there a
+
+Acknowledgements                                                                                       Kuznets curve? Appl. Geogr Environ. Kuznets Curves Environ. Develop. Res. 32,
+                                                                                                       21–28. https://doi.org/10.1016/j.apgeog.2010.10.011.
+    J.V. and J.K.S were supported by the Leverhulme Trust’s Research                              Doyal, L., Gough, I., 1991. A Theory of Human Need. The MacMillan Press, London.
+Leadership Award to Julia Steinberger’s "Living Well Within Limits”                               Druckman, A., Jackson, T., 2010. The bare necessities: how much household carbon do
+(LiLi) project (RL2016-048), and J.K.S was partly supported by an In­                                  we really need? Ecol. Econ. 69 (9), 1794–1804. https://doi.org/10.1016/j.
+ternational Academic Fellowship of the Leverhulme Trust (IAF-                                          ecolecon.2010.04.018.
+2018–018). The authors would like to thank colleagues and friends on                              Enriquez, M.V., Cerda Monge, C.N., Salazar Espinoza, G.A., 2019. Paradox of the
+the Living Well Within Limits project and its advisory board for helpful                               abundance: Human development and extractivism at global level 2010–2015.
+comments and thoughts. We are grateful to the editors of GEC for their                                 Review Socio-Econ. Perspect. 4 (2), 103–129. https://doi.org/10.19275/RSEP072.
+work on this article, and to the three anonymous reviewers for valuable                           Fanning, A.L., O’Neill, D.W., Büchs, M., 2020. Provisioning systems for a good life within
+feedback and comments which helped to improve the manuscript                                           planetary boundaries. Glob. Environ. Change 64, 102135. https://doi.org/10.1016/
+significantly. J.V. further wants to thank Ciara´n McInerney, Milan                                    j.gloenvcha.2020.102135.
+Klo¨wer, Yoshiharu Kobayashi and Murat Okumah for helpful method­                                 Friedl, H., Stampfer, E., 2006. Jackknife Resampling. In: El-Shaarawi, A.H.,
+ological pointers and reflections, and thank the participants of the                                   Piegorsch, W.W. (Eds.), Encyclopedia of Environmetrics. John Wiley & Sons, Ltd,
+IIASA-RITE International Workshop on Energy Demand for helpful                                         Chichester, UK, pp. 1089–1098. https://doi.org/10.1002/9780470057339.vaj001.
+feedback on early results from this analysis.                                                     Fuchs, D., Di Giulio, A., 2016. Consumption corridors and social justice: exploring the
+                                                                                                       limits, in: Lorek, S., Vadovics, E. (Eds.), Sustainable Consumption and Social Justice
+Appendix A. Supplementary materials                                                                    in a Constrained World. SCORAI Europe Workshop Proceedings, August 29-30,
+                                                                                                       2016, Budapest, Hungary. SCORAI, Budapest, pp. 14–24.
+    Supplementary materials to this article can be found online at                                Givens, J.E., 2018. Ecologically unequal exchange and the carbon intensity of well-being,
+https://doi.org/10.1016/j.gloenvcha.2021.102287.                                                       1990–2011. Environ. Sociol. 4, 311–324. https://doi.org/10.1080/
+                                                                                                       23251042.2018.1436878.
+References                                                                                        Givens, J.E., 2017. World society, world Polity, and the carbon intensity of well-being,
+                                                                                                       1990–2011. Sociol. Dev. 3, 403–435. https://doi.org/10.1525/sod.2017.3.4.403.
+Alexander, S., 2014. Basic and Maximum Income. In: Degrowth: A Vocabulary for a New               Gough, I., 2020. Defining floors and ceilings: the contribution of human needs theory.
+     Era. Routledge, New York, pp. 146–148. https://doi.org/10.4324/9780203796146.                     Sustain. Sci. Pract. Policy 16, 208–219. https://doi.org/10.1080/
+                                                                                                       15487733.2020.1814033.
+Anderson, K., Broderick, J.F., Stoddard, I., 2020. A factor of two: how the mitigation            Gough, I., 2019. Universal basic services: a theoretical and moral framework. Polit. Q.
+     plans of ‘climate progressive’ nations fall far short of Paris-compliant pathways.                90, 534–542. https://doi.org/10.1111/1467-923X.12706.
+     Clim. Policy 1–15. https://doi.org/10.1080/14693062.2020.1728209.                            Gough, I., 2017. Heat, Greed and Human Need: Climate Change, Capitalism and
+                                                                                                       Sustainable Wellbeing. Edward Elgar Publishing.
+Antonakakis, N., Chatziantoniou, I., Filis, G., 2017. Energy consumption, CO2 emissions,          Gough, I., 2015. Climate change and sustainable welfare: the centrality of human needs.
+     and economic growth: an ethical dilemma. Renew. Sustain. Energy Rev. 68,                          Camb. J. Econ. 39, 1191–1214. https://doi.org/10.1093/cje/bev039.
+     808–824. https://doi.org/10.1016/j.rser.2016.09.105.                                         Greiner, P.T., McGee, J.A., 2020. The asymmetry of economic growth and the carbon
+                                                                                                       intensity of well-being. Environ. Sociol. 6, 95–106. https://doi.org/10.1080/
+Baltruszewicz, M., Steinberger, J.K., Ivanova, D., Brand-Correa, L.I., Paavola, J.,                    23251042.2019.1675567.
+     Owen, A., 2021. Household final energy footprints in Nepal, Vietnam and Zambia:              Grubler, A., Wilson, C., Bento, N., Boza-Kiss, B., Krey, V., McCollum, D.L., Rao, N.D.,
+     composition, inequality and links to well-being. Environ. Res. Lett. 16, 025011                   Riahi, K., Rogelj, J., De Stercke, S., Cullen, J., Frank, S., Fricko, O., Guo, F.,
+     https://doi.org/10.1088/1748-9326/abd588.                                                         Gidden, M., Havlík, P., Huppmann, D., Kiesewetter, G., Rafaj, P., Schoepp, W.,
+                                                                                                       Valin, H., 2018. A low energy demand scenario for meeting the 1.5 ◦C target and
+Bohnenberger, K., 2020. Money, vouchers, public infrastructures? A framework for                       sustainable development goals without negative emission technologies. Nat. Energy
+     sustainable welfare benefits. Sustainability 12, 596. https://doi.org/10.3390/                    3, 515–527. https://doi.org/10.1038/s41560-018-0172-6.
+     su12020596.                                                                                  Grunewald, N., Klasen, S., Martínez-Zarzoso, I., Muris, C., 2017. The trade-off between
+                                                                                                       income inequality and carbon dioxide emissions. Ecol. Econ. 142, 249–256. https://
+Brambor, T., Clark, W.R., Golder, M., 2006. Understanding interaction models:                          doi.org/10.1016/j.ecolecon.2017.06.034.
+     improving empirical analyses. Polit. Anal. 14, 63–82. https://doi.org/10.1093/pan/           Guiltinan, J., 2009. Creative destruction and destructive creations: environmental ethics
+     mpi014.                                                                                           and planned obsolescence. J. Bus. Ethics 89, 19–28. https://doi.org/10.1007/
+                                                                                                       s10551-008-9907-9.
+Brand Correa, L.I., Mattioli, G., Lamb, W.F., Steinberger, J.K., 2020. Understanding (and         Gujarati, D.N., 1995. Basic Econometrics, 3rd, edition. ed. Mc Graw-Hill, New York.
+     tackling) need satisfier escalation. Sustain. Sci. Pract. Policy 16, 309–325. https://       Haberl, H., Wiedenhofer, D., Vira´g, D., Kalt, G., Plank, B., Brockway, P., Fishman, T.,
+     doi.org/10.1080/15487733.2020.1816026.                                                            Hausknost, D., Krausmann, F., Leon-Gruchalski, B., Mayer, A., Pichler, M.,
+                                                                                                       Schaffartzik, A., Sousa, T., Streeck, J., Creutzig, F., 2020. A systematic review of the
+Brand Correa, L.I., Steinberger, J.K., 2017. A framework for decoupling human need                     evidence on decoupling of GDP, resource use and GHG emissions, part II:
+     satisfaction from energy use. Ecol. Econ. 141, 43–52. https://doi.org/10.1016/j.                  synthesizing the insights. Environ. Res. Lett. 15, 065003 https://doi.org/10.1088/
+     ecolecon.2017.05.019.                                                                             1748-9326/ab842a.
+                                                                                                  Hickel, J., 2020. Less is More: How Degrowth Will Save the World. Random House.
+Büchs, M., Koch, M., 2017. Postgrowth and Wellbeing: Challenges to Sustainable                    Hickel, J., Kallis, G., 2020. Is green growth possible? New polit. Econ. 25, 469–486.
+     Welfare. Springer.                                                                                https://doi.org/10.1080/13563467.2019.1598964.
+                                                                                                  Hinton, J.B., 2020. Fit for purpose? Clarifying the critical role of profit for sustainability.
+Burke, M.J., 2020. Energy-sufficiency for a just transition: a systematic review. Energies             J. Polit. Ecol. 27, 236–262. https://doi.org/10.2458/v27i1.23502.
+     13, 2444. https://doi.org/10.3390/en13102444.                                                Hirsch, F., 1976. Social Limits to Growth. Harvard University Press, Cambridge.
+                                                                                                  Holz, C., Kartha, S., Athanasiou, T., 2018. Fairly sharing 1.5: national fair shares of a 1.5
+Chertkovskaya, E., Paulsson, A., Barca, S., 2019. Towards a Political Economy of                       ◦C-compliant global mitigation effort. Int. Environ. Agreem. Polit. Law Econ. 18,
+     Degrowth. Rowman & Littlefield.                                                                   117–134. https://doi.org/10.1007/s10784-017-9371-z.
+                                                                                                  Institute for Health Metrics and Evaluation, 2017. Global Burden of Disease Study 2017.
+Chitnis, M., Sorrell, S., Druckman, A., Firth, S.K., Jackson, T., 2014. Who rebounds most?             https://ghdx.healthdata.org/gbd-2017 (accessed 24 January 2019).
+     Estimating direct and indirect rebound effects for different UK socioeconomic                International Energy Agency, 2015. World Energy Balances. 2014 edition. The
+     groups. Ecol. Econ. 106, 12–32. https://doi.org/10.1016/j.ecolecon.2014.07.003.                   International Energy Agency. Available online with institutional license: http
+                                                                                                       s://stats2.digitalresources.jisc.ac.uk/.
+Chomsky, N., Barsamian, D., 2017. Global discontents: conversations on the rising                 IPCC, 2018. Global Warming of 1.5◦C. An IPCC Special Report on the impacts of global
+     threats to democracy. Metropolitan Books.                                                         warming of 1.5◦C above pre-industrial levels and related global greenhouse gas
+                                                                                                       emission pathways, in the context of strengthening the global response to the threat
+Cohen, J., 1988. Statistical Power Analysis for the Behavioral Sciences, Second Edition.               of climate change, sustainable development, and efforts to eradicate poverty
+     ed. Lawrence Erlbaum Associates.                                                                  [Masson-Delmotte, V., P. Zhai, H.-O. Po¨rtner, D. Roberts, J. Skea, P.R. Shukla, A.
+                                                                                                       Pirani, W. Moufouma-Okia, C. P´ean, R. Pidcock, S. Connors, J.B.R. Matthews, Y.
+Coote, A., Percy, A., 2020. The Case for Universal Basic Services. John Wiley & Sons.                  Chen, X. Zhou, M.I. Gomis, E. Lonnoy, T. Maycock, M. Tignor, and T. Waterfield
+Creutzig, F., Roy, J., Lamb, W.F., Azevedo, I.M.L., Bruine de Bruin, W., Dalkmann, H.,                 (eds.)].
+                                                                                                  Jackson, T., 2019. Zero carbon sooner - The case for an early zero carbon target for the
+     Edelenbosch, O.Y., Geels, F.W., Grubler, A., Hepburn, C., Hertwich, E.G., Khosla, R.,             UK, CUSP Workin Paper Series No 18. Centre for the Understanding of Sustainable
+     Mattauch, L., Minx, J.C., Ramakrishnan, A., Rao, N.D., Steinberger, J.K., Tavoni, M.,             Prosperity, Guildford.
+     Ürge-Vorsatz, D., Weber, E.U., 2018. Towards demand-side solutions for mitigating            Jackson, T., 2017. Prosperity Without Growth: Foundations for the Economy of
+     climate change. Nat. Clim. Change 8, 260–263. https://doi.org/10.1038/s41558-                     Tomorrow. Routledge, London.
+     018-0121-1.
+D’Alessandro, S., Cieplinski, A., Distefano, T., Dittmer, K., 2020. Feasible alternatives to
+     green growth. Nat. Sustain. 3, 329–335. https://doi.org/10.1038/s41893-020-0484-
+     y.
+
+                                                                                              14
+J. Vogel et al.                                                                                                                                           Global Environmental Change 69 (2021) 102287
+
+Jorgenson, A.K., 2015. Inequality and the carbon intensity of human well-being.                   Oswald, Y., Owen, A., Steinberger, J.K., 2020. Large inequality in international and
+     J. Environ. Stud. Sci. 5, 277–282. https://doi.org/10.1007/s13412-015-0234-z.                     intranational energy footprints between income groups and across consumption
+                                                                                                       categories. Nat. Energy 5, 231–239. https://doi.org/10.1038/s41560-020-0579-8.
+Jorgenson, A.K., 2014. Economic development and the carbon intensity of human well-
+     being. Nat. Clim. Change 4, 186–189. https://doi.org/10.1038/nclimate2110.                   Oswald, Y., Steinberger, J.K., Ivanova, D., Millward-Hopkins, J., 2021. Global
+                                                                                                       redistribution of income and household energy footprints: a computational thought
+Jorgenson, A.K., Givens, J., 2015. The Changing Effect of Economic Development on the                  experiment. Glob. Sustain. 4, e4 https://doi.org/10.1017/sus.2021.1.
+     Consumption-Based Carbon Intensity of Well-Being, 1990–2008. PLOS ONE 10,
+     e0123920. https://doi.org/10.1371/journal.pone.0123920.                                      Parrique, T., 2019. The political economy of degrowth. Universit´e Clermont Auvergne;
+                                                                                                       Stockholms universitet.
+Jorgenson, A.K., Schor, J.B., Knight, K.W., Huang, X., 2016. Domestic Inequality and
+     Carbon Emissions in Comparative Perspective. Sociol. Forum 31, 770–786. https://             Piketty, T., Saez, E., 2014. Inequality in the long run. Science 344, 838–843. https://doi.
+     doi.org/10.1111/socf.12272.                                                                       org/10.1126/science.1251936.
+
+Kallis, G., 2019. Limits: Why Malthus Was Wrong and Why Environmentalists Should                  Pirgmaier, E., 2020. Consumption corridors, capitalism and social change. Sustain. Sci.
+     Care. Stanford University Press.                                                                  Pract. Policy 16, 274–285. https://doi.org/10.1080/15487733.2020.1829846.
+
+Kallis, G., 2018. Degrowth. agenda publishing, Newcastle upon Tyne.                               Rao, N.D., Min, J., 2018a. Decent living standards: material prerequisites for human
+Kallis, G., Paulson, S., D’Alisa, G., Demaria, F., 2020. The Case for Degrowth. John Wiley             wellbeing. Soc. Indic. Res. 138, 225–244. https://doi.org/10.1007/s11205-017-
+                                                                                                       1650-0.
+     & Sons.
+Kaufmann, D., Kraay, A., Mastruzzi, M., 2011. The Worldwide Governance Indicators:                Rao, N.D., Min, J., 2018b. Less global inequality can improve climate outcomes. Wiley
+                                                                                                       Interdiscip. Rev. Clim. Change 9, e513. https://doi.org/10.1002/wcc.513.
+     Methodology and Analytical Issues. Hague J. Rule Law 3 (2), 220–246. https://doi.
+     org/10.1017/S1876404511200046.                                                               Rao, N.D., Min, J., Mastrucci, A., 2019. Energy requirements for decent living in India,
+Knight, K.W., Rosa, E.A., 2011. The environmental efficiency of well-being: A cross-                   Brazil and South Africa. Nat. Energy 4, 1025–1032. https://doi.org/10.1038/
+     national analysis. Soc. Sci. Res. 40, 931–949. https://doi.org/10.1016/j.                         s41560-019-0497-9.
+     ssresearch.2010.11.002.
+Krausmann, F., Lauk, C., Haas, W., Wiedenhofer, D., 2018. From resource extraction to             Rao, N.D., Riahi, K., Grubler, A., 2014. Climate impacts of poverty eradication. Nat.
+     outflows of wastes and emissions: The socioeconomic metabolism of the global                      Clim. Change 4, 749–751. https://doi.org/10.1038/nclimate2340.
+     economy, 1900–2015. Glob. Environ. Change 52, 131–140. https://doi.org/
+     10.1016/j.gloenvcha.2018.07.003.                                                             Raworth, K., 2017. Doughnut Economics: Seven Ways to Think Like a 21st-Century
+Lamb, W.F., 2016a. Which countries avoid carbon-intensive development? J. Clean.                       Economist. Chelsea Green Publishing.
+     Prod. 131, 523–533. https://doi.org/10.1016/j.jclepro.2016.04.148.
+Lamb, W.F., 2016b. Identifying and Learning from Sustainable Development Pathways.                Roberts, J.T., Steinberger, J.K., Dietz, T., Lamb, W.F., York, R., Jorgenson, A.K.,
+     University of Manchester.                                                                         Givens, J.E., Baer, P., Schor, J.B., 2020. Four agendas for research and policy on
+Lamb, W.F., Rao, N.D., 2015. Human development in a climate-constrained world: what                    emissions mitigation and well-being. Glob. Sustain. 3, e3 https://doi.org/10.1017/
+     the past says about the future. Glob. Environ. Change 33, 14–22. https://doi.org/                 sus.2019.25.
+     10.1016/j.gloenvcha.2015.03.010.
+Lamb, W.F., Steinberger, J.K., 2017. Human well-being and climate change mitigation.              Smith, G., 2009. Democratic Innovations: Designing Institutions for Citizen Participation.
+     Wiley Interdiscip. Rev. Clim. Change 8, e485. https://doi.org/10.1002/wcc.485.                    Cambridge University Press.
+Lamb, W.F., Steinberger, J.K., Bows-Larkin, A., Peters, G.P., Roberts, J.T., Wood, F.R.,
+     2014. Transitions in pathways of human development and carbon emissions.                     Solt, F., 2020. Measuring income inequality across countries and over time: the
+     Environ. Res. Lett. 9, 014011 https://doi.org/10.1088/1748-9326/9/1/014011.                       standardized world income inequality database. Soc. Sci. Q. 101, 1183–1199.
+Lambert, J.G., Hall, C.A.S., Balogh, S., Gupta, A., Arnold, M., 2014. Energy, EROI and                 https://doi.org/10.1111/ssqu.12795.
+     quality of life. Energy Policy 64, 153–167. https://doi.org/10.1016/j.
+     enpol.2013.07.001.                                                                           Steinberger, J.K., Lamb, W.F., Sakai, M., 2020. Your money or your life? The carbon-
+Lehoucq, F., 2010. Political competition, constitutional arrangements, and the quality of              development paradox. Environ. Res. Lett. 15, 044016 https://doi.org/10.1088/
+     public policies in costa rica. Lat. Am. Polit. Soc. 52, 53–77. https://doi.org/10.1111/           1748-9326/ab7461.
+     j.1548-2456.2010.00098.x.
+Liegey, V., Nelson, A., 2020. Exploring Degrowth: A critical guide. Pluto Press, London.          Steinberger, J.K., Roberts, J.T., 2010. From constraint to sufficiency: the decoupling of
+Martinez-Alier, J., Walter, M., 2016. Social metabolism and conflicts over extractivism.               energy and carbon from human needs, 1975–2005. Ecol. Econ. 70, 425–433. https://
+     In: de Castro, F., Hogenboom, B., Baud, M. (Eds.), Environmental Governance in                    doi.org/10.1016/j.ecolecon.2010.09.014.
+     Latin America. Palgrave Macmillan UK, London, pp. 58–85. https://doi.org/
+     10.1007/978-1-137-50572-9_3.                                                                 Stratford, B., 2020. The threat of rent extraction in a resource-constrained future. Ecol.
+Max-Neef, M.A., 1991. Human scale development. Conception, Application and Further                     Econ. 169, 106524 https://doi.org/10.1016/j.ecolecon.2019.106524.
+     Reflections. The Apex Press, New York and London.
+Mayer, A., 2017. Democratic institutions and the energy intensity of well-being: a cross-         Stratford, B., O’Neill, D.W., 2020. The UKs Path to a Doughnut-Shaped Recovery.
+     national study. Energy Sustain. Soc. 7, 36. https://doi.org/10.1186/s13705-017-                   University of Leeds, Sustainability Research Institute. https://doi.org/10.5518/100/
+     0139-7.                                                                                           59.
+Mazur, A., Rosa, E., 1974. Energy and life-style. Sci. New Ser. 186, 607–610. https://
+     www.jstor.org/stable/1739169.                                                                UNDP, 2013. Human Development Report 2013. The Rise of the South: Human Progress
+McGee, J.A., Ergas, C., Greiner, P.T., Clement, M.T., 2017. How do slums change the                    in a Diverse World. https://hdr.undp.org/en/data (accessed 14 May 2020) [dataset].
+     relationship between urbanization and the carbon intensity of well-being? PLOS
+     ONE 12, e0189024. https://doi.org/10.1371/journal.pone.0189024.                              van den Berg, N.J., van Soest, H.L., Hof, A.F., den Elzen, M.G.J., van Vuuren, D.P.,
+Millward-Hopkins, J., Steinberger, J.K., Rao, N.D., Oswald, Y., 2020. Providing decent                 Chen, W., Drouet, L., Emmerling, J., Fujimori, S., Ho¨hne, N., Ko˜berle, A.C.,
+     living with minimum energy: a global scenario. Glob. Environ. Change 65, 102168.                  McCollum, D., Schaeffer, R., Shekhar, S., Vishwanathan, S.S., Vrontisi, Z., Blok, K.,
+     https://doi.org/10.1016/j.gloenvcha.2020.102168.                                                  2019. Implications of various effort-sharing approaches for national carbon budgets
+Mishan, E.J., Mishan, E.J., 1967. The Costs of Economic Growth. Staples Press, London.                 and emission pathways. Clim. Change. 162 (4), 1805–1822. https://doi.org/
+O’Neill, D.W., 2015. The proximity of nations to a socially sustainable steady-state                   10.1007/s10584-019-02368-y.
+     economy. J. Clean. Prod. 108, 1213–1231. https://doi.org/10.1016/j.
+     jclepro.2015.07.116.                                                                         Wilkinson, R., Pickett, K., 2010. The Spirit Level: Why Equality is Better for Everyone.
+O’Neill, D.W., Fanning, A.L., Lamb, W.F., Steinberger, J.K., 2018. A good life for all                 Penguin UK.
+     within planetary boundaries. Nat. Sustain. 1, 88–95. https://doi.org/10.1038/
+     s41893-018-0021-4.                                                                           World Bank, 2020. World Development Indicators. The World Bank. https://databank.
+                                                                                                       worldbank.org/source/world-development-indicators (accessed 20 January 2020)
+                                                                                                       [dataset].
+
+                                                                                                  World Bank, 2018. Worldwide Governance Indicators. The World Bank. https://dataca
+                                                                                                       talog.worldbank.org/dataset/worldwide-governance-indicators (accessed 22 May
+                                                                                                       2018) [dataset].
+
+                                                                                                  World Bank, 2017. World Development Indicators. The World Bank. https://databank.
+                                                                                                       worldbank.org/source/world-development-indicators (accessed 15 December 2017)
+                                                                                                       [dataset].
+
+                                                                                                  Zhang, Z., Yuan, K.-H., 2018. Practical statistical power analysis using Webpower and R.
+                                                                                                       ISDSA Press.
+
+                                                                                              15

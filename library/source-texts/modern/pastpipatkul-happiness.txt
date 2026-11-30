@@ -1,0 +1,1185 @@
+SOURCE: pastpipatkul-happiness
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+Journal of Happiness Studies (2025) 26:91
+https://doi.org/10.1007/s10902-025-00921-4
+
+ RESEARCH PAPER
+
+Buddhist Thought on Happiness and Income Growth
+Relations Across Varying Income Countries
+
+Pathairat Pastpipatkul1 · Htwe Ko1 
+
+Accepted: 9 June 2025 / Published online: 29 June 2025
+© The Author(s) 2025
+
+Abstract
+Buddhists view happiness as “temporary” since all individuals regardless of being rich
+or poor, young or old, educated or uneducated suffer aging, illness and death as well as
+anxiety and stress. Money or wealth always changes, making reliance on it for sustained
+happiness is misguided. The study explores the nexus between subjective well-being and
+income growth by using Gallup World Pool (GWP) survey data. The sample size includes
+a sample of 78 countries consists of 17 high income economies, 25 upper-middle income
+economies, 14 lower-middle income economies and 22 low-income economies from
+2006 to 2023. For data analysis, we used a sequence of advanced econometric modeling
+approach for robust results whereas Bayesian additive regression trees (BART) and Bayes-
+ian variable selection (BASAD) methods were used for variable selection and a Bayesian
+dynamic nonlinear panel (BDNP) model for the nexus estimation. We found that freedom
+of life choices, generosity and perception of corruption have highest posterior probabilities
+based on a mix-order variable selection method utilizing BART and BASAD. Main results
+reveal that (1) freedom to make life choices, generosity and perception of corruption in
+higher income countries, generosity and healthy life expectancy at birth in upper middle-
+income countries, freedom to make life choices and generosity in lower middle-income
+countries, and healthy life expectancy at birth and freedom to make life choices in lower
+income countries are found to be important factors on subjective well-being, (2) income
+and real GDP growth have mixed and small effects on subjective well-being (SWB) across
+countries with varying income levels, and (3) generosity and freedom to make life choices
+were found to have highest positive impact on SWB. This study is the first to discussing the
+Buddhist perspective on money or wealth in happiness based on the empirical evidence of
+income, economic growth and SWB.
+
+Keywords  Buddhist · Happiness · Income growth · BART​· BASAD · Bayesian DNPM
+
+* Htwe Ko
+     pdohtweko@gmail.com
+
+1 Faculty of Economics, Chiang Mai University, Chiang Mai 50200, Thailand
+
+                                                                           Vol.:(0123456789)
+91  Page 2 of 24  P. Pastpipatkul, H. Ko
+
+1 Introduction
+
+The pursuit of well-being and life satisfaction of all beings can be assumed one of the
+top priorities of all society. The role of money in happiness has long been debated among
+psychologists, sociologists and economists as well as in different fields of studies. Since
+several decades ago, Easterlin’s Happiness Paradox (1974) has been recognized widely
+which addresses the assumption on causal relationship between higher income and higher
+subjective well-being (SWB). Initially, it was a comparative analysis based on the evidence
+from United States and 11 other economies. His empirical findings revealed that wealthier
+individuals’ self-reported SWB is higher than those poorer counterparts within countries.
+But no significant difference was revealed when studying average levels of SWB across
+rich and poor countries. Besides, national economic growth did not tend to increase happi-
+ness (Easterlin, 2013 and Stevenson & Wolfers, 2008). This paradox was based on subjec-
+tive well-being data whereas individuals were being asked how satisfied they are with their
+lives and so on. Later, more and more people reported the similar findings, showing the
+consistency and relevancy to this work. Eastern’ assumption on happiness-income relation
+largely reflects several theories including Hedonic Treadmill Theory and Omitted Variable
+Theory. All of which point to the happiness-income correlation. However, money or wealth
+is considered a neutral resource from either positive or negative Karma (consequences of
+past and present actions) depending on how it is earned and used. In Karmic Buddhism,
+money or wealth can be lost due to external factors and the craving for more wealth can
+result greater dissatisfaction or suffering, therefore, relying on money or wealth for happi-
+ness is considered misguided. Yet, the study of money in happiness does not come to one
+final conclusion philosophically and religiously in the existing literature.
+
+   In addition, a few studies including Raibley (2012) and Muresan et al. (2020) has been
+lately argued scholars and researchers to review the broader concept when defining hap-
+piness as the existing literature heavily focused on individuals’ self-reported life satisfac-
+tion at particular moments. Rahula (1959) stated that true happiness (Sukha in Pali and
+Sanskrit) cannot be attained unless one is liberated from the endless cycle of suffering
+(Dukkha in Pali and Sanskrit) and rebirth. In fact, our present circumstances are shaped
+by our past and present actions (Kamma in Pali and Sanskrit). For most of us, life is full of
+hardship and sorrow with a little or no moments of material life satisfaction. One way or
+another, all beings experience the consequences of his or her previous and present actions.
+If one performs good deeds thorough body, speech and mind, he or she will receive out-
+comes that are the same, better or worse, depending on their intentions. When you get a
+life, you eventually shall face inevitable suffering such as aging, illness and death regard-
+less of being rich or poor, young or old and educated or uneducated. No one can fake this
+reality to redefine the nature. Therefore, Buddhists or those who practice the teachings of
+Buddha Gotama (Nakamura, 2001) believe that true happiness can never be found outside
+oneself as it arises after liberation from real suffering. Thus, authors argue the study of
+happiness relying on SWB alone cannot define true happiness because it must go beyond
+material life satisfaction and meets spiritual and emotional growth as it can be achieved by
+ending suffering (Dukkha). While SWB could potentially fulfil the temporary needs and
+wants, it may address short term life satisfaction or superficial happiness, not true happi-
+ness. In addition, subjective well-being tied to material life satisfaction cannot equate true
+happiness. To attain to true happiness in Buddhism, one must practice Vipassana medita-
+tion (Hart, 2009) and liberate themselves from real suffering by cultivating a series of prac-
+tices: Sila (compassion and ethical living), Samadhi (mindfulness), and Panna (wisdom).
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 3 of 24  91
+
+   Figure 1 partially supports the “Easterlin Paradox,” which suggests wealthier countries
+are happier, because it shows that subjective well-being (SWB) varies across countries
+with different income levels. Yet, this figure reveals that some individuals in lower-mid-
+dle and low-income groups are believed to be happier than those in richer countries. This
+could be due to the random selection of countries in the sample used to generate this figure.
+Alternatively, people can indeed experience SWB regardless of their financial situation,
+since higher income and material wealth contribute only to a certain level of life satisfac-
+tion. For example, if we asked wealthier individuals who are seriously ill or living in war
+zones about their SWB, we might expect different responses. Individuals who are seriously
+ill often report low SWB, regardless of their financial situation, as health and quality of life
+take precedence over material wealth; suffering can overshadow any benefits from their
+financial status. Similarly, people in war zones may express lower SWB despite higher
+income levels as constant stress and danger of their environment diminish positive feelings
+tied to financial wealth. Furthermore, not all wealthy individuals experience high levels of
+happiness. Many face stress from maintaining wealth, fear of financial loss, or pressure to
+succeed which negatively impact their well-being.
+
+   Figure 2 illustrates how life satisfaction swings consistently for the periods between
+2011 and 2023 and it supports previous arguments made. These swings reveal that self-
+reported life satisfaction changes in short term periods for reasons that are not clear. So,
+we concern about whether or not subjective well-being or life satisfaction used as a hap-
+piness indicator in many existing studies can be reliable. Hence, the investigation of SWB
+in relation to income levels or growth could only be regarded as shadow or superficial as it
+primarily focuses on material satisfaction as it cannot address deeper forms of human suf-
+fering as such anxiety, worry, stress, attachment, aging, illness, death and many more while
+alive. This supports that suffering persists across all groups and reveals true happiness lies
+beyond material satisfaction. Raibley (2012) also argued that happiness and well-being
+are different concepts and they are unidentical. Though his reviews of hedonism and life
+
+Fig. 1  Subjective well-being of four different economies from 2006 to 2023. Source: authors adjusted the
+data from World Happiness Report, 2024
+91  Page 4 of 24  P. Pastpipatkul, H. Ko
+
+Fig. 2  Self-reported life satisfaction in different regions from 2011 to 2023. Source: Ortiz-Ospina and
+Roser (2024), data from World Happiness Report, 2024
+
+satisfaction theories, the concept of well-being must be understood more than just happi-
+ness as it exceeds just feeling happy.
+
+   Furthermore, studies that indicate happiness as a measure of SWB being remains awk-
+ward due to the complexity of human emotions. So, the simplistic understanding of well-
+being and true happiness remain unclear whereas existing studies limited to notions of sub-
+jective or objective well-being alone. Therefore, this study reassesses the income-happiness
+correlation and discusses the Buddhist perspective as authors perceive the importance of a
+religious view in understanding the role of social and economic conditions in happiness.
+
+2 Literature Review
+
+The study of happiness has been widely explored and has increasingly become a theoreti-
+cal focus in academia. Most existing studies on happiness or subjective well-being (SWB)
+investigated its link with income, building on Easterlin Paradox (1974) assumption that
+wealth drives happiness. However, Buddhist perspectives challenge this material focus by
+framing happiness as a deeper, spiritual state beyond wealth. There are a few studies that
+emphasize the need for cultural and spiritual reflection on happiness perceptions including
+Diener et al. (2002); Raibley (2012); Veenhoven (2015); and Muresan et al. (2020) while
+this income-SWB nexus dominates economic studies. From a modern economic viewpoint,
+SWB is directly linked to income changes. For instance, Oishi et al. (2022) found that the
+income-happiness correlation strengthens when GDP per capita and income inequality
+are high with the U.S. and several European countries showing an increased link over the
+past 50 years (Oishi et al., 2022). Conversely, this relationship has weakened since 1997
+in Latin America. Supporting this, DiMario et al. (2020) demonstrated that higher SWB
+boosts productivity and economic performance. But Ko and Pastpipatkul (2025) showed a
+minimal and insignificant effect of income on happiness but a positive impact of generos-
+ity, social support and freedom to make life choices in Buddhist-majority countries namely
+Cambodia, Thailand and Sri Lanka. Besides, Easterlin (2023) reported that subjective
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 5 of 24  91
+
+well-being varies with income changes due to differing psychological evaluations. When
+income rises, social comparison dominates causing minimal happiness gains.
+
+   Buddhist teachings emphasize that all individuals regardless of wealth, age or educa-
+tion inevitably meet aging, sickness and death. Gautama Buddha taught that genuine hap-
+piness is not contingent upon outside conditions but arises from the cultivation of inner
+peace, mindfulness, and ethical living. This perspective underlines that true well-being
+arises internally rather than from material or social status. Without attaining insight
+through vipassana meditation, individuals remain ensnared in samsara (the endless cycle
+of birth, death, and rebirth). In Theravada Buddhism, vipassana meditation is considered
+essential for those seeking true happiness and the alleviation of suffering. Vipassana prac-
+titioners in Myanmar describe true happiness (Sukkah) as a profound equilibrium state and
+free from both happiness and sadness which is the level achieved by realizing the truths
+of impermanence (Anicca), suffering (Dukkha) and non-self (Anatta). Though realization
+liberates individuals from greed, attachment, and anger which are the root causes of suf-
+fering. To assess progress, practitioners reflect on their emotional resilience in the face of
+loss or hardship. Central to what the Buddha taught is “the Middle Way”, the sole path to
+escape or break the endless cycle of Samsara and attain Nibbāna (a state of liberation from
+suffering).
+
+   While income and economic growth generally help overall subjective well-being, Bud-
+dhist teachings on material conditions for happiness is not sustainable as it lasts temporarily
+and people would even get depressed when losing what they value. These economic indica-
+tors are considered necessary but not sufficient to determine happiness. This is why, Bud-
+dhist teachings partially help the selection of variables in this present study. Generosity, for
+example, in the Buddhist ideal of non-attachment and compassion is expected to improve
+happiness more strongly than material wealth. Moreover, freedom to make life choices and
+low corruption perception reflect ethical conduct (Sīla in Pali) and liberation from exter-
+nal control according to what the Buddha taught. Healthy life expectancy at birth index
+is also considered as an indicator because it indicates the lower physical suffering that
+supports a condition achieved through mediation and spiritual practices. And also, social
+support is believed to align with per Buddhist teachings on the importance of community
+(Sangha) and mutual care with true compassion. From a modern economic view, higher
+unemployment and inflation cause economic hardship by threatening basic needs thereby it
+reduces overall subjective well-being. Additionally, external shocks such as 2008 financial
+crisis and Covid-19 pandemic add to the meaning to impermanence (Anicca). Including a
+dummy variable for such crises would assist the analysis to better situate empirical findings
+from a Buddhist understanding of happiness that goes beyond material processions.
+
+   Recent studies have reported that happiest moments were found positively related
+with leisure time, space and activities (Liu & Da, 2020). Moreover, individual income
+increased happiness until a threshold of approximately 35,000 US dollars between 2008
+and 2016 in European countries (Muresan et al., 2020). They reported that culture was
+also found to play an essential role in recognizing happiness. Furthermore, household
+income was also found to boost happiness as evidenced from rural China labor-force
+dynamics survey in 2016 (Zhu et al., 2021). One study also found both relative and
+absolute income have the impact on subjective well-being in China (Ding et al., 2021).
+Interestingly, it does not necessarily enhance happiness or emotional well-being while
+high income evaluates life satisfaction (Kahneman & Deaton, 2010). Among happier
+people, happiness was found steadily increased with logarithm (log) income but non-lin-
+ear relationship at which Killingsworth et al (2023) argued that Kahneman and Deaton
+(2010) could mislabel or use the wrong assumption of homogeneity. Turing to specific
+91  Page 6 of 24  P. Pastpipatkul, H. Ko
+
+populations, the level of self-reported life satisfaction of those being vulnerable to pov-
+erty was found relatively small in Switzerland (Simona-Moussa, 2020). Specifically in
+Latin America, subjective well-being depended more on relative income than absolute
+income and this finding was consistent with Easterlin (1974) based on Latin American
+Gallup Survey 2007 (Rojas, 2019). Similarly, nationwide survey research from China
+showed income inequality largely correlated with individual happiness (Huang, 2019).
+Similarly, D’Ambrosio et al (2020) argued permanent income and wealth (real estate,
+financial and business assets) to be most fit estimators of life satisfaction or SWB com-
+pared to current income and wealth. And, Jantsch and Veenhoven (2019) found building
+wealth adds to happiness but not very much.
+
+   In addition, one study used UK panel data for periods between 1996 and 2017 and found
+insignificant effect of own and relative income variables on life satisfaction (FitzRoy &
+Nolan, 2022). Kollamparambil (2020) discussed the absence of happiness and income par-
+adox in the literature in South Africa. And author further studied the relationship among
+happiness, happiness inequality and income inequality, thereby, his findings revealed higher
+happiness results lower happiness inequality while decreasing income inequality with the
+use of absolute effect at country level. Conclusively, author proposed happiness inequality
+as a potential supplementary indicator for inequality studies in society. On a different note,
+Gini coefficient being used as income inequality indicator did not reduce the overall well-
+being of European that covers happiness and life satisfaction mediated by financial quality
+of life and health aspect (Zagorski et al., 2014). Conversely, income inequality significantly
+reduced Chinese residents’ subjective well-being according to China general society survey
+from 2015 (Li & Xie, 2020). Geographical differences in subjective well-being were also
+observed. The study of relative importance of places using British household panel survey
+and census of UK population revealed no statistical significance between areas and varia-
+tion in happiness and well-being (Bellas and Tranmer, 2012). However, levels of happiness
+and life satisfaction concerning the types of places individuals inhabit based on data from
+cities and across Europe were found significant (Weziak-Bialowolska, 2016). Notably, low-
+est happiness effect from income levels in Thailand and Philippines and highest impact of
+income on happiness in South Korea and Taiwan were found (Lim et al. 2020). They also
+concluded that societal values can cause income effect insignificant.
+
+   While income-nation happiness relations did not much exist across countries, Florida
+et al (2011) conducted a metropolitan-level analysis and found that human capita signifi-
+cantly correlated with happiness of cities than income level. In another study, happiness
+and physical activity were found positive mediated by social and health effects in the sys-
+tematic review of happiness and physical activity by Zhang and Chen (2019). Additionally,
+one study investigated the determinants of happiness of population through a multidimen-
+sional concept of quality of life using a regression model (Lopez-Ruiz et al., 2021). The
+findings showed people with best quality of life and highest well-being stages were happy
+and gender role was found to have a significant effect on happiness and personal issues
+of Spanish. Interestingly, Coronavirus pandemic did not harm the quality of life or happi-
+ness of Spanish citizens according to their findings. Frey and Stutzer (2001) argued higher
+income bring greater happiness but only a small proportion. Frey (2021) later mentioned
+future happiness research would likely to focus on trodden paths whereas people compare
+happiness to other human goals in life. For the periods between 2004 and 2013 in Turkey,
+degree of hope was strongest predictor in estimating happiness, outperforming job satisfac-
+tion and marriage and education (Eren and Asici, 2017). In which, education could not
+increase happiness unless it brings more money while job satisfaction and marriage only be
+considered only if individuals were satisfied.
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 7 of 24  91
+
+   Almost all existing studies have equated subjective well-being with happiness, yet some
+scholars such as Diener et al. (2002), Raibley (2012), Veenhoven (2015) and Muresan et al.
+(2020) have concerned the appropriateness of using well-being as a synonym for happi-
+ness. Therefore, this study furthers the relationship between subjective well-being and
+income growth using the publicly available data for 78 countries between 2006 and 2023
+while intermediating other social and macro predictors. Additionally, it objects to broaden
+the perception of true happiness from a Buddhist perspective.
+
+3 Data and Methodology
+
+3.1 Data
+
+The data used for the findings of the results in this paper were collected from two pub-
+licly available sources for education purposes: World Happiness Report (WHR) reported
+in (Helliwell et al., 2024) and World Development Indicators (WDI). The study covers
+the period from 2006 to 2023 with a sample size of 78 countries selected based on the
+availability of consistent data and geographic diversity. The dependent variable, subjective
+well-being (SWB) is measured using the life ladder index. Logged per capita GDP and real
+GDP growth rate were taken as main independent variables. The intermediating variables
+included social support, healthy life expectancy at birth, freedom to make life choices, gen-
+erosity, perception of corruption, consumer price inflation rates, unemployment rates %
+of total labor force, and a dummy variable for external shocks accounting global financial
+crisis and Covid-19 pandemic. These variables were chosen based on their relevance in the
+existing literature and their alignment with Buddhist perspectives on factors influencing
+life satisfaction or subjective well-being. Besides, this study has chosen final intermediat-
+ing variables with highest posterior inclusion probabilities influencing SWB during stud-
+ied periods based on a mix-order selection approach by incorporating between BART and
+BASAD models. Thus, exploring the association between income, real GDP growth and
+SWB with final intermediating variables selected was to improve the reliability of findings
+of the results. We provided the symbols and units of measurement of variables in Appendix
+A and the summary of data descriptive in Appendix B.
+
+   For data analysis in this study, the use of BART and BASAD models handles choos-
+ing the important variables for a panel dynamic analysis. These two models help us detect
+which input predictors had strong or weak impact on our dependent variable. The mix-
+order selection approach then would even reduce the role of less important variables to
+make our results more reliable. Next, Bayesian Dynamic Nonlinear Multivariate Panel
+model is used to study how each factor like income growth on subjective well-being shifted
+over time and across countries. This model is built on a Bayesian framework that it is
+used when we often cannot directly estimate the exact values of parameters. For instance,
+Markov Chain Monte Carlo (MCMC) simulation method generates thousands of random
+samples from the probability distribution of each parameter to estimate the most likely val-
+ues and understand uncertainty around them. This model cannot give stable estimates at
+the initial of an MCMC run so that we discard the first part of the simulation called burn
+in period to fix this issue. A thinning rate is also used to reduce the correlation between
+samples thus estimated results shall not be repeated samples. In the following section, we
+provide a brief description of Bayesian DNM panel model.
+91  Page 8 of 24                                                                            P. Pastpipatkul, H. Ko
+
+4 Methods of Study
+
+In this study, we used a robust panel analysis to determine dynamic social and macro
+impact on happiness or subjective well-being (SWB) across nations with varying
+income levels groups for the periods between 2006 and 2023. As the existing literature
+and our panel unit root tests show that the correlation between income and subjective
+well-being is nonlinear at levels. Hence, we employed a Bayesian Dynamic Nonlinear
+Multivariate to take account this matter into consideration in our study. This way, we
+can offer more robust findings on the income-happiness correlation while mediating
+social and macro factors in it. Before Bayesian DNPM estimation, we initially exam-
+ined most significant input independent variables based on their posterior distributions
+exceeding 50th quantile to dependent variable (subjective well-being or happiness) in
+addition to income and economic growth. For this selection, we used a mix-order vari-
+able selection approach between Bayesian Additive Regression Trees (BART) follow-
+ing (Chipman et al., 2010; Kapelner & Bleich, 2016) and Bayesian Variable Selection
+with Adaptive Sampling (BASAD) following (Narisetty & He, 2014; Xiang & Narisetty,
+2022) models. Both BART and BASAD methods can be used to evaluate the posterior
+probabilities of input predictors, however, they are still weak at distinguishing between
+relevant and irrelevant factors accordingly with theoretical assumptions. For example,
+BART model is less effective as it mixes relevant and irrelevant of input predictors
+(Filho & Artes, 2018). In BASAD, the model space is sensitive to the choice priors in
+combining adaptive sampling with a Bayesian framework. Therefore, we used a mix-
+order variable selection method between BART and BASAD in order to improve the
+consistency of these two models.
+
+   This study used a Bayesian Dynamic Nonlinear Multivariate Panel model developed
+by Helske and Tikka (2024) which later being implemented in R package “dynamite”
+by Tikka and Helske (2024). In addition to robust variable selection methods, Bayes-
+ian DNP model tracks changes over time and accounts for nonlinearity while income
+and social changes might have different effects on happiness at different levels. Besides,
+time-varying effects in this model through Bayesian framework accounts for fluctuations
+in happiness based on changing factors like economic and social indicators. This model
+supports both time-varying and fixed effects (time-invariant) using different distribu-
+tions such as Binomial, Categorical, Gaussian and Poisson via MCMC simulation. It
+also estimates full posterior distributions of model parameters examining average causal
+effects. Additionally, this model quantifies uncertainty associated with point estimates
+produced from maximum likelihood methods while integrating Bayesian approach. It is
+a causal inference based on structural causal models (Pearl, 2009) defined through inter-
+ventions, external changes to the data generating process. In this paper, we assumed
+response variables as continuous (T, i = 1, …, N) and time-varying effects through
+Bayesian panelised splines and random walk priors. This model assumes yt,i element as
+conditional independent given at yt−1,i, xt,i and for the joint distribution assumption as
+follows:
+
+                  yt,i ∼ pt yt,i|y1∶t−1,i, =  ∏C |
+                                                   pc,t (yc,t,i |y  (c),t,i, y1∶t−1, xt,i,  (1)
+                                                            |
+                                              C=1
+
+where y1∶t−1,i indicates observed values of all response variables ( y1,t,..., yt−1,i) , pc,t denotes
+parameters of the conditional distributions; and the general linear form can be written fol-
+lowing this conditional distribution function as shown in Eq. 2.
+Buddhist Thought on Happiness and Income Growth Relations Across…                  Page 9 of 24  91
+
+𝜂c,t,i = 𝛼c,t + 𝛽cuc,t,i ⊤ + 𝛿c,twc,t,i ⊤ + 𝜗c,izc,t,i ⊤ + 𝜓c,t𝜆c,t,i ⊤ (2)
+
+where c,t denotes common intercept (either time-invariant or time-varying), 𝛽cu⊤c,t,i denotes
+time-invariant covariates with fixed effects, 𝛿c,tw⊤c,t,i denotes time-varying covariates with
+
+dynamic coefficients, 𝜗c,iz⊤c,t,i corresponds to individual-specific random effects following a
+zero-mean Gaussian distribution, and 𝜓c,t𝜆⊤c,t,i denotes a latent dynamic factor.
+
+   The Bayesian penalized splines is used for the time-varying coefficients c,t and c,t the
+latent factor in this model and it can be expressed as:
+
+𝛿c,t,k = bt⊤wc,k → k = 1, ..., K                                                   (3)
+
+where K is the number of covariates, bt is a vector of Bayesian P-splines at time t, wc,k is
+a vector of corresponding Bayesian P-spline coefficients. In order to reduce overfit while
+using too large a value of degrees of freedom, this study uses a random walk prior for wc,k
+as.
+
+wc,k,1 ∼ p wc,k,1  , wc,k,d ∼ N  wc,k,d−1,  2                      , d = 2, .., D  (4)
+                                            c,k
+
+   For the data analysis in this study, the model was run using 5000 MCMC iterations with
+250 warm-ups and a thinning rate of 1 and 1 chain. Four degrees of freedom for Bayesian
+P-spine estimation. Coefficients for intercepts (  c,t​), fixed effects (  c ), time-varying effects
+(  c,t ), random effects (  c,i​), and latent dynamics (  c,t )​ were extracted. The parameter in
+this model controls how smoothly the regression results change over time. It helped the
+results change gradually without overfitting short-term fluctuations thus the findings are
+more reliable.
+
+   Table 1 provides the econometric methodology and sequence of data analysis steps used
+in this study.
+
+4.1 Findings
+
+This present study reveals; (1) freedom to make life choices, generosity, and healthy life
+expectancy at birth generally influenced overall self-reported life satisfaction or happiness
+or subjective well-being over time, (2) macroeconomic factors did not appear to be impor-
+tant to happiness measurement across different income levels during studied periods, (3)
+income and GDP growth had minimal and mixed effects on happiness while generosity and
+freedom to make life choices were found to have largest positive impact, and (4) income
+growth overall positively correlated with happiness across countries grouped by different
+income levels.
+
+4.2 Variable Selection Results
+
+In this study, we primarily aimed at determining most potential mediating factors influenc-
+ing happiness or subjective well-being for empirical exploration on social and macroeco-
+nomic determinants of happiness. For this objective, we used BART and BASAD methods
+for important variables selection before final model estimation. In addition to our two main
+independent variables (logged per capita GDP and real GDP growth rates), we considered
+macroeconomic and social indicators as well as external shocks for this case. Regarding
+macro factors, we included consumer price inflation and unemployment rates. Regarding
+                                                                                                                                                    91  Page 10 of 24
+
+Table 1  Summary of econometric models, R packages and key parameters
+
+Step(s)             Model(s)       R package(s)                        Key parameter(s)
+
+Variable Selection  BART​          BartMachine                         Replicates = 20, threshold = 50th percentile
+                    BASAD          Basad                               prior.dist = ”t”, df = 5, nburn = 1000, niter = 1000, BIC.maxsize = 20,
+
+Panel analysis      Bayesian DNPM  Dynamite, splines2                    threshold = 50th percentile
+                                                                       Family = gaussian, df = 4, iter = 5000, warmup = 250; chains = 1, cores = 2
+
+                                                                                                                                                    P. Pastpipatkul, H. Ko
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 11 of 24  91
+
+social factors, we included social support, healthy life expectancy at birth, freedom to make
+life choices, generosity, and perception of corruption. And, a dummy variable to account
+external shocks such as global financial crisis and Covid-19 pandemic.
+
+   The important variable selection results for four different income groups or countries
+are provided in Table 2. In these tables, selected variables are presented with their posterior
+probabilities and ranked top to bottom accordingly. For the robust of variable selection, we
+use a mix-order approach in this study. The variable selection for higher income countries
+showed freedom of life choices, generosity and perception of corruption. For upper middle-
+income countries, it showed generosity and healthy life expectancy at birth. In lower mid-
+dle-income countries, freedom of life choices and generosity were found to have a larger
+effect on SWB during studied years. In lower income countries, we found that healthy life
+at birth and freedom of life choices are most affecting SWB. These results align with Bud-
+dhist perspectives. For example, generosity (Dāna in Sanskrit or Pali) which was found
+to have a significant effect on self-reported life satisfaction or subjective well-being in
+higher, upper and lower middle-income economies, is a foundational virtue in Buddhism.
+Because generosity cultivates good feelings or emotions through selflessness and reduction
+of attachment to material possessions. Good health is the greatest gift and Nibbāna is the
+greatest bliss (Dhammapada, Verse 2024). Besides, it supports societal well-being within
+communities. In addition, freedom of life choices is viewed as the reflection of liberation
+concept in Buddhism. From a Buddhist perspective, corruption contradicts the principles
+of Right Livelihood and Right Action (Bodhi, 1998). Still, it has a significant effect on hap-
+piness in the society.
+
+4.3 Econometric Model Estimation Results
+
+This section provides the estimated empirical findings obtained from Bayesian Dynamic
+Nonlinear Multivariate Panel Model analysis that captures both time-invariant and time-
+varying relationships between subjective well-being (SWB) and chosen predictors across
+countries grouped by income level. This study used a hyper parameter τ to allow regres-
+sion coefficients shift smoothly in responding to time-varying in the datasets and thereby it
+helps the dynamic changes slower and more stable. Overall, the model is a good fit based
+on R hats and standard deviations resulted in hyper parameters. Tables 3, 4, 5 and 6 present
+the estimated fixed effects of independent variables of the study on dependent variable for
+four different economies (high income, upper middle-income, lower middle-income and
+low income) respectively. Likewise, Figs. 3, 4, 5 and 6 represent the estimated time-vary-
+ing effects for the periods between 2006 and 2023.
+
+   The data analysis for high income countries presented in Table 3 and Fig. 3 showed:
+(1) the fixed effect of log per capital has a mean estimate of 0.163––showing a positive
+link with SWB while the time-varying effect is slowly decreasing from time to time; (2)
+the fixed effect of real GDP growth has a mean estimate of 0.0372––showing a small but
+positive link with SWB while time-varying effect at natural point; (3) both fixed effect and
+time-varying effect of freedom to make life choices is positively correlated with SWB; and
+(4) generosity and perception of corruption, on the other hand, reveal a negative nexus with
+SWB during studied periods. Based on these findings, we concluded that both income and
+economic growth has a small positive causal effect on subjective well-being (SWB) across
+17 rich sample countries. Surprisingly, generosity and perception of corruption seems to
+negatively affect SWB although freedom to make life choices exhibits a significant and
+positive impact on SWB.
+91  Page 12 of 24                                                             P. Pastpipatkul, H. Ko
+
+Table 2  Important variables      From using BART*       From using           From using mix-order
+selection results by using BART,  model                  BASAD** model        Variable
+BASAD and Mix-order methods
+                                  Variable Post. Prob    Variable Post. Prob
+
+                                  High income countries
+
+                                  HLEB 0.2069 FLC                1.0000       FLC
+                                                                 0.9991       G
+                                  P      0.1880 G                0.7630       P
+                                                                 0.7133       (LOGPCGDP)
+                                  G      0.1525 P                0.1151       (GDPR)
+                                                                 0.0099
+                                  FLC    0.1305 EXTS             0.0913       G
+                                                                              HLEB
+                                  SS     0.1278 CPI              1.0000       (LOGPCGDP)
+                                                                 0.5803       (GDPR)
+                                  UNEMP 0.0821 UNEMP             0.4588
+                                                                 0.4310       FLC
+                                  EXTS 0.0644 HLEB               0.2902       G
+                                                                 0.1961       (LOGPCGDP)
+                                  CPI    0.0474                  0.0765       (GDPR)
+
+                                  Upper middle-income countries  1.0000       HLEB
+                                                                 0.5653       FLC
+                                  HLEB 0.20061 FLC               0.4885       (LOGPCGDP)
+                                                                 0.1434       (GDPR)
+                                  P      0.15066 G               0.1360
+                                                                 0.0659
+                                  SS     0.13902 HLEB            0.0657
+
+                                  G      0.13581 P               0.4491
+                                                                 0.4475
+                                  FLC    0.13213 EXTS            0.2673
+                                                                 0.2324
+                                  UNEMP 0.11021 UNEMP            0.1059
+                                                                 0.0532
+                                  CPI    0.07635 CPI             0.0478
+
+                                  EXTS 0.05517
+
+                                  Lower middle-income countries
+
+                                  UNEMP 0.17754          FLC
+                                                         G
+                                  G      0.15838         P
+                                                         HLEB
+                                  FLC    0.14133         EXTS
+                                                         CPI
+                                  HLEB 0.13649           UNEMP
+
+                                  SS     0.11760
+
+                                  P      0.10870
+
+                                  CPI    0.09527
+
+                                  EXTS 0.06465
+
+                                  Low income countries
+
+                                  SS     0.21132         HLEB
+                                  HLEB   0.16354         G
+                                  FLC    0.15281         FLC
+                                  UNEMP  0.12574         P
+                                  CPI    0.12049         EXTS
+                                  P      0.08631         UNEMP
+                                  G      0.08316         CPI
+                                  EXTS   0.05664
+
+                                  * and ** 50th quantile was used to estimate the posterior probabilities
+                                  by running BART model 20 times, and ** based on a Students’ t-dis-
+                                  tribution with a Bayesian information criterion (BIC) of 20 and a 1000
+                                  burn for 10,000 iterations
+Buddhist Thought on Happiness and Income Growth Relations Across…                     Page 13 of 24  91
+
+Table 3  Estimated results by using BDNM panel model for high income countries
+
+Parameter                       Mean           Std. Dev Quantile 5% Quantile 95%        R-hat
+
+αc                              1.65           1.26    0.0784                   0.213   1.00
+
+σ                               0.198          0.00863 0.184                    0.213   1.00
+
+vc,i                            0.424          0.0879  0.312                    0.586   1.00
+
+Log Per Capita GDP (β1)         0.163          1.43    − 2.10                   2.54    1.02
+
+Real GDP Growth (β2)            0.0372         0.380   − 0.606                  0.667   1.00
+
+Freedom to Make Life Choices (β3) 0.190        1.32    − 2.04                   2.20    1.01
+
+Generosity (β4)                 − 0.0577 1.36          − 2.30                   2.21    1.03
+
+Perception of Corruption (β5)   − 0.381 1.41           − 2.55                   2.12    1.01
+
+Log Per Capita GDP ( τ1)        0.295          0.367   0.00977                  0.957   1.02
+
+Real GDP Growth ( τ2)           0.0618         0.0945  0.00185                  0.245   1.00
+
+Freedom to Make Life Choices ( τ3) 1.02        0.839   0.102                    2.68    1.00
+
+Generosity ( τ4)                0.981          0.683   0.198                    2.28    1.00
+
+Perception of Corruption ( τ5)  0.366          0.391   0.0223                   1.12    1.01
+
+αc is the intercept term of time-varying; σ is standard deviations of multivariate gaussian responses; vc,i is
+standard deviations of the random effects; βi is time-invariant regression coefficients; τi is standard devi-
+ations τc,k of Bayesian P-splines coefficients ( wc,k,d) or hyper parameters; and δi (deltas) is time-varying
+regression coefficients. The time-varying regression coefficients of each independent variable on subjective
+well-being for high income countries are presented in Fig. 3
+
+Table 4  Estimated results by using BDNM panel model for upper middle-income countries
+
+Parameter                       Mean           Std. Dev Quantile 5% Quantile 95%        R-hat
+
+αc                              1.02           0.849   0.0823                   0.370   1.00
+
+σ                               0.349          0.0122 0.329                     0.370   1.00
+
+vc,i                            0.625          0.0934 0.488                     0.792   1.01
+
+Log Per Capita GDP (β1)         − 0.127 1.08           02.14                    1.38    1.01
+
+Real GDP Growth (β2)            − 0.0165 0.339         − 0.573                  0.568   1.00
+
+Healthy Life Expectancy at Birth (β3) − 0.0235 0.556   − 0.924                  0.979   1.07
+
+Generosity (β4)                 0.255          1.36    − 2.05                   2.41    1.00
+
+Log Per Capita GDP ( τ1)        0.357          0.296   0.0920                   0.905   1.00
+
+Real GDP Growth ( τ2)           0.0805         0.0790  0.00519                  0.230   1.00
+
+Healthy Life Expectancy at Birth ( τ3) 0.0613  0.0639  0.0118                   0.171   1.00
+
+Generosity ( τ4)                2.13           0.933   0.860                    3.88    1.01
+
+αcis the intercept term of time-invariant; σ is standard deviations of multivariate gaussian responses; vc,i is
+standard deviations of the random effects; βi is time-invariant regression coefficients; τi is standard devi-
+ations τc,k of Bayesian P-splines coefficients ( wc,k,d) or hyper parameters; and δi (deltas) is time-varying
+regression coefficients. The time-varying regression coefficients of each independent variable on subjective
+well-being for upper middle-income countries are presented in Fig. 4
+
+   The data analysis for upper middle-income countries presented in Table 4 and Fig. 4
+showed: (1) the time-invariant effect of logged per capita GDP and real GDP growth have
+mean estimates of − 0.127 and − 0.0165 correspondingly while time-varying effect is slow-
+ing catching a positive since 2015; (2) the fixed effect of generosity positively correlates
+while time-varying effect negatively correlates with SWB since 2010; and (3) even though
+91  Page 14 of 24                                                                    P. Pastpipatkul, H. Ko
+
+Table 5  Estimated results by using BDNM panel model for lower middle-income countries
+
+Parameter                      Mean       Std. Dev Quantile 5% Quantile 95%                  R-hat
+
+αc                             0.745      0.676       0.0672                   2.12          1.00
+
+σ                              0.364      0.0170      0.337                    0.393         1.00
+
+vc,i                           0.553      0.134       0.383                    0.809         1.01
+
+Log Per Capita GDP (β1)        0.160      1.37        − 2.11                   2.48          1.00
+
+Real GDP Growth (β2)           0.0286 0.349           − 0.542                  0.585         1.00
+
+Freedom to Make Life Choices (β3) 0.110   1.37        − 2.25                   2.35          1.05
+
+Generosity (β4)                0.0580 1.40            − 2.27                   2.36          1.01
+
+Log Per Capita GDP ( τ1)       0.116      0.161       0.00690                  0.387         1.01
+
+Real GDP Growth ( τ2)          0.0449 0.0606          0.00315                  0.145         1.01
+
+Freedom to Make Life Choices ( τ3) 0.851  0.653       0.138                    2.10          1.00
+
+Generosity ( τ4)               1.58       0.961       0.453                    3.43          1.00
+
+αc is the intercept term of time-invariant; σ is standard deviations of multivariate gaussian responses; vc,i
+is standard deviations of the random effects; βi is time-invariant regression coefficients; τi is standard devi-
+ations τc,k of Bayesian P-splines coefficients ( wc,k,d) or hyper parameters; and δi (deltas) is time-varying
+regression coefficients. The time-varying regression coefficients of each independent variable on subjective
+well-being for lower middle-income countries are presented in Fig. 5
+
+Table 6  Estimated results by using BDNM panel model for low-income countries
+
+Parameter                      Mean       Std. Dev Quantile 5%                 Quantile 95%  R-hat
+
+αc                             0.704      0.658       0.0612                   2.03          1.00
+
+σ                              0.462      0.0172 0.434                         0.491         1.00
+
+vc,i                           0.748      0.157       0.517                    1.03          1.00
+
+Log Per Capita GDP (β1)        0.190      1.43        − 2.15                   2.42          1.04
+
+Real GDP Growth (β2)           0.0101 0.406           − 0.631                  0.710         1.04
+
+Healthy Life Expectancy at Birth (β3) 0.00324 0.286   − 0.471                  0.469         1.01
+
+Freedom of Life Choices (β4)   0.439      1.33        − 1.64                   2.82          1.15
+
+Log Per Capita GDP ( τ1)       0.129      0.184       0.00620                  0.435         1.00
+
+Real GDP Growth ( τ2)          0.0514 0.0680 0.00264                           0.172         1.00
+
+Healthy Life Expectancy at Birth ( τ3) 0.0188 0.0312  0.00135                  0.0573        1.00
+
+Freedom of Life Choices ( τ4)  0.637      0.0640 0.0230                        1.96          1.00
+
+αc is the intercept term of time-invariant; σ is standard deviations of multivariate gaussian responses; vc,i
+is standard deviations of the random effects; βi is time-invariant regression coefficients; τi is standard devi-
+ations τc,k of Bayesian P-splines coefficients ( wc,k,d) or hyper parameters; and δi (deltas) is time-varying
+regression coefficients. The time-varying regression coefficients of each independent variable on subjective
+well-being for low income countries are presented in Fig. 6
+
+the time-varying effect of healthy life expectancy at birth on SWB, fixed effect shows a
+small negative association. Based on these findings, we concluded that only higher gener-
+osity potentially causes higher subjective well-being across upper middle-income countries
+from 2006 to 2023.
+
+   The data analysis for lower middle-income countries presented in Table 5 and Fig. 5
+showed that both fixed effects and time-varying of logged per capita GDP, real GDP
+growth, freedom to make life choices and generosity are positively associated with SWB
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 15 of 24  91
+
+Fig. 3  Time-varying regression coefficients computed for upper middle-income countries (2006–2023).
+Notes: Posterior means (black lines) and 90% posterior intervals (gray shaded areas) for the time-varying
+regression coefficients of the response variable in the model. The panels from left to right show time-vary-
+ing intercept (αc,t) for SWB, and time-varying effects of FLC, G, GDPR, log (PCGDP), and P
+
+with generosity and real growth have minimal effects during studied periods. Similarly, the
+data analysis for low-income countries presented in Table 6 and Fig. 6 showed that both
+fixed effects and time-varying of logged per capita GDP, real GDP growth, freedom to
+make life choices and healthy life expectancy at birth are positively associated with SWB
+although economic growth and healthy life expectancy at birth have minimal effects. Based
+on these results, we conclude that not only economic but also social factors have a signifi-
+cant and positive impact on SWB in lower income countries for years between 2006 and
+2023.
+
+   The mixed and minimal effects of income growth and economic growth on SWB align
+with What the Buddha Taught. Generosity (Dāna in Pali) in Buddhism cultivates compas-
+sion, reduces attachment and purifies the mind so our finding of a positive and growing
+effect of generosity on SWB aligns with Buddhist principles as the positive time-varying
+effects of generosity as societies become wealthier. In addition, the ability to exercise free-
+dom and make choices reflect what the Buddha taught on liberating the mind from exter-
+nal constraints and societal pressures. Thus, the finding in this study that greater freedom
+to make life choices correlates with higher SWB aligns with this Buddhist view. In sum,
+the results of this study echo key Buddhist teachings on happiness. Besides, these find-
+ings indicate that money can help people able to deal well with their problems and thereby
+it is being used to evaluate satisfaction of life conditions. But it can never ever alleviate
+inevitable suffering in life, therefore, true happiness should be somewhere whereas zero
+suffering. Lastly, we invite readers to engage in self-reflection regarding life satisfaction
+91  Page 16 of 24  P. Pastpipatkul, H. Ko
+
+Fig. 4  Time-varying regression coefficients computed for upper middle-income countries (2006–2023).
+Notes: Posterior means (black lines) and 90% posterior intervals (gray shaded areas) for the time-varying
+regression coefficients of the response variable in the model. The panels from left to right show time-vary-
+ing intercept (αc,t) for SWB, and time-varying effects of G, GDPR, HLEB, and log (PCGDP)
+
+by considering the following questions. These inquiries aim to provoke thought on if one
+merely seeks to be satisfied with his or her life or if they acknowledge the complexities of
+true happiness in the face of inevitable suffering.
+
+   Will you still be happy or ready if you are going to experience judge from others
+   often in life?
+
+   Will you still be happy or ready if you are going to be unable to pursue your lifegoals
+   till you die?
+
+   Will you still be happy or ready if you are going to lose your social status in a week?
+
+   Will you still be happy or ready if you are going to go bankrupt in a week?
+
+   Will you still be happy or ready if you are going to be abandoned by your own par-
+   ents in a week?
+
+   Will you still be happy or ready if you are going to lose those who you care the most
+   in a week?
+
+   Will you still be happy or ready if you are going to be sick for the rest of your life
+   from a week on?
+
+   Will you still be happy or ready if you are going to lose parts of your present body in
+   a week?
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 17 of 24  91
+
+Fig. 5  Time-varying regression coefficients computed for lower middle-income countries (2006–2023).
+Notes: Posterior means (black lines) and 90% posterior intervals (gray shaded areas) for the time-varying
+regression coefficients of the response variable in the model. The panels from left to right show time-vary-
+ing intercept (αc,t) for SWB, and time-varying effects of FLC, G, GDPR and log (PCGDP)
+
+   Will you still be happy or ready if you are certain to death in a week?
+
+   Do you really know where you came from, where will you go and what could you
+   take with you?
+
+5 Conclusions and Implications
+
+This study examined the causal effect of economic and social factors on subjective well-
+being (SWB) across countries 78 countries with varying income levels for the periods
+between 2006 and 2023. Using a newly developed econometric modeling approach from
+Bayesian variable selection methods to Bayesian dynamic nonlinear multivariate panel
+model, we successfully investigated both time-invariant and time-varying relationships
+between SWB and income growth. This study also identified key mediating factors like
+generosity, freedom to make life choices and healthy life expectancy at birth. We then dis-
+cussed how these findings are viewed in Buddhist perspectives.
+
+   The estimated results revealed that while economic growth and income exhibit mixed
+and minimal effects on SWB across countries grouped with varying income levels. There is
+a stronger positive correlation between generosity, freedom to make life choices and SWB
+especially in lower income countries. These findings align closely with Buddhist perspec-
+tives on happiness. In particular, the significant and growing impact of generosity (Dāna)
+and freedom (liberation) on happiness which found in lower income economies which
+91  Page 18 of 24  P. Pastpipatkul, H. Ko
+
+Fig. 6  Time-varying regression coefficients computed for low-income countries (2006–2023). Notes: Pos-
+terior means (black lines) and 90% posterior intervals (gray shaded areas) for the time-varying regression
+coefficients of the response variable in the model. The panels from left to right show time-varying intercept
+(αc,t) for SWB, and time-varying effects of FLC, GDPR, HLEB, and log(PCGDP)
+
+reflects what per Budda taught that true happiness is cultivated through selflessness, com-
+passion, reduced attachment to material possessions. Besides, the estimated negative corre-
+lation between precepted corruption and SWB in high income countries reveals the impor-
+tance of ethical conduct and social trust in fostering overall well-being that aligns with
+Buddhist teachings on Right Livelihood and Right Action. The study not only confirms the
+role of economic factors but also shows how Buddhist concepts of compassion, generosity,
+and freedom might complement the empirical relationships between economic variables
+and happiness. The results emphasize that material wealth is insufficient for true happiness
+which can only be cultivated through internal development, compassion and freedom from
+attachment.
+
+   This study has potential policy implications for the national level. While income and
+economic growth remains relevant, they are insufficient on their own to achieve long-term
+happiness or subjective well-being. Governments should focus policies that incorporate not
+only promoting economic agendas but also encouraging altruistic behavior, ethical govern-
+ance and personal freedom of life choices. This way, it may create a more holistic approach
+to better subjective well-being of its populations. Plus, this study shows the importance of
+improved healthcare access and expanding personal freedoms in lower income economies
+that would benefit greatly in terms of national well-being and productivity.
+
+   Future research in this field is recommended to consider a regime shifting approach
+to investigate these relationships especially regime durations of high and low states of
+self-reported life satisfaction and the transitions between one regime to another. Overall,
+Buddhist Thought on Happiness and Income Growth Relations Across…          Page 19 of 24  91
+
+although money increases happiness temporarily, this study emphasizes that true happiness
+is rooted in international liberation rather than external possessions. So, future research
+should explore how cultural and societal contexts mediate income-happiness relationship
+to better. For example, a comparative study of these relationships across different religious
+groups such as Buddhist economies and others. In core, this study not only contributes
+the understanding of the dynamic nexus between income, economic growth and subjective
+well-being from a Buddhist viewpoint but also emphasizes the importance of non-materi-
+alistic factors in achieving sustained happiness. While each country might hold different
+demographics and diverse cultural and societal norms, these reported relationships may be
+slightly weak as it was studied across countries with income levels. We encourage further
+study on this topic to explore these effects between Buddhist and non-Buddhist countries.
+
+Appendix A: Symbols, Units and Sources of Data and Variables Used
+in this Study
+
+Symbol    Variable                          Unit                   Source
+SWB       Subjective well-being (SWB)
+                                            Point                  WHR, https://​world​happi​ness.​report/​
+LOGPCGDP  GDP per capita                                             data
+GDPR      Real GDP growth                   Log (US dollar)
+SS        Social support                    %                      WDI, https://​data.​world​bank.​org
+                                            Point
+HLEB      Healthy life expectancy at birth                         WDI, https://​data.​world​bank.​org
+                                            Point
+FLC       Freedom to make life choices                             WHR, https://​world​happi​ness.​report/​
+                                            Point                    data
+G         Generosity
+                                            Point                  WHR, https://​world​happi​ness.​report/​
+P         Perception of corruption                                   data
+                                            Point
+CPI       Consumer price inflation                                 WHR, https://​world​happi​ness.​report/​
+UNEMP                                       %                        data
+          Unemployment % of total labor     %
+EXTS        force                                                  WHR, https://​world​happi​ness.​report/​
+                                                                     data
+          A dummy variable for external
+            shocks*                                                WHR, https://​world​happi​ness.​report/​
+                                                                     data
+
+                                                                   WDI, https://​data.​world​bank.​org
+
+                                                                   WDI, https://​data.​world​bank.​org
+
+                                            0 and 1                0 = absence; and 1 = presence
+
+*2008–2009 Global Financial Crisis and 2020–2021 Covid-19 Pandemic
+91  Page 20 of 24                                                                   P. Pastpipatkul, H. Ko
+
+Appendix B: Descriptive Summary of Data and Variables Used in this
+Study
+
+Variable    High income countries                    Upper middle-income countries
+
+            Obs Mean Std. Dev Min Max Obs Mean Std. Dev Min Max
+
+SWB         306 6.9444 0.5382 5.332         7.971    450 5.8483 0.7502              3.675     7.615
+LOGPCGDP                                    11.5519  450 9.3117 0.5728              7.5989    10.474
+GDPR        306 10.7461 0.2681     9.8597   24.4752  450 3.0330 4.6019              − 17.66   15.835
+SS          306 1.9691 3.3173      − 11.16  80.5     450 0.8525 0.0799              0.503     0.964
+HLEB        306 1.1804 4.5495      0.738    83       450 67.779 2.7227              63.1      79.7
+FLC         306 70.7908 4.5047     0.9      0.97     450 0.751 0.1273               0.369     0.965
+G           306 0.8605 0.0808      0.524    1.66     450 -0.087 0.127               − 0.34    0.27
+P           306 0.1130 0.1848      − 0.37   0.916    450 0.8041 0.2202              0.29      3.5
+CPI         306 0.4797 0.2175      0.035    10.0012  450 5.5231 9.8481              − 2.096   133.49
+UNEMP       306 2.1066 1.9714      − 4.447  26.094   450 8.3924 4.2723              2.015     27.686
+EXTS        306 6.5993 3.6418      2.351    1        450 0.2222 4.2723              0         1
+            306 0.2222 0.4164      0
+Variable                                    Max      Low income countries           Min       Max
+            Lower middle-income countries
+                                                     Obs Mean Std. Dev
+            Obs Mean Std. Dev Min
+
+SWB         252 5.3244 0.6631      3.602 6.985 396                 4.6569   0.7384     2.694  6.476
+                                                                   7.1673   0.5676   5.8024   8.8024
+LOGPCGDP 252 8.4687 0.4283         7.2606 9.8211 396               4.6347   3.7560  − 17.66   21.452
+                                                                   0.7255   0.1178     0.366  0.951
+GDPR        252 3.4665 4.3576      − 12.03 34.5 396                57.112   5.0391    40.4    72.6
+                                                                   0.7212   0.1293     0.295  0.965
+SS          252 0.8043 0.0776      0.45 0.959 396                  0.0243   0.0988   − 0.19   0.413
+                                                                   0.8177   0.0919            1
+HLEB        252 63.8460 4.1888     46       75.4 396               9.3756  34.5421     0.17   557.20
+                                                                   4.1576   2.7941  − 72.73   13.232
+FLC         252 0.7383 0.1433      0.258 0.952 396                 0.2222   2.7941            13.232
+                                                                                       0.12
+G           252 0.0545 0.1920      − 0.239 0.59 396                                    0.12
+
+P           252 0.8115 0.1332      0.03 0.976 396
+
+CPI         252 6.1447 8.2423      − 10.06 53.2309 396
+
+UNEMP       252 9.4659 8.5691      0.249 36.392 396
+
+EXTS        252 0.222 0.4165       0        1        396
+
+Appendix C: Slope Heterogeneity Testing Results by Using Pesaran
+and Yamagata (2008)
+
+Statistics  High income      Upper middle-income     Lower middle-income            Low income
+
+Delta       2.815***(0.005)  6.173***(0.000)         4.943***(0.000)                4.984***(0.000)
+Adj. Delta  3.601***(0.000)  7.561***(0.000)         6.053***(0.000)                5.651***(0.000)
+
+H0: Slope coefficients are homogenous; and ***p < 1% and **p < 5%
+Buddhist Thought on Happiness and Income Growth Relations Across…        Page 21 of 24  91
+
+Appendix D: Panel Unit Root Tests by CIPS (Pesaran, 2007) and CADF
+(Lm et al., 2003)
+
+Variable                                 CIPS Unit Root Test       CADF Unit Root Test
+
+High income countries                    I(0)        I(1)          I(0)                    I(1)
+Subjective well-being (SWB)
+Logged GDP per capita (LOGPCGDP)         − 3.065***  − 5.350***    − 2.014                 − 2.684***
+Real GDP growth (GDPR)                   − 1.234     − 3.204***    − 1.646                 − 1.858
+Freedom to make life choices (FLC)       − 3.014***  − 5.172***    − 1.679                 − 2.204**
+Generosity (G)                           − 2.802***  − 5.224***    − 1.168                 − 1.485
+Perception of corruption (P)             − 3.952***  − 5.631***    − 1.875                 − 2.778***
+Upper middle-income countries            − 3.554***  − 5.165***    − 1.737                 − 2.313***
+Subjective well-being (SWB)
+Logged GDP per capita (LOGPCGDP)         − 2.233***  − 4.83***     − 1.705                 − 1.642
+Real GDP growth (GDPR)                   − 1.401     − 2.885***    − 1.352                 − 1.512
+Generosity (G)                           − 2.443***  − 4.477***    − 1.440                 − 2.071*
+Healthy life expectancy at birth (HLEB)  − 3.16***   − 5.268***    − 1.958                 − 2.295**
+Lower middle-income countries            − 3.448***  − 3.873***    − 1.973                 − 2.785***
+Subjective well-being (SWB)
+Logged GDP per capita (LOGPCGDP)         − 2.66***   − 4.523***    − 1.996                 − 1.862
+Real GDP growth (GDPR)                   − 1.207     − 3.251***    − 1.368                 − 1.847
+Freedom to make life choices (FLC)       − 3.093***  − 5.045***    − 2.229**               − 2.415***
+Generosity (G)                           − 3.411***  − 4.989***    − 2.366**               − 3.028***
+Low income countries                     -2.045**    − 4.634***    − 1.084                 − 2.471***
+Subjective well-being (SWB)
+Logged GDP per capita (LOGPCGDP)         − 3.007***  − 4.582***    − 2.075*                − 3.927***
+Real GDP growth (GDPR)                   − 1.989     − 3.741***    − 1.737                 − 2.154**
+Healthy life expectancy at birth (HLEB)  − 3.056***  − 4.410***    − 1.921                 − 2.399***
+Freedom to make life choices (FLC)       − 1.86      − 3.179***    − 0.924                 − 1.823
+                                         − 3.602***  − 3.179***    − 2.04*                 0.286**
+
+***p < at 1%, **p < at 5%, and *p < 10%. These results were computed with a max of 2 lags
+
+Author Contributions  Data curation, conceptualization, original draft writing, visualization, H.K.; method-
+ology, software, formal analysis, investigation, review and editing, P.P. and H.K.; supervision, validation,
+fund acquisition, P. P.
+
+Funding  No external funding was received for this work.
+
+Data Availability  The data used in this paper were publicly available secondary data sourced from the World
+Development Indicators (https://​data.​world​bank.​org) and the World Happiness Report (https://​world​happi​
+ness.​report/​data).
+
+Declarations 
+
+Conflicts of interest  There are no potential conflicts of interest to declare.
+
+Informed Consent  Both authors have read and agreed to the published version of the manuscript.
+91  Page 22 of 24  P. Pastpipatkul, H. Ko
+
+Open Access  This article is licensed under a Creative Commons Attribution-NonCommercial-NoDeriva-
+tives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduc-
+tion in any medium or format, as long as you give appropriate credit to the original author(s) and the source,
+provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do
+not have permission under this licence to share adapted material derived from this article or parts of it. The
+images or other third party material in this article are included in the article’s Creative Commons licence,
+unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative
+Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence,
+visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+
+References
+
+Ballas, D., & Tranmer, M. (2012). Happy people or happy places? a multilevel modeling approach to
+      the analysis of happiness and well-being. International Regional Science Review, 35(1), 70–102.
+      https://​doi.​org/​10.​1177/​01600​17611​403737
+
+Bodhi, B. (1998). The noble eightfold path: Way to the end of suffering. Buddhist Publication Society.
+      ISBN: 978-9552401169.
+
+Chipman, H. A., George, E. I., & McCulloch, R. E. (2010). BART: Bayesian additive regression trees.
+      Annals of Applied Statistics, 4(1), 266–298.
+
+D’Ambrosio, C., Jantti, M., & Lepinteur, A. (2020). Money and happiness: Income, wealth and subjective
+      well-being. Social Indicators Research, 148, 47–66. https://​doi.​org/​10.​1007/​s11205-​019-​02186-w
+
+Diener, E., Lucas, R. E., & Oishi, S. (2002). Sujective well-being: The science of happiness and life
+      satisfaction. In C. R. Snyder & S. J. Lopez (Eds.), Handbook of positive psychology (pp. 463–473).
+      Oxford University Press.
+
+DiMario, C. H., Peroni, C., & Sarracino, F. (2020). Happiness matters: Productivity Gains from
+      Subjective Well-Being. Journal of Happiness Studies, 21, 139–160. https://​doi.​org/​10.​1007/​
+      s10902-​019-​00074-1
+
+Ding, J., Salinas-Jimenez, J., & Salinas-Jimenez, M. D. M. (2021). The impact of income inequality on
+      subjective well-being: The case of China. Journal Happiness Studies, 22, 845–866. https://​doi.​org/​
+      10.​1007/​s10902-​020-​00254-4
+
+Easterlin, R. A. (1974). Does economic growth improve the human lot? some empirical evidence.
+      Nations and Households in Economic Growth, 89–125. https://​doi.​org/​10.​1016/​B978-0-​12-​205050-​
+      3.​50008-7
+
+Easterlin, R. A. (2013). Happiness and economic growth: The evidence. Discussion Paper No. 7187,
+      Global Handbook of Well-Being and Quality of Life. Wolfang Glatzer, ed,. Springer.
+
+Easterlin, R. A. (2023). Why does happiness respond differently to an increase vs. decrease in income?
+      Journal of Economic Behavior and Organization, 209, 200–204. https://​doi.​org/​10.​1016/j.​jebo.​
+      2023.​03.​005
+
+Eren, K. A., & Asici, A. A. (2017). The determinants of happiness in Turkey: Evidence from city-level
+      data. Journal of Happiness Studies, 18, 647–669. https://​doi.​org/​10.​1007/​s10902-​016-​9746-9
+
+Filho, D. A. D. B., & Artes, R. (2018). Application of bayesian additive regression trees in the devel-
+      opment of credit scoring models in Brazil. Production, 28, Article e20170110. https://​doi.​org/​10.​
+      1590/​0103-​6513.​20170​110
+
+FitzRoy, F. R., & Nolan, M. A. (2022). Income status and life satisfaction. Journal of Happiness Studies,
+      23, 233–256. https://​doi.​org/​10.​1007/​s10902-​021-​00397-y
+
+Florida, R., Mellander, C. and J. Rentfrow, P. (2011). The happiness of Cities. Regional Studies, 47(4),
+      613–627. https://​doi.​org/​10.​1080/​00343​404.​2011.​589830.
+
+Frey, B. S. (2021). What future happiness research? In Bruni, L., Smerilli, A. and Rosa, D. D. (eds)
+      A Modern Guide to the Economics of Happiness, pp. 17–27. Elgaronline. https://​doi.​org/​10.​4337/​
+      97817​88978​767.
+
+Frey, B. S., & Stutzer, A. (2001). Happiness, economy and institutions. The Economic Journal,
+      110(466), 918–938. https://​doi.​org/​10.​1111/​1468-​0297.​00570
+
+Hart, W. (2009). The Art of Living: Vipassana Meditation. HarperOne.
+Helliwell, J. F., Layard, R., Sachs, J. D., De Neve, J.-E., Aknin, L. B., & Wang, S. (Eds.). (2024). World
+
+      Happiness Report 2024. University of Oxford.
+Buddhist Thought on Happiness and Income Growth Relations Across…  Page 23 of 24  91
+
+Helske, J., & Tikka, S. (2024). Estimating causal effects from panel data with dynamic multivariate
+      panel models. Advances in Life Course Research, 60, Article 100617. https://​doi.​org/​10.​1016/j.​alcr.​
+      2024.​100617
+
+Huang, J. (2019). Income inequality, distributive justic beliefs, and happiness in China: Evidence
+      from a nationwide survey. Social Indicators Research, 142, 83–105. https://​doi.​org/​10.​1007/​
+      s11205-​018-​1905-4
+
+Im, K. S., Pesaran, M. H., & Shin, Y. (2003). Testing for unit roots in heterogeneous panels. Journal of
+      Econometrics, 115, 53–74. https://​doi.​org/​10.​1016/​S0304-​4076(03)​00092-7
+
+Jantsch, A. and Veenhoven, R. (2019). Private wealth and happiness: A research synthesis using an
+      online findings-archive. In. Gael Brule & Christian Suter (eds) Wealth(s) and Subjective Well-
+      Being. Part of the Social Indicators Research Series, 76, pp. 17–50. Springer. https://​rd.​sprin​ger.​
+      com/​book/​10.​1007%​2F978-3-​030-​05535-6#​toc.
+
+Kahneman, D., & Deaton, A. (2010). High income improves evaluation of life but not emotional well-
+      being. Princeton University. https://​doi.​org/​10.​1073/​pnas.​10114​92107
+
+Kapelner, A., & Bleich, J. (2016). bartMachine: Machine learning with bayesian additive regression
+      trees. Journal of Statistical Software, 70(4), 1–40. https://​doi.​org/​10.​18637/​jss.​v070.​i04
+
+Killingsworth, M. A., Kahneman, D., & Mellers, B. (2023). Income and emotional well-being: A con-
+      flict resolved. Psychological and Cognitive Sciences, 120(10), Article e2208661120. https://​doi.​
+      org/​10.​1073/​pnas.​22086​61120
+
+Ko, H. and Pastpipatkul, P. (2025). Reassessing Easterlin Paradox in Cambodia, Sri Lanka and Thailand.
+
+      Unpublished
+
+Kollamparambil, U. (2020). Happiness, happiness inequality and income dynamics in South Africa.
+      Journal of Happiness Studies, 21, 201–222. https://​doi.​org/​10.​1007/​s10902-​019-​00075-0
+
+Li, Z., & Xie, Z. (2020). The impact of income inequality and the use of information media on happi-
+      ness. Open Journal of Social Sciences, 8, 128–142. https://​doi.​org/​10.​4236/​jss.​2020.​82012
+
+Lim, H. E., Shaw, D., Liao, P. S., et al. (2020). The effects of income on happiness in East and South
+      Asia: Societal values matter? Journal of Happiness Studies, 21, 391–415. https://​doi.​org/​10.​1007/​
+      s10902-​019-​00088-9
+
+Liu, H., & Da, S. (2020). The relationships between leisure and happiness: A graphic elicitation method.
+      Leisure Studies, 39(1), 111–130. https://​doi.​org/​10.​1080/​02614​367.​2019.​15754​59
+
+Lopez-Ruiz, V.-R., Huete-Alcocer, N., Alfaro-Navarro, J.-L., & Nevado-Pena, D. (2021). The relation-
+      ship between happiness and quality of life: A model for Spanish society. PLoS One, 16(11), Article
+      e0259528. https://​doi.​org/​10.​1371/​journ​al.​pone.​02595​28
+
+Muresan, G. M., Ciumas, C., & Achim, M. V. (2020). Can money buy happiness? Evidence for Euro-
+      pean Countries. Applied Research in Quality of Life, 15, 953–970. https://​doi.​org/​10.​1007/​
+      s11482-​019-​09714-3
+
+Nakamura, H. (2001). Gotama Buddha: A biography based on the most reliable texts. Kosei Publishing
+      Co., Ltd.
+
+Narisetty, N. N., & He, X. (2014). Bayesian variable selection with shrinking and diffusing priors.
+      Annals of Statistics, 42(2), 789–817. https://​doi.​org/​10.​1214/​14-​AOS12​07
+
+Oishi, S., Cha, Y., Komiya, A., & Ono, H. (2022). Money and happiness: The income-happiness cor-
+      relation is higher when income inequality is higher. PNAS Nexus, 1, 1–12. https://​doi.​org/​10.​1093/​
+      pnasn​exus/​pgac2​24
+
+Ortiz-Ospina, E. and Roser, M. (2024). Happiness and Life Satisfaction. Our World in Data. Retrieved
+      on 8 September 2024 from https://​ourwo​rldin​data.​org/​happi​ness-​and-​life-​satis​facti​on.
+
+Pearl, J. (2009). Causality: models, reasoning, and inference. 2nd ed. Cambridge University Press.
+Pesaran, M. H. (2007). A simple panel unit root test in the presence of cross-section dependence. Jour-
+
+      nal of Applied Econometrics, 22(2), 265–312. https://​doi.​org/​10.​1002/​jae.​951
+Pesaran, M. H., & Yamagata, T. (2008). Testing slope homogeneity in large panels. Journal of Econo-
+
+      metrics, 142(1), 50–93. https://​doi.​org/​10.​1016/j.​jecon​om.​2007.​05.​010
+Rahula, W. (1959). What the Buddha Taught. Grove Press.
+Raibley, J. R. (2012). Happiness is not Well-Being. Journal of Happiness Studies, 13, 1105–1129.
+
+      https://​doi.​org/​10.​1007/​s10902-​011-​9309-z
+Rojas, M. (2019). Relative income and happiness in Latin America: implications for inequal-
+
+      ity debates: In: Rojas, M. (eds) The Economics of Happiness. Springer. https://​doi.​org/​10.​1007/​
+      978--3-​030-​15835-4_5.
+Simona-Moussa, J. (2020). The subjective well-being of those vulnerable to poverty in Switzerland.
+      Journal of Happiness Studies, 21, 1561–1580. https://​doi.​org/​10.​1007/​s10902-​019-​00143-5
+Stevenson, B. and Wolfers, J. (2008). Economic Growth and Subjective Well-Being: Reassessing the
+      Easterlin Paradox. CESIFO Working Paper No. 2394. https://​hdl.​handle.​net/​10419/​26439.
+91  Page 24 of 24  P. Pastpipatkul, H. Ko
+
+Tikka, S. and Helske, J. (2024). Dynamite: An R package for dynamic multivariate panel models. arXiv
+      preprint. https://​doi.​org/​10.​48550/​arXiv.​2302.​01607.
+
+Veenhoven, R. (2015). Informed pursuit of happiness, what we should know, do we know and can we get
+      to know? Journal of Happiness Studies, 4, 1035–1071. https://​doi.​org/​10.​1007/​s10902-​014-​9560-1
+
+Weziak-Bialowolska, D. (2016). Quality of life in cities––Empirical evidence in comparative European
+      perspective. Cities, 58, 87–96. https://​doi.​org/​10.​1016/j.​cities.​2016.​05.​016
+
+Xiang, Q. and Narisetty, N. (2022). Package ‘basad’. CRAN, Available at https://​cran.r-​proje​ct.​org/​web/​
+      packa​ges/​basad/​basad.​pdf
+
+Zagorski, K., Evans, M. D. R., Kelley, J., et al. (2014). Does national income inequality affect individu-
+      als’ quality of life in Europe? inequality, happiness, finances, and health. Social Indicator Research,
+      117, 1089–1110. https://​doi.​org/​10.​1007/​s11205-​013-​0390-z/
+
+Zhang, Z., & Chen, W. (2019). A systematic review of the relationship between physical activity and hap-
+      piness. Journal of Happiness Studies, 20, 1305–1322. https://​doi.​org/​10.​1007/​s10902-​018-​9976-0
+
+Zhu, Z., Ma, W., Leng, C., & Nie, P. (2021). The relationship between happiness and consumption
+      expenditure: Evidence from Rural China. The International Society for Quality-of-Life Studies, 16,
+      1587–1611. https://​doi.​org/​10.​1007/​s11482-​020-​09836-z
+
+Publisher’s Note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and
+institutional affiliations.

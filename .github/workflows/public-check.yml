@@ -1,0 +1,32 @@
+# Guards the public repository: no closed raw text, no privacy hold, no long passage copied
+# from a closed source (checked against library/standins/_fingerprints/, so the texts are not
+# needed). Runs on every pull request and every push. In a private repository, which holds the
+# closed texts on purpose until the split, it does nothing. (It used to key on the allow-list in
+# library/source-texts/.gitignore, but vault.py ignore writes that list in the private repo too,
+# and from 28 Nov 17:58 every push failed on the closed texts this repo holds on purpose.)
+name: Public check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check nothing closed is committed
+        env:
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+        run: |
+          if [ "$REPO_PRIVATE" = "true" ]; then
+            echo "private repository (holds closed texts on purpose until the split); skipping"
+          elif grep -q "allow-list (vault.py ignore)" library/source-texts/.gitignore; then
+            python3 -I tools/vault.py check
+          else
+            echo "not the public repository (no allow-list); skipping"
+          fi

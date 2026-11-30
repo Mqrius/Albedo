@@ -1,0 +1,1566 @@
+SOURCE: gloster-empirical-status-act-j-contextual-behav-sci-2020
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext+tesseract
+
+Journal Pre-proof
+
+The Empirical Status of Acceptance and Commitment Therapy: A Review of Meta-
+Analyses
+
+Andrew T. Gloster, Noemi Walder, Michael Levin, Michael Twohig, Maria Karekla
+
+PII:        S2212-1447(20)30194-0
+DOI:        https://doi.org/10.1016/j.jcbs.2020.09.009
+Reference:  JCBS 439
+
+To appear in: Journal of Contextual Behavioral Science
+
+Received Date: 13 March 2020
+Revised Date: 18 September 2020
+Accepted Date: 24 September 2020
+
+Please cite this article as: Gloster A.T., Walder N., Levin M., Twohig M. & Karekla M., The Empirical
+Status of Acceptance and Commitment Therapy: A Review of Meta-Analyses, Journal of Contextual
+Behavioral Science, https://doi.org/10.1016/j.jcbs.2020.09.009.
+
+This is a PDF file of an article that has undergone enhancements after acceptance, such as the addition
+of a cover page and metadata, and formatting for readability, but it is not yet the definitive version of
+record. This version will undergo additional copyediting, typesetting and review before it is published
+in its final form, but we are providing this version to give early visibility of the article. Please note that,
+during the production process, errors may be discovered which could affect the content, and all legal
+disclaimers that apply to the journal pertain.
+
+© 2020 The Author(s). Published by Elsevier Inc. on behalf of Association for Contextual Behavioral
+Science.
+   The Empirical Status of Acceptance and Commitment Therapy: A Review of Meta-
+                                                   Analyses
+
+   Andrew T. Gloster1, Noemi Walder1, Michael Levin2, Michael Twohig2, Maria Karekla3
+
+         1University of Basel, Division of Clinical Psychology and Intervention Science
+                                           2Utah State University
+
+      Journal Pre-proof 3University of Cyprus
+
+Declarations of interest: none
+
+This research was supported by the Swiss National Science Foundation (SNF Grant #
+PP00P1_163716/1 & PP00P1_190082)
+
+Corresponding Author:
+Prof. Dr. Andrew T. Gloster
+University of Basel
+Department of Psychology
+Division of Clinical Psychology and Intervention Science
+Missionsstrasse 62 A
+4055 Basel
+Switzerland
+E-mail address: andrew.gloster@unibas.ch
+Phone number: +41 61 207 02 75
+The Empirical Status of Acceptance and Commitment Therapy: A Review of Meta-
+                                                Analyses
+
+                -proof
+            l Pre
+      ourna
+     J
+ACT Review  2
+
+                                                Abstract
+         The efficacy of Acceptance and Commitment Therapy (ACT) has been evaluated
+in many randomized controlled trials investigating a broad range of target conditions.
+This paper reviews the meta-analytic evidence on ACT. The 20 included meta-analyses
+reported 100 controlled effect sizes across n = 12,477 participants. Controlled effect sizes
+
+Journal Pre-proof were grouped by target conditions and comparison group. Results showed that ACT is
+
+efficacious for all conditions examined, including anxiety, depression, substance use,
+pain, and transdiagnostic groups. Results also showed that ACT was generally superior to
+inactive controls (e.g. waitlist, placebo), treatment as usual, and most active intervention
+conditions (excluding CBT). Weaknesses and areas for future development are discussed.
+
+         Keywords: Acceptance and Commitment Therapy, Review, Meta-Analysis,
+Evidence
+ACT Review  3
+
+                                              Introduction
+         Acceptance and Commitment Therapy (ACT) aims to decrease suffering and
+increase well-being via six core processes of change (Hayes, Strosahl, & Wilson, 2012).
+In the thirty years since the first study on ACT was published (Zettle & Hayes, 1986),
+over 325 randomized controlled trials have been conducted (Hayes, 2019). From its seeds
+
+Journal Pre-proof in North America, the proliferation of ACT trials has resulted in empirical studies from
+
+South America, Europe, Asia, Africa, and Australia. Such impressive growth is matched
+by positive results, with most studies reporting results that favor ACT. To date, no
+counterindications or iatrogenic effects have been reported to our knowledge, though they
+have not been extensively studied in an explicit manner. Nevertheless, some studies have
+reported that ACT performed less well compared to a control group in some comparisons.
+For example, five studies found that outcomes were not significantly different compared
+to either treatment as usual, cognitive behavioral therapy (CBT), befriending, or waitlist
+control (Craske et al., 2014; Plumb Vilardaga, 2013; Shawyer et al., 2012; Wetherell et
+al., 2011; White et al., 2011). Other studies showed different change trajectories between
+ACT and the control condition. In one study, ACT was superior to CBT at posttreatment
+but not significantly different at a 3-months follow-up timepoint (Avdagic, Morrissey, &
+Boschen, 2014) and in another, ACT was inferior at posttreatment but superior to CBT at
+6-months follow-up (Lanza, García, Lamelas, & González-Menéndez, 2014).
+Furthermore, the quality of studies within the ACT literature varies greatly, a fact
+criticized in the literature (Linardon, Gleeson, Yap, Murphy, & Brennan, 2019; Öst,
+2014). Thus, there is a need to systematically examine the current literature and, further,
+to assess the methodological quality of this evidence.
+ACT Review  4
+
+         Matching the development of randomized controlled studies is the growth of
+reviews and meta-analyses that have examined ACT. To date, over 60 such papers have
+examined ACT within various topics ranging from clinical psychology to behavioral
+health. Many of the reviews and meta-analyses examine ACT in combination with other
+interventions such as dialectic behavioral therapy, mindfulness-based cognitive therapy,
+
+Journal Pre-proof or behavior activation depending on the purpose of the study. This fact makes it difficult
+
+to determine the efficacy of ACT in isolation. Furthermore, many reviews and meta-
+analyses examine the effect of ACT in a single group of diagnoses (e.g., depression,
+anxiety, psychosis, etc.). Whereas this is common in the literature, the theoretical basis of
+ACT is transdiagnostic and thus it is important to systematically examine the full breadth
+of studies that exist in order to determine if ACT is equally efficacious across diagnoses
+or if ACT is less efficacious for some conditions. Furthermore, the theoretical basis of
+ACT suggests that outcomes of interest in intervention studies should not focus
+(exclusively) on symptoms or diagnoses, as has been done traditionally in the larger
+psychotherapy literature, but rather measure the degree to which ACT improves
+participants’ functioning and well-being.
+
+         Summary claims of ACT’s efficacy – as with any intervention – are also relative,
+in that the reported effect sizes are impacted by the comparison group used to determine
+the effect size. For example, an uncontrolled effect size (i.e., within group, pre-post
+comparison) will almost always be larger than controlled effect sizes (i.e., comparison to
+changes seen in participants in an alternate condition). Likewise, the between-group
+effect sizes differ as a function of the comparison group. It is therefore necessary to
+ACT Review  5
+
+systematically compare ACT across various diagnostic categories and comparison groups
+in order to determine their impact on observed effect sizes.
+
+         With these considerations in mind, the aim of the present study was to answer the
+question: what are the aggregated effect sizes of ACT vs. control groups, and by target
+conditions, across published meta-analyses. Towards this end, we reviewed the existing
+
+Journal Pre-proof meta-analytic evidence of effect sizes for ACT factoring in control group and target
+
+condition. Specifically, we only included meta-analyses reporting between-condition
+analyses (controlled effect sizes) and where ACT was tested in isolation (e.g., not
+grouped together with other therapies).
+
+                                                 Method
+Selection of Meta-Analyses
+
+        A systematic literature search was conducted by the second author on August
+30th, 2019 to identify meta-analyses of ACT. In electronic databases (Ovid Medline,
+PsycArticles, PsycInfo, Web of Science, and the compilation on the webpage of the
+Association of Contextual Behavioral Science (ACBS, 2020)) the following search terms
+were used: “acceptance”, “commitment”, “therapy”, “meta”, and “analysis”. These
+searches yielded 53 results. An additional 14 meta-analyses were identified in reference
+lists or via hand search. Overall the literature search yielded 67 results. Inclusion criteria
+for this review were: 1) written in English, 2) included meta-analytic analyses of
+randomized controlled trials comparing ACT to active and/or inactive control conditions,
+and 3) published in a peer-reviewed journal.
+
+        During a first screening process of the 67 initial manuscripts, 44 were excluded
+because 2 meta-analyses were not written in English, 3 were comments on or author’s
+ACT Review  6
+
+responses to a published meta-analysis, 16 were reviews and did not report any controlled
+meta-analytic effect sizes, 16 did not include at least one effect size for ACT compared to
+another condition, 2 were not peer-reviewed, 2 meta-analyses investigated psychological
+flexibility processes exclusively in the lab (rather than RCTs), and 2 only described the
+protocol of the meta-analysis (for more details see flowchart in Figure 1). After the
+
+Journal Pre-proof extraction (see next section) three more meta-analyses were excluded because they did
+
+not report effect sizes for ACT alone compared to inactive/active conditions (instead they
+combined ACT with other mindfulness-based and modern cognitive behavioral
+treatments).
+Extraction and Rating
+
+        After the first screening process, the information of each remaining meta-analysis
+was extracted. We extracted effect sizes for different outcome measures, over different
+control conditions, and the number of comparisons these effect sizes included. In some
+cases, different effect sizes were given for the same comparison (e.g., ACT compared to
+waitlist). In these instances, the smallest effect size was chosen. For example, when
+outliers were omitted, the effect size without the outliers was the one extracted if it had a
+smaller effect size than the one with outliers.
+
+        In a first step, we grouped the effect sizes according to the investigated target
+condition. If a meta-analysis combined studies looking at different target conditions, we
+classified the reported effect size as transdiagnostic. This resulted in the following target
+conditions: depression (n = 15), anxiety (n = 11), substance abuse (n = 6), chronic pain (n
+= 8), transdiagnostic combinations of conditions (n = 24), all other conditions (n = 10),
+and other outcomes such as quality of life (n = 26).
+ACT Review  7
+
+        In a second step, three independent raters (first, third and last author) rated the
+intervention or control condition ACT was compared to, for all effect sizes reported
+within the identified meta-analyses. Comparison groups were waitlist (WL), cognitive
+behavior therapy (CBT), active treatments not including CBT (active), treatment as usual
+(TAU), placebo, or a combination of different non-active control groups that includes
+
+Journal Pre-proof WL, TAU, and placebo when they were not analyzed separately in the meta-analyses
+
+(combined control conditions). After this rating, differences were examined, discussed,
+and a consensus grouping was reached. All raters agreed with the final rating. The aim of
+the rating was to cluster the effect sizes based on their comparison group and to see how
+ACT performs compared to different control conditions. Within all included meta-
+analyses 100 comparisons were identified, which were split as follows: n=12 comparison
+to CBT, n=22 comparisons to another active intervention, n=13 comparisons to TAU,
+n=11 comparisons to WL, n=3 comparisons to placebo, and n=39 comparisons to
+combined control conditions.
+
+        For the final sample of 20 meta-analyses, the third and fourth author
+independently performed a quality assessment using the validated Assessing the
+Methodological Quality of Systematic Reviews 2 (AMSTAR-2) checklist. The
+AMSTAR-2 checklist includes 16 items focusing on the use of PICO as inclusion criteria,
+the prior registration of the review designs, how studies were selected and excluded, how
+the data was extracted, how the authors accounted for biases in their selected studies, the
+statistical analyses and the funding of the review as well as conflicts of interests (Shea et
+al., 2017). All items can be found in the notes of Table 1.
+ACT Review  8
+
+        Outcomes were determined by means of various standardized interviews,
+questionnaires, behavioral or biological measurements. A detailed list of all measures
+across all comparisons is provided in Table 2.
+
+         All effect sizes in this review are reported in hedges g or are otherwise indicated.
+We first extracted the effect sizes as they were in the original meta-analyses. Effect sizes
+
+Journal Pre-proof originally reported in Cohen‘s d were transformed into Hedge‘s g using the ‘esc’ package
+
+in R (Lüdecke, 2018) to increase comparability between effect sizes from different meta-
+analyses. Cohen’s d and Hedge’s g are very similar, however, in small sample sizes
+Hedge’s g outperforms Cohen’s d (Ellis, 2010). To simplify the interpretation of the
+results, U3 scores are also provided. U scores were introduced by Cohen (1988) as a
+measure of nonoverlap. A U3 score describes the percentage of the control group (e.g.,
+CBT, Active, TAU, WL) that is exceeded by the upper half of the experimental group
+(ACT). Each U3 score corresponds to a specific effect size. For example, an effect size of
+0 would correspond to a U3 score of 50% and an effect size of 1 would correspond to a
+U3 score of 84%. To illustrate the meaning of a U3 score, a U3 score of 84% signifies that
+the outcome of an average ACT patient is superior to the outcome of 84% of the patients
+in the control group. In each result section the effect sizes as well as the range of the U3
+scores are given. Consider also Table 3, to see how a single effect size is expressed as a
+U3 score.
+
+        To further illustrate the results, we report an overall mean effect size of the
+different effect sizes described within each target condition or comparison condition. The
+overall mean effect size was determined by the arithmetic mean of the individual effect
+ACT Review  9
+
+sizes. These numbers should be read with caution, since they could not be weighted for
+number of participants as is done in primary meta-analyses.
+
+                                                 Results
+Sample
+
+        The final sample consisted of 20 meta-analyses, which were based on 133 studies
+
+Journal Pre-proof and 12,477 participants. The individual studies that were reviewed in the meta-analyses
+
+spanned from 1986 (Zettle & Hayes, 1986) to 2018 (Grégoire, Lachance, Bouffard, &
+Dionne, 2018). Some studies were used in more than one meta-analysis. In order to
+understand the extent that individual studies were used in multiple meta-analyses
+(“double-dipping”), we examined all included studies in each meta-analysis and reviewed
+how many times each constituent study was used across all the included meta-analyses.
+More than half of the studies were included in only one meta-analysis. A third of the
+studies were used in two to four meta-analyses, a few were used five to seven times, and
+one study (Lundgren, Dahl, Melin, & Kies, 2006) was used ten times. The amount of
+unique studies in each meta-analysis varied greatly. Some of the more current meta-
+analyses report up to 85% unique studies (Reeve, Tickle, & Moghaddam, 2018), though
+one reported no unique studies (Ii et al., 2019). Newer meta-analyses have a greater
+chance of including unique studies (because new studies are continually being reported),
+while some of the older metanalyses no longer contain any unique studies as a function of
+their age (Öst, 2008; Tonarelli, Pasillas, Alvarado, Dwivedi, & Cancellare, 2016; Veehof,
+Oskam, Schreurs, & Bohlmeijer, 2011).
+
+        The methodological quality of the included meta-analyses were assessed using the
+AMSTAR-2 checklist (Shea et al., 2017). All or nearly all of the included meta-analyses
+ACT Review  10
+
+reported on information assessed in the checklist with respect to: literature search (item
+4), details of the included studies (item 8), appropriate statistical methods (item 11), and
+accounted for risk of bias in interpretation (item 13). None or next to none of the meta-
+analyses included information about: details of excluded studies (item 7) and information
+on the funding source (item 10). The other information assessed by the checklist was
+
+Journal Pre-proof included in some to most of the included meta-analyses (range 4 – 15 of the meta-
+
+analyses) (see Table 1 for details).
+        Over all comparisons analyzed in this review, only four comparisons resulted in
+
+U3 scores that were below 50%, meaning that for these four comparisons the outcome of
+an average patient in the ACT condition is superior to the outcome of less than 50% of
+the patients in the control condition. In 19 comparisons U3 scores ranging from 50.0% to
+59.9% were found, 44 comparisons had U3 scores from 60.0% to 69.9%, 24 comparisons
+had U3 scores from 70.0%-79.9% and 4 comparisons indicated U3 scores higher than
+80.0%. For the remaining 5 comparisons, the effect sizes were given in risk ratios that
+could not be translated into U3 scores from the information provided.
+Outcomes of Symptom Reduction by Target Conditions
+
+       The findings are presented for symptom reduction measures by condition.
+       Depression (15 effect sizes). Nine meta-analyses were included in this review that
+reported on the effects of ACT for depression. Most (6 of 9) presented with significant
+effect sizes favoring ACT (range of ES g= .24- .76; small to medium ES) compared to
+active (e.g., TAU, all active psychological interventions except CBT) and inactive (e.g.,
+waitlist, placebo) conditions. The overall mean ES was small, g=.33. Two of the meta-
+analytic studies favored the control condition, however both were non-significantly better
+ACT Review  11
+
+than ACT for depression (Reeve et al., 2018 compared to combined control groups;
+Veehof, Trompetter, Bohlmeijer, & Schreurs, 2016 compared to CBT). The U3 scores for
+depression ranged from 39.7% to 79.7%.
+
+       Anxiety (11 effect sizes). Seven meta-analyses were included that reported effects
+of ACT for anxiety spectrum disorders. Six of these presented with significant effect
+
+Journal Pre-proof sizes favoring ACT with small to medium ES (g=.18-.57) compared to comparison
+
+conditions. Only one meta-analysis favored active control conditions (Hacker, Stone, &
+Macbeth, 2016), however the effect was negligible and non-significant (g=.04, p>.05).
+The overall mean ES was small, g=.24. The U3 scores for anxiety ranged from 48.4% to
+71.6%.
+
+       Substance use (6 effect sizes). Only three meta-analyses were included that
+reported effects of ACT for substance use. Two of these significantly favored ACT with
+small effect sizes (g=.40-.45) compared to other active interventions. The overall mean
+ES was small, g=.41. None of the studies favored the control conditions. The U3 scores
+for substance use ranged from 63.3% to 67.4%.
+
+       Chronic Pain (8 effect sizes). Two meta-analyses were included in this review
+that evaluated ACT for chronic pain, both of which focused on studies comparing ACT to
+active interventions, CBT, and a combination of inactive control conditions. There was a
+significant and large effect favoring ACT for one meta-analysis (Hughes, Clark,
+Colclough, Dale, & McMillan, 2017; g=.83), whereas for the other meta-analysis the
+effects were non-significant (Veehof et al., 2016). The overall mean ES was small, g=.44.
+The U3 scores for pain ranged from 49.2% to 82.6%.
+ACT Review  12
+
+       Transdiagnostic combinations of conditions (24 effect sizes). Five meta-
+analyses were included that examined the effects of ACT transdiagnostically across a
+range of conditions compared to active and inactive control groups. All resulted in
+significant small to large effect sizes in favor of ACT (g= .17-.96). The overall mean ES
+was small, g=.46. The U3 scores investigating transdiagnostic conditions ranged from
+
+Journal Pre-proof 51.2% to 83.1%.
+       Other conditions (10 effect sizes). Individual meta-analyses were included that
+reported on other conditions, such as eating disorders (n=1), psychosis (n=1), stress
+(n=2), somatic complaints (n=1) and physical conditions (n=1). Five of these reported
+significant small to medium ES for ACT compared to control conditions (g= .29- .64). In
+only one meta-analysis specifically for positive psychosis symptomatology there was a
+non-significant negligible effect in favor of the TAU control group compared to ACT
+(Tonarelli et al., 2016). The U3 scores investigating other conditions ranged from 44.0%
+to 73.9%.
+
+       Other Outcomes (26 effect sizes). Regarding quality of life as an outcome of the
+interventions tested, 6 meta-analyses were found and all reported effects in favor of ACT
+compared to active and inactive control groups. For three of these meta-analyses the
+effects were significant and medium ES (g= .37-.45). For the rest (3 studies) there were
+non-significant differences between ACT and control conditions on quality of life. The
+overall mean ES was small g=.48. The U3 scores range from 52.0% to 94.0%.
+
+       Three meta-analyses examined intervention effects on psychological flexibility.
+Two of the studies significantly favored ACT compared to active and inactive control
+conditions with small to large ES (g=.32-.83). In the Reeve (2018) meta-analysis, ACT
+ACT Review  13
+
+did not significantly differ from other control conditions on psychological flexibility. The
+overall mean ES was small g=.42. The U3 scores range from 52.8% to 79.7%.
+
+       Some meta-analyses (total n=7) utilized different outcome measures (e.g., well-
+being, rehospitalization, physical health, mindfulness, functioning, and disability). Five
+of them presented with significant small to medium ES (g=.29-.67) in favor of ACT. For
+
+Journal Pre-proof the other two studies, ACT was not found to significantly differ on these outcomes (well-
+
+being; Spijkerman, Pots, & Bohlmeijer, 2016; and disability; Veehof et al., 2016). The
+overall mean ES was medium g=.57. The U3 scores range from 56.7% to 99.4%.
+Findings by comparison conditions
+
+         WL. Eleven effect sizes from seven meta-analyses compared ACT to WL. All 11
+comparisons favored ACT and all were reported to be statistically significant. Effect sizes
+were calculated for outcomes of depression, anxiety, eating disorders, transdiagnostic
+conditions, and psychological flexibility. These outcomes were measured at post and
+follow up time points. The 11 meta-analytic effects comparing ACT to WL reported ESs
+ranging from small (g=.35; French, Golijani-Moghaddam, & Schröder, 2017) to large
+(g=.82; A-Tjak et al., 2015). The mean overall ES comparing ACT to WL corresponded
+to a medium effect (g=.57). The U3 scores range from 63.7% to 83.1%.
+
+         Placebo. Three effect sizes from two meta-analyses compared ACT to placebo.
+Two of the three comparisons were reported to be statistically significant. All the effect
+sizes for comparisons between ACT and placebo were for transdiagnostic conditions.
+These outcomes were measured at post and follow up time points. All three meta-analytic
+effects reported for comparisons with placebo were medium effects sizes ranging from
+g=.51 (A-Tjak et al., 2015) to g=.59 (Öst, 2014). The mean overall effect size comparing
+ACT Review  14
+
+ACT to placebo corresponded to a medium effect (g=.54). The U3 scores range from
+69.5% to 72.2%.
+
+         Treatment as Usual (TAU). Thirteen effect sizes from six meta-analyses
+compared ACT to TAU. Twelve of the 13 comparisons favored ACT and 8 of the 13
+comparisons were reported to be statistically significant. The one comparison that
+
+Journal Pre-proof favored TAU was a non-significant effect for negative symptomatology in psychosis.
+
+Effect sizes were calculated for outcomes of substance abuse, psychosis (positive and
+negative symptoms), re-hospitalization, and quality of life. These outcomes were
+measured at post and follow up time points. The thirteen meta-analytic effects comparing
+ACT to TAU reported effects sizes ranging from no effect g=-0.15 (Tonarelli et al., 2016)
+to medium g=0.79 (Öst, 2014). The mean overall effect size comparing ACT to TAU
+corresponded to a small effect (g=.46). The U3 scores range from 44.0% to 78.5%.
+
+         Active Interventions (other than CBT). Twenty-two effect sizes from eight
+meta-analyses compared ACT to active interventions. Twenty-one of the 22 comparisons
+favored ACT and 14 of the 22 comparisons were reported to be statistically significant.
+The one comparison that favored the active condition was a non-significant effect for
+anxiety (Hacker et al., 2016). Effect sizes were calculated for outcomes of anxiety,
+depression, chronic pain, substance abuse, transdiagnostic conditions, functioning,
+disability, and quality of life. These outcomes were measured at post and follow up time
+points. The 22 meta-analytic effects comparing ACT to active interventions other than
+CBT reported effects sizes ranging from no effect in anxiety g=-.04 (Hacker et al., 2016)
+to large in disability g=2.52 (Veehof et al., 2016). The mean overall effect size comparing
+ACT Review  15
+
+ACT to active interventions corresponded to a medium effect (g=.57). The U3 scores
+range from 48.4% to 99.4%.
+
+         Cognitive Behavioral Therapy (CBT). Twelve effect sizes from five meta-
+analyses compared ACT to CBT. Ten of the 12 comparisons favored ACT and 3 of the
+12 comparisons were reported to be statistically significant. The two comparisons that
+
+Journal Pre-proof favored CBT were non-significant effects for depression and chronic pain (Veehof et al.,
+
+2016). Effect sizes were calculated for outcomes of anxiety, depression, chronic pain,
+quality of life and secondary outcomes. These outcomes were measured at post and
+follow up time points. The 12 meta-analytic effects comparing ACT to CBT reported
+effects sizes ranging from no effect in anxiety g=.00 (Bluett, Homan, Morrison, Levin, &
+Twohig, 2014) to small in transdiagnostic outcomes g=.40 (Ruiz, 2012). The mean
+overall effect size comparing ACT to active interventions corresponded to a negligible
+effect (g=.16). The U3 scores range from 40.1% to 65.5%.
+
+         Combined Control Conditions. Thirty-nine effect sizes from 10 meta-analyses
+compared ACT to a combination of control conditions (e.g. placebo, waitlist, TAU).
+Thirty-eight of the 39 comparisons favored ACT and 27 of the 39 comparisons were
+reported to be statistically significant. The one comparison that favored the combined
+control conditions was a non-significant effect for depression (Reeve et al., 2018). Effect
+sizes were calculated for outcomes of anxiety, depression, other mental conditions,
+chronic pain, somatic complaints, stress, mindfulness, psychological flexibility, quality of
+life, well-being, functioning, and other process measures. These outcomes were measured
+at post and follow up time points. The 39 meta-analytic effects comparing ACT to
+combined conditions reported effect sizes ranging from no effect in depression g=-.26
+ACT Review  16
+
+(Reeve et al., 2018) to a large effect for psychological flexibility g=.83 (Hughes et al.,
+2017). The mean overall effect size comparing ACT to combined control conditions
+corresponded to a small effect (g=.33). The U3 scores range from 39.7% to 79.7%.
+
+                                               Discussion
+       As evidenced across 20 meta-analyses, 133 studies, and 12,477 participants, ACT
+
+Journal Pre-proof is efficacious. The evidence suggests that ACT is efficacious across a broad range of
+
+intervention targets (e.g., diagnoses of mental disorders and health conditions such as
+chronic pain), with largely equivalent results across these areas. As expected, effect sizes
+were larger when compared to inactive control groups and smaller when compared to
+active control groups. Importantly, in this review we exclusively extracted and reported
+on controlled effect sizes (i.e., between-condition comparisons in RCTs) because these
+are the most conservative estimates. U3 scores, a measure of nonoverlap, were reported
+as well to illustrate the effect sizes. The scores ranged from 40% comparing ACT to CBT
+to over 90% comparing ACT to another active intervention.
+
+        The literature of treatment outcome studies has traditionally been organized
+around specific diagnoses, and meta-analyses have followed suit. In the present review
+we found multiple meta-analyses showing that ACT is associated with controlled effect
+sizes ranging from small to medium (with mean effect sizes in the small range) for target
+conditions of depression, anxiety, substance abuse, and chronic pain. Multiple meta-
+analyses also found that ACT is efficacious transdiagnostically for a range of conditions,
+again with small controlled effect sizes. Single meta-analyses further found evidence for
+eating disorders, stress, somatic complaints, and physical conditions, with small to
+medium controlled effect sizes. The consistent small to medium sized controlled effects
+ACT Review  17
+
+across all target conditions suggests that ACT’s effects are largely uniform. The results of
+this review are consistent with the transdiagnostic theoretical basis of ACT. Nevertheless,
+in order to more fully test the transdiagnostic assumptions of ACT, future studies are
+needed. One type of study that is needed are meta-analyses that expand the types of
+disorders examined in order to continue to examine whether less common targets or
+
+Journal Pre-proof populations profit as much as the targets examined in meta-analyses to date. Related,
+
+studies are needed that explicitly test multiple types of diagnoses and targets
+simultaneously (as opposed to in isolation and then combining at the meta-analytic level)
+in order to more thoroughly test the degree to which ACT can successfully be applied
+transdiagnostically. This later point first needs to be examined in outcome studies before
+being examined in meta-analyses.
+
+         Given that effects observed in all studies and meta-analyses are dependent on
+multiple factors and conditions, we further examined the controlled effect sizes with
+respect to functional outcomes and not simply symptom-based outcomes. From the onset,
+ACT authors have stipulated that the goal of ACT is not reduction of internal states
+(although that may happen) but promoting functioning and well-being. This is predicated
+on the fact that mental health and well-being are not simply the opposite of symptoms
+(Keyes, 2005). Thus, while they are partially related, it is possible that an individual can
+have a high level of internal symptoms and high level of well-being just as it is possible
+that one can be anxiety-free and have low levels of well-being. Furthermore, ACT theory
+explicitly states that successful treatment promotes psychological flexibility (Hayes,
+Luoma, Bond, Masuda, & Lillis, 2006; Hayes et al., 2012). Based on 20 meta-analyses,
+this review found that controlled effect sizes for ACT are small to medium on quality of
+ACT Review  18
+
+life, small to large on psychological flexibility (though one meta-analysis did not report
+superior meta-analytic effects for psychological flexibility), and small to medium on
+measures of well-being, functioning, and disability. The somewhat higher controlled
+effect sizes observed for these outcomes in comparison to outcomes of symptoms can be
+interpreted as consistent with theory. It should be noted, however, that although these are
+
+Journal Pre-proof controlled effect sizes, the magnitude of the difference was significant in 50% of the
+
+comparisons. It remains an open theoretical and empirical question as to the best way to
+define, assess, and capture successful intervention change. We remain mindful of the fact
+that these effects are often based on questionnaires and thus are subject to various biases.
+That said, this is common across studies and meta-analyses and so it can be assumed that
+these effects are held largely constant.
+
+         We also examined the controlled effect sizes with respect to control conditions,
+with the assumption that effect sizes vary as a function of the comparison condition.
+When examining this contextual factor, we found small to large effect sizes for ACT
+compared to non-active control (e.g., waitlist), passive interventions (e.g., placebo), or a
+combination. With a few exceptions, ACT was either non-significantly different to or
+superior to other active interventions including treatment as usual, and a combination of
+various active interventions. ACT was generally not statistically different from CBT,
+although ACT was found to be more efficacious than CBT in a minority of meta-analyses
+(e.g., Ruiz, 2012). These results are consistent with previous studies (A-Tjak et al., 2015).
+Although different types of comparison groups are used for different purposes, we agree
+with others that testing and isolating processes of change (e.g., psychological flexibility,
+etc.) are more pressing research priorities than comparative trials testing two different
+ACT Review  19
+
+treatments to determine if one is more efficacious. Naturally, these types of studies are
+not mutually exclusive, but future studies need to focus on common and unique
+processes, contexts, and procedures irrespective of the type of group design or even
+single-subject experimental designs (Gloster et al., 2017; Levin, Hildebrandt, Lillis, &
+Hayes, 2012; Villanueva et al., 2019; Villatte et al., 2016).
+
+  Journal Pre-proof This review is subject to some important limitations. First, as aforementioned,
+
+there was a “double dipping” issue, where some studies were used for several
+comparisons and in more than one meta-analysis. Thus, some of the effects from
+individual studies may factor more than others. This was more likely to occur with older
+meta-analyses because newer ones have a wider range of published ACT trials from
+which to include studies. It remains unclear whether this “double-dipping” results in an
+overestimation, underestimation, or has a negligible effect on meta-analytic evidence.
+Future meta-analyses are encouraged to carefully consider this issue when selecting
+studies. A second limitation is that there were differences in terms of quality between the
+meta-analyses included, but we were not able to balance these differences. Some meta-
+analyses had inconsistencies regarding how many studies were included in a comparison.
+In several, it was unclear which studies were included, and in some the outcome
+measures were not listed. As reflected in the AMSTAR-2 assessment, several study
+details were missing and, in some case, incomplete. It is possible that some of these
+details were implemented in the studies, but not reported. Irrespective, future meta-
+analyses are strongly encouraged to be explicit about these methodological issues.
+Finally, meta-analyses are not without problems. Although meta-analyses allow
+summarization of effects, the observed effect sizes need to be contextualized. In this
+ACT Review  20
+
+study we attempted to do this by examining the heterogeneity of effects across categories
+of target conditions, outcome variable, comparison group, and “double dipping.” Other
+factors impacting the heterogeneity of effect sizes are probable and future research should
+try to better capture these. Finally, individual meta-analyses constituted their groups
+differently (e.g., what patients make up “transdiagnostic” or which treatment is used in
+
+Journal Pre-proof “TAU”) such that observed differences between meta-analyses within these labels may
+
+differ in part due to these contextual factors.
+         These limitations notwithstanding, the present review found that ACT is
+
+efficacious for a wide range of intervention targets and outcomes. Further, ACT can be
+considered as efficacious as traditional CBT and more efficacious than other active
+comparisons. Future studies are strongly recommended to examine change processes
+including different trajectories of change and include (additional) outcomes of
+functioning and well-being.
+ACT Review  21
+
+                                               Literature
+A-Tjak, J. G. L., Davis, M. L., Morina, N., Powers, M. B., Smits, J. A. J., &
+
+      Emmelkamp, P. M. G. (2015). A meta-analysis of the efficacy of acceptance and
+      commitment therapy for clinically relevant mental and physical health problems.
+
+ Journal Pre-proof Psychotherapy and Psychosomatics, 84(1), 30–36. doi: 10.1159/000365764
+
+Association for Contextual Behavioral Science. (2020). ACT randomized controlled trials
+      since 1986. Retrieved from:
+      https://contextualscience.org/ACT_Randomized_Controlled_Trials
+
+Avdagic, E., Morrissey, S. A., & Boschen, M. J. (2014). A randomised controlled trial of
+      acceptance and commitment therapy and cognitive-behaviour therapy for
+      generalised anxiety disorder. Behaviour Change, 31(2), 110–130. doi:
+      10.1017/bec.2014.5
+
+Bluett, E. J., Homan, K. J., Morrison, K. L., Levin, M. E., & Twohig, M. P. (2014).
+      Acceptance and commitment therapy for anxiety and OCD spectrum disorders: An
+      empirical review. Journal of Anxiety Disorders, 28(6), 612–624. doi:
+      10.1016/j.janxdis.2014.06.008
+
+Brown, M., Glendenning, A., Hoon, A. E., & John, A. (2016). Effectiveness of web-
+      delivered acceptance and commitment therapy in relation to mental health and well-
+      being: A systematic review and meta-analysis. Journal of Medical Internet
+      Research, 18(8), 1–14. doi: 10.2196/jmir.6200
+
+Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). New
+      York, NY, US: Lawrence Erlenbaum Associates.
+ACT Review  22
+
+Craske, M. G., Niles, A. N., Burklund, L. J., Wolitzky-Taylor, K. B., Vilardaga, J. C. P.,
+      Arch, J. J., … Lieberman, M. D. (2014). Randomized controlled trial of cognitive
+      behavioral therapy and acceptance and commitment therapy for social phobia:
+      Outcomes and moderators. Journal of Consulting and Clinical Psychology, 82(6),
+      1034–1048. doi: 10.1037/a0037212
+
+Journal Pre-proof Ellis, P. D. (2010). The Essential Guide to Effect Sizes. Statistical Power, Meta-Analysis,
+      and the Interpretation of Research Results. Cambridge: Cambridge University Press.
+French, K., Golijani-Moghaddam, N., & Schröder, T. (2017). What is the evidence for
+
+      the efficacy of self-help acceptance and commitment therapy? A systematic review
+      and meta-analysis. Journal of Contextual Behavioral Science, 6(4), 360–374. doi:
+      10.1016/j.jcbs.2017.08.002
+Gloster, A. T., Klotsche, J., Ciarrochi, J., Eifert, G., Sonntag, R., Wittchen, H. U., &
+      Hoyer, J. (2017). Increasing valued behaviors precedes reduction in suffering:
+      Findings from a randomized controlled trial using ACT. Behaviour Research and
+      Therapy, 91, 64–71. doi: 10.1016/j.brat.2017.01.013
+Grégoire, S., Lachance, L., Bouffard, T., & Dionne, F. (2018). The Use of Acceptance
+      and Commitment Therapy to Promote Mental Health and School Engagement in
+      University Students: A Multisite Randomized Controlled Trial. Behavior Therapy,
+      49(3), 360–372. doi: 10.1016/j.beth.2017.10.003
+Hacker, T., Stone, P., & Macbeth, A. (2016). Acceptance and commitment therapy - Do
+      we know enough? Cumulative and sequential meta-analyses of randomized
+      controlled trials. Journal of Affective Disorders, 190, 551–565. doi:
+      10.1016/j.jad.2015.10.053
+ACT Review  23
+
+Hayes, S. C. (2019). State of the ACT Evidence | Association for Contextual Behavioral
+      Science. Retrieved January 29, 2020, from
+      http://contextualscience.org/state_of_the_act_evidence
+
+Hayes, S. C., Luoma, J. B., Bond, F. W., Masuda, A., & Lillis, J. (2006). Acceptance and
+      Commitment Therapy: Model, processes and outcomes. Behaviour Research and
+
+ Journal Pre-proof Therapy, 44(1), 1–25. doi: 10.1016/j.brat.2005.06.006
+
+Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and Commitment
+      Therapy. The Process and Practice of Mindful Change (2nd ed.). New York, NY,
+      US: The Guilford Press. doi: 10.1017/CBO9781107415324.004
+
+Howell, A. J., & Passmore, H. A. (2019). Acceptance and Commitment Training (ACT)
+      as a Positive Psychological Intervention: A Systematic Review and Initial Meta-
+      analysis Regarding ACT’s Role in Well-Being Promotion Among University
+      Students. Journal of Happiness Studies, 20(6), 1995–2010. doi: 10.1007/s10902-
+      018-0027-7
+
+Hughes, L. S., Clark, J., Colclough, J. A., Dale, E., & McMillan, D. (2017). Acceptance
+      and Commitment Therapy (ACT) for Chronic Pain. Clinical Journal of Pain, 33(6),
+      552–568. doi: 10.1097/AJP.0000000000000425
+
+Ii, T., Sato, H., Watanabe, N., Kondo, M., Masuda, A., Hayes, S. C., & Akechi, T.
+      (2019). Psychological flexibility-based interventions versus first-line psychosocial
+      interventions for substance use disorders: Systematic review and meta-analyses of
+      randomized controlled trials. Journal of Contextual Behavioral Science, 13(July),
+      109–120. doi: 10.1016/j.jcbs.2019.07.003
+
+Keyes, C. L. M. (2005). Mental illness and/or mental health? Investigating axioms of the
+ACT Review  24
+
+      complete state model of health. Journal of Consulting and Clinical Psychology,
+      73(3), 539–548. doi: 10.1037/0022-006X.73.3.539
+Lanza, P. V., García, P. F., Lamelas, F. R., & González-Menéndez, A. (2014).
+      Acceptance and commitment therapy versus cognitive behavioral therapy in the
+      treatment of substance use disorder with incarcerated women. Journal of Clinical
+
+ Journal Pre-proof Psychology, 70(7), 644–657. doi: 10.1002/jclp.22060
+
+Lee, E. B., An, W., Levin, M. E., & Twohig, M. P. (2015). An initial meta-analysis of
+      Acceptance and Commitment Therapy for treating substance use disorders. Drug
+      and Alcohol Dependence, 155, 1–7. doi: 10.1016/j.drugalcdep.2015.08.004
+
+Levin, M. E., Hildebrandt, M. J., Lillis, J., & Hayes, S. C. (2012). The Impact of
+      Treatment Components Suggested by the Psychological Flexibility Model: A Meta-
+      Analysis of Laboratory-Based Component Studies. Behavior Therapy, 43(4), 741–
+      756. doi: 10.1016/j.beth.2012.05.003
+
+Linardon, J., Gleeson, J., Yap, K., Murphy, K., & Brennan, L. (2019). Meta-analysis of
+      the effects of third-wave behavioural interventions on disordered eating and body
+      image concerns: implications for eating disorder prevention. Cognitive Behaviour
+      Therapy, 48(1), 15–38. doi: 10.1080/16506073.2018.1517389
+
+Lüdecke, D. (2018). Effect Size Computation for Meta Analysis. Retrieved from
+      https://cran.r-project.org/package=esc.
+
+Lundgren, T., Dahl, J., Melin, L., & Kies, B. (2006). Evaluation of acceptance and
+      commitment therapy for drug refractory epilepsy: A randomized controlled trial in
+      South Africa - A pilot study. Epilepsia, 47(12), 2173–2179. doi: 10.1111/j.1528-
+      1167.2006.00892.x
+ACT Review  25
+
+Öst, L. G. (2008). Efficacy of the third wave of behavioral therapies: A systematic review
+      and meta-analysis. Behaviour Research and Therapy, 46(3), 296–321. doi:
+      10.1016/j.brat.2007.12.005
+
+Öst, L. G. (2014). The efficacy of Acceptance and Commitment Therapy: An updated
+      systematic review and meta-analysis. Behaviour Research and Therapy, 61, 105–
+
+ Journal Pre-proof 121. doi: 10.1016/j.brat.2014.07.018
+
+Plumb Vilardaga, J. C. (2013). Acceptance and commitment therapy for longstanding
+      chronic pain in a community-based outpatient group setting. Dissertation Abstracts
+      International: Section B: The Sciences and Engineering, 74(5-B(E)), No-Specified.
+      Retrieved from http://gateway.proquest.com/openurl?url_ver=Z39.88-
+      2004&rft_val_fmt=info:ofi/fmt:kev:mtx:dissertation&res_dat=xri:pqm&rft_dat=xri:
+      pqdiss:3550275%5Cnhttp://ovidsp.ovid.com/ovidweb.cgi?T=JS&PAGE=reference
+      &D=psyc10&NEWS=N&AN=2013-99220-469
+
+Powers, M. B., Zum Vörde Sive Vörding, M. B., & Emmelkamp, P. M. G. (2009).
+      Acceptance and commitment therapy: A meta-analytic review. Psychotherapy and
+      Psychosomatics, 78(2), 73–80. doi: 10.1159/000190790
+
+Reeve, A., Tickle, A., & Moghaddam, N. (2018). Are acceptance and commitment
+      therapy-based interventions effective for reducing burnout in direct-care staff? A
+      systematic review and meta-analysis. Mental Health Review Journal, 23(3), 131–
+      155. doi: 10.1108/MHRJ-11-2017-0052
+
+Rogers, J. M., Ferrari, M., Mosely, K., Lang, C. P., & Brennan, L. (2017). Mindfulness-
+      based interventions for adults who are overweight or obese: a meta-analysis of
+      physical and psychological health outcomes. Obesity Reviews, 18(1), 51–67. doi:
+ACT Review  26
+
+      10.1111/obr.12461
+Ruiz, F. J. (2012). Acceptance and commitment therapy versus traditional cognitive
+
+      behavioral therapy: A systematic review and meta-analysis of current empirical
+      evidence. International Journal of Psychology and Psychological Therapy, 12(3),
+      333–357.
+
+Journal Pre-proof Shawyer, F., Farhall, J., Mackinnon, A., Trauer, T., Sims, E., Ratcliff, K., … Copolov, D.
+      (2012). A randomised controlled trial of acceptance-based cognitive behavioural
+      therapy for command hallucinations in psychotic disorders. Behaviour Research and
+      Therapy, 50(2), 110–121. doi: 10.1016/j.brat.2011.11.007
+Shea, B. J., Reeves, B. C., Wells, G., Thuku, M., Hamel, C., Moran, J., … Henry, D. A.
+
+      (2017). AMSTAR 2: A critical appraisal tool for systematic reviews that include
+      randomised or non-randomised studies of healthcare interventions, or both. BMJ
+      (Online), 358, 1–9. doi: 10.1136/bmj.j4008
+Spijkerman, M. P. J., Pots, W. T. M., & Bohlmeijer, E. T. (2016). Effectiveness of online
+      mindfulness-based interventions in improving mental health: A review and meta-
+      analysis of randomised controlled trials. Clinical Psychology Review, 45, 102–114.
+      doi: 10.1016/j.cpr.2016.03.009
+Tonarelli, S. B., Pasillas, R., Alvarado, L., Dwivedi, A., & Cancellare, A. (2016).
+      Acceptance and commitment therapy compared to treatment as usual in psychosis:
+      A systematic review and meta-analysis. Journal of Psychiatry, 19(3), 2–5. doi:
+      10.4172/2378-5756.1000366
+Veehof, M. M., Oskam, M. J., Schreurs, K. M. G., & Bohlmeijer, E. T. (2011).
+      Acceptance-based interventions for the treatment of chronic pain: A systematic
+ACT Review  27
+
+      review and meta-analysis. Pain, 152(3), 533–542. doi: 10.1016/j.pain.2010.11.002
+Veehof, M. M., Trompetter, H. R., Bohlmeijer, E. T., & Schreurs, K. M. G. (2016).
+
+      Acceptance- and mindfulness-based interventions for the treatment of chronic pain:
+      a meta-analytic review. Cognitive Behaviour Therapy, 45(1), 5–31. doi:
+      10.1080/16506073.2015.1098724
+
+Journal Pre-proof Villanueva, J., Meyer, A. H., Rinner, M. T. B., Firsching, V. J., Benoy, C., Brogli, S., …
+      Gloster, A. T. (2019). “Choose change”: design and methods of an acceptance and
+      commitment therapy effectiveness trial for transdiagnostic treatment-resistant
+      patients. BMC Psychiatry, 19(1), 173. doi: 10.1186/s12888-019-2109-4
+Villatte, J. L., Vilardaga, R., Villatte, M., Plumb Vilardaga, J. C., Atkins, D. C., & Hayes,
+
+      S. C. (2016). Acceptance and Commitment Therapy modules: Differential impact on
+      treatment processes and outcomes. Behaviour Research and Therapy, 77, 52–61.
+      doi: 10.1016/j.brat.2015.12.001
+Wetherell, J. L., Afari, N., Rutledge, T., Sorrell, J. T., Stoddard, J. A., Petkus, A. J., …
+      Hampton Atkinson, J. (2011). A randomized, controlled trial of acceptance and
+      commitment therapy and cognitive-behavioral therapy for chronic pain. Pain,
+      152(9), 2098–2107. doi: 10.1016/j.pain.2011.05.016
+White, R., Gumley, A., McTaggart, J., Rattrie, L., McConville, D., Cleare, S., &
+      Mitchell, G. (2011). A feasibility study of Acceptance and Commitment Therapy for
+      emotional dysfunction following psychosis. Behaviour Research and Therapy,
+      49(12), 901–907. doi: 10.1016/j.brat.2011.09.003
+Zettle, R. D., & Hayes, S. C. (1986). Dysfunctional control by client verbal behavior: The
+      context of reason-giving. The Analysis of Verbal Behavior, 4(1), 30–38. doi:
+ACT Review                                  28
+
+10.1007/bf03392813
+
+Search with search terms                    Included: n=53                                      Identification
+"acceptance", "commitment",
+"therapy", "meta", "analysis"
+on the webpages Ovid, WOS,
+and A CBS
+
+Journal Pre-proof Hand search: 14 additionalIncluded: n=14
+
+resultsScreening Process                      Literature search: 67 results                     Screening
+Extraction & Rating
+                                            Excluded: 44                                        Eligibility
+                                            n = 15 (no ACT specific meta-analytic effect size)
+                                            n = 16 (Review)
+                                            n = 6 (Methodology; 2 laboratory studies, 2 study
+
+                                                   protocols, 1 M.A about drop-outs, 1 no
+                                                   control group for ACT)
+                                            n = 3 (response to an article)
+                                            n = 2 (language: not in English)
+                                            n = 2 (not peer-reviewed)
+
+                                                   Excluded: n=3
+
+                                            (ACT was combined with other                        Inclusion
+
+                                            mindfulness-based interventions
+
+                                            and no specific effect sizes just for
+
+Included in review: 20 MA                   ACT were reported)
+
+Figure 1. Flowchart describing literature search and processing.
+Table 1.
+
+Results of the Assessing the Methodological Quality of Systematic Reviews 2 (AMSTAR 2) quality assessment
+
+Meta-Analysis                      AMSTAR 2 Items
+
+Öst (2008)            1 2     Journal Pre-proof 3 45 6 7 89 10      11 12 13 14 15 16
+Powers et al. (2009)  No No                                         Yes No Yes Yes Yes No
+Veehof et al. (2011)  No No   Yes Partial No No No Partial Yes No   Yes Yes Yes Yes Yes No
+Ruiz et al. (2012)    Yes No                                        Yes No Yes No Yes Yes
+Bluett et al. (2014)  Yes No  yes  Yes                              Yes No Yes Yes Yes No
+Öst (2014)            No No                                         Yes No Yes No No No
+A-Tjak et al. (2015)  No No   No Partial No No No Partial Yes No    Yes No Yes No Yes No
+Hacker et al. (2015)  No No                                         Yes Yes Yes Yes Yes No
+Lee et al. (2015)     Yes No  yes  Yes                              Yes No No No Yes Yes
+Brown et al. (2016)   Yes No
+Spijkerman et al.     Yes No  No Partial Yes Yes No Partial Yes No
+                      Yes No
+                              yes  Yes
+
+                              Yes Partial No No Yes Partial No No
+
+                              yes  Yes
+
+                              No Partial No No No Partial No No
+
+                              yes  Yes
+
+                              Yes Partial No No No Partial Yes No
+
+                              yes  Yes
+
+                              No Yes Yes No No Partial Yes No
+
+                                   Yes
+
+                              No Partial Yes Yes No Partial Yes No
+
+                              yes  Yes
+
+                              No Partial No Yes No Partial No No Yes No Yes No Yes Yes
+
+                              yes  Yes
+
+                              No Partial Yes No No Partial Yes No Yes No Yes No No Yes
+
+                              yes  Yes
+
+                              No Partial Yes Yes No Yes Yes No Yes Yes Yes Yes Yes No
+
+                              yes
+        ACT UPDATE
+
+(2016)
+
+Tonarelli et al. (2016) Yes Partial No Partial Yes No No Partial No No Yes No Yes No No No
+
+                     yes  yes  Yes
+
+Veehof et al. (2016) No Partial No Partial Yes No No Yes Yes No Yes No Yes No Yes Yes
+
+                     yes  yes
+Journal Pre-proof French et al. (2017)
+
+Hughes et al. (2017)
+                     Yes No No Yes Yes No No Partial Yes No Yes Yes Yes Yes Yes No
+
+                               Yes
+
+                     Yes Yes No Yes No No Yes Yes Yes No Yes No Yes Yes No No
+
+Rogers et al. (2017) Yes No No Partial Yes Yes No Yes No No Yes No Yes Yes Yes Yes
+
+                          yes
+
+Reeve et al. (2018)  Yes No Yes Partial No No No Partial Yes No Yes No Yes Yes Yes No
+
+                          yes  Yes
+
+Howell et al. (2019) Yes No No Partial No No No Partial No No Yes No Yes No Yes No
+
+                          yes  Yes
+
+Ii et al. (2019)     Yes Yes No Partial Yes Yes No Yes Yes No Yes Yes Yes Yes No Yes
+
+                          yes
+
+Linardon et al. (2019 Yes No No Partial No No No Partial Yes No Yes No Yes No Yes Yes
+
+                          yes  Yes
+
+        Notes: Item 1) Did the research questions and inclusion criteria for the review include the components of PICO?; Item 2) Did the
+
+        meta-analysis contain an explicit statement that the methods were established prior to the conduct of the meta-analysis and did the
+
+        meta-analysis justify any significant deviations from the protocol?; Item 3) Was an explanation about the selection of the study
+
+        designs for inclusion included in the meta-analysis?; Item 4) Was a comprehensive literature search strategy used?; Item 5) Was the
+
+        study selection performed in duplicate?; Item 6) Was the data extraction performed in duplicate?; Item 7) Was a list of excluded
+
+        studies with justification for the exclusions provided?; Item 8) Were the included studies described in adequate detail?; Item 9) Did the
+ACT UPDATE
+
+authors of the meta-analysis use a satisfactory technique for assessing the risk of bias (RoB) in individual studies that were included in
+the review?; Item 10) Did the authors of the meta-analysis report on the sources of funding for the studies included in the review?;
+Item 11) Were appropriate methods used for statistical combination of results?; Item 12) Was the potential impact of RoB in
+
+Journal Pre-proof individual studies on the results of the meta-analysis assessed?; Item 13) Did the authors of the meta-analysis account for RoB in
+
+individual studies when interpreting/ discussing the results of the review?; Item 14) Was a satisfactory explanation for, and discussion
+of, any heterogeneity observed in the results of the review provided?; Item 15) Did the authors of the meta-analysis carry out an
+adequate investigation of publication bias (small study bias) and discuss its likely impact on the results of the review?; Item 16) Did
+the authors of the meta-analysis report any potential sources of conflict of interest, including any funding they received for conducting
+the review?
+ACT UPDATE
+
+Table 2.
+
+Meta-analyses of Acceptance and Commitment Therapy Outcome Measures
+
+Meta-analysis  Number of Outcome cluster Comparison gTroimupepoint Outcome Measures
+
+Öst (2008)     effect sizes  Transdiagnostic Active       Pre-proof PostSpecific measures not listed
+Powers et al.  in
+(2009)         Comparison    Journal Transdiagnostic TAU  Post       Specific measures not listed
+               8
+               5             Transdiagnostic WL           Post       Specific measures not listed
+               2             Transdiagnostic TAU
+               9                                          Post       BEST, CGI, DERS, Delusions, DSHI, Glycated
+
+                                                                     hemoglobin, Hallucinations, Pain, Rehospitalization,
+
+                                                                     Self-reported diabetes self-care, Smoking cessation,
+
+                                                                     Stress symptoms hemoglobin
+
+               4             Transdiagnostic WL           Post       BDI, BMI, Hairs pulled, Job satisfaction/motivation,
+
+                                                                     MGH-HS, Weight Stigma Questionnaire
+ACT UPDATE                  Transdiagnostic Active            Post  ASI, BAI, BDI, HDRS, Job satisfaction/motivation,
+                         8
+                                                                    MARS, Pain, Self-reported use, SCL-90, TAI, Urine
+                         2
+                         5                                          analysis
+
+                         7  Depression       Combined         Pre-proof PostBDI, HDRS
+
+                            Other            Combined         Post  BMI, Glycated hemoglobin, Pain, Self-reported
+
+                            Conditions:                             diabetes self-care, Seizure frequency, Seizure index,
+
+                            Physical Health                         Stress symptoms, Weight Stigma Questionnaire,
+
+                            Journal Transdiagnostic Combined  Post  ASI, BEST, CGI, DERS, Delusions, DSHI,
+
+                            Transdiagnostic Combined                Hallucinations, Hairs pulled, MGH-SH,
+
+                                                                    Rehospitalization, Self-reported use, Smoking
+
+                                                                    cessation, Urinanalysis
+
+               4                                              Post  BAI, BDI, Job satisfaction/motivation, MARS, SCL-
+
+                                                                    90, TAI
+
+Veehof et al.  2            Pain             Combined Post          HADS, Pain, PDI, SWLS
+
+(2011)
+ACT UPDATE              Transdiagnostic CBT      Post and FU BAI, BDI, CSR, FACT-Breast, FNE, FQ, HRSD,
+Ruiz et al. (2012) 16
+
+                                                              Mood Visual Scale, QOLI, QOLS, SASS, SIAS, SF-
+
+                                                              36, SPS, SUD, VSLS, WILL, Y-BOCS
+
+            10          Depression  CBT          Pre-proof Post and FU BDI, HRSD, Mood Visual Scale, SASS
+            9
+                        Anxiety     CBT          Post and FU BAI, CSR, FNE, FQ, HAS, MARS, PSWQ,           SIAS,
+
+            11          Other       CBT          Post and FU  SPS, STAI, SUD, TAI, WILL, Y-BOCS,           STAI-S
+                                                              FACT-Breast, QOLS, QOLI, SF-36, VSLS         STAI-S
+
+Bluett et al. (2014) 7  Journal Outcomes:Active  Post         BAI, DASS, GAI, HADS, SCL-90-Anxiety,
+
+            5           AnxietyAnxietyCBT        Post         BAI, DASS, GAI, HADS, SCL-90-Anxiety,
+
+Öst (2014)  16          Transdiagnostic WL       Post         Specific measures not listed
+
+            4           Transdiagnostic Placebo  Post         Specific measures not listed
+
+            14          Transdiagnostic TAU      Post         Specific measures not listed
+
+            30          Transdiagnostic Active   Post         Specific measures not listed
+
+            22          Transdiagnostic CBT      Post         Specific measures not listed
+ACT UPDATE
+
+               7   Transdiagnostic WL FU Follow-up Specific measures not listed
+
+               3   Transdiagnostic Placebo Follow-up Specific measures not listed
+
+               7   Transdiagnostic TAU         Follow-up Specific measures not listed
+
+               23  Transdiagnostic Active      Pre-proof Follow-up Specific measures not listed
+                   Transdiagnostic CBT
+               17  Transdiagnostic WL          Follow-up Specific measures not listed
+                                               Post and FU AAQ, Average hairs pulled per day, BMI, Clinician
+A-Tjak et al.  9           rnal
+                   ou Transdiagnostic Placebo                    severity rating, DASS, GHQ, Hours of viewing
+(2015)                                                           pornography, Mental health difficulties, MGH-HS,
+                        J                                        NIMH-TIS, PDI, Physical activity, PSWQ, Weekly
+               5                                                 Pain, Weight Stigma Questionnaire, Stress, THI
+                                               Post and FU Confidence in coping with command hallucinations,
+                                                                 Confidence to resist command hallucinations, LDQ,
+
+                                               OMPQ, PANSS, Seizure frequency, THI, Y-BOCS
+ACT UPDATE                   Transdiagnostic TAU  Post and FU ADAMS, BDI, BDI-II, Believability ratings, BEST,
+                         12
+                                                  BPI, BPRS, BSQ, DSHI, Drug test, Drug use self-
+                         9
+                         30                       report, EDE-Q, FDI, ISS, GHQ, HbA1C,
+                         19
+                         23  Transdiagnostic CBT  Pre-proof Hallucinations, Number of glucose control, MIDAS,
+                                                                    MPQ-SF, PAIRS, Rehospitalization, Smoking
+                             Other           al                     Cessation Quit Rate, Self-management, SBEQ, THI,
+                             Outcomes:   CBTrn    Post and FU ASI, BAI, BDI, BPI, Drug test, Dysphoria, FQ,
+                             Other        u
+                                         o                          HDRS, Negative affect, Negative self, PSWQ,
+                                        J CBT                       RADS-2, Somatic, THI
+                                                  Post and FU Specific secondary outcome measures not listed
+
+                                                  Post and FU Specific secondary outcome measures not listed
+
+                             Outcomes:
+
+                             Other Outcomes Combined Post and FU Specific secondary outcome measures not listed
+
+                             Process
+ACT UPDATE                   Transdiagnostic TAU             Post and FU Specific secondary outcome measures not listed
+
+                         8   Substance       TAU             Post and FU BDI-II, Drug Test, Drug use self-report, ISS, LDQ,
+                         8
+                         15  Abuse                                 Smoking Cessation Quit Rate
+
+                             Other                 Combined  Pre-proof Post and FU BMI, BSQ, CECS, COPE, GHQ, HbA1C, Mental
+                             Conditions:                           health difficulties, MIDAS, MPQ-SF, Number in
+                             Somatic          Active al
+                             Complaints       n Active             glucose control, OMPQ, Physical activity, POMS,
+                                                r
+                             Depression        u                   Self-management, Seizure frequency/duration, THI,
+                             Anxiety         JoWL
+                                                                   Understanding, Weekly pain
+                             Anxiety               WL
+Hacker et al.  15            Depression                      Post  BDI, CES-DC, DASS-D, HADS-D,
+
+(2015)         10                                            Post  ASI, BAI, CSR, DASS-A, HADS-A, PASS, PSWQ,
+
+                                                                   STAI
+
+               28                                            Post  BAI, DASS-A, HADS-A, PAI-A, PSWQ, STAI,
+               39
+                                                             Post  SBTDAI,I-CTES-D, DASS-D, GDS-10, HADS-D, PAI-D,
+
+                                                                   PHQ-9, RADS-2
+
+Lee et al. (2015) 10         Substance       Active          Follow-up Substance abstinence
+                         3
+                             SAubbussteance  Active (CBT)Follow-up Substance abstinence
+
+                             Abuse
+ACT UPDATE
+
+              5      Substance        Active           Post  Substance abstinence
+
+              5      SAubbusstea:nce  Active           Post  Substance abstinence
+
+Brown et al.  10     DAebpursees:sDiornugs Combined Post     BDI, CES-D, DASS, HADS, MADRS-S
+
+(2016)        7      Anxiety          Combined         Pre-proof PostBAI, DASS, HADS
+
+              8      Other            Combined         Post  GHQ-12, MHC-SF, QOLI, SCL-90
+
+                     Outcomes:
+
+Spijkerman et al. 5  DQeuparlietsysioofnLife Combined  Post  BDI-II, CES-D, DASS-D, HADS-D,     PHQ-9-D,
+
+(2016)        5      Anxiety           al Combined     Post  PBOAMI, SD-ADSS-A, HADS-A, POMS-A
+                     Other
+              2      Conditions:            Combined   Post  CSOSI, DASS-S, PSS, PSQ
+                     Other
+              4      Outcomes:          urn            Post  MHC-SF, QOLI, SWLS, WHO-5,
+                                      JoCombined
+
+              2      OWtehlelr-Being  Combined Post          CAMS-R, FFMQ, FMI, MAAS
+
+                     Outcomes:
+ACT UPDATE
+
+Tonarelli et al. 2          Other        TAU           Post  PANNS +
+(2016)
+                            Conditions:
+                         2
+                            Other        TAU           Post  PANNS -
+
+               3            Conditions:        TAU     Pre-proof PostDelusions, Emotional dysfunction, Hallucinations
+                            Other
+               3            Conditions:        TAU     Post  Delusions, Emotional dysfunction, Hallucinations
+                            Other
+               2            Conditions:   TAU al       Post  Rehospitalization Rate at 4-month follow-up
+                            Other         CBTrn
+Veehof et al.  2            Outcomes:      u           Post  BPI-SF
+                            Pain         JoCBT
+(2016)         2            Depression                 Post  BDI
+                            Pain               Active
+               3                                       Post  MPI, NRS, VAS
+
+               3            Depression   Active        Post  HADS
+
+               2            Other        Active        Post  OMPQ, SF-36 PCS
+
+                            Outcomes:
+ACT UPDATE
+
+               2   Other            Active    Post        QOLI
+
+                   Outcomes:
+
+French et al.  9   DQeuparlietsysioofnLife Combined Post  BDI-II, CES-D, DASS-21, CMDI, HADS
+
+(2017)         8   Depression       WL        Pre-proof PostBDI-II, CES-D, DASS-21, CMDI, HADS
+
+               8   Anxiety          Combined  Post        BAI, DASS-21, HADS
+
+               8   Anxiety          WL        Post        BAI, DASS-21, HADS
+
+               10  Other            Combined  Post        AAQ-II, AFQ-Y, AIS, CPAQ, PIPS, TAQ
+
+                   PsychologicalJournal Outcomes:
+
+               8   Other            WL        Post        AAQ-II, CPAQ, PIPS
+
+                   Outcomes:
+
+                   Psychological
+
+Hughes et al.  3   Pain:            Combined Post         BPCI-A, CPAQ
+
+(2017)         6   OAtchceerptance  Combined Post         LSQ, QOLI, QOLS, SF-36, SWLS
+
+                   Outcomes:
+
+                   Quality of Life
+ACT UPDATE                  Other               Combined Follow-up LSQ, QOLI, QOLS, SF-36, SWLS
+
+                         3  Outcomes:           Combined Post                                            PAIRS, PDI, RMDQ
+                         5  Other
+                         4
+                            Outcomes:                 Combined    Post     Pre-proof Follow-up PAIRS, PDIHADS, STAI-S      PHQ-9
+                         4  Other                                 Follow-up                              HADS, STAI-S      PHQ-9
+                         3  Outcomes:                 Combined    Post                                   BDI, DASS, HADS,
+                         5  AFunnxciteitoyning
+                         4  Anxiety             Journal Combined  Follow-up BDI, DASS, HADS,
+                         2  Depression                Combined
+                            Depression                Combined             Post                          PIPS
+                         2  Other                     Combined
+                            Outcomes:
+
+                            Psychological
+
+                            Other               Combined Follow-up PIPS
+
+                            Outcomes:
+
+                            Psychological
+ACT UPDATE
+
+               6       Pain: Intensity Combined Post         MPI, NRS, PIR, VAS
+               4
+               2       Pain: Intensity Combined Follow-up MPI, NRS, PIR, VAS
+               2
+               2       Pain              Active        Post               BPI-S, NRS
+
+               2       Pain                    Active  Pre-proof Follow-upBPI-S, NRS
+                       Other                   Active                     SF-12 PCS, SWLS
+               2       Outcomes:                       Post
+                       Other                   Active  Follow-up SF-12 PCS, SWLS
+                       Outcomes:
+                       Other              Active al    Post  BPI-I, OMPQ, PDI
+                       Outcomes:            rn
+               2       OFuthnecrtioning  JoAuctive     Follow-up BPI-I, OMPQ, PDI
+                       Outcomes:
+
+               2       Depression        Active        Post  BDI-II, HADS
+
+Rogers et al.  3       Other             Combined Post       IWQOL-Lite, QOLI, WHOQOL
+
+(2017)                 Outcomes:         Combined Post       MBI, SSQ
+Reeve et al. (2018) 3  Depression
+ACT UPDATE
+
+                 2  Depression                Combined Follow-up MBI, SSQ
+
+                 3  Other                     Combined Post   DSI, GHQ-12, GHQ-28, PANAS, WEMWBS
+
+                    Conditions:
+
+                 2  OSttrheesrs               Combined  Pre-proof Follow-up GHQ-12, GHQ-28, WEMWBS
+                 3
+                    Conditions:               Combined  Post  AAQ-II, COPE, SSVQ, VLQ, WBSI
+                    Other
+
+                    Outcomes:
+
+                 2  Journal OPstyhcehrologicalCombined  Follow-up AAQ-II, SSVQ, VLQ, WBSI
+                                              Combined
+Howell et al.    5  Outcomes:                 TAU       Post  ABS, MHC-SF, WBMMS
+                    OPstyhcehr ological
+(2019)              Outcomes:
+                    Substance
+Ii et al (2019)  3                                      Post  Substance discontinuation
+
+Linardon et al   3  OAtbhuesre   WL                     Post  Binge eating frequency, BSQ, DEBQ, EAT, EDE,
+
+(2019)              Conditions:                               PEWS
+
+Notes: AAQ = Acceptance and Action Questionnaire, ABS = Affect Balance Scales, ADAMS = Anxiety, Depression, and Mood
+
+Scale, AFQ = Avoidance and Fusion Questionnaire for Youth, AIS = Avoidance and Inflexibility Scale, ASI = Addiction Severity
+ACT UPDATE
+
+Index, BAI = Beck Anxiety Inventory, BDI = Becks Depression Inventory, BEST = Borderline evaluation of severity over time, BMI
+= Body Mass Index, BPCI = Brief Pain Coping Inventory, BPI = Brief Pain Inventory, BPRS = Brief Psychiatric Rating Scale, BSQ =
+Body Shape Questionnaire, CAMS-R = Cognitive and Affective Mindfulness Scale Revised, CECS = Courtland Emotional Control
+
+Journal Pre-proof Scale, CES-DC = Centre for Epidemiological Studies Depression Scale for Children, CGI = Clinical Global Impression, CMDI =
+
+Chicago Multi-scale Depression Inventory, COPE = Assessment of coping, CPAQ = Chronic Pain Acceptance Questionnaire, CSOSI
+= Calgary Symptoms of Stress Inventory, CSR = Clinical Severity Ratings, DASS = Depression Anxiety Stress Scales, DEBQ =
+Dutch Eating Behavior Questionnaire, DERS = Difficulties in Emotion Regulation Scale, DSHI = Deliberate Self-harm Inventory,
+DSI = Daily Stress Inventory, EAT = Eating Attitudes Test, EDE-Q = Eating Disorders Examination Questionnaire, FACT =
+Functional Assessment of Cancer Therapy, FDI = Functional Disability Inventory, FFMQ = Five Facet Mindfulness Questionnaire,
+FNE = Fear of Negative Evaluation Scale, FQ= Fear Questionnaire, GAI = Geriatric Anxiety Inventory, GHQ = General Health
+Questionnaire, HADS = Hospital Anxiety and Depression Scale, HDRS = Hamilton Depression Rating Scale, ISS = Internalized
+Shame Scales, IWQOL = Impact of Weight on Quality of Life, LDQ = Leeds Dependence Questionnaire, LSQ = Life Satisfaction
+Questionnaire, MAAS = Mindful Attention Awareness Scale, MARS = Mathematics Anxiety Rating Scale, MBI = Maslach Burnout
+Inventory, MGH-HS = Massachusetts General Hospital Hairpulling Scale, MHC = Mental Health Continuum, MIDAS = Migraine
+Disability Assessment Scale, MPQ = McGill Pain Questionnaire, NIMH-TIS = NIMH-Trichotillomania Impairment Scale, NRS =
+Numerical Rating Scale, OMPQ = Örebro Muscoloskeletal Pain Questionnaire, PAI = Personality Assessment Inventory, PAIRS =
+ACT UPDATE
+
+Pain Impairment Relationship Scale, PANAS = Positive and Negative Affect Scale, PANSS = Positive and Negative Symptoms Scale,
+PASS = Pain Anxiety Symptom Scale, PCS = Physical Component Summary, PDI = Pain Disability Index, PEWS = Pediatric Early
+Warning Score, PHQ = Patient Health Questionnaire, PIPS = Psychological Inflexibility in Pain Scale, POMS = Profile of Mood
+
+Journal Pre-proof States, PSS = Perceived Stress Scale, PSWQ = Penn State Worry Questionnaire, QOLI = Quality of Life Inventory, QOLS = Quality
+
+of Life Scale, RADS-2 = Reynolds Adolescent Depression Scale, RMDQ = Life Satisfaction Questionnaire, SASS = Social
+Adaptation Self-Evaluation Scale, SBEQ = Subjective Binge Eating Questionnaire, SCL-90 = Symptom Checklist-90, SF-36 = Short
+Form Health Survey, SIAS = Social Interaction Anxiety Scale, SPS = Social Phobia Scale, SSQ = Staff Stressor Questionnaire, SSVQ
+= Support Staff Values Questionnaire, STAI = State Trait Anxiety Inventory, SUD = Subject Units of Discomfort, SWLS =
+Satisfaction with Life Scale, TAI = Test Anxiety Inventory, TAQ = Tinnitus Acceptance Questionnaire, THI = Tinnitus Handicap
+Inventory, VABS = Vineland Adaptive Behaviors Scales, VAS = Visual Analogue Scale, VLQ = Valued Living Questionnaire, VSLS
+= Visual Scale Life Satisfaction, WBMMS = Well-Being Manifestations Measure Scale, WBSI = White Bear Suppression Inventory,
+WEMWBS = Warwick-Edinburgh Mental Well-Being Scale, WHO-5 = 5 Item World Health Organization Well-Being Index,
+WHOQOL = World Health Organization Quality of Life, WILL = Willingness Scale, Y-BOCS = Yale-Brown Obsessive-Compulsive
+Scale.
+ACT UPDATE
+
+Table 3.
+
+Effect sizes of included meta-analyses of Acceptance and Commitment Therapy Outcomes
+
+Meta-analysis         Number of Outcome cluster       Comparison Timepoint of ES            Significance U3
+Öst (2008)
+                       Journal Pre-proof Comparison   group   comparison                                 (%)
+Powers et al. (2009)                                  Active
+                       8  Transdiagnostic                     Post                    0.53  Significant  70.2
+
+                       5  Transdiagnostic             TAU     Post                    0.79  Significant  78.5
+
+                      2   Transdiagnostic             WL      Post                    0.96  Significant  83.1
+
+                      9   Transdiagnostic             TAU     Post                    0.42  Significant  66.3
+
+                      4   Transdiagnostic             WL      Post                    0.68  Significant  75.2
+
+                      8   Transdiagnostic             Active  Post                    0.18  Not significant 57.1
+
+                      2   Depression                  Combined Post                   0.76  Significant  77.6
+
+                      5   Other Conditions: Physical  Combined Post                   0.39  Significant  65.2
+
+                      7   THreaanlsthdiagnostic       Combined Post                   0.60  Significant  72.6
+
+                      4   Transdiagnostic             Combined Post                   0.03  Not significant 51.2
+
+Veehof et al. (2011) 2    Pain                        Combined Post                   0.28  Not significant 61.0
+ACT UPDATE
+
+Ruiz et al. (2012)  16  Transdiagnostic             CBT      Timepoints 0.40      Significant  65.5
+
+                                                             combined
+
+                                                             (Post and FU)
+
+                    10  Journal Pre-proof DepressionCBT      Timepoints 0.27      Not significant 60.6
+                    9                                                             Not significant 55.6
+                        Anxiety          CBT                 combined
+                                                             Timepoints 0.14
+
+                    11  Other Outcomes: Quality of Life CBT  combined             Not significant 58.7
+                                                             Timepoints 0.22
+
+                                                             combined
+
+Bluett et al. (2014) 7  Anxiety                     Active   Post           0.02  Not significant 50.8
+                        Anxiety                     CBT
+                    5   Transdiagnostic             WL       Post           0.00  Not significant 50.0
+                        Transdiagnostic             Placebo
+Ost (2014)          16                                       Post           0.63  Significant  73.6
+
+                    4                                        Post           0.59  Not significant 72.2
+
+                    14  Transdiagnostic             TAU      Post           0.55  Significant  70.9
+
+                    30  Transdiagnostic             Active   Post           0.22  Significant  58.7
+
+                    22  Transdiagnostic             CBT      Post           0.16  Not significant 56.4
+ACT UPDATE                       Transdiagnostic                  WL       Follow-up 0.39   Significant  65.2
+
+                             7   Transdiagnostic                  Placebo  Follow-up 0.53   Not significant 70.2
+                             3
+                             7   Transdiagnostic                  TAU      Follow-up 0.48   Significant  68.4
+                             23
+                             17  Journal Pre-proof TransdiagnosticActive   Follow-up 0.17   Significant  56.7
+A-Tjak et al. (2015) 9                                            CBT      Follow-up 0.06
+                                 Transdiagnostic                  WL       Timepoints 0.82  Not significant 52.4
+                             5   Transdiagnostic                           combined
+                                 Transdiagnostic                  Placebo  Timepoints 0.51  Significant  79.4
+                             12  Transdiagnostic                           combined
+                                 Transdiagnostic                  TAU      Timepoints 0.64  Significant  69.5
+                             9                                             combined
+                                                                  CBT      Timepoints 0.32  Significant  73.9
+                             30
+                                                                                            Not significant 62.6
+
+                                                                           combined
+
+                                 Other Outcomes: Secondary        CBT      Timepoints 0.30  Significant  61.8
+
+                                 Outcome                                   combined
+ACT UPDATE                       Other Outcomes: Quality of Life CBT  Timepoints 0.37    Significant  64.4
+                             19
+                             23  Other Outcomes: Process                    combined     Significant  71.2
+                             8                             Combined Timepoints 0.56
+                             8
+                             15  Journal Pre-proof MeasuresTAU        combined    0.37   Significant  64.4
+                                                           TAU        Timepoints  0.40
+                                 Transdiagnostic           Combined   combined    0.58   Significant  65.5
+                                                                      Timepoints
+                                 Substance Abuse           Active     combined    0.26   Significant  71.9
+                                                           Active     Timepoints  -0.04
+Hacker et al. (2015) 15          Other Conditions: Somatic WL         combined    0.45   not significant 60.3
+                                 Complaints                           Post
+                   10            Depression                           Post               not significant 48.4
+                                 Anxiety                              Post
+                   28            Anxiety                                                 Significant  67.4
+
+                   39            Depression                WL         Post        0.54   Significant  70.5
+
+Lee et al. (2015)  10            Substance Abuse           Active     Follow-up 0.43     Significant  66.6
+
+                   3             Substance Abuse           CBT        Follow-up 0.34     Not significant 63.3
+ACT UPDATE
+
+                   5       Substance Abuse: Smoking     Active  Post      0.42   Significant         66.3
+                                                                          0.45
+                   5       Substance Abuse: Drugs       Active  Post      0.24   Significant         67.4
+                                                                          0.18
+Brown et al. (2016) 10     Depression                   Combined Post     0.06   Significant         59.5
+                                                                          0.40
+                   7       Journal Pre-proof Anxiety    Combined Post     0.37   Significant         57.1
+                                                                          0.34
+                   8       Other Outcomes: Quality of Life Combined Post  0.17   Not significant 52.4
+                                                                          0.39
+Spijkerman et al.  5       Depression                   Combined Post     -0.15  Significant         65.5
+
+(2016)             5       Anxiety                      Combined Post            Significant         64.4
+
+                   2       Other Conditions: Stress     Combined Post            not significant 63.3
+
+                   4       Other Outcomes: Well-Being Combined Post              not significant 56.7
+
+                   2       Other Outcomes: Mindfulness Combined Post             Significant         65.2
+
+Tonarelli et al. (2016) 2  Other Conditions: Psychosis  TAU     Post             Not significant 44.0
+
+                           (Positive Symptoms)
+
+                   2       Other Conditions: Psychosis  TAU     Post      0.64   Significant         73.9
+
+                           (Negative Symptoms)
+
+                   3       Other Conditions: Schizophrenia TAU  Post      RR = 1.03 Not significant
+ACT UPDATE                       Other Conditions: Schizo-           TAU          Post  RR = 0.73 Not significant
+
+                             3   affective                           TAU          Post  RR = 0.54 Significant
+                                 Other Outcomes:
+                             2
+Veehof et al. (2016) 2           PRaeihnospitalisation               Pre-proof CBTPost  -0.02  Not significant 49.2
+                                 Depression
+                             2   Pain                                CBT          Post  -0.25  Not significant 40.1
+                             3   Depression
+                             3                                       Active       Post  0.94   Not significant 82.6
+                             2   Journal Other Outcomes: Disability
+                             2                                       Active       Post  0.83   Not significant 79.7
+French et al. (2017) 9           Other Outcomes: Quality of
+                             8   Depression                          Active       Post  2.52   Not significant 99.4
+                             8   Depression
+                             8   Anxiety                             Life Active  Post  1.55   Not significant 93.9
+                             12
+                                                                     Combined Post      0.28   Significant         61.0
+
+                                                                     WL           Post  0.40   Significant         65.5
+
+                                                                     Combined Post      0.30   Significant         61.8
+
+                                 Anxiety                             WL           Post  0.35   Significant         63.7
+
+                                 Other Outcomes: Psychological Combined Post            0.32   Significant         62.6
+
+                                 Flexibility
+ACT UPDATE                      Other Outcomes: Psychological WL  Post                           0.52  Significant  69.8
+
+                             8  Flexibility       Combined Post                                  0.52  Significant  69.8
+                                Pain: Acceptance
+Hughes et al. (2017) 3
+                             6  Journal Pre-proof Other Outcomes: Quality of Life Combined Post  0.05  Not significant 52.0
+                             3
+                             5  Other Outcomes: Quality of Life Combined Follow-up 0.26                Not significant 60.3
+                             4
+                             4  Other Outcomes: Functioning Combined Post                        0.45  Significant  67.4
+                             3
+                             5  Other Outcomes: Functioning Combined Follow-up 0.41                    Significant  65.9
+                             4
+                             2  Anxiety           Combined Post                                  0.57  Significant  71.6
+
+                             2  Anxiety           Combined Follow-up 0.32                              Not significant 62.6
+
+                             6  Depression        Combined Post                                  0.52  Significant  69.8
+
+                                Depression        Combined Follow-up 0.52                              Significant  69.8
+
+                                Other Outcomes: Psychological Combined Post                      0.83  Significant  79.7
+
+                                Flexibility                                                            Significant  73.9
+                                Other Outcomes: Psychological Combined Follow-up 0.64
+
+                                Flexibility       Combined Post                                  0.26  Not significant 60.3
+                                Pain: Intensity
+ACT UPDATE                      Pain: Intensity           Combined Follow-up 0.29                         Not significant 61.4
+
+                             4  Pain                      Active                        Post       0.83   Significant  79.7
+                             2
+                             2  Pain                      Active                        Follow-up 0.42    Significant  66.3
+                             2
+                             2  Journal Pre-proof Other Outcomes: Quality of Life ActivePost       0.39   Significant  65.2
+                             2                                                          Follow-up  0.45
+                             2  Other Outcomes: Quality of Life Active                  Post       0.67   Significant  67.4
+                             2                                                          Follow-up  0.35
+Rogers et al. (2017) 3          Other Outcomes: Functioning Active                      Post       0.35   Significant  74.9
+Reeve et al. (2018) 4                                                                   Post       0.66
+                             3  Other Outcomes: Functioning Active                      Post       -0.26  Significant  63.7
+                             4                                                          Follow-up  0.05
+                             3  Depression                Active                                          Significant  63.7
+                             3
+                                Other Outcomes: Quality of Life Combined                                  Not significant 74.5
+
+                                Depression                Combined                                        Not significant 39.7
+
+                                Depression                Combined                                        Not significant 52.0
+
+                                Other Conditions: Stress  Combined Post                            0.29   Not Significant 61.4
+
+                                Other Conditions: Stress  Combined Follow-up 0.09                         Not significant 53.6
+
+                                Other Outcomes: Psychological Combined Post                        0.07   Not significant 52.8
+
+                                Flexibility
+ACT UPDATE
+
+            2            Other Outcomes: Psychological Combined Follow-up 0.16  Not significant 56.4
+
+Howell et al. (2019) 5   Flexibility                 Combined Post  0.29        Significant                                                61.4
+                         Other Outcomes: Well-Being
+
+Journal Pre-proof Li et al (2019)3Substance Abuse    TAU  Post      RR = 1.34 Not significant
+
+Linardon et al (2019) 3  Other Conditions: Eating    WL   Post      0.5         Significant                                                69.1
+
+                                            Disorders
+Notes: The table presents the outcome clusters as we reported them in the result section. The category “other conditions” includes all
+
+psychological disorders other than anxiety, depression, substance abuse, and pain. The psychological diagnoses are specified behind
+
+the respective colon. The category “other outcomes” includes different secondary outcomes such as well-being, psychological
+
+flexibility, and quality of life. The effect sizes are if not other specified given in hedge’s g. The significance of the effect size was
+
+determined by the authors of the original meta-analysis by indicating a p-value below .05, or .01 or .001, or by reporting the
+
+confidence interval. CBT (Cognitive Behavior Therapy), TAU (Treatment as Usual), WL (Waitlist), FU (Follow-up)
+         Highlights
+         - This review provides a critical overview of aggregated effect sizes of ACT
+         - Effect sizes are examined by target conditions and control groups
+         - Across 20 meta-analyses, 133 studies, and 12,477 participants, ACT is efficacious
+         - ACT shows positive effects for a broad range of target conditions
+         - Future research should: focus on change processes & measure functioning and
+
+f wellbeing
+                   roo
+
+               re-p
+            al P
+        urn
+      Jo
+         Declaration of Interest
+         This research was supported by the Swiss National Science Foundation (SNF Grant #
+PP00P1_163716/1 & PP00P1_190082). The views expressed in this paper are those of the
+authors and not necessarily those of the funder. The funding body in no way influenced the
+authors in writing the manuscript. The authors declare that they have no competing interests.
+
+                 -proof
+             l Pre
+       ourna
+      J

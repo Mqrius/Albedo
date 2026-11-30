@@ -1,0 +1,108 @@
+chunk_file	slug	tier	tradition	part	of_parts	chars	start_char_in_source
+001-daodejing-legge-sbe-1891.txt	daodejing-legge-sbe-1891	T1	Daoism	1	2	99735	0
+002-daodejing-legge-sbe-1891.txt	daodejing-legge-sbe-1891	T1	Daoism	2	2	118508	99735
+003-analects-legge-se.txt	analects-legge-se	T1	Confucian	1	2	100000	0
+004-analects-legge-se.txt	analects-legge-se	T1	Confucian	2	2	56737	100000
+005-gita-arnold-song-celestial.txt	gita-arnold-song-celestial	T1	Hindu	1	1	124207	0
+006-marcus-aurelius-meditations-long.txt	marcus-aurelius-meditations-long	T1	Stoic	1	3	99927	0
+007-marcus-aurelius-meditations-long.txt	marcus-aurelius-meditations-long	T1	Stoic	2	3	99604	99927
+008-marcus-aurelius-meditations-long.txt	marcus-aurelius-meditations-long	T1	Stoic	3	3	71405	199531
+009-kjv-psalms.txt	kjv-psalms	T1	Hebrew Bible	1	3	99999	0
+010-kjv-psalms.txt	kjv-psalms	T1	Hebrew Bible	2	3	99925	99999
+011-kjv-psalms.txt	kjv-psalms	T1	Hebrew Bible	3	3	81310	199924
+012-epictetus-short-works-long.txt	epictetus-short-works-long	T1	Stoic	1	1	104655	0
+013-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	1	7	99586	0
+014-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	2	7	99676	99586
+015-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	3	7	99735	199262
+016-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	4	7	99948	298997
+017-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	5	7	99866	398945
+018-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	6	7	99808	498811
+019-zhuangzi-giles-1889.txt	zhuangzi-giles-1889	T2	Daoism	7	7	47741	598619
+020-mencius-legge-selections-wilson1900.txt	mencius-legge-selections-wilson1900	T2	Confucian	1	1	23930	0
+021-upanishads-paramananda-1919.txt	upanishads-paramananda-1919	T2	Hindu	1	1	103055	0
+022-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	1	9	99337	0
+023-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	2	9	98368	99337
+024-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	3	9	99681	197705
+025-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	4	9	99617	297386
+026-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	5	9	97807	397003
+027-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	6	9	99544	494810
+028-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	7	9	99880	594354
+029-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	8	9	99945	694234
+030-epictetus-discourses-long.txt	epictetus-discourses-long	T2	Stoic	9	9	59333	794179
+031-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	1	13	98246	0
+032-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	2	13	99818	98246
+033-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	3	13	99708	198064
+034-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	4	13	98083	297772
+035-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	5	13	99257	395855
+036-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	6	13	98463	495112
+037-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	7	13	99560	593575
+038-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	8	13	99578	693135
+039-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	9	13	99463	792713
+040-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	10	13	99895	892176
+041-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	11	13	99648	992071
+042-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	12	13	99943	1091719
+043-seneca-moral-letters-gummere.txt	seneca-moral-letters-gummere	T2	Stoic	13	13	90603	1191662
+044-aristotle-nicomachean-ethics-peters.txt	aristotle-nicomachean-ethics-peters	T2	Greek	1	6	99717	0
+045-aristotle-nicomachean-ethics-peters.txt	aristotle-nicomachean-ethics-peters	T2	Greek	2	6	99678	99717
+046-aristotle-nicomachean-ethics-peters.txt	aristotle-nicomachean-ethics-peters	T2	Greek	3	6	99977	199395
+047-aristotle-nicomachean-ethics-peters.txt	aristotle-nicomachean-ethics-peters	T2	Greek	4	6	99977	299372
+048-aristotle-nicomachean-ethics-peters.txt	aristotle-nicomachean-ethics-peters	T2	Greek	5	6	99838	399349
+049-aristotle-nicomachean-ethics-peters.txt	aristotle-nicomachean-ethics-peters	T2	Greek	6	6	57913	499187
+050-kjv-proverbs.txt	kjv-proverbs	T2	Hebrew Bible	1	1	100986	0
+051-kjv-ecclesiastes.txt	kjv-ecclesiastes	T2	Hebrew Bible	1	1	34961	0
+052-benedict-rule-doyle-1948.txt	benedict-rule-doyle-1948	T2	Christian monastic	1	1	126969	0
+053-daodejing-zh-simplified.txt	daodejing-zh-simplified	T3	Daoism (Chinese)	1	1	6675	0
+054-zhuangzi-zh-traditional.txt	zhuangzi-zh-traditional	T3	Daoism (Chinese)	1	1	78676	0
+055-analects-zh-simplified.txt	analects-zh-simplified	T3	Confucian (Chinese)	1	1	22093	0
+056-mencius-zh-traditional.txt	mencius-zh-traditional	T3	Confucian (Chinese)	1	1	45634	0
+057-hebrew-mam-psalms.txt	hebrew-mam-psalms	T3	Hebrew Bible (Hebrew)	1	2	99996	0
+058-hebrew-mam-psalms.txt	hebrew-mam-psalms	T3	Hebrew Bible (Hebrew)	2	2	122069	99996
+059-hebrew-mam-proverbs.txt	hebrew-mam-proverbs	T3	Hebrew Bible (Hebrew)	1	1	77240	0
+060-hebrew-mam-ecclesiastes.txt	hebrew-mam-ecclesiastes	T3	Hebrew Bible (Hebrew)	1	1	30264	0
+061-tao-teh-king-legge-pg216.txt	tao-teh-king-legge-pg216	ALT	Daoism	1	1	59187	0
+062-analects-legge-pg3330.txt	analects-legge-pg3330	ALT	Confucian	1	2	99806	0
+063-analects-legge-pg3330.txt	analects-legge-pg3330	ALT	Confucian	2	2	82893	99806
+064-chinese-classics-v1-legge-pg4094.txt	chinese-classics-v1-legge-pg4094	ALT	Confucian (Chinese+English)	1	2	98827	0
+065-chinese-classics-v1-legge-pg4094.txt	chinese-classics-v1-legge-pg4094	ALT	Confucian (Chinese+English)	2	2	113010	98827
+066-enchiridion-higginson.txt	enchiridion-higginson	ALT	Stoic	1	1	70700	0
+067-epictetus-golden-sayings-crossley.txt	epictetus-golden-sayings-crossley	ALT	Stoic	1	1	127250	0
+068-meditations-casaubon-1634.txt	meditations-casaubon-1634	ALT	Stoic	1	4	99660	0
+069-meditations-casaubon-1634.txt	meditations-casaubon-1634	ALT	Stoic	2	4	99855	99660
+070-meditations-casaubon-1634.txt	meditations-casaubon-1634	ALT	Stoic	3	4	99053	199515
+071-meditations-casaubon-1634.txt	meditations-casaubon-1634	ALT	Stoic	4	4	100125	298568
+072-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	1	13	99117	0
+073-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	2	13	98548	99117
+074-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	3	13	97505	197665
+075-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	4	13	99840	295170
+076-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	5	13	94724	395010
+077-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	6	13	96618	489734
+078-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	7	13	99204	586352
+079-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	8	13	97780	685556
+080-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	9	13	99144	783336
+081-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	10	13	99682	882480
+082-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	11	13	98497	982162
+083-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	12	13	99470	1080659
+084-seneca-dialogues-stewart.txt	seneca-dialogues-stewart	ALT	Stoic	13	13	62737	1180129
+085-seneca-morals-lestrange.txt	seneca-morals-lestrange	ALT	Stoic	1	6	97333	0
+086-seneca-morals-lestrange.txt	seneca-morals-lestrange	ALT	Stoic	2	6	99722	97333
+087-seneca-morals-lestrange.txt	seneca-morals-lestrange	ALT	Stoic	3	6	99991	197055
+088-seneca-morals-lestrange.txt	seneca-morals-lestrange	ALT	Stoic	4	6	99747	297046
+089-seneca-morals-lestrange.txt	seneca-morals-lestrange	ALT	Stoic	5	6	98385	396793
+090-seneca-morals-lestrange.txt	seneca-morals-lestrange	ALT	Stoic	6	6	110755	495178
+091-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	1	7	99452	0
+092-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	2	7	99939	99452
+093-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	3	7	99860	199391
+094-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	4	7	99927	299251
+095-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	5	7	99431	399178
+096-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	6	7	99764	498609
+097-aristotle-ethics-pg8438.txt	aristotle-ethics-pg8438	ALT	Greek	7	7	36980	598373
+098-web-psalms.txt	web-psalms	ALT	Hebrew Bible	1	3	99957	0
+099-web-psalms.txt	web-psalms	ALT	Hebrew Bible	2	3	99952	99957
+100-web-psalms.txt	web-psalms	ALT	Hebrew Bible	3	3	45489	199909
+101-web-proverbs.txt	web-proverbs	ALT	Hebrew Bible	1	1	89911	0
+102-web-ecclesiastes.txt	web-ecclesiastes	ALT	Hebrew Bible	1	1	31588	0
+103-jps1985-psalms.txt	jps1985-psalms	ALT	Hebrew Bible	1	3	94923	0
+104-jps1985-psalms.txt	jps1985-psalms	ALT	Hebrew Bible	2	3	88031	94923
+105-jps1985-psalms.txt	jps1985-psalms	ALT	Hebrew Bible	3	3	53051	182954
+106-jps1985-proverbs.txt	jps1985-proverbs	ALT	Hebrew Bible	1	1	86126	0
+107-jps1985-ecclesiastes.txt	jps1985-ecclesiastes	ALT	Hebrew Bible	1	1	31243	0

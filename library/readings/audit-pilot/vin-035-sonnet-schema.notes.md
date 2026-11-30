@@ -1,0 +1,9 @@
+# Notes: vin-035 (Brahmali, Mahāvagga ch. 6, medicines), schema v0
+
+**Skimmed.** I read the whole chunk but only skimmed the formulaic parts: the repeated "progressive talk" and "stainless vision" passages, the plant, salt and ointment lists, the offence-counting permutations (2.2, 17.4-5), and the closing summary verse (40.3.8-64).
+
+**Translator and editor voice.** Brahmali's English standardises the formulas ("afraid of wrongdoing", "offense of wrong conduct"), so some of the sameness is his. Asides like 17.2.1-4 (why Buddhas ask questions, repeated at 37.4.5) read as absorbed commentary. "Sores heel with difficulty" (22.3.4) looks like a typo for "heal" and is quoted as it stands. "Slave", "monastery worker" and "scrap-eaters" are his renderings; I could not tell what status the Pali words imply.
+
+**Schema trouble.** `people` tags do not fit the monastery workers given by the king or the barber boys, whose age and status are unstated, so I tagged with doubt. Passages where admiration and harm sit together (Suppiyā, 23.3.4 and 23.4.12) fit no single tag set. Procedural comedy (feces that must be "received") collapses layers into `institution`. `precondition` often came out as "a donor" or "someone to ask", which is true but thin. `doesnt_fit` is used on 7 records.
+
+**Most surprising.** A chunk about medicine and food has its most vivid people among the poor and dependent. A crying girl in a worker's family triggers a miracle that gets her whole family jailed, because nobody believes poor people can own a golden garland. A household's slave is a "supernormal" plowman whom the king's official declines to walk out and see. Suppiyā cuts flesh from her thigh and her husband's first response is delight; the resulting rule concerns the monk's circumspection, not her. The Buddha also tells an angry host he made much merit, and tells a convert to keep feeding his Jain teachers.

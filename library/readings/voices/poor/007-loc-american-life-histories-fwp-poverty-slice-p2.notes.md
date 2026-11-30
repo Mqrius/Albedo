@@ -1,0 +1,9 @@
+# Footer: 007 loc-american-life-histories-fwp-poverty-slice p2
+
+**Coverage.** I read the whole chunk (2,422 lines) and wrote 60 records across the items in it: Blanch Gibson (wpalh001910), Mr. MacCurrie in four versions (wpalh000164, 000117, 000216, 000220), Uncle Ulysses (wpalh001827), Reverend Powell's unemployed section (wpalh001485), Katherine's Christmas (wpalh001109), James Poitieres's Pauper's Christmas (wpalh001599), Zelma Brown and policy (wpalh000070), Folk Talk (wpalh001678), relief politics (wpalh000197), the Italian shoe worker (wpalh000683), and Time Off (wpalh001631). The Howes item (wpalh000677) has a header and no text in this chunk, so I wrote nothing for it.
+
+**Where the voice is shaped.** The interviewers' frames are the strongest shaping: "Bertie Gold seemed to have lost controls", "Nothing here we can use", "(from memory)" on the shoe dialogue, and "Text of Interview (Unedited)" on a form whose lines are visibly numbered by a worker. The Sample chapter writes Katherine's English as sentences for a child's ear. OCR damage is heavy in several items, so some speaker attributions (Pig versus her mother) are my best guess.
+
+**Schema notes.** Refs for FWP items have to be the LOC header line, which repeats per item; I used the item id prefix. The MacCurrie interview appears three times with different OCR, which the schema does not anticipate. The `people` list mixes who speaks and who is talked about, so `agency` is hard to set when a child is talked about by an adult who speaks.
+
+**Surprise.** Most of the poor people here argue against charity or relief as a matter of pride, and the relief official and the company man do the talking about who the poor are. The most striking single line is Damiani, a shoe-machine worker, saying inventors "would starve" without the company, while the one old inventor on relief is cast as a warning.

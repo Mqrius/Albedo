@@ -1,0 +1,9 @@
+# Notes: Keller, Story of My Life Part I, chunk p1 (Chapters I-XIV, to the Frost King accusation)
+
+Records: 45. Checker: 45 records, 0 quote failures, 0 ref failures, 0 missing fields.
+
+Passages considered and skipped: about 42 more that were good but near-duplicates of a kept one. I trimmed to the 45-record ceiling rather than list every garden, orchard or Fern Quarry sentence. Skipped for that reason: the seasons-of-first-year line, the Fern Quarry hunters' barbecue meal, Ceres masque (OCR hyphen breaks in the quote), several Sullivan-praise paragraphs that repeat the "my teacher" thank-you, the lily-bud description, the doll "Think" lesson (an insight, not a pleasure), the mountain trestle (fear), Baltimore doctor (nothing good). A few good lines could not be quoted exactly because the OCR breaks words across lines ("con- quered", "dark- ness", "grace- ful"), so I left them out instead of shortening to fit.
+
+Caveats: the whole chunk is written for a magazine readership and edited; many sentences about her teacher are gratitude written for publication. Some "told" scenes (her naming, her first walk, her father's story-telling) were reported to her, so `own_voice` is true because she writes them, but she did not witness them.
+
+Most surprising: how much of the good here is mischief and stubborn appetite rather than uplift. She locks her mother in a pantry and laughs at the pounding, locks her teacher in and enjoys the ladder rescue, eats a whole frosted cake with the cook's daughter, and dresses up in a veil and bustle to "help entertain the company". Her loudest early joys are smell, taste and dogs, and her first full sentence after the sea is a complaint ("Who put salt in the water?") that she tells against herself. Arithmetic is the one thing she says she disliked, and she admits to stopping after five or six groups and running out to find playmates, with a clear conscience.

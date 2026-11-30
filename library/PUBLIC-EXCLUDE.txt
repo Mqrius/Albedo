@@ -1,0 +1,13 @@
+# Paths left out of the public copy of this repository (tools/export_public.py).
+# One path or glob per line, relative to the repo root; a trailing / or * covers a folder.
+# Raw texts of in-copyright sources are NOT listed here: the register decides those
+# (library/source-texts/REGISTER.tsv, column public_decision). This list is for everything else
+# that should stay private, mostly people's words that were not given for publication.
+#
+# Each line says why and who decided. Remove a line to publish the file.
+
+# Julian's half of a recorded 3-hour conversation (24 Nov 2026) and the notes summarizing it
+# (which include his first name and phonetic GitHub handle), filed before visitors were told
+# that what goes in will end up public. Held back until Julian consents (Mars, 30 Nov 2026).
+inbox/mars/2026-11-24-julian-chat-transcript.md
+inbox/mars/2026-11-24-julian-chat-notes.md

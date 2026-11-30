@@ -1,0 +1,981 @@
+SET-ASIDE-BECAUSE: third batch, 28 Nov 2026: not the work it was filed as. It is: Barth, Munder, Gerger et al., network meta-analysis of seven psychotherapies for depression. Wanted: Munder et al. 2013, researcher allegiance (29 meta-analyses). (moved from source-texts/modern/munder-2013-researcher-allegiance.txt)
+SOURCE: munder-2013-researcher-allegiance
+FETCHED-FROM: hand download by Mars, third batch, 27-28 Nov 2026
+EXTRACTED-BY: pdftotext
+ORIGINAL-FILE: munder-2013-researcher-allegiance.pdf
+
+Comparative Efficacy of Seven Psychotherapeutic
+Interventions for Patients with Depression: A Network
+Meta-Analysis
+Jürgen Barth1.*, Thomas Munder1., Heike Gerger1, Eveline Nüesch1,2,3, Sven Trelle1,2, Hansjörg Znoj4,
+Peter Jüni1,2, Pim Cuijpers5
+1 Institute of Social and Preventive Medicine (ISPM), University of Bern, Bern, Switzerland, 2 CTU Bern, Department of Clinical Research, University of Bern, Bern,
+Switzerland, 3 Faculty of Epidemiology and Population Health, London School of Hygiene and Tropical Medicine, London, United Kingdom, 4 Department of Clinical
+Psychology and Psychotherapy, University Bern, Bern, Switzerland, 5 Department of Clinical Psychology, VU University Amsterdam, Amsterdam, The Netherlands
+
+
+
+     Abstract
+     Background: Previous meta-analyses comparing the efficacy of psychotherapeutic interventions for depression were
+     clouded by a limited number of within-study treatment comparisons. This study used network meta-analysis, a novel
+     methodological approach that integrates direct and indirect evidence from randomised controlled studies, to re-examine
+     the comparative efficacy of seven psychotherapeutic interventions for adult depression.
+
+     Methods and Findings: We conducted systematic literature searches in PubMed, PsycINFO, and Embase up to November
+     2012, and identified additional studies through earlier meta-analyses and the references of included studies. We identified
+     198 studies, including 15,118 adult patients with depression, and coded moderator variables. Each of the seven
+     psychotherapeutic interventions was superior to a waitlist control condition with moderate to large effects (range d = 20.62
+     to d = 20.92). Relative effects of different psychotherapeutic interventions on depressive symptoms were absent to small
+     (range d = 0.01 to d = 20.30). Interpersonal therapy was significantly more effective than supportive therapy (d = 20.30, 95%
+     credibility interval [CrI] [20.54 to 20.05]). Moderator analysis showed that patient characteristics had no influence on
+     treatment effects, but identified aspects of study quality and sample size as effect modifiers. Smaller effects were found in
+     studies of at least moderate (Dd = 0.29 [20.01 to 0.58]; p = 0.063) and large size (Dd = 0.33 [0.08 to 0.61]; p = 0.012) and those
+     that had adequate outcome assessment (Dd = 0.38 [20.06 to 0.87]; p = 0.100). Stepwise restriction of analyses by sample size
+     showed robust effects for cognitive-behavioural therapy, interpersonal therapy, and problem-solving therapy (all d.0.46)
+     compared to waitlist. Empirical evidence from large studies was unavailable or limited for other psychotherapeutic
+     interventions.
+
+     Conclusions: Overall our results are consistent with the notion that different psychotherapeutic interventions for depression
+     have comparable benefits. However, the robustness of the evidence varies considerably between different
+     psychotherapeutic treatments.
+     Please see later in the article for the Editors’ Summary.
+
+  Citation: Barth J, Munder T, Gerger H, Nüesch E, Trelle S, et al. (2013) Comparative Efficacy of Seven Psychotherapeutic Interventions for Patients with Depression:
+  A Network Meta-Analysis. PLoS Med 10(5): e1001454. doi:10.1371/journal.pmed.1001454
+  Academic Editor: Alexander C. Tsai, Massachusetts General Hospital, United States of America
+  Received March 11, 2012; Accepted April 9, 2013; Published May 28, 2013
+  Copyright: ß 2013 Barth et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits
+  unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+  Funding: This research was supported by a Swiss National Science Foundation Grant (no. 105314-118312/1) awarded to JB, HJZ, and PJ. The funders had no role
+  in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+  Competing Interests: PJ is an unpaid member of steering group or executive committee of trials funded by Abbott Vascular, Biosensors, Medtronic and St. Jude
+  Medical. CTU Bern, which is part of the University of Bern, has a staff policy of not accepting individual honoraria or consultancy fees. However, CTU Bern is
+  involved in design, conduct, or analysis of clinical studies funded by Abbott Vascular, Ablynx, Amgen, AstraZeneca, Biosensors, Biotronic, Boehrhinger Ingelheim,
+  Eisai, Eli Lilly, Exelixis, Geron, Gilead Sciences, Nestlé, Novartis, Novo Nordisc, Padma, Roche, Schering-Plough, St. Jude Medical, and Swiss Cardio Technologies.
+  The other authors declare that no competing interests exist.
+  Abbreviation: ACT, behavioural activation; CBASP, cognitive behavioural-analysis system of psychotherapy; CBT, cognitive-behavioural therapy; CI, confidence
+  interval; CrI, credibility interval; d, effect size; D, Somer’s D; DYN, psychodynamic therapy; ES, d effect size; IPT, interpersonal therapy; k, number of comparisons; M,
+  mean; p, p-value; PLA, placebo; PST, problem solving therapy; SD, standard deviation; SST, social skills training; SUP, supportive counselling; UC, usual care; WL,
+  waitlist; T2, tau square
+  * E-mail: mail@juergen-barth.de
+  . These authors contributed equally to this work.
+
+
+
+
+PLOS Medicine | www.plosmedicine.org                                                   1                                 May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                  Network Meta-Analysis Depression
+
+
+
+Introduction                                                                  with a common comparator C (either a third psychotherapeutic
+                                                                              intervention or a control condition). Network meta-analysis has
+   Depressive disorders are very common; about one-fifth of the               already been used to investigate pharmacological treatments for
+population will be affected in their lifetime in high-income countries        depression [21] and mania [22], but has not yet been used to our
+[1,2]. Major depression ranks fourth on the list of disorders with            knowledge in psychotherapy research.
+the highest burden of disease worldwide, and it is expected to be                The quality of primary studies potentially threatens the validity
+ranked first in high-income countries by 2030 [3]. Depressive                 of meta-analyses [23–25]. Inadequate concealment of allocation,
+disorders can lower the ability to function in work and daily life [4].       exclusion of patients from the analysis (i.e., if analysis is not
+   Various psychotherapeutic interventions have been developed                intention-to-treat), and lack of blinding of outcome assessors [26–
+to treat depression, including cognitive-behavioural, interpersonal,          28] are known to have a biasing effect. Furthermore, evidence
+humanistic, and psychodynamic approaches. There is substantial                suggests that treatment efficacy is overestimated in studies with
+evidence that many types of psychotherapeutic interventions have              small sample size [29].
+a moderate to large effect (d = 20.66, 95% CI [20.73 to 20.60]                   We aimed to re-examine the comparative efficacy of different
+[5]), when compared to control conditions. Substantial effects                psychotherapeutic interventions for adult depression by using
+compared to control conditions have been documented specifically              network meta-analysis to integrate all available information from
+for behavioural activation [6,7], cognitive-behavioural therapy               randomized controlled studies. We also wanted to assess the influence
+[8,9], interpersonal psychotherapy [10,11], problem-solving ther-             of study quality, sample size, and clinical characteristics on
+apy [12], and short term psychodynamic therapy [13,14].                       effect estimates (for a protocol of the network meta-analysis see [30]).
+Different modalities and forms of psychotherapeutic intervention
+have similar benefits and no difference has yet been found between            Methods
+individual or group treatment formats [15,16]. Similarly, it seems
+to make little difference whether psychotherapeutic interventions             Study Selection and Inclusion Criteria
+on depression are provided face-to-face, via telephone, or on the                We used a database of randomized controlled trials on the
+Internet [17].                                                                efficacy of psychotherapeutic interventions of adult depression
+   While there is broad consensus that psychotherapeutic inter-               (www.evidencebasedpsychotherapies.org), which has been de-
+ventions are beneficial for depressed patients, there is an ongoing           scribed in detail elsewhere [5,31]. The database was developed
+debate about the comparative efficacy of different psychothera-               through a comprehensive literature search (from 1966 to
+peutic interventions. Meta-analyses of within-study comparisons of            November 1, 2012) in PubMed, PsycINFO, Embase, and the
+different types of psychotherapeutic interventions for depression             Cochrane Central Register of Controlled Trials. Controlled
+are varied in their conclusions. Two meta-analyses found cognitive-           vocabulary and text words related to different psychotherapeutic
+behavioural therapy to be more effective than non-cognitive-                  interventions and depression were used in the search. In the WHO
+behavioural interventions [9,18] in direct comparisons. In contrast,          Afro Library we used the text word depression for our search. We
+a meta-analytic comparison of cognitive-behavioural therapy and               obtained all primary studies from 42 meta-analyses of psycho-
+short-term psychodynamic therapy for depression found no                      therapeutic interventions for depression [32] and checked the
+significant differences in efficacy between these interventions [14].         references of the included studies.
+   In the most comprehensive investigation of the relative efficacy              We included in this meta-analysis only studies with a rando-
+of psychotherapeutic interventions for depression to date, Cuijpers           mised design. Studies of adults with a depressive disorder, or with
+and colleagues [19] synthesized 53 studies containing within-study            elevated levels of depressive symptoms were required to compare
+comparisons of different psychotherapeutic interventions. The                 the effects of a psychotherapeutic intervention to a control condi-
+effects of cognitive-behavioural therapy, psychodynamic therapy,              tion (i.e., waitlist, usual care, or placebo), or to another
+behavioural activation treatment, problem-solving therapy, and                psychotherapeutic treatment. Psychotherapeutic interventions
+social skills training did not differ significantly from other                were defined as interventions with a primary focus on language-
+psychotherapeutic interventions. Interpersonal therapy was found              based communication between a patient and a therapist, or as
+to be somewhat more effective (d = 20.21, CI 95% [20.42 to                    bibliotherapy supported by a therapist. We included psychother-
+20.01]), and supportive counselling was found to be somewhat                  apeutic interventions from seven pre-specified categories (see
+less effective than other psychotherapeutic interventions (d = 0.17,          below), defined for a previous meta-analysis [19]. No restrictions
+CI 95% [20.32 to 20.03]). However, in this meta-analysis, the                 were made based on format (individual or group) or treatment
+relative effects of psychotherapeutic interventions were established          setting (face to face, telephone, or internet). Combinations of
+by pooling all studies that compared the respective treatment to              psychotherapeutic interventions with pharmacotherapy or other
+any other intervention. This method complicates the interpreta-               non-psychotherapeutic interventions (e.g., managed care interven-
+tion of the results because the pooled comparator interventions               tions and disease management programmes) were excluded. Eligible
+compile different psychotherapeutic interventions. However, this              control conditions were waitlist, usual care, and (psychological or
+approach had to be used since the number of available within-                 pill) placebo. Comparisons of a psychotherapeutic intervention with
+study comparisons of two specific interventions (e.g., interpersonal          pharmacotherapy or other non-psychotherapeutic interventions
+psychotherapy versus psychodynamic therapy) was limited.                      were excluded. We also excluded studies on maintenance treatment
+   We employed network meta-analysis—a methodological ap-                     and relapse prevention, and studies that included participants who
+proach that allows for the comparison of a variety of psychother-             were anxious but not depressed at the time-point of inclusion.
+apeutic interventions head to head or with a control condition                Studies were eligible irrespective of the inclusion of patients with
+[20]—to overcome the restrictions of limited available compari-               comorbid general medical or psychiatric disorders. No language
+sons and the problem of lumping together different psychother-                restrictions and restrictions on publication type were applied.
+apeutic interventions. In network meta-analyses, the information
+available from within-study comparisons of treatment A and                    Psychotherapeutic Interventions
+treatment B is combined with indirect comparisons of A and B                    Psychotherapeutic interventions were coded according to type
+derived from studies that compare either of the two treatments                of intervention and treatment format. Based on an expert
+
+
+PLOS Medicine | www.plosmedicine.org                                      2                           May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                                  Network Meta-Analysis Depression
+
+
+taxonomy of psychotherapy for depression [19], we classified                         patient’s allocation (e.g., by using external randomisation, or
+psychotherapy into seven different types: interpersonal therapy,                     sealed, opaque, and sequentially numbered assignment envelopes).
+behavioural activation, cognitive-behavioural therapy, problem                       Any procedures based on predictable generation of allocation
+solving therapy, social skills training, psychodynamic therapy, and                  sequences (e.g., alternation), or potentially transparent attempts to
+supportive counselling. A description of each type of intervention                   conceal allocation, such as non-opaque envelopes, were consid-
+is presented in Table 1. We coded further, on the basis of whether                   ered inadequate. Outcome assessment was considered adequate if
+a psychotherapeutic intervention was delivered individually, face-                   self-report measures or outcome assessors were blinded towards
+to-face, or in a different setting (e.g., group psychotherapeutic                    patients’ treatment condition. Outcome assessment was regarded
+intervention, internet based individual treatment, bibliotherapy).                   as inadequate if clinical raters were not blind. Because blinding
+The number of sessions was used to rate the treatment dose as low                    therapists and patients is not possible in psychotherapy trials, we
+(six or fewer sessions) or high (more than six sessions).                            did not assess blinding towards treatment delivery. Type of
+                                                                                     analysis was considered adequate if all randomised patients were
+Study Characteristics                                                                included (i.e., an intention-to-treat approach was used), and
+   We coded inclusion in the study of depressed adults in general,                   inadequate if some randomised patients were excluded from the
+as opposed to specific populations (elderly people, women with                       analysis, or if the analysis was based only on those who completed
+postpartum depression, patients with somatic illness, or student                     treatment. Concealment of allocation, outcome assessment, and
+populations). We used the procedure for diagnosing depressive                        type of analysis were regarded as inadequate in cases where
+symptoms to distinguish trials of patients with a formal diagnosis                   specific information was unavailable.
+(e.g., according to DSM) from trials of patients with a probable                        Studies were classified in three groups according to average
+diagnosis of depression (e.g., by using screenings).                                 number of patients per condition. We distinguished studies with
+   Concealment of allocation, outcome assessment, and type of                        ,25 patients per group (small), from those with 25 to ,50 patient
+analysis were coded as components of study quality. Concealment                      per group (moderate), and $50 patients per group (large). All
+of allocation was considered adequate if the investigators                           coding was done in duplicate by two independent raters.
+responsible for the selection of patients could not foresee a                        Disagreements were resolved by consensus.
+
+
+ Table 1. Description of intervention strategies.
+
+
+ Type of Psychotherapeutic
+ Intervention                            Description
+
+ Interpersonal psychotherapy (IPT)       IPT is a brief and highly structured manual-based psychotherapy that addresses interpersonal issues in depression to the
+                                         exclusion of all other foci of clinical attention (http://www.interpersonalpsychotherapy.org). IPT has no specific theoretical
+                                         origin, although its theoretical basis can be seen as coming from the work of Sullivan, Meyer, and Bowlby. The current form
+                                         of the treatment was developed by the late Gerald Klerman and Myrna Weissman in the 1980s [50].
+ Behavioural activation (ACT)            We considered an intervention to be activity scheduling when the registration of pleasant activities and the increase of
+                                         positive interactions between a person and his or her environment were the core elements of the treatment. Social skills
+                                         training could be a part of the intervention. Although this intervention was developed by Lewinsohn [51], we also included
+                                         studies that used the principles of this intervention but did not refer directly to the work of Lewinsohn and colleagues [51].
+                                         Some studies referred to the behavioural activation component included in the manual for CBT by Beck et al. [52]. This
+                                         component of CBT is based on similar principles.
+ Cognitive behavioural therapy (CBT)     In CBT, therapists focus on the impact a patient’s present dysfunctional thoughts have on current behaviour and future
+                                         functioning. CBT is aimed at evaluating, challenging, and modifying a patient’s dysfunctional beliefs (cognitive
+                                         restructuring). In this form of treatment, the therapist mostly emphasizes homework assignments and outside-of-session
+                                         activities. Therapists exert an active influence over therapeutic interactions and topics of discussion, use a
+                                         psychoeducational approach, and teach patients new ways of coping with stressful situations.
+ Problem-solving therapy (PST)           We defined PST as a psychological intervention in which the following elements had to be included: definition of personal
+                                         problems, generation of multiple solutions to each problem, selection of the best solution, the working out of a systematic
+                                         plan for this solution, and evaluation as to whether the solution has resolved the problem. There are several subtypes of PST,
+                                         such as PST according to Nezu [53] and Mynors-Wallis et al. [54], but the number of studies for each of these subtypes was
+                                         too small to include in this meta-analysis.
+ Psychodynamic therapy (DYN)             The primary objective in (short-term) psychodynamic therapy is to enhance the patient’s understanding, awareness, and
+                                         insight about repetitive conflicts (intrapsychic and intrapersonal). An assumption in DYN is that a patient’s childhood
+                                         experiences, past unresolved conflicts, and historical relationships significantly affect a person’s present life situation. In this
+                                         form of treatment, the therapist concentrates on the patient’s past, unresolved conflicts, and historical relationships and the
+                                         impact these have on a patient’s present functioning. Furthermore, in DYN the therapists explore a patient’s wishes, dreams,
+                                         and fantasies. The time limitations and the focal explorations of the patient’s life and emotions distinguish DYN from
+                                         psychoanalytic psychotherapy
+ Social skills training (SST)            SST is a form of behavioural therapy in which clients are taught skills that help in the building and retainment of social and
+                                         interpersonal relationships. In most versions of SST, patients are trained in assertiveness. This means that the client is taught
+                                         to stand up for his or her rights by expressing feelings in an honest and respectful way that does not insult people
+ Supportive counselling (SUP)            We defined supportive counselling as any unstructured therapy without specific psychological techniques other than those
+                                         common to all approaches, such as helping people to ventilate their experiences and emotions and offering empathy. It is
+                                         not aimed at solutions or acquiring new skills. It is based on the assumption that relief from personal problems may be
+                                         achieved through discussion with others. These nondirective therapies are commonly described in the literature as either
+                                         counselling or supportive therapy.
+
+ doi:10.1371/journal.pmed.1001454.t001
+
+
+
+PLOS Medicine | www.plosmedicine.org                                             3                                 May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                 Network Meta-Analysis Depression
+
+
+
+Statistical Analysis                                                         analyses and provided corresponding p-values. Given the scarcity of
+   A Cohen’s d effect size with Hedges’s correction for small                the data, we were only able to run a model that assumed that the
+sample bias was calculated for all comparisons contained in the              interaction effect across all comparisons (mean bias) was the same size.
+studies [33]. A d = 0.20 represented a small, 0.50 a moderate, and              For all Bayesian analyses, Markov-chain-Monte-Carlo methods
+0.80 a large difference between interventions [34]. If means (Ms)            were used. Initially we had run analyses with three chains to
+and standard deviations (SDs) were not provided, we calculated               determine the burn-in.
+them from standard errors, confidence intervals, or other statistical           Convergence of Markov chains was considered achieved when
+indices as described elsewhere [35,36]. Depressive symptoms at               plots of the Gelman-Rubin statistics indicated that widths of
+post treatment were used as outcome. When the results of post                pooled runs and individual runs stabilised around the same value
+treatment measurement were not reported, we extracted the                    and their ratio was around one [40]. Finally, all analyses were run
+results of the earliest follow-up measurement. Results from                  using only one chain. We carried out 100,000 iterations. The first
+intention-to-treat analysis were preferred over results from                 50,000 were discarded after the burn-in period and estimates were
+completer analyses. All standardised self-report and observer-rated          based on the subsequent 50,000. We used Stata release 11
+instruments measuring depressive symptoms were extracted. If                 (StataCorp) and WinBUGS version 1.4 (MRC Biostatistics Unit
+results for more than one instrument were reported, we calculated            2007) for all analyses.
+the mean of the effect sizes, so that each comparison of conditions
+contributed only one effect size to the analyses.                            Results
+   To allow comparisons of conventional meta-analyses with
+results from subsequent network meta-analyses, we first calculated              We analysed 198 studies including 433 conditions (psychother-
+pair-wise meta-analyses of all within-study comparisons available            apeutic interventions or control) and 15,118 patients (see the flow
+for each contrast, using a Bayesian random effects model based on            chart in Figure 1; references of included studies are available in the
+minimally informative prior distributions [37]. For the network              Text S2 in Supporting Information S1). Sixty-three studies
+meta-analysis, we used an extension of this model to compare                 contained at least one comparison between two psychological
+various interventions [20,38]. The model allows comparison of all            interventions, and 162 studies contained comparisons of psycho-
+conditions evaluated in a connected network of studies, and                  therapeutic interventions with a control condition. Overall, 9,314
+accounts for multiple comparisons from one study. The code is                patients were randomised to psychotherapeutic interventions
+available in Text S1 in Supporting Information S1.                           (cognitive-behavioural therapy n = 5,378, supportive counselling
+   Relative effect sizes between different psychotherapeutic inter-          n = 1,125, interpersonal therapy n = 992, problem solving therapy
+ventions and between psychotherapeutic interventions and control             n = 852, psychodynamic therapy n = 440, behavioural activation
+groups were estimated from the median of the posterior                       n = 431, social skills training n = 96). Another 5,805 patients were
+distribution. Corresponding 95% credibility intervals (CrI) were             randomised to control conditions (waitlist, usual care, or placebo).
+estimated from the 2.5th and 97.5th percentiles of the posterior             The median number of patients included per treatment condition
+distribution. In the presence of minimally informative priors, CrIs          was 23 (range 5 to 418). The median publication year of studies
+can be interpreted similarly to confidence intervals, and conven-            was 2003 (range 1975 to 2012). Further descriptive information
+tional levels of statistical significance at a two-sided p,0.05 can be       about the included studies is given in Table 2. Ninety-four studies
+assumed if 95% CrIs do not include 0.                                        (47%) investigated adults with depression, while 104 studies (53%)
+   The variance estimate t2 as a measure of between-study                    investigated depression in more specific patient populations. Of all
+heterogeneity was derived from the median observed in the                    psychotherapeutic interventions, cognitive-behavioural therapy
+posterior distribution. Tau (square root of t2) represents the               was the intervention that was most often investigated (139 studies,
+standard deviation of the underlying distribution from which the             70%), while social skills training was investigated least often (seven
+included trials are assumed to be a random sample from. On the               studies, 4%). The most common control condition was waitlist (75
+basis of our definition of small, moderate, and large differences            studies, 38%). More than half of the studies investigated
+between interventions we interpreted t2 as follows: t2 = (0.2/               psychotherapeutic interventions in an individual, face-to-face
+2)2 = 0.01 was considered to represent low heterogeneity,                    setting. Most studies were conducted in the United States (115
+t2 = 0.0625 [(0.5/2)2] moderate heterogeneity, and t2 = 0.16                 studies, 58%). Four studies were published in German and two
+[(0.8/2)2] high heterogeneity between studies. Differences between           studies in Spanish. Descriptive information and the coding of
+direct estimates (e.g., based on all available within-study compar-          variables for each of the 198 included studies are provided in
+isons) and indirect estimates (e.g., via shared comparators) were            Tables S1 and S2 in Supporting Information S1.
+calculated to estimate inconsistency as previously described [39].
+   To determine if the results were affected by treatment format,            Meta-Analysis of Within-Study Comparisons
+target group, diagnosis, treatment dose, concealment of allocation,             The results of conventional meta-analyses (i.e., based on
+type of analysis, outcome assessment, and study size, we performed           available within-study comparisons) for each pair of conditions
+network meta-analyses stratified by these study characteristics.             are shown in the upper triangle in Table 3. Given that we had ten
+Two different stratifications were made for sample size based on             conditions (seven psychotherapeutic interventions and three
+the cut-offs defined above. The first stratification compared results        control conditions), 45 contrasts were possible. Of 21 possible
+from small studies to results from moderate and large studies. The           contrasts of specific psychotherapeutic interventions, there was no
+second stratification compared the results from small and                    within-study comparison available for six of the contrasts. There
+moderate studies to the results of large studies to analyse the              was little evidence for superiority or inferiority of any of the
+effect of restricting studies according to sample size. To determine         psychotherapeutic interventions in the remaining 15 contrasts (all
+whether sample size was related to study quality, we used sample             95% CrIs included 0). Of 21 possible contrasts between
+size as an ordinal variable (small, moderate, and large) and study           psychotherapeutic interventions and control conditions, no with-
+quality indicators as dichotomous items and calculated Somer’s               in-study comparison was available for five contrasts. Supportive
+D—a correlation coefficient for a dichotomous and an ordinal                 counselling, social skills training, problem solving, cognitive
+variable. We quantified the size of the interaction for all stratified       behavioural therapy, and behavioural activation were more
+
+
+PLOS Medicine | www.plosmedicine.org                                     4                           May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                              Network Meta-Analysis Depression
+
+
+
+
+Figure 1. Flowchart of study inclusion.
+doi:10.1371/journal.pmed.1001454.g001
+effective than waitlist. Effect sizes were moderate to large (range        peutic interventions were more beneficial than waitlist, with effect
+d = 20.56 to d = 21.23) and significant (the 95% CrIs did not              sizes between d = 20.62 and d = 20.92. Compared to usual care,
+include 0). Large but non-significant effects were found for               all psychotherapeutic interventions except for social skills training
+psychodynamic therapy and interpersonal therapy vis-à-vis waitlist        were more beneficial, with effect sizes between d = 20.29 and
+(the 95% CrIs included 0).                                                 d = 20.59. Similar results were found in comparison to placebo.
+                                                                           Heterogeneity between effect sizes was low (t2 = 0.010) and
+Network Meta-Analysis                                                      suggested good interpretability of the results. There was no
+   All available within-study comparisons were then synthesized            evidence that direct and indirect effects were inconsistent (95%
+with network meta-analysis (see lower triangle in Table 3). Most           CrIs of differences between direct and indirect estimates included
+relative effects of psychotherapeutic interventions were absent to         0, see Figure S1 in Supporting Information S1).
+small (range d = 0.01 to d = 20.30) and all but one failed to reach
+statistical significance (the 95% CrIs did include 0). Interpersonal       Moderator Analyses
+therapy was significantly superior to supportive therapy                     We further explored the influence of several potential moder-
+(d = 20.30, 95% CrI [20.54 to 20.05]). All seven psychothera-              ator variables. Table 4 presents the results of network-meta-
+
+
+PLOS Medicine | www.plosmedicine.org                                   5                          May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                   Network Meta-Analysis Depression
+
+
+
+ Table 2. Summary of study characteristics across the 198 studies included in the network meta-analysis.
+
+
+ Descriptive Categories                           Study Characteristic                                       Number of Studies          Percent
+
+ Patient population                               Regular depression                                         94                         47%
+                                                  Geriatric depression                                       26                         13%
+                                                  Student populations                                        8                          4%
+                                                  Women with postpartum depression                           16                         8%
+                                                  General medical patients with depression                   27                         14%
+                                                  Miscellaneous                                              27                         14%
+ Psychotherapeutic interventiona                  Interpersonal therapy                                      27                         14%
+                                                  Behavioural activation                                     26                         13%
+                                                  Cognitive-behavioural therapy                              139                        70%
+                                                  Problem solving therapy                                    19                         10%
+                                                  Social skills training                                     7                          4%
+                                                  Psychodynamic therapy                                      16                         8%
+                                                  Supportive counselling                                     37                         19%
+ Control conditionb                               Placebo                                                    27                         14%
+                                                  Usual care                                                 60                         30%
+                                                  Waitlist                                                   75                         38%
+ Intervention format and setting                  Individual and face-to-face                                97                         49%
+                                                  Other                                                      98                         50%
+                                                  Mixed                                                      2                          1%
+ Country                                          United States                                              115                        58%
+                                                  United Kingdom                                             23                         11%
+                                                  Continental Europe                                         27                         13%
+                                                  Canada                                                     8                          4%
+                                                  Australia                                                  13                         6%
+                                                  Miscellaneous                                              15                         8%
+
+ a
+  The percentages do not add up to 100% because many studies contained more than one treatment.
+ b
+  The percentages do not add up to 100% because not all studies contained a control condition.
+ doi:10.1371/journal.pmed.1001454.t002
+
+
+
+
+analyses stratified by different study characteristics. There was no            significant difference was found between studies in which analysis
+evidence to suggest effect modification for patient population and              was to intention-to-treat, compared to studies with more complete
+intervention format (Dd = 0.08, 95% CrI [20.34 to 0.18]; p = 0.54               analysis (Dd = 0.13, 95% CrI [20.14 to 0.39]; p = 0.35).
+and Dd = 20.07, 95% CrI [20.37 to 0.22]; p = 0.65, respectively).                  Treatment effects were lower in at least moderately sized studies
+Thus, psychotherapeutic interventions appeared comparably                       (Dd = 0.29, 95% CrI [20.01 to 0.58]; p = 0.06) and large studies
+effective in different populations of depressed patients, and when              (Dd = 0.33, 95% CrI [0.08 to 0.61]; p = 0.01). Consistent with this
+provided in a face-to-face and individual setting, compared to                  result, we found a significant funnel plot asymmetry (Egger’s test
+other settings. The effectiveness of psychotherapeutic interventions            p,0.001; see Figure S2 in Supporting Information S1), suggesting
+was the same in studies in which patients were formally diagnosed               a linear relation between the standard error as a proxy for study
+with depression and studies in which patients were probably                     size and effect size (i.e., small studies showed larger effects).
+depressed (Dd = 20.11, 95% CrI [20.39 to 0.18]; p = 0.45).                      Because sample size is discussed as a proxy for study quality, we
+However, the effectiveness of psychotherapy was affected by the                 also investigated associations between the two variables. We found
+treatment dose. Unexpectedly, low-dose treatments were more                     that all three aspects of study quality were significantly more often
+effective in a stratified analysis (Dd = 0.33, 95% CrI [20.01 to                fulfilled in larger studies (all p-values ,0.001, see Table S3 in
+0.65]; p = 0.06). However, a linear regression analysis did not                 Supporting Information S1). No clear difference between study
+confirm this initial finding (p = 0.63).                                        effects was found when we contrasted studies published before
+   Of the three study quality indicators, one was related to                    2000 and studies published in 2000 or after (Dd = 0.14, 95% CrI
+treatment effects in trend. Treatment effects were smaller in                   [20.15 to 0.42]; p = 0.36).
+studies where outcome was assessed with self-report measures or
+blinded observers, compared to non-blind observers (Dd = 0.38,                  Stepwise Restriction of Network Meta-Analyses
+95% CrI [20.06 to 0.87]; p = 0.10). Also, there was a hint towards              According to Sample Size
+smaller effects in studies with adequately concealed randomisation                 The moderator analyses strongly suggested that the studies
+sequences, compared to studies with inadequate or unclear                       included in the present meta-analysis are prone to bias. In order to
+concealment (Dd = 0.19, 95% CrI [20.08 to 0.47]; p = 0.16). No                  reduce overestimation of effects and test the robustness of the
+
+
+PLOS Medicine | www.plosmedicine.org                                        6                          May 2013 | Volume 10 | Issue 5 | e1001454
+                                            Table 3. Relative effect sizes (and 95% credibility intervals) of psychotherapeutic interventions and control conditions from conventional meta-analysis (upper triangle) and
+                                            network meta-analysis (lower triangle).
+
+
+                                            Psychotherapeutic
+                                            Intervention/                                                                                                                                      Cognitive-
+                                            Control                                                                    Supportive         Psychodynamic     Social Skills      Problem         Behavioural           Behavioural        Interpersonal
+                                            Conditions        Waitlist           Usual Care         Placebo            Counselling        Therapy           Training           Solving Therapy Therapy               Activation         Therapy
+
+                                            Waitlist                             -                  -                  20.86              21.46             20.56              21.23              20.85              21.01              21.38
+                                                                                                                       [21.63 to 20.10]a [25.24 to 1.88]    [21.06 to 20.10]   [21.88 to 20.72]   [20.99 to 20.72]   [21.50 to 20.58]   [24.55 to 1.34]
+                                                                                                                       t2 = 0.241         t2 = 0.260        t2 = 0.056         t2 = 0.329         t2 = 0.147         t2 = 0.143         t2 = 0.215
+                                                                                                                       k=5                k=2               k=5                k=8                k = 61             k=9                k=2
+
+
+
+
+PLOS Medicine | www.plosmedicine.org
+                                            Usual care        20.33                                 -                  20.42              20.32             -                  20.28              20.50              20.55              20.58
+                                                              [20.50 to 20.14]                                         [20.61 to 20.24]   [21.13 to 0.45]                      [20.68 to 0.09]    [20.65 to 20.34]   [26.90 to 5.34]    [20.79 to 20.35]
+                                                                                                                        2                  2                                       2               2                  2
+                                                                                                                       t = 0.019          t = 0.122                            t = 0.032          t = 0.142          t = 1.013          t2 = 0.078
+                                                                                                                       k = 10             k=3                                  k=4                k = 38             k=2                k = 13
+                                            Placebo           20.33              20.01                                 20.94              20.80             -                  20.23              20.49              20.34              20.34
+                                                              [20.53 to 20.13]   [20.20 to 0.19]                       [n.e.]b            [22.82 to 0.98]                      [21.09 to 0.55]    [20.65 to 20.32]   [20.88 to 0.14]    [20.82 to 0.14]
+                                                                                                                       t2 = n.e.          t2 = 0.736                           t2 = 0.124         t2 = 0.033         t2 = 0.099         t2 = 0.050
+                                                                                                                       k=1                k=4                                  k=3                k = 16             k=5                k=4
+                                            Supportive        20.62              20.29              20.29                                 20.18             -                  20.58              20.13              20.38              20.42
+
+
+
+
+7
+                                            counselling
+                                                              [20.82 to 20.40]   [20.48 to 20.11]   [20.51 to 20.06]                      [20.72 to 0.41]                      [21.44 to 0.09]    [20.30 to 0.03]    [21.05 to 0.27]    [20.95 to 0.08]
+                                                                                                                                          t2 = 0.046                           t2 = 0.086         t2 = 0.064         t2 = 0.082         t2 = 0.054
+                                                                                                                                          k=3                                  k=3                k = 23             k=4                k=4
+                                            Psychodynamic     20.72              20.39              20.39              20.10                                20.00              -                  20.22              20.21              -
+                                            therapy
+                                                              [21.02 to 20.41]   [20.68 to 20.11]   [20.68 to 20.09]   [20.41 to 0.20]                      [22.32 to 2.14]                       [20.59 to 0.06]    [20.88 to 0.45]
+                                                                                                                                                            t2 = 0.121                            t2 = 0.063         t2 = 0.055
+                                                                                                                                                            k=2                                   k=9                k=3
+                                            Social skill      20.62              20.30              20.30              20.01              0.09                                 20.04              0.11               0.02               -
+                                            training
+                                                              [21.19 to 20.10]   [20.88 to 0.25]    [20.86 to          [20.60 to 0.54]    [20.49 to 0.65]                      [n.e.]             [20.66 to 0.84]    [n.e.]
+                                                                                                    0.24]
+                                                                                                                                                                               t2 = n.e.          t2 = 0.065         t2 = n.e.
+                                                                                                                                                                               k=1                k=3                k=1
+                                            Problem solving   20.74              20.41              20.41              20.12              20.02             20.11                                 20.02              0.04               -
+                                            therapy
+                                                              [20.97 to 20.50]   [20.63 to 20.18]   [20.64 to 20.18]   [20.36 to 0.13]    [20.35 to 0.32]   [20.68 to 0.49]                       [20.50 to 0.36]    [22.53 to 2.51]
+                                                                                                                                                                                                  t2 = 0.044         t2 = 0.156
+                                                                                                                                                                                                  k=4                k=2
+                                                                                                                                                                                                                                                           Network Meta-Analysis Depression
+
+
+
+
+May 2013 | Volume 10 | Issue 5 | e1001454
+                                            Table 3. Cont.
+
+
+
+
+PLOS Medicine | www.plosmedicine.org
+                                            Psychotherapeutic
+                                            Intervention/                                                                                                                                                     Cognitive-
+                                            Control                                                                            Supportive          Psychodynamic         Social Skills        Problem         Behavioural              Behavioural         Interpersonal
+                                            Conditions        Waitlist                Usual Care           Placebo             Counselling         Therapy               Training             Solving Therapy Therapy                  Activation          Therapy
+
+                                            Cognitive-           20.78                20.45                20.45               20.16               20.06                 20.15                20.04                                    0.12                20.05
+                                            behavioural
+                                            therapy
+                                                                 [20.91 to 20.64]     [20.58 to 20.32]     [20.61 to 20.28]    [20.33 to 0.01]     [20.33 to 0.22]       [20.67 to 0.41]      [20.25 to 0.17]                          [20.11 to 0.36]     [20.31 to 0.20]
+                                                                                                                                                                                                                                       t2 = 0.030          t2 = 0.031
+                                                                                                                                                                                                                                       k = 14              k=6
+                                            Behavioural          20.80                20.47                20.46               20.18               20.08                 20.17                20.06                20.02                                   -
+
+
+
+
+8
+                                            activation
+                                                                 [21.08 to 20.51]     [20.75 to 20.19]     [20.76 to 20.18]    [20.47 to 0.12]     [20.43 to 0.26]       [20.72 to 0.43]      [20.38 to 0.26]      [20.29 to 0.25]
+                                            Interpersonal        20.92                20.59                20.58               20.30               20.19                 20.29                20.18                20.14               20.12
+                                            therapy
+                                                                 [21.14 to 20.69]     [20.78 to 20.39]     [20.82 to 20.34]    [20.54 to 20.05]    [20.53 to 0.14]       [20.85 to 0.31]      [20.46 to 0.09]      [20.33 to 0.07]     [20.44 to 0.20]
+
+                                            Dashes indicate pairs of conditions that have not been compared in a study. Negative signs in the upper triangle indicate superiority of the condition in column; negative signs in the lower triangle indicate superiority of the
+                                            condition in the row. Significant effects are printed in bold.
+                                            a
+                                             These confidence intervals are calculated by method of moments random effects meta-analysis.
+                                            b
+                                              If only a single comparison was present no credibility intervals are presented.
+                                            n.e., not estimated.
+                                            doi:10.1371/journal.pmed.1001454.t003
+                                                                                                                                                                                                                                                                                 Network Meta-Analysis Depression
+
+
+
+
+May 2013 | Volume 10 | Issue 5 | e1001454
+                                            Table 4. Influence of patient population, intervention format, study quality, and study size on the results of network meta-analysis.
+
+
+                                                                          Number                                                   Cognitive-      Problem
+                                                              Number      of                 Interpersonal      Behavioural        Behavioural     Solving             Social Skills      Psychodynamic      Supportive         d-Difference
+                                                                                     2
+                                            Characteristics   of Trials   Patients   t       Therapy            Activation         Therapy         Therapy             Training           Therapy            Counselling        or p-Value
+                                            All trials        198         15,118     0.010   20.92              20.80              20.78           20.74               20.62              20.72              20.62              -
+                                                                                             [21.14             [21.08             [20.91          [20.97              [21.19             [21.02             [20.82
+                                                                                             to 20.69]          to 20.51]          to 20.64]       to 20.50]           to 20.10]          to 20.41]          to 20.40]
+                                            Patient
+                                            population
+                                            Regular           94          6,992      0.015   20.92              20.91              20.82           20.70               20.76              20.77              20.70              20.08 [20.34 to 0.18]
+
+
+
+
+PLOS Medicine | www.plosmedicine.org
+                                            depression
+                                                                                             [21.26             (21.31             (21.00          (21.05              (21.39             (21.20             (21.08
+                                                                                             to 20.57]          to 20.51)          to 20.63)       to 20.37)           to 20.13)          to 20.33)          to 20.31)
+                                            Specific          104         8,126      0.014   20.91              20.68              20.74           20.76               20.20              20.68              20.58              p = 0.543
+                                            population
+                                                                                             [21.24             [21.10             [20.93          [21.12              [21.55             [21.09             [20.87
+                                                                                             to 20.59]          to 20.25]          to 20.56]       to 20.42]           to 1.13]           to 20.27]          to 20.29]
+                                            Intervention
+                                            format and
+                                            setting
+                                            Individual and    98          7,275      0.011   20.95              20.89              20.84           20.84               20.53              20.75              20.68              20.07 [20.37 to 0.22]
+
+
+
+
+9
+                                            face-to-facea
+                                                                                             [21.29             [21.27             [21.10          [21.22              [21.39             [21.15             [21.04
+                                                                                             to 20.60]          to 20.53]          to 20.58]       to 20.48]           to 0.25]           to 20.35]          to 20.31]
+                                            Othera            97          8,450      0.014   21.00              20.71              20.75           20.79               20.74              20.92              20.61              p = 0.650
+                                                                                             [21.39             [21.29             [20.90          [21.24              [21.46             [21.55             [20.91
+                                                                                             to 20.59]          to 20.16]          to 20.60]       to 20.36]           to 0.03]           to 20.28]          to 20.30]
+                                            Treatment
+                                            dose
+                                            Low               47          3,669      0.014   21.12              21.09              21.06           21.00               20.49              20.73              21.22              0.33 [20.01 to 0.65]
+                                                                                             [21.77             [21.89             [21.36          [21.43              [21.52             [21.43             [21.77
+                                                                                             to 20.47]          to 20.26]          to 20.76]       to 20.57]           to 0.54]           to 20.03]          to 20.66]
+                                            High              151         11,449     0.010   20.80              20.73              20.70           20.80               20.72              20.70              20.52              p = 0.059
+                                                                                             [21.06             [21.04             [20.84          [21.11              [21.38             [21.02             [20.76
+                                                                                             to 20.55]          to 20.43]          to 20.55]       to 20.48]           to 20.09]          to 20.37]          to 20.29]
+                                            Diagnosis
+                                            Formal            71          5,140      0.012   20.78              21.03              20.86           21.14               20.27              20.87              20.69              20.11 [20.39 to 0.18]
+                                            diagnosis
+                                                                                             [21.14             [21.46             [21.10          [21.65              [262.08            [21.28             [21.10
+                                                                                             to 20.45]          to 20.58]          to 20.62]       to 20.65]           to 62.10]          to 20.45]          to 20.27]
+                                            Probable          127         9,978      0.011   21.14              20.69              20.75           20.64               20.59              20.63              20.68              p = 0.454
+                                            depression
+                                                                                             [21.49 to 20.78]   [21.09 to 20.27]   [20.91 to 20.59] [20.92 to 20.34]   [21.22 to 20.04]   [21.08 to 20.19]   [20.95 to 20.43]
+                                                                                                                                                                                                                                                        Network Meta-Analysis Depression
+
+
+
+
+May 2013 | Volume 10 | Issue 5 | e1001454
+                                            Table 4. Cont.
+
+
+                                                                            Number                                           Cognitive-    Problem
+                                                                Number      of                 Interpersonal   Behavioural   Behavioural   Solving     Social Skills   Psychodynamic   Supportive    d-Difference
+                                            Characteristics     of Trials   Patients   t2      Therapy         Activation    Therapy       Therapy     Training        Therapy         Counselling   or p-Value
+                                            Concealment
+                                            of allocation
+                                            Adequate            34          4,621      0.018   20.58           20.92         20.65         20.50       0.03            20.62           20.49         0.19 [20.08
+                                                                                                                                                                                                     to 0.47]
+                                                                                               [21.97          [21.59        [20.89        [20.88      [262.07         [21.26          [21.03
+                                                                                               to 0.77]        to 20.23]     to 20.41]     to 20.12]   to 62.74]       to 0.00]        to 0.04]
+                                            Inadequate or not   164         10,497     0.011   20.92           20.79         20.83         21.02       20.67           20.75           20.69         p = 0.162
+
+
+
+
+PLOS Medicine | www.plosmedicine.org
+                                            reported
+                                                                                               [21.18          [21.11        [21.00        [21.37      [21.23          [21.12          [20.94
+                                                                                               to 20.67]       to 20.49]     to 20.68]     to 20.67]   to 20.14]       to 20.43]       to 20.45]
+                                            Outcome
+                                            assessment
+                                            Adequate            169         13,913     0.011   20.90           20.73         20.74         20.69       20.62           20.68           20.59         0.38 [20.06
+                                                                                                                                                                                                     to 0.87]
+                                                                                               [21.16          [21.08        [20.88        [20.94      [21.20          [20.99          [20.82
+                                                                                               to 20.62]       to 20.36]     to 20.61]     to 20.44]   to 20.04]       to 20.38]       to 20.37]
+                                            Inadequate or not   29          1,205      0.024   21.15           21.16         21.11         21.08       20.85           20.92           20.75         p = 0.100
+                                            reported
+
+
+
+
+10
+                                                                                               [21.73          [21.76        [21.56        [22.15      [22.73          [21.96          [21.58
+                                                                                               to 20.59]       to 20.56]     to 20.66]     to 20.04]   to 1.05]        to 0.06]        to 0.16]
+                                            Adequate
+                                            analysis [ITT]
+                                            Yes                 91          10,007     0.014   20.89           20.73         20.73         20.64       0.23            20.72           20.51         0.13 [20.14
+                                                                                                                                                                                                     to 0.39]
+                                                                                               [21.19          [21.19        [20.90        [20.93      [261.92         [21.12          [20.79
+                                                                                               to 20.58]       to 20.26]     to 20.55]     to 20.36]   to 61.92]       to 20.32]       to 20.22]
+                                            No                  107         5,111      0.012   20.88           20.85         20.83         21.07       20.65           20.68           20.77         p = 0.354
+                                                                                               [21.29          [21.22        [21.05        [21.63      [21.18          [21.14          [21.13
+                                                                                               to 20.46]       to 20.49]     to 20.63]     to 20.50]   to 20.09]       to 20.21]       to 20.39]
+                                            Trial size
+                                            moderate to         95          11,704     0.013   20.85           20.69         20.68         20.57       20.51           20.60           20.51         0.29 [20.01
+                                            large [$25]                                                                                                                                              to 0.58]
+                                                                                               [21.12          [21.22        [20.84        [20.85      [262.04         [20.96          [20.78
+                                                                                               to 20.58]       to 20.16]     to 20.53]     to 20.29]   to 61.30]       to 20.24]       to 20.26]
+                                            small [, 25]        103         3,414      0.013   20.99           20.92         20.95         21.23       20.72           20.90           20.79         p = 0.063
+                                                                                               [21.48          [21.27        [21.19        [21.76      [21.29          [21.38          [21.17
+                                                                                               to 20.49]       to 20.56]     to 20.71]     to 20.71]   to 20.14]       to 20.37]       to 20.39]
+                                            Trial size
+                                            large [$50]         36          7,229      0.025   20.73           20.14         20.57         20.46       20.25           20.12           20.29         0.33 [0.08
+                                                                                                                                                                                                     to 0.61]
+                                                                                                                                                                                                                    Network Meta-Analysis Depression
+
+
+
+
+May 2013 | Volume 10 | Issue 5 | e1001454
+                                            Table 4. Cont.
+
+
+
+
+PLOS Medicine | www.plosmedicine.org
+                                                                                  Number                                                       Cognitive-    Problem
+                                                                   Number         of                        Interpersonal        Behavioural   Behavioural   Solving     Social Skills   Psychodynamic   Supportive    d-Difference
+                                            Characteristics        of Trials      Patients      t2          Therapy              Activation    Therapy       Therapy     Training        Therapy         Counselling   or p-Value
+                                                                                                            [21.14               [262.11       [20.80        [20.81      [262.44         [20.92          [20.67
+                                                                                                            to 20.32]            to 62.05]     to 20.35]     to 20.12]   to 61.74]       to 0.67]        to 0.09]
+                                            small to               162            7,889         0.009       21.00                20.92         20.90         21.09       20.72           20.89           20.80         p = 0.012
+                                            moderate
+                                            [, 50]
+                                                                                                            [21.28               [21.23        [21.07        [21.52      [21.31          [21.23          [21.05
+
+
+
+
+11
+                                                                                                            to 20.70]            to 20.60]     to 20.73]     to 20.67]   to 20.15]       to 20.55]       to 20.53]
+                                            Publication
+                                            year
+                                            Early                  115            3,686         0.012       20.79                20.86         20.83         21.16       20.63           20.61           20.81         0.14 [20.15
+                                            [, 2000]                                                                                                                                                                   to 0.42]
+                                                                                                            [21.23               [21.26        [21.06        [21.73      [21.22          [21.09          [21.20
+                                                                                                            to 20.34]            to 20.46]     to 20.59]     to 20.65]   to 20.07]       to 20.15]       to 20.40]
+                                            Recent                 83             11,432        0.013       20.95                20.74         20.73         20.61       0.10            20.76           20.51         p = 0.363
+                                            [$2000]
+                                                                                                            [21.22               [21.17        [20.89        [20.89      [261.51         [21.14          [20.77
+                                                                                                            to 20.67]            to 20.29]     to 20.57]     to 20.33]   to 62.60]       to 20.39]       to 20.25]
+
+                                            Negative effect sizes indicate superiority of the specific intervention against waitlist.
+                                            a
+                                             Two trials contributed to both strata, one trial did not contribute.
+                                            doi:10.1371/journal.pmed.1001454.t004
+                                                                                                                                                                                                                                      Network Meta-Analysis Depression
+
+
+
+
+May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                 Network Meta-Analysis Depression
+
+
+
+
+Figure 2. Networks of evidence of all trials (A1), moderately sized trials (B1), and large trials (C1). ACT, behavioural activation; CBT,
+cognitive-behavioural therapy; DYN, psychodynamic therapy; ES, d effect size; IPT, interpersonal therapy; PLA, placebo; PST, problem solving therapy;
+SST, social skills training; SUP, supportive counselling; UC, usual care; WL, waitlist.
+doi:10.1371/journal.pmed.1001454.g002
+
+
+
+
+PLOS Medicine | www.plosmedicine.org                                     12                          May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                             Network Meta-Analysis Depression
+
+
+
+
+Figure 3. Efficacy of different psychotherapeutic intervention compared to waitlist of all trials (A2), moderately sized trials (B2),
+and large trials (C2). ACT, behavioural activation; CBT, cognitive-behavioural therapy; DYN, psychodynamic therapy; IPT, interpersonal therapy;
+PST, problem solving therapy; SST, social skills training; SUP, supportive counselling.
+doi:10.1371/journal.pmed.1001454.g003
+
+
+
+
+PLOS Medicine | www.plosmedicine.org                                  13                         May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                  Network Meta-Analysis Depression
+
+
+findings, we conducted further analyses restricted to studies with           Discussion
+moderate sample size and studies with large sample size. Since
+there was an association between sample size and study quality,                 After synthesizing 198 randomized controlled trials, we found
+restricting the analysis to larger studies might reduce bias owing to        evidence that most of the seven psychotherapeutic interventions
+low study quality. Figures 2 and 3 present networks of evidence              under investigation have comparable effects on depressive
+and forest plots for all (A1 and A2, cf. lower triangle in Table 2),         symptoms and achieve moderate to large effects vis-à-vis waitlist.
+at least moderately sized (B1 and B2), and large (C1 and C2)                 The only significant difference was that interpersonal therapy was
+trials.                                                                      somewhat more beneficial than supportive counselling. All seven
+   The networks of evidence (A1, B1, and C1) reflect the available           psychotherapeutic interventions achieved a small to moderate
+within-study comparisons for each contrast between conditions                effect compared to usual care. These effects were statistically
+and the number of patients investigated for each condition                   significant for six psychotherapeutic interventions, and insignifi-
+(Figure 2). Restricting analysis to studies with moderate and large          cant for social skills training.
+sample sizes reduced the number of psychotherapeutic interven-                  Moderator analyses suggested that psychotherapeutic interven-
+tions that could be adequately represented in the network. In the            tions work similarly well in different populations of depressed
+network of studies with at least moderate sample size, no studies            patients and in different settings. We found evidence that study
+were available for social skills training, and only two studies were         quality influences treatment effects. Studies using non-blind
+available for behavioural activation. In the network based on large          outcome assessors found significantly larger effects than studies
+studies, no studies were available for behavioural activation and            that used self-report measures or blinded observers. Also, there
+social skills training, and only one study was available for                 was a trend towards larger effects in studies with inadequately
+psychodynamic therapy. Thus, the influence of sample size on                 concealed randomisation sequence compared to studies with
+estimated treatment efficacy could not be determined for social              adequate concealment of allocation. This network meta-analysis
+skills training, and the evidence base for behavioural activation            also found a decrease in treatment effects in studies with a larger
+and psychodynamic therapy was limited.                                       sample size. Treatment effects were about a moderate effect size
+   The forest plots in Figure 3 (A2, B2, and C2) show the relative           lower in studies that had 50 or more patients per condition.
+effect of psychotherapeutic interventions compared with waitlist.               To adjust for small study effects, we conducted additional
+In the network meta-analysis restricted to at least moderately sized         analyses restricted to at least moderately sized and large studies.
+trials, significant moderate to large effects against waitlist were          Adjusting for small study effects resulted in divergent conclusions
+found for supportive counselling, psychodynamic therapy, prob-               about the robustness of different psychotherapeutic approaches.
+lem solving therapy, cognitive behavioural therapy, behavioural              Although somewhat reduced in magnitude, problem solving
+activation and interpersonal therapy (all 95% CrIs did not include           therapy, cognitive behavioural therapy, and interpersonal therapy
+0). The effects of all these psychotherapeutic interventions were            showed significant moderate effects vis-à-vis waitlist in all restricted
+reduced in comparison to the network meta-analysis based on all              analyses. For supportive counselling and psychodynamic therapy,
+studies (A2; range of differences between estimates for treatments           significant effects against waitlist were found in the network of at
+Dd = 0.07 to Dd = 0.17). The only significant difference between             least moderately sized trials, but not in the network of large trials.
+treatments was that interpersonal therapy appeared to be more                Behavioural activation was more effective than waitlist in the
+effective than supportive counselling (Dd = 20.34, 95% CrI                   network of at least moderately sized studies; however no
+[20.63 to 20.03]). As mentioned, the effect estimate for                     information from large studies was available. Social skills training
+behavioural activation was based only on two studies and thus                was only investigated in small studies.
+should be interpreted with caution. All relative effects found in the           The diminished effects found for psychodynamic therapy and
+network of at least moderately sized studies are shown in the upper          supportive therapy in the network of large studies need further
+triangle of Table S4 in Supporting Information S1.                           discussion. Only one large study was available for psychodynamic
+   In the network meta-analysis restricted to large studies problem          therapy, in which five sessions of psychodynamic therapy were
+solving therapy, cognitive behavioural therapy, and interpersonal            compared to usual care in patients with chronic depression [41].
+therapy showed moderate effects compared to waitlist (95% CrIs               From a clinical perspective, a 3-fold treatment dose might be the
+did not include 0). Supportive counselling and psychodynamic                 lower limit for such patients. This was shown in the study on the
+therapy were not significantly more effective than waitlist (95%             cognitive behavioural-analysis system of psychotherapy (CBASP),
+CrIs included 0). The effects of all treatments in the network were          which uses about 18 sessions [42]. The evidence base for
+again reduced, compared to the network of at least moderately                supportive counselling was broader and our results suggest that
+sized studies (range of differences between estimates for treatments         supportive counselling might be a less adequate treatment for
+Dd = 0.11 to Dd = 0.48). The effect size difference between                  depression. However, there have been criticisms of the implemen-
+interpersonal therapy and supportive counselling was no longer               tation of supportive counselling in psychotherapy outcome
+significant in this analysis (Dd = 20.45, 95% CrI [20.89 to 0.02]).          research. Conceptual restrictions might limit its effectiveness (i.e.,
+As mentioned above, the effect of psychodynamic therapy is based             in many cases supportive counselling was not intended to be
+on only one study and thus should be interpreted with caution. All           therapeutic [43,44]). After controlling for researcher allegiance, a
+relative effects found in the network large studies are shown in the         recent meta-analysis found no difference between supportive
+lower triangle in Table S4 in Supporting Information S1.                     counselling and other treatments [45]. Taking these limitations
+   Heterogeneity between effect sizes in the network meta-analyses           into account, we believe that dismissing psychodynamic therapy
+restricted to $25 and $50 patients per condition was low                     and supportive therapy as suboptimal treatments for depression is
+(t2 = 0.013 and t2 = 0.025, respectively) and suggested good                 unjustified.
+interpretability of the results. Again in neither network meta-                 This research has some limitations. Like standard meta-analysis,
+analyses did we find evidence for inconsistency between direct and           network meta-analysis assumes the included studies are drawn
+indirect estimates (95% CrIs of differences between direct and               from the same population (i.e., homogeneity). But network meta-
+indirect estimates included 0, see Figures S3 and S4 in Supporting           analysis makes an additional assumption to come to consistent
+Information S1).                                                             results (i.e., no inconsistency of estimates) from direct and indirect
+
+
+PLOS Medicine | www.plosmedicine.org                                    14                            May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                                       Network Meta-Analysis Depression
+
+
+estimates of relative effects. Yet, both assumptions hold for our                           attention in further meta-analyses. In larger trials, we found robust
+results because heterogeneity was low in all our analyses, and we                           effects for cognitive-behavioural therapy, interpersonal therapy,
+found no evidence of inconsistency between direct and indirect                              and problem-solving therapy, while effects were less robust for
+estimates.                                                                                  psychodynamic therapy, supportive counselling, and behavioural
+   Network meta-analysis also assumes that particular treatments                            activation. However, effect differences between these six psycho-
+are similar in rationale and procedure (i.e., the specific ingredients                      therapeutic interventions were rather small. Overall, we found that
+responsible for change), allowing us to group them together as one                          different psychotherapeutic interventions for depression have
+knot in the network according to a classification system. Grouping                          comparable, moderate-to-large effects.
+treatments that have important differences in rationale and proce-
+dures might obscure differences between treatments and cause us                             Supporting Information
+to underestimate the relative efficacy of intervention strategies. For
+the present study, an established classification system of psycho-                          Supporting Information S1 Supporting information to
+therapeutic interventions for depression [19] differentiated seven                          the manuscript.
+clearly defined treatment strategies and did not include a category                         Contents:
+summarising ‘‘other psychotherapeutic interventions.’’ But the                              N Text S1. WinBUGs model for main analysis.
+category of usual care may have merged treatments of different
+intensity, which might have returned biased results. Nor did our
+                                                                                            N Text S2. Bibliography of 198 studies included in the meta-
+                                                                                              analysis.
+study control for researcher allegiance bias [46–48], which may
+have introduced bias in effect estimates. Because data on a                                 N Text S3. PRISMA checklist.
+comparison level like allegiance cannot be considered in network                            N Table S1. Bibliography of 198 studies included in the meta-
+meta-analysis, it is likely that researcher preferences influence the                         analysis.
+treatment effects found in this study to some extent.                                       N Table S2. Description of individual studies (methodological
+   Our approach has some additional minor limitations that                                    characteristics and intervention).
+should be taken into account when interpreting our findings.                                N Table S3. Aspects of study quality in small to moderate to and
+Clinical ratings lead to larger effects than self-report measures                             large studies (column percentages).
+[49]. Our study summarizes both types of outcomes in a single
+aggregate measure in order to make all trials available for the
+                                                                                            N Table S4. Relative effect sizes (and 95% credibility intervals) of
+                                                                                                psychotherapeutic interventions and control conditions from
+network meta-analysis, and this might overestimate the treatment                                network meta-analyses restricted to at least moderately sized
+effects. Our results might have limited generalizability, because                               (upper triangle) and large (lower triangle) studies.
+studies were mostly conducted in Western countries. It is not
+possible to come to conclusions about long-term effects because
+                                                                                            N   Figure S1. Forest plot of inconsistency in closed loops with
+                                                                                                95% confidence interval.
+our effectiveness data were collected at the end of treatment.
+Finally, interaction effects and corresponding p-values were                                N   Figure S2. Funnel plot of studies comparing psychotherapeutic
+                                                                                                interventions with waitlist to including prediction lines from
+derived from a model that assumes the same interaction effect
+                                                                                                meta-regression models with the standard error as an
+across comparisons. A more flexible modelling approach would
+                                                                                                explanatory variable and 5% contour areas to display areas
+allow for different interaction effects across comparisons, but data
+                                                                                                of significance and non-significance.
+was too scarce to allow this.
+   Given the availability of effective treatment options and the                            N   Figure S3. Forest plot of inconsistency in closed loops with
+severity of the disorder, the use of wait list controls should be                               95% confidence interval (moderately sized studies).
+considered as unethical. It should only be used in trials, where no                         N   Figure S4. Forest plot of inconsistency in closed loops with
+adequate treatment is available. In the future, large trials that                               95% confidence interval (large studies)
+compare psychotherapeutic approaches with robust evidence of
+effectiveness may also prove the effectiveness of supportive                                (DOCX)
+counselling, psychodynamic therapy, and behavioural activation.
+To control for allegiance bias, we suggest future trials be carried                         Acknowledgments
+out by collaborative research teams, representing allegiances to                            We thank Kali Tal for providing editorial help with the manuscript and
+each intervention. For the dissemination of study results into                              Sarah Keckeisen for the figures.
+practice, the availability of treatments in the health care system
+should also guide selection of psychotherapeutic approaches for                             Author Contributions
+clinical studies.
+                                                                                            Analyzed the data: EN ST JB TM PJ. Wrote the first draft of the
+                                                                                            manuscript: JB TM PJ. Contributed to the writing of the manuscript: JB
+Conclusions                                                                                 TM HG EN ST HJZ PJ PC. ICMJE criteria for authorship read and met:
+   Small study effects affect the results of randomized controlled                          JB TM HG EN ST HJZ PJ PC. Agree with manuscript results and
+trials of psychotherapeutic interventions and should receive more                           conclusions: JB TM HG EN ST HJZ PJ PC.
+
+References
+ 1. Blazer DG, Kessler RC, McGonagle KA, Swartz MS (1994) The prevalence and                 4. Wittchen HU, Jacobi F (2005) Size and burden of mental disorders in Europe–a
+    distribution of major depression in a national community sample: the National               critical review and appraisal of 27 studies. Eur Neuropsychopharmacol 15: 357–
+    Comorbidity Survey. Am J Psychiatry 151: 979–986.                                           376.
+ 2. Jacobi F, Wittchen HU, Holting C, Hofler M, Pfister H, et al. (2004) Prevalence,         5. Cuijpers P, Andersson G, Donker T, van Straten A (2011) Psychological
+    co-morbidity and correlates of mental disorders in the general population:                  treatment of depression: results of a series of meta-analyses. Nordic J Psychiatry
+    Results from the German Health Interview and Examination Survey (GHS).                      65: 354–364.
+    Psychol Med 34: 597–611.                                                                 6. Cuijpers P, van Straten A, Warmerdam L (2007) Behavioral activation
+ 3. Mathers CD, Loncar D (2006) Projections of global mortality and                             treatments of depression: a meta-analysis. Clin Psychol Rev 27: 318–326.
+    burden of disease from 2002 to 2030. PLoS Med 3: e442. 10.1371/journal.                  7. Ekers D, Richards D, Gilbody S (2008) A meta-analysis of randomized trials of
+    pmed.0030442.                                                                               behavioural treatment of depression. Psychol Med 38: 611–623.
+
+
+
+PLOS Medicine | www.plosmedicine.org                                                   15                                May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                                             Network Meta-Analysis Depression
+
+
+ 8. Churchill R, Hunot V, Corney R, Knapp M, McGuire H, et al. (2001) A                          31. Cuijpers P, van Straten A, Warmerdam L, Andersson G (2008) Psychological
+    systematic review of controlled trials of the effectiveness and cost-effectiveness of            treatment of depression: a meta-analytic database of randomized studies. BMC
+    brief psychological treatments for depression. Health Technol Assess 5: 1–6.                     Psychiatry 8: 1–6.
+ 9. Dobson KS (1989) A meta-analysis of the efficacy of cognitive therapy for                    32. Cuijpers P, Dekker J (2005) Psychologische behandeling van depressie: een
+    depression. J Consult Clin Psychol 57: 414–419.                                                  systematisch overzicht van meta-analyses. Ned Tijdschr Geneesk 149: 1892–
+10. Cuijpers P, Geraedts AS, van Oppen P, Andersson G, Markowitz JC, et al.                          1897.
+    (2011) Interpersonal psychotherapy for depression: A meta-analysis.                          33. Hedges LV, Olkin I (1985) Statistical methods for meta-analysis. Orlando
+    Am J Psychiatry 168: 581–592.                                                                    (Florida): Hartcourt Brace Jovanovich.
+11. de Mello MF, de Jesus Mari J, Bacaltchuk J, Verdeli H, Neugebauer R (2005) A                 34. Cohen J (1988) Statistical power analysis for the behavioral sciences. Hillsdale
+    systematic review of research findings on the efficacy of interpersonal therapy for              (New Jersey): Lawrence Erlbaum.
+    depressive disorders. European Archives of Psychiatry in Clinical Neuroscience               35. Follmann D, Elliott P, Suh I, Cutler J (1992) Variance imputation for overviews
+    255: 75–82.                                                                                      of clinical trials with continuous response. J Clin Epidemiol 45: 769–773.
+12. Cuijpers P, van Straten A, Warmerdam L (2007) Problem solving therapies for                  36. Lipsey MW, Wilson DB (2001) Practical meta-analysis. Bickman L, Rog DJ,
+    depression: A meta-analysis. Eur Psychiatry 22: 9–15.                                            editors. Thousand Oaks (California): Sage.
+13. Driessen E, Cuijpers P, de Maat SC, Abbass AA, de Jonghe F, et al. (2010) The                37. Sutton AJ (2000) Bayesian methods in meta-analysis. Sutton AJ, Abrams KR,
+    efficacy of short-term psychodynamic psychotherapy for depression: a meta-                       Jones DR, Sheldon TA, Song F, editors. Methods for meta-analysis in medical
+    analysis. Clin Psychol Rev 30: 25–36.                                                            research. Chichester (United Kingdom): Wiley. pp 163–190.
+14. Leichsenring F (2001) Comparative effects of short-term psychodynamic                        38. Smith TC, Spiegelhalter DJ, Thomas A (1995) Bayesian approaches to random-
+    psychotherapy and cognitive-behavioral therapy in depression: a meta-analytic                    effects meta-analysis: a comparative study. Stat Med 14: 2685–2699.
+    approach. Clin Psychol Rev 21: 401–419.                                                      39. Salanti G, Marinho V, Higgins JP (2009) A case study of multiple-treatments
+15. Cuijpers P, van Straten A, Warmerdam L (2008) Are individual and group                           meta-analysis demonstrates that covariates should be considered. J Clin
+    treatments equally effective in the treatment of depression in adults? A meta-                   Epidemiol 62: 857–864.
+    analysis. Eur Psychiatry 22: 38–51.                                                          40. Brooks S, Gelman A (1998) General methods for monitoring convergence of
+16. Cuijpers P, Van Straten A, Warmerdam L, Smits N (2008) Characteristics of                        iterative simulations. Journal of Computational and Graphical Statistics 7: 434–
+    effective psychological treatments of depression: a metaregression analysis.                     455.
+    Psychother Res 18: 225–236.                                                                  41. Simpson S, Corney R, Beecham J (2003) A randomized controlled trial to
+17. Andersson G, Cuijpers P (2009) Internet-based and other computerized                             evaluate the effectiveness and cost-effectiveness of psychodynamic counselling
+    psychological treatments for adult depression: a meta-analysis. Cognitive                        for general practice patients with chronic depression. Psychol Med 33: 229–239.
+    Behavior Therapy 38: 196–205.                                                                42. Keller MB, McCullough JP, Klein DN, Arnow B, Dunner DL, et al. (2000) A
+18. Gloaguen V, Cottraux J, Cucherat M, Ivy-Marie B (1998) A meta-analysis of the                    comparison of nefazodone, the cognitive behavioral-analysis system of
+    effects of cognitive therapy in depressed patients. J Affect Disord 49: 59–72.                   psychotherapy, and their combination for the treatment of chronic depression.
+19. Cuijpers P, van Straten A, Andersson G, van Oppen P (2008) Psychotherapy for                     N Engl J Med 342: 1462–1470.
+    depression in adults: A meta-analysis of comparative outcome studies. J Consult              43. Budge S, Baardseth TP, Wampold BE, Flückiger C (2010) Researcher allegiance
+    Clin Psychol 76: 909–922.                                                                        and supportive therapy: pernicious affects on results of randomized clinical trials.
+20. Lu G, Ades AE (2004) Combination of direct and indirect evidence in mixed                        European Journal of Psychotherapy and Counselling 12: 23–39.
+    treatment comparisons. Stat Med 23: 3105–3124.                                               44. Munder T, Gerger H, Trelle S, Barth J (2011) Testing the allegiance bias
+21. Cipriani A, Furukawa TA, Salanti G, Geddes JR, Higgins JP, et al. (2009)                         hypothesis: a meta-analysis. Psychother Res 21: 670–684.
+    Comparative efficacy and acceptability of 12 new-generation antidepressants: a               45. Cuijpers P, Driessen E, Hollon SD, van Oppen P, Barth J, et al. (2012) The
+    multiple-treatments meta-analysis. Lancet 373: 746–758.                                          efficacy of non-directive supportive therapy for adult depression: a meta-analysis.
+22. Cipriani A, Barbui C, Salanti G, Rendell J, Brown R, et al. (2011) Comparative                   Clin Psychol Rev: 32: 280–291.
+    efficacy and acceptability of antimanic drugs in acute mania: a multiple-                    46. Luborsky L, Diguer L, Seligman DA, Rosenthal R, Krause ED, et al. (1999) The
+    treatments meta-analysis. Lancet 378: 1306–1315.                                                 researcher’s own therapy allegiances: a wildcard in comparisons of treatment
+23. Cuijpers P, van Straten A, Bohlmeijer E, Hollon SD, Andersson G (2010) The                       efficacy. Clinical Psychology: Science and Practice 6: 95–106.
+    effects of psychotherapy for adult depression are overestimated: a meta-analysis             47. Munder T, Flückiger C, Gerger H, Wampold BE, Barth J (2012) Is the
+    of study quality and effect size. Psychol Med 40: 211–223.                                       allegiance effect an epiphenomenon of true efficacy differences between
+24. Jüni P, Altman DG, Egger M (2001) Systematic reviews in health care: assessing                  treatments? A meta-analysis. J Couns Psychol 59: 631–637.
+    the quality of controlled clinical trials. Br Med J 323: 42–46.                              48. Munder T, Brütsch O, Leonhart R, Gerger H, Barth J (2013) Researcher
+25. Matt GE, Cook TD (2009) Threats to the validity of generalized inferences.                       allegiance in psychotherapy outcome research: an overview of reviews. Clin
+    Cooper H, Hedges LV, Valentine JC, editors. The handbook of research                             Psychol Rev 33: 501–511.
+    synthesis and meta-analysis. 2nd ed. New York: Russell Sage Foundation.                      49. Cuijpers P, Li J, Hofmann SG, Andersson G (2010) Self-reported versus
+26. Schulz KF, Chalmers I, Hayes RJ, Altman DG (1995) Empirical-evidence of                          clinician-rated symptoms of depression as outcome measure in psychotherapy
+    bias: dimensions of methodological quality associated with estimates of treatment                research on depression: a meta-analysis. Clin Psych Rev 30: 768–778.
+    effects in controlled trials. JAMA 273: 408–412.                                             50. Klerman GL, Weissman MM, Rounsaville BJ, Chevron ES (1984) Interpersonal
+27. Wood L, Egger M, Gluud LL, Schulz KF, Jüni P, et al. (2008) Empirical                           psychotherapy of depression. Northvale (New Jersey): Jason Aronson Inc.
+    evidence of bias in treatment effect estimates in controlled trials with different           51. Lewinsohn PM (1974) A behavioral approach to depression. RJ . Friedman and
+    interventions and outcomes: meta-epidemiological study. Br Med J 336: 1–8.                       MM . Katz, editors. The psychology of depression: contemporary theory and
+28. Nüesch E, Trelle S, Reichenbach S, Rutjes AW, Bürgi E, et al. (2009) The effects               Research. New York: John Wiley & Sons. pp 157–178.
+    of excluding patients from the analysis in randomised controlled trials: Meta-               52. Beck AT, Rush AJ, Shaw BF, Emery G (1979). Cognitive therapy of depression.
+    epidemiological study. Br Med J 339: 1–9.                                                        New York: Guilford.
+29. Nüesch E, Trelle S, Reichenbach S, Rutjes AW, Tschannen B, et al. (2010)                    53. Nezu AM (1986) Efficacy of a social problem-solving therapy approach for
+    Small study effects in meta-analyses of osteoarthritis trials: meta-epidemiological              unipolar depression. J Consult Clin Psychol 54: 196–202.
+    study. Br Med J 341: 1–8.                                                                    54. Mynors-Wallis LM, Gath DH, Lloyd-Thomas AR, Tomlinson D (1995)
+30. Barth J, Znoj HJ, Juni P, Egger M (2007) Revisiting the Bern meta-analysis for                   Randomised controlled trial comparing problem solving treatment with
+    psychotherapeutic interventions: network meta-analysis of controlled clinical                    amitriptyline and placebo for major depression in primary care. BMJ 310:
+    studies Bern: Swiss National Science Foundation.                                                 441–445.
+
+
+
+
+PLOS Medicine | www.plosmedicine.org                                                        16                                 May 2013 | Volume 10 | Issue 5 | e1001454
+                                                                                                                   Network Meta-Analysis Depression
+
+
+
+  Editors’ Summary
+  Background. Depression is a very common condition. One                         differences were moderate to large, meaning that the average
+  in six people will experience depression at some time during                   person in the group that received therapy was better off than
+  their life. People who are depressed have recurrent feelings                   about half of the patients in the control group. When
+  of sadness and hopelessness and might feel that life is no                     comparing the therapies with each other, the researchers
+  longer worth living. The condition can last for months and                     saw small or no differences, meaning that none of them really
+  often includes physical symptoms such as headaches,                            stood out as much better or much worse than the others.
+  sleeping problems, and weight gain or loss. Treatment of                       They also found that the treatments worked equally well for
+  depression can include non-drug treatments (psychothera-                       different patient groups with depression (younger or older
+  py), antidepressant drugs, or a combination of the two.                        patients, or mothers who had depression after having given
+  Especially for people with mild or intermediate depression,                    birth). Similarly, they saw no big differences when comparing
+  psychotherapy is often considered the preferred first option.                  individual with group therapy, or person-to-person with
+  Psychotherapy describes a range of different psychothera-                      internet-based interactions between therapist and patient.
+  pies, and a number of established types of psychotherapies                     However, they did find that smaller and less rigorous studies
+  have all shown to work for at least some patients.                             generally found larger benefits of psychotherapies, and most
+                                                                                 of the studies included in the analysis were small. Only 36 of
+  Why Was This Study Done? While it is broadly accepted                          the studies had at least 50 patients who received the same
+  that psychotherapy can help people with depression, the                        treatment. When they restricted their analysis to those
+  question of which type of psychotherapy works best for                         studies, the researchers still saw clear benefits of cognitive-
+  most patients remains controversial. While many scientific                     behavioral therapy, interpersonal therapy, and problem-
+  studies have compared one psychotherapy with control                           solving therapy, but not for the other four therapies.
+  conditions, there have been few studies that directly
+  compared multiple treatments. Without such direct compar-                      What Do these Findings Mean? Similar to earlier attempts
+  isons, it has been difficult to establish the respective merits                to summarize and make sense of the many study results, this
+  of the different types of psychotherapy. Taking advantage of                   one finds benefits for all of the seven psychotherapies
+  a recently developed method called ‘‘network meta-analy-                       examined, and none of them stood as being much better
+  sis,’’ the authors re-examine the evidence on seven different                  than some or all others. The scientific support for being
+  types of psychotherapy to see how well they have been                          beneficial was stronger for some therapies, mostly because
+  shown to work and whether some work better than others.                        they had been tested more often and in larger studies.
+                                                                                 Treatments with proven benefits still do not necessarily work for
+  What Did the Researchers Do and Find? The researchers                          all patients, and which type of psychotherapy might work best for
+  looked at seven different types of psychotherapy, which they                   a particular patient likely depends on that individual. So overall
+  defined as follows. ‘‘Interpersonal psychotherapy’’ is short and               this analysis suggests that patients with depression and their
+  highly structured, using a manual to focus on interpersonal                    doctors should consider psychotherapies and explore which of
+  issues in depression. ‘‘Behavioral activation’’ raises the aware-              the different types might be best suited for a particular patient.
+  ness of pleasant activities and seeks to increase positive                     The study also points to the need for further research.
+  interactions between the patient and his or her environment.                   Whereas depression affects large numbers of people around
+  ‘‘Cognitive behavioral therapy’’ focuses on a patient’s current                the world, all of the trials identified were conducted in rich
+  negative beliefs, evaluates how they affect current and future                 countries and Western societies. Trials in different settings
+  behavior, and attempts to restructure the beliefs and change                   are essential to inform treatment of patients worldwide. In
+  the outlook. ‘‘Problem solving therapy’’ aims to define a                      addition, large high-quality studies should further explore
+  patient’s problems, propose multiple solutions for each                        the potential benefits of some of therapies for which less
+  problem, and then select, implement, and evaluate the best                     support currently exists. Where possible, future studies
+  solution. ‘‘Psychodynamic therapy’’ focuses on past unresolved                 should compare psychotherapies with one another, because
+  conflicts and relationships and the impact they have on a                      all of them have benefits, and it would not be ethical to
+  patient’s current situation. In ‘‘social skills therapy,’’ patients are        withhold such beneficial treatment from patients.
+  taught skills that help to build and maintain healthy relation-
+  ships based on honesty and respect. ‘‘Supportive counseling’’ is               Additional Information. Please access these Web sites via
+  a more general therapy that aims to get patients to talk about                 the online version of this summary at http://dx.doi.org/10.
+  their experiences and emotions and to offer empathy without                    1371/journal.pmed.1001454.
+  suggesting solutions or teaching new skills.
+  The researchers started with a systematic search of the medical                N The US National Institute of Mental Health provides
+  literature for relevant studies. The search identified 198 articles                information on all aspects of depression (in English and
+  that reported on such clinical trials. The trials included a total of              Spanish); information on psychotherapy includes informa-
+  15,118 patients and compared one of the seven psychother-                          tion on its most common forms
+  apies either with another one or with a common ‘‘control
+  intervention’’. In most cases, the control (no psychotherapy)
+                                                                                 N   The UK National Health Service Choices website also
+                                                                                     provides detailed information about depression and
+  was deferral of treatment by ‘‘wait-listing’’ patients or                          includes personal stories about depression
+  continuing ‘‘usual care.’’ With network meta-analysis they
+  were able to summarize the results of all these trials in a
+                                                                                 N   The UK nonprofit Mind provides information on depres-
+                                                                                     sion, including an explanation of the most common
+  meaningful way. They did this by integrating direct compar-                        psychotherapies in the UK
+  isons of several psychotherapies within the same trial (where
+  those were available) with indirect comparisons across all trials              N   MedlinePlus provides links to other resources about
+  (using no psychotherapy as a control intervention).                                depression (in English and Spanish)
+  Based on the combined trial results, all seven psychotherapies                 N   The UK nonprofit healthtalkonline.org has a unique database
+  tested were better than wait-listing or usual care, and the                        of personal and patient experiences on depression
+
+
+
+PLOS Medicine | www.plosmedicine.org                                        17                          May 2013 | Volume 10 | Issue 5 | e1001454
+

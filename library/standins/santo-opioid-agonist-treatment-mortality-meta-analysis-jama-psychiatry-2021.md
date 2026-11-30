@@ -1,0 +1,83 @@
+---
+slug: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021
+title: "Santo et al. meta-analysis of mortality in and out of opioid agonist treatment (JAMA Psychiatry)"
+author: "Santo"
+year: "2021"
+type: "paper"
+doi: "10.1001/jamapsychiatry.2021.0976"
+isbn_in_text: ""
+why_stand_in: "copyright notice in the text"
+licence_in_text: "copyrighted"
+licence_crossref: "none declared"
+licence_openalex: "other-oa@publishedVersion"
+oa_status_openalex: "bronze"
+free_to_read_at: "https://jamanetwork.com/journals/jamapsychiatry/articlepdf/2780655/jamapsychiatry_santo_2021_oi_210027_1647372061.14743.pdf"
+private_text: "corpus/source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"
+private_text_words: 11773
+private_text_sha256_12: "5e11c6d38bb1"
+reading: "written, Claude (Opus 5.5), 27 Nov 2026"
+corpus_uses: 24
+flat_ids: [R0023, R0071, R0072]
+generated: 2026-11-29
+---
+
+# Santo et al. meta-analysis of mortality in and out of opioid agonist treatment (JAMA Psychiatry) (Santo, 2021)
+
+*Stand-in.* The project holds this source's full text privately and does not publish it, because it is not openly licensed (copyright notice in the text). This page is what the public copy has instead. Facts above come from `corpus/source-texts/REGISTER.tsv`; rebuild with `corpus/tools/build_standins.py`. Licence calls are best effort; if one is wrong, say so and it will be fixed.
+
+Find it: <https://doi.org/10.1001/jamapsychiatry.2021.0976> · free to read: <https://jamanetwork.com/journals/jamapsychiatry/articlepdf/2780655/jamapsychiatry_santo_2021_oi_210027_1647372061.14743.pdf>
+
+## Abstract
+
+Quoted from the publisher's abstract, as served by OpenAlex:
+
+> Importance: Mortality among people with opioid dependence is higher than that of the general population. Opioid agonist treatment (OAT) is an effective treatment for opioid dependence; however, there has not yet been a systematic review on the relationship between OAT and specific causes of mortality. Objective: To estimate the association of time receiving OAT with mortality. Data Sources: The Embase, MEDLINE, and PsycINFO databases were searched through February 18, 2020, including clinical trial registries and previous Cochrane reviews. Study Selection: All observational studies that collected data on all-cause or cause-specific mortality among people with opioid dependence while receiving and not receiving OAT were included. Randomized clinical trials (RCTs) were also included. Data Extraction and Synthesis: This systematic review and meta-analysis followed the Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) guidelines. Data on study, participant, and treatment characteristics were extracted; person-years, all-cause mortality, and cause-specific mortality were calculated. Crude mortality rates and rate ratios (RRs) were pooled using random-effects meta-analyses. Main Outcomes and Measures: Overall all-cause and cause-specific mortality both by setting and by participant characteristics. Methadone and buprenorphine OAT were evaluated specifically. Results: Fifteen RCTs including 3852 participants and 36 primary cohort studies including 749 634 participants were analyzed. Among the cohort studies, the rate of all-cause mortality during OAT was more than half of the rate seen during time out of OAT (RR, 0.47; 95% CI, 0.42-0.53). This association was consistent regardless of patient sex, age, geographic location, HIV status, and hepatitis C virus status and whether drugs were taken through injection. Associations were not different for methadone (RR, 0.47; 95% CI, 0.41-0.54) vs buprenorphine (RR, 0.34; 95% CI, 0.26-0.45). There was lower risk of suicide (RR, 0.48; 95% CI, 0.37-0.61), cancer (RR, 0.72; 95% CI, 0.52-0.98), drug-related (RR, 0.41; 95% CI, 0.33-0.52), alcohol-related (RR, 0.59; 95% CI, 0.49-0.72), and cardiovascular-related (RR, 0.69; 95% CI, 0.60-0.79) mortality during OAT. In the first 4 weeks of methadone treatment, rates of all-cause mortality and drug-related poisoning were almost double the rates during the remainder of OAT (RR, 2.01; 95% CI, 1.55-5.09) but not for buprenorphine (RR, 0.58; 95% CI, 0.18-1.85). All-cause mortality was 6 times higher in the 4 weeks after OAT cessation (RR, 6.01; 95% CI, 4.32-8.36), remaining double the rate for the remainder of time not receiving OAT (RR, 1.81; 95% CI, 1.50-2.18). Opioid agonist treatment was associated with a lower risk of mortality during incarceration (RR, 0.06; 95% CI, 0.01-0.46) and after release from incarceration (RR, 0.09; 95% CI, 0.02-0.56). Conclusions and Relevance: This systematic review and meta-analysis found that OAT was associated with lower rates of mortality. However, access to OAT remains limited, and coverage of OAT remains low. Work to improve access globally may have important population-level benefits.
+
+## Our reading
+
+<!-- reading:start -->
+*Read by Claude (Opus 5.5), 27 Nov 2026.* Main text and tables read in this session `[opened]` from an OCR copy of the web page; the supplement was not held. A pilot reading, not a template.
+
+**What it is.** A systematic review and meta-analysis (Santo, Clark, Hickman, Degenhardt and others, JAMA Psychiatry 2021). It covers 15 randomised trials (3,852 people) and 36 cohort studies (749,634 people) that counted deaths among people with opioid dependence while on and off methadone or buprenorphine. Searches ran to February 2020.
+
+**What it finds.** In the cohorts, people die at a bit under half the rate while on treatment as off it: 11.0 against 24.0 deaths per 1,000 person-years, rate ratio 0.47. Methadone and buprenorphine look alike. The gap holds across sex, age, region, HIV and hepatitis C status, and injecting. It is largest for overdose and suicide (about 0.4 to 0.5), smaller for alcohol, cardiovascular and cancer deaths, and absent for infection-related deaths. Viral hepatitis deaths run higher on treatment, which the authors suspect is how coroners assign the cause. Two windows are dangerous: the first four weeks of methadone (about 2.8 times the rest of treatment) and above all the first four weeks after stopping (about 6 times). Prison results rest on one to three studies.
+
+**How strong.** Strong for the direction, moderate for the size. The trials alone show nothing (45 deaths in total, RR 0.86, not significant), so the case rests on observational cohorts, most of them at moderate risk of bias. Two things make confounding less likely to explain it all: the association is large, and adjusting for confounders barely moves it in the 19 studies that did. The authors argue that trials which withhold treatment are no longer ethical, so better evidence will come from linked registers, not from new trials. Heterogeneity is very high (I² around 90 percent for methadone), and the cohorts rarely say whether people left treatment by choice, dropout or discharge.
+
+**What it does not show.** That treatment is the cause rather than what treatment marks (stability, housing, a prescriber). Who stays in treatment and why. Anything about quality of life, only death. And the paper has slips: the abstract says mortality on treatment was "more than half" the rate off it, when it means less than half, and one interval in the text reads "0.09-0.56" where the abstract has 0.02 to 0.56.
+
+**For the corpus's claims.** R0023 rests on it with the right caution that trials alone do not show it. R0071 matches the paper. R0072 needs a look: the paper's headline 0.06 "during incarceration" is the first four weeks in prison, from one study, with 1 death against 16. The same study gives 0.24 (0.12 to 0.47) for the whole time in prison, and that is the better number for a claim about prison. R0024, the six-fold risk after stopping treatment, gives this paper's numbers (RR 6.01, 4.32 to 8.36) but does not name the file, so it is missing from the list above.
+<!-- reading:end -->
+
+## Where the corpus uses it
+
+24 lines in 5 files name it. Quotations in them are short and stay public.
+
+- `corpus/audit/verify-notes/addiction-and-drug-policy.md`
+  - line 12: - santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt: is the work (Santo et al., JAMA Psychiatry 2021;78(9):979-993, doi 10.1001/jamapsychiatry.2021.0976). Full text, tesseract OCR (CI printed as "Cl"). The file carries correction notices dated 30 Jun 2021, 16 Mar 2022 (an incorrect rate ratio in the Abstract) and 19 Jul 2023 (errors in Results and Tables). I cannot tell whether the body …
+  - line 14: ## 1.4 (rests on: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt)
+  - line 21: ## 1 flat finding 1 (rests on: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt)
+  - line 28: ## 2 flat finding 2 (rests on: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt)
+  - line 84: ## 7 C13 (rests on: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt)
+- `corpus/frames/FLAT-POOL.md`
+  - line 43: …ces not held (7 and 15); a further 14 statements in sections 1 to 7 were checked or corrected in this pass, and six findings were added (16 to 21) (third pass, 26 Nov, after the second batch of hand downloads: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt, gage-sumnall-rat-park-how-a-rat-paradise-changed-the-narrative-of-addiction-addiction-2019.txt, petrie-rat-park-replication-1996.…
+  - line 57: …group (the pooled value is not in the held text); the 15 randomised trials (3,852 people, 45 deaths in all) gave 0.86 (0.59 to 1.23), not significant, and the review calls them [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]underpowered to examine mortality risk[[/quote]]. The authors report minimal change in the rate ratios in the 19 adjusted cohort…
+  - line 58: …ix times the rate in the remainder of time on treatment). Strength: moderate. Evidence: cohort meta-analysis, same population. Source: Santo et al. 2021 (read in full, 26 Nov): [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]mortality was 6 times higher in the first 4 weeks after OAT cessation[[/quote]] than in the remainder of time on treatment (RR 6…
+  - line 74: … people), observational; Sordo 2017 found a similar but non-significant methadone ratio (1.97, 0.94 to 4.10) from six cohorts. Source: Santo et al. 2021 (read in full, 26 Nov): [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]all-cause mortality was almost double that in the remainder of time spent in treatment[[/quote]]. (added 26 Nov from the second …
+  - line 75: …r weeks after release for people released still on treatment against those released off it (three studies). Strength: weak (single or few observational studies; the review says [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]None of the 3 RCTs conducted on the effect of OAT during or after incarceration could be used to guide inferences[[/quote]]). So…
+- `corpus/frames/addiction-and-drug-policy.md`
+  - line 1: …ces not held (7 and 15); a further 14 statements in sections 1 to 7 were checked or corrected in this pass, and six findings were added (16 to 21) (third pass, 26 Nov, after the second batch of hand downloads: santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt, gage-sumnall-rat-park-how-a-rat-paradise-changed-the-narrative-of-addiction-addiction-2019.txt, petrie-rat-park-replication-1996.…
+  - line 18: …e rate of the same kind of people off them (randomised trials were too small to show it), and the four weeks after leaving treatment carry the highest rate the review compared: [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]mortality was 6 times higher in the 4 weeks after OAT cessation[[/quote]]. [source: Santo et al., JAMA Psychiatry, 2021, https:/…
+  - line 27: …7. The randomised trials alone gave 0.86 (0.59 to 1.23), not significant: 45 deaths in all, 7 of 15 trials recorded none, 9 of 15 lasted six months or less, and the authors say [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]RCTs of OAT were underpowered to examine mortality risk[[/quote]] (the paper does not itself give size and length as the cause).…
+  - line 92: - **C13** complicates: a clinic can discharge a patient, and the month after treatment ends carries a sixfold mortality (Santo counts any cessation, and [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]most cohorts did not specify whether treatment ceased because of dropout or[[/quote]] completion, so the figure is not a measure of clinic discharge alo…
+  - line 135: …group (the pooled value is not in the held text); the 15 randomised trials (3,852 people, 45 deaths in all) gave 0.86 (0.59 to 1.23), not significant, and the review calls them [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]underpowered to examine mortality risk[[/quote]]. The authors report minimal change in the rate ratios in the 19 adjusted cohort…
+  - line 136: …ix times the rate in the remainder of time on treatment). Strength: moderate. Evidence: cohort meta-analysis, same population. Source: Santo et al. 2021 (read in full, 26 Nov): [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]mortality was 6 times higher in the first 4 weeks after OAT cessation[[/quote]] than in the remainder of time on treatment (RR 6…
+  - and 2 more lines
+- `corpus/synthesis/FLAT.md`
+  - line 88: **{#R0023}** …group (the pooled value is not in the held text); the 15 randomised trials (3,852 people, 45 deaths in all) gave 0.86 (0.59 to 1.23), not significant, and the review calls them [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]underpowered to examine mortality risk[[/quote]]; the authors report minimal change in the rate ratios in the 19 adjusted cohort…
+  - line 136: **{#R0071}** …ment across all agonist treatment (RR 1.92, 1.10 to 3.35), and for methadone 2.81 (1.55 to 5.09) against 0.58 (0.18 to 1.85, not significant) for buprenorphine; the review says [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]all-cause mortality was almost double that in the remainder of time spent in treatment[[/quote]]. (moderate for methadone, weak …
+  - line 137: **{#R0072}** …n one study, and 0.24 (0.15 to 0.37) in the first four weeks after release for people released still on treatment against those released off it (three studies); the review says [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]None of the 3 RCTs conducted on the effect of OAT during or after incarceration could be used to guide inferences[[/quote]]. (we…
+- `corpus/synthesis/parts/FLAT-A.md`
+  - line 33: **{#R0023}** …group (the pooled value is not in the held text); the 15 randomised trials (3,852 people, 45 deaths in all) gave 0.86 (0.59 to 1.23), not significant, and the review calls them [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]underpowered to examine mortality risk[[/quote]]; the authors report minimal change in the rate ratios in the 19 adjusted cohort…
+  - line 81: **{#R0071}** …ment across all agonist treatment (RR 1.92, 1.10 to 3.35), and for methadone 2.81 (1.55 to 5.09) against 0.58 (0.18 to 1.85, not significant) for buprenorphine; the review says [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]all-cause mortality was almost double that in the remainder of time spent in treatment[[/quote]]. (moderate for methadone, weak …
+  - line 82: **{#R0072}** …n one study, and 0.24 (0.15 to 0.37) in the first four weeks after release for people released still on treatment against those released off it (three studies); the review says [[quote src="source-texts/modern/santo-opioid-agonist-treatment-mortality-meta-analysis-jama-psychiatry-2021.txt"]]None of the 3 RCTs conducted on the effect of OAT during or after incarceration could be used to guide inferences[[/quote]]. (we…

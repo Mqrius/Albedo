@@ -1,0 +1,9 @@
+# Footer: 060-vinaya-brahmali (haiku reader)
+
+**Skimmed or missed.** I read all 104 lines of the chunk, which is one text (pli-tv-pvr6), not a 100,000-character slice. It is a compendium: a question-and-answer catalogue of counted offenses by topic, then a summary verse. It contains no origin stories, so every "together with its origin stories" line points to material outside this chunk. I could not tell what "Skins", "Robes" or "Resting Places" refer to beyond their titles.
+
+**Translator's voice.** The English has a fixed formula ("exalted clauses", "origin stories and its detailed explanations") that is probably the editor's or translator's rendering, not the source's. Line 21.2 ("how kinds of many offenses") is broken and reads like a transcription or editing slip.
+
+**Schema.** Several fields carry little here: `agency` is "talked_about" almost everywhere, and `consent` and `precondition` are inferred from topic titles. `effect` is empty for most count-records because the text states no result. `kind` had no slot for a count-catechism, so I used `formula`; the summary is `verse`. `householder`, `ruler`, `outsider`, `child`, `enslaved_or_bonded`, `poor`, `old_or_dying` and `dead` are absent entirely. Women appear only as the Chapter on Nuns (five records, which meets the threshold but only just, all from title lines). Sickness appears only as "Medicines", tagged nowhere, since no sick person is named.
+
+**Most surprising.** The text sets out a monastic rulebook in which no householder, ruler or lay person appears at all, and every person it mentions is either a renunciant, a person under suspension or a nun, and none of them speaks. The one pair that stands out is that Division in the Sangha carries one offense and Schism in the Sangha carries two, so the same kind of community breach is weighted differently, and both councils are given no offense whatsoever.

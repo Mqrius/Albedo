@@ -1,0 +1,800 @@
+SOURCE: middleton-temperature-place-inuit-mental-health-env-res-2021
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+                                                                Environmental Research 198 (2021) 111166
+                                                                Contents lists available at ScienceDirect
+
+                                                          Environmental Research
+
+                                                      journal homepage: www.elsevier.com/locate/envres
+
+Temperature and place associations with Inuit mental health in the context
+of climate change
+
+Jacqueline Middleton a,b,*, Ashlee Cunsolo c,d,**, Nathaniel Pollock c,d, Andria Jones-Bitton a,
+Michele Wood e, Inez Shiwak f, Charlie Flowers f, Sherilee L. Harper a,b,***
+
+a Department of Population Medicine, University of Guelph, 50 Stone Road E, Guelph, Ontario, N1G 2W1, Canada
+b School of Public Health, University of Alberta, 116 St. and 85 Ave., Edmonton, Alberta, T6G 2R3, Canada
+c School of Arctic and Subarctic Studies, Labrador Institute of Memorial University, 219 Hamilton River Road, P.O. Box 490, Stn. B, Happy Valley-Goose Bay,
+Newfoundland and Labrador, Canada
+d Division of Community Health and Humanities, Faculty of Medicine, Memorial University, 300 Prince Philip Drive, St. John’s, Newfoundland and Labrador, A1B 3V6,
+Canada
+e Department of Health and Social Development, Nunatsiavut Government, 218 Kelland Drive, P.O. Box 496, Station C, Happy Valley-Goose Bay, Newfoundland and
+Labrador, Canada
+f Torngat Wildlife, Plants, and Fisheries Secretariat, 217 Hamilton River Road, Happy Valley-Goose Bay, Newfoundland and Labrador, A0P 1C0, Canada
+
+ARTICLE INFO                                          ABSTRACT
+
+Keywords:                                             Background: Climate change has important implications for mental health globally. Yet, few studies have quantified the
+Mental health                                         magnitude and direction of associations between weather and mental health-related factors, or assessed the
+Temperature                                           geographical distribution of associations, particularly in areas experiencing rapid climatic change. This study examined
+Climate change                                        the associations between air temperature variables and mental health-related community clinic visits across Nunat­
+Inuit                                                 siavut, Labrador, Canada, and the place-specific attributes of these associations.
+Place                                                 Methods: Daily de-identified community clinic visit data were collected from the provincial electronic health
+                                                      recording system and linked to historical weather data (2012–2018). A multilevel, multivariable negative
+                                                      binomial regression model was fit to investigate associations between temperature variables and mental health-
+                                                      related community clinic visits across the region, adjusting for seasonality as a fixed effect and community as a
+                                                      random effect. A multivariable negative binomial model was then fit for each Nunatsiavut community, adjusting
+                                                      for seasonality.
+                                                      Results: Mental health-related visits contributed to 2.4% of all 228,104 visit types across the study period; this pro­
+                                                      portion ranged from 0.6% to 11.3% based on community and year. Regionally, the incidence rate of mental health-
+                                                      related community clinic visits was greater after two weeks of warm average (i.e. above -5ᵒC) temperatures
+                                                      compared to temperatures below -5ᵒC (IRR-5≤5ᵒC = 1.47, 95% CI = 1.21–1.78; IRR6≤15ᵒC = 2.24, 95% CI = 1.66–3.03;
+                                                      IRR>15ᵒC = 1.73, 95% CI = 1.02–2.94), and the incidence rate of mental health-related clinic visits was lower when the
+                                                      number of consecutive days within − 5 to 5ᵒC ranges (i.e. temperatures considered to be critical to land use) increased
+                                                      (IRR = 0.96; 95% CI = 0.94–0.99), adjusting for seasonal and community effects. Community-specific models, how­
+                                                      ever, revealed that no two communities had the same association between meteorological conditions and the incidence
+                                                      rate of daily mental health-related visits.
+                                                      Discussion: Regionally, longer periods of warm temperatures may burden existing healthcare resources and shorter
+                                                      periods of temperatures critical to land use (i.e. − 5 to 5ᵒC) may present enjoyable or opportunistic conditions to access
+                                                      community and land-based resources. The heterogeneity found in temperature and mental health-related clinic visits
+                                                      associations across Nunatsiavut communities demonstrates that place quantitatively matters in the context of Inuit
+                                                      mental health and climate change. This evidence underscores the importance of place-based approaches to health
+                                                      policy, planning, adaptation, and research related to climate change, particularly in circumpolar regions such as
+                                                      Nunatsiavut where the rate of warming is one of the fastest on the planet.
+
+  * Corresponding author. Department of Population Medicine, University of Guelph, 50 Stone Road E, Guelph, Ontario, N1G 2W1, Canada.
+ ** Corresponding author. School of Arctic and Subarctic Studies, Labrador Institute of Memorial University, 219 Hamilton River Road, P.O. Box 490, Stn. B, Happy
+Valley-Goose Bay, Newfoundland and Labrador, Canada.
+ *** Corresponding author. School of Public Health, University of Alberta, 11405 87 Ave NW, Edmonton, AB, T6G 1C9, Canada.
+
+     E-mail addresses: jmiddl03@uoguelph.ca (J. Middleton), ashlee.cunsolo@mun.ca (A. Cunsolo), sherilee.harper@ualberta.ca (S.L. Harper).
+
+https://doi.org/10.1016/j.envres.2021.111166
+
+Received 29 September 2020; Received in revised form 30 March 2021; Accepted 9 April 2021
+
+Available online 20 April 2021
+
+0013-9351/© 2021 The Authors.                         Published by Elsevier Inc.  This is an open access article under the CC BY-NC-ND license
+
+(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+J. Middleton et al.                                                            Environmental Research 198 (2021) 111166
+
+1. Introduction                                                                health nexus, by examining how associations of air temperature with
+                                                                               incidence rates of mental health-related clinic visits vary across
+    Globally, climate change is a threat to mental health (Burke et al.,       Nunatsiavut communities.
+2018; Clayton et al., 2017; Hoegh-Guldberg et al., 2018; Thompson
+et al., 2018). Existing evidence has identified key pathways through           2. Methods
+which climate change will have serious consequences for mental health
+(Clayton et al., 2017). These pathways include: warming temperatures           2.1. Research approach
+leading to the onset of, or exacerbating existing, mental health chal­
+lenges and the effectiveness of psychoactive medication (Cusack et al.,            This research built on previous Inuit-led qualitative research from
+2011); exposure to extreme weather events resulting in anxiety,                Nunatsiavut on the mental health impacts of climate change. This work
+depression, and grief (Berry et al., 2018; Cunsolo and Ellis, 2018; Mid­       is the result of long-standing relationships and collaboration with Inuit
+dleton et al., 2020b); rising temperatures and extreme heat increasing         from across the Nunatsiavut region. As one of the first places and Peoples
+the risk of suicide (Burke et al., 2018; Carleton, 2017); altered precipi­     to link mental health and climate change in the Circumpolar North
+tation and temperature conditions amplifying civil conflict, interper­         (Cunsolo Willox et al, 2012, 2013b), Nunatsiavut Inuit have called for
+sonal violence, and their associated mental health sequelae (Hsiang            research regarding how these challenges may impact health and
+et al., 2013); and gradual shifts in climate altering population level         healthcare (Harper et al., 2015). As such, this research directly
+determinants of mental health rooted in the environment such as bio­           responded to questions posed by regional partners and community
+physical resources, social networks, cultural identities, and knowledge        members. This research used a community-driven approach to epide­
+systems (Cunsolo and Ellis, 2018; Cunsolo Willox et al., 2014; Jaakkola        miology (Cameron et al., 2010; Pollock et al., 2016; Smylie et al., 2012):
+et al., 2018; Tschakert et al., 2019).                                         Inuit guided and shaped all aspects of this study including the objectives,
+                                                                               design, data source selection and data collection, statistical analyses,
+    Although climate change will have widespread impacts on mental             interpretation of results, and communication of the findings.
+health, these impacts will not be equitably distributed. The regions and
+populations that are most sensitive to the mental health impacts of            2.2. Research setting: Nunatsiavut, Labrador, Canada
+climate change include those with greater exposure to warming and
+climatic hazards, people whose livelihoods and wellbeing are directly              Nunatsiavut is part of Inuit Nunangat (Inuit homelands) and is the
+tied to the environment (e.g. fishers, farmers, and many Indigenous            ancestral home of Inuit along the Northeast coast of Labrador, Canada
+Peoples), people with pre-existing health conditions such as a mental          (Fig. 1). There are five communities in Nunatsiavut, which range in
+illness or chronic disease, and those with limited resources to respond to     population size from approximately 175 in Postville to 1125 in Nain
+change (Berry et al., 2010; Hayes and Poland, 2018). For instance, the         (Statistics Canada, 2017). Inuit and their ancestors have inhabited this
+Circumpolar North is already experiencing the fastest rate of warming          region for thousands of years, relying on the environment for food,
+on the planet, with transformational consequences for the environment,         culture, and wellness. The colonial history in the region spans over 300
+culture, and health (AMAP, 2015; Meredith et al., 2019). Inuit in the          years (Hanrahan, 2008); Nunatsiavut Inuit have lived through forced
+Circumpolar North have reported substantial mental health impacts due          community relocations, residential schooling, cultural erosion, and
+to changing climatic and environmental conditions, including reports of        environmental deterioration due to resource and infrastructure devel­
+emotional distress, anxiety, and depression (Cunsolo Willox et al.,            opment (Hirsch et al., 2016; Natcher et al., 2012; Sistili et al., 2006).
+2013b; Dowsley et al., 2010; Durkalec, 2013; Healey, 2015), substance          This social history has had traumatic and intergenerational impacts on
+use, and suicidal thoughts linked to physical changes in the environment       many Inuit (Brice-Bennett, 2017; Cunsolo Willox et al., 2013b). Despite
+and the associated socioeconomic stresses (Cunsolo Willox et al, 2013b,        this history, communities in Nunatsiavut continue to maintain strong
+2014; Ford and Beaumier, 2010).                                                connections to culture and the land, which also support enduring social
+                                                                               relationships (Cunsolo Willox et al., 2013a; Durkalec et al., 2015).
+    Community-based qualitative research has described Inuit experi­
+ences with environmental change, characterized the mental health                   There are no roads to or between communities in the Nunatsiavut
+consequences from climate change (Cunsolo Willox et al, 2012, 2013b;           region, and travel between them is only possible by plane (year-round),
+Dowsley et al., 2010; Durkalec, 2013; Harper et al., 2015; Middleton           snowmobiles (seasonal), or boat or ferry service (seasonal). Nunatsia­
+et al., 2020a; Nunatsiavut Government, 2013; Ostapchuk et al., 2015;           vut’s vast physical range means that each community is situated within
+Petrasek MacDonald et al., 2015), and demonstrated the ways in which           distinct landscapes (Table 1) that differentially impact residents’ access
+place matters in climate-sensitive outcomes (Cunsolo Willox et al.,            to land-based activities such as hunting, trapping, foraging, travelling to
+2013b; Inuit Tapiriit Kanatami, 2016a; Sawatzky et al., 2019; Snowshoe         cabins, and wooding—activities which continue to be of great impor­
+et al., 2017). In this context, “place” not only encompasses a geographic      tance to Inuit in the region, and essential for food security, cultural
+location’s built and natural environment, but also human relationships,        continuity, and mental health and wellbeing.
+and collective and historical experiences that hold deep cultural and
+psychological significance for people (Cunsolo Willox et al., 2012;                Previous research in Nunatsiavut showed that the land (which in­
+Fullilove, 2013; Hess et al., 2008; Sawatzky et al., 2019). However, no        cludes the surrounding waters and sea ice) is deeply important to Inuit
+quantitative studies have examined how climatic variables might impact         culture, livelihoods, and health across the region, and that the land is
+mental health in Inuit communities (Middleton et al., 2020b). Similarly,       considered a living entity, kin, and a place of healing (Cunsolo Willox
+there is relatively limited evidence in the global context related to          et al., 2013a; Durkalec, 2013; Nunatsiavut Government, 2013; Ostap­
+regional and local variations in the magnitude and extent of climate           chuk et al., 2015; Petrasek MacDonald et al., 2013; Sawatzky et al.,
+change-related mental health outcomes (Berry et al., 2018; Middleton           2019). Historical and projected changes in temperature, sea ice forma­
+et al., 2020b; Watts et al., 2019).                                            tion and quality, precipitation, vegetation, and wildlife have been
+                                                                               extensively documented across this region (Meredith et al., 2019). These
+    To address this gap, the present study investigated associations of        changes in the environment have been reported through both instru­
+mental health-related community clinic visits with temperature vari­           mental data and Inuit oral histories; experienced over years, lifetimes,
+ables across the Inuit Land Claim Area of Nunatsiavut, Labrador, Can­          decades, and centuries. Inuit-led research has also documented the
+ada. Specifically, the objectives of this study were to: 1) describe           associated effects of environmental changes on residents’ lifestyles and
+temporal trends of mental health-related clinic visits for the region; 2)      ability to practice land-based, cultural, and subsistence activities (e.g.
+examine associations between daily mental health-related clinic visits         Harper et al., 2015, 2012; Inuit Tapiriit Kanatami, 2016b; Riedlsperger,
+and air temperature variables across the Nunatsiavut region; and 3) to         2014; Sawatzky et al., 2019, 2017). Inuit are reliant on the land and
+explore whether place quantitatively matters at the climate-mental
+
+                                                                            2
+J. Middleton et al.                                                                                                                         Environmental Research 198 (2021) 111166
+
+associated weather conditions; subtle alterations in temperature and           system) maintained by nursing staff in each community clinic in
+climate can disrupt predictable travel routes, subsistence food gath­          Nunatsiavut (Harper et al., 2011). The system has been in use since
+ering, and culturally-important land-based activities, which can in turn       2012. For every patient who presents to a community clinic in Nunat­
+impact mental health and wellbeing (Cunsolo Willox et al., 2013a;              siavut, nursing and clerical staff enter patient and visit-related data into
+Durkalec et al., 2015; Middleton et al., 2020a; Riedlsperger, 2014).           the electronic system. Data fields include date, type of visit (e.g. emer­
+                                                                               gency or scheduled, and/or in-person or phone), demographics, pre­
+2.3. Health services in Nunatsiavut                                            senting complaints (coded by nursing staff at the time of entry using the
+                                                                               International Classification of Disease, ICD), and follow-up care (e.g.
+    Through the regional health authority, Labrador-Grenfell Health            referrals). The system also includes a field to specify suicide-related (i.e.
+(LGH), the Newfoundland and Labrador provincial government provides            suicide attempts, suicidal thoughts, self-harm with unspecified intent,
+health services including family and emergency medicine, pharmacy,             and suicide deaths) or mental health-related reasons for visit.
+allied health, and mental health services to all Nunatsiavut residents.
+Each community has a clinic operated by the health authority staffed by            This research aimed to capture all mental health-related clinic visits,
+resident nurses and a visiting physician. Community clinics are the first      including suicide-related visits, from the five Nunatsiavut community
+point of contact for the provincially-funded health system. Inuit and          clinics for the period of January 1, 2012 to December 31, 2018. A mental
+non-Inuit residents in Nunatsiavut have access to these community              health-related visit was defined as any entry where suicide or mental
+clinics for outpatient, laboratory, and mental health services. Commu­         health was flagged, and/or the following ICD diagnostic codes (10th
+nity clinics also provide pre-hospital care in emergency situations, such      (10) or 9th (9) Revision) were used (Roelen et al., 2012; Slaunwhite
+as during a mental health crisis or following an injury. Residents that        et al., 2019; Whiteford et al., 2013): F00–F99 (mental and behavioural
+require a higher level of care, such as for medical emergencies or             disorders ICD-10); and/or X60-84 (self-harm and suicide ICD-10);
+specialist care, are typically transferred by air to the regional hospital in  290–319 (mental disorders ICD-9); and/or E950-E959 (self-harm and
+Happy Valley-Goose Bay or referred to a tertiary care hospital in St.          suicide ICD-9); and/or R45 (symptoms and signs involving emotional
+John’s, the provincial capital. The Nunatsiavut Government’s Depart­           state ICD-10).
+ment of Health and Social Development provides public health, mental
+health, and social services, and administers the federal Non-Insured               Staff from LGH’s information management department extracted de-
+Health Benefits program.                                                       identified data on all community clinic visit entries. Variables included
+                                                                               reporting facility (i.e. community), date of visit, presenting complaints
+2.4. Data collection                                                           by ICD code (up to four per visit), suicide- and mental health-related
+                                                                               visit. Data were collapsed into broad diagnostic categories (mental
+2.4.1. Health data                                                             health and non-mental health related visits) to generate daily counts by
+    Data were sourced from electronic patient records (FileMaker E-book        community.
+
+Fig. 1. Map of Nunatsiavut communities (*data source: Statistics Canada, 2016 Census of Population).
+                                                                             3
+J. Middleton et al.                                                                                                                               Environmental Research 198 (2021) 111166
+
+2.4.2. Weather data                                                                  guide statistical analyses. Community was controlled for as a random
+    Daily mean, maximum, and minimum air temperatures (◦C) for Nain                  effect in the regional model. Seasonality was controlled for as a fixed
+                                                                                     effect using cosine and sine terms that best fit the data based on both
+and Hopedale were obtained from Environment and Climate Change                       visual and analytical explorations of the outcome data (Bhaskaran et al.,
+Canada weather stations (2012–2018). Hopedale weather data were                      2013). Linearity was assessed for all continuous independent variables
+used as a proxy for Postville and Makkovik weather conditions as the                 using locally weighted scatterplot smoothing (LOWESS) curves with the
+latter two communities had no or limited environmental data during the               natural logarithm of the outcome stratified by community. When an
+study period, and Hopedale offers comparable weather conditions                      independent variable did not meet the assumption of linearity, it was
+(Riedlsperger, 2014). Weather data for Rigolet were obtained from a                  categorized based on locally relevant cut-offs, which were determined
+community weather station (HOBO® Weather Station) that provided                      through consultation with regional and community partners. Collin­
+hourly air temperature data (◦C), which were aggregated into daily                   earity between independent variables was assessed using the Spearman
+measures (i.e. daily mean, maximum, and minimum temperatures).                       rank correlation. Correlation values (ρ) greater than |0.80| were inter­
+When data were missing, the next closest weather station with data                   preted as signs of collinearity unless they were related by construction
+available for that date was used (Way and Viau, 2015).                               (e.g. lags).
+
+    Air temperature data were used to generate independent variables                     For both the regional and community-specific models, univariable
+for regression analyses including daily mean temperature (Burke et al.,              analyses were conducted for daily mental health-related counts begin­
+2018; Wang et al., 2014), the diurnal temperature range (DTR; Hiltunen               ning with a multilevel Poisson model, controlling for seasonality with
+et al., 2014), extreme temperatures (Thompson et al., 2018; Wang et al.,             the best fit cosine and sine terms as fixed effects and community as a
+2014), and a critical threshold range (CTR) for days with temperatures               random effect in the regional model. Given the remote access to
+that fell within − 5 to 5ᵒC (i.e. yes or no CTR day) which can impact land           Nunatsiavut communities and that there have been no substantial
+and sea ice/water access across all seasons in Northern remote com­                  changes to the population size based on census data (Statistics Canada,
+munities (Ford et al., 2019). The acute and cumulative impact of tem­                2013, 2017), no denominator was included. A purposive model building
+perature conditions were also of interest. Therefore, lags (i.e. the period          approach was used to fit a multivariable Poisson model. Independent
+of time between temperature conditions and a mental health-related                   variables with a significant liberal p-value (p < 0.20) in either uncon­
+visit) at one day, and averages over the three days, one week, and two               ditional or seasonally controlled univariable analyses were considered
+weeks preceding a clinic visit were generated for both daily mean                    in the model building procedures. To build the best fit model, variables
+temperature and DTR (Carlsen et al., 2019; Kinney et al., 2015; Xue                  were iteratively examined, using likelihood ratio tests to examine sig­
+et al., 2019; Ye et al., 2012). Extreme high temperatures were generated             nificant differences between full and reduced models (p < 0.05) and the
+by calculating days that exceeded the upper 95th percentile confidence               Akaike Information Criteria (AIC) to examine changes in the fit of the
+limit by season (i.e. fall, fall freeze-up, winter, spring break-up, spring,         model. Fit of the final multivariable Poisson model was assessed by
+summer). Lastly, the number of sequential days falling within the CTR                comparing its AIC and examining its alpha parameter when run with a
+and extreme high temperature ranges were also investigated.                          negative binomial distribution. A substantial decrease in the AIC (>10)
+                                                                                     and a significant alpha parameter (p < 0.05) indicated that the Poisson
+2.5. Statistical analyses                                                            distribution did not fit the data; hence, the purposive model building
+                                                                                     approach was repeated using a negative binomial distribution. The fit of
+2.5.1. Descriptive statistics                                                        the final model was assessed for autocorrelation using partial autocor­
+    Descriptive analyses were conducted for both weather and health                  relation plots for each community and the normal distribution of
+                                                                                     Anscombe residuals; outliers were assessed with deviance residuals.
+data by community and data sources. Specifically, the proportion of                  These diagnostics were generated by running the final models as
+mental health-related visits relative to all other clinic visits was calcu­          generalized linear models. All analyses were conducted in Stata®
+lated over the study period. Additionally, summaries of weather data                 (version 14.2, Stata Corp, College Station, TX, USA). A p-value less than
+sources were created. Nunatsiavut communities were de-identified for                 0.05 was considered to be statistically significant unless otherwise
+the results (i.e. labeled community A-E).                                            stated. All accompanying figures and tables were generated using
+                                                                                     Microsoft® Office and Quantum Geographic Information System (QGIS;
+2.5.2. Multivariable regression analyses of time series data
+    Prior to any regression analyses, a causal model was designed to
+
+Table 1
+Examples of socio-environmental features across Nunatsiavut communities.
+
+Community                Nain                               Hopedale                 Postville              Makkovik               Rigolet
+
+Geographic features      Inlet off the Labrador coast       Small peninsula          Inland, surrounded by  Sheltered bay off the  Cove sheltered from the open
+                         protected by islands and           surrounded by small      low rocky landscape,   Labrador Sea           Labrador coast, surrounded by
+Proportion of survey     mountainous terrain with forested  islands with direct      pond, creeks, and      surrounded by rocky    hilly forest with access to large
+  participants           valleys; borders subarctic and     access to Labrador Sea.  forested areas.        terrain.               bodies of water and strong tides.
+  identifying as food    polar climate.
+  secure (%)a            20.2                               16.9                     60.4                   64.9                   77.9
+
+Employment rate (%)b     40.1                               41.8                     37.9                   42.6                   38.3
+Proportion of residents
+                         26.2                               8.7                      4.0                    0.0                    1.6
+  identifying an
+  Inuttitut as their
+  mother tongue (%)c
+
+  a Proportion of survey participants that had no difficulty in accessing food in the month preceding the survey; sourced from Nunatsiavut Household Food Security
+Survey data (2014) presented at Arctic Change 2017 (Ottawa, ON).
+
+  b Rate calculated from census sample data of residents eligible for Labour force status aged 15 years and over in private households. For comparison, the provincial
+employment rate is 49.5%; sourced from Statistics Canada (2016) Census of Population.
+
+  c First language learned as a child and still understood at the time of data collection; sourced from Statistics Canada (2016) Census of Population.
+
+                                                                              4
+J. Middleton et al.                                                                                                       Environmental Research 198 (2021) 111166
+
+version 3.12.1, Open Source Geospatial Foundation Project. http://qgis.
+osgeo.org) software.
+
+2.6. Ethics approval                                                                Fig. 3. (a) Counts of mental health-related visits by Nunatsiavut community
+                                                                                    and (b) the daily mean temperature from Nain, Hopedale, and Rigolet data
+    Research approvals were obtained from the provincial Health                     sources plotted over the study period time (2012–2018).
+Research Ethics Authority; Labrador Grenfell Health Research Review
+Committee; the Nunatsiavut Government’s Research Advisory Com­                      Table 2
+mittee; the University of Guelph Research Ethics Board; and the Uni­                Final multilevel, multivariable negative binomial regression model of daily
+versity of Alberta Research Ethics Board.                                           mental health-related community clinic visits, adjusting for community using
+                                                                                    random effectsa and for seasonality using sine and cosine variables as fixed ef­
+3. Results                                                                          fects, outlining independent variables associated with counts of daily mental
+                                                                                    health-related visits from 2012 to 2018 in Nunatsiavut.
+3.1. Description of health and weather data
+
+    There were 228,104 visits reported to LGH community clinics in
+Nunatsiavut between 2012 and 2018 (Fig. 2). Of these visits, 2.4% were
+identified as being mental health-related (n = 5373/228,104; Fig. 3a).
+
+    Daily mean temperature ranged from -31.4 to 26.8 ◦C, daily
+maximum temperature ranged from − 30.0 to 34.9 ◦C, while minimum
+daily temperature ranged from -36.1 to 20.0 ◦C over the study period
+across the region (Fig. 3b). The DTR spanned from 0.5 to 35.1 ◦C and
+15.1% (n = 1936/12,785) of all days across communities over the study
+period fell within the CTR [-5 to 5 ◦C], with 17 days being the longest
+consecutive run of CTR days in a row. Nain and Hopedale data sources
+had daily measures of mean, minimum, and maximum temperatures for
+over 90.0% of the study period (i.e. nNain = 2327/2557; nHopedale =
+2407/2557), while Rigolet had less than 50.0% data completeness (i.e.
+nRigolet = 1066/2557).
+
+3.2. Multivariable negative binomial regression of time series data
+
+3.2.1. Regional model
+    The best fitting model for the regional data was a multilevel,
+
+multivariable negative binomial regression model that controlled for
+community using random effects and adjusted for seasonality in the data
+with seven harmonics per year as fixed effects (Table 2). The incidence
+rate of daily mental health-related visits per community was signifi­
+cantly greater when the cumulative average of daily mean temperatures
+two weeks prior was warmer (i.e. above -5ᵒC) compared to cold tem­
+peratures (i.e. below -5ᵒC), adjusting for seasonal and community level
+effects (Table 2). The incidence rate of mental health-related clinic visits
+was lower for every additional day that fell within the CTR (i.e.-5 to
+5ᵒC), adjusting for seasonal and community level effects (Table 2).
+
+    The multilevel multivariable negative binomial model fit
+
+                                                                                    Variable                              IRRb  p-     95%
+                                                                                                                                Value  Confidence
+                                                                                                                                       Interval
+
+                                                                                    Two week lagged     Below -5ᵒC        Ref.
+                                                                                      average mean      -5 to 5ᵒC         1.47 <0.01 1.21–1.78
+                                                                                      temperature       6 to 15ᵒC         2.24 <0.01 1.66–3.03
+                                                                                                        Above 15ᵒC        1.73 <0.05 1.02–2.94
+                                                                                    Critical threshold  Number of         0.96 <0.05 0.94–0.99
+                                                                                      range days        consecutive days
+                                                                                                        within -5 to 5ᵒC
+
+                                                                                    All independent variables were globally significant in the final model (p < 0.05).
+                                                                                      a Standard error of the community random-effect = 0.14.
+                                                                                      b Incidence rate ratio (IRR) calculated as the exponentiated model coefficient.
+
+Fig. 2. Count of clinic visits (thousands) across the study period (2012–2018),     substantially better (i.e. lower AIC) compared to other models that were
+including the proportion (%) of all visits that were counted as mental health-      explored (i.e. Poisson distributions), including smaller and more nor­
+related by year in Nunatsiavut.                                                     mally distributed residuals, although, there was some residual temporal
+                                                                                    autocorrelation. To investigate the sensitivity of the model, extreme
+                                                                                    observations (such as the high clinic counts observed in December 2012)
+
+                                                                                 5
+J. Middleton et al.                                                                                                               Environmental Research 198 (2021) 111166
+
+were removed and did not change the magnitude or direction of asso­              Table 3
+ciations. Therefore, these observations were retained in the final model.        Negative binomial regression models of daily mental-health related clinic visits
+                                                                                 for each Nunatsiavut community and the associations with independent vari­
+3.2.2. Community models                                                          ables, from 2012 to 2018.
+    The best fitting models at the community level were negative bino­
+                                                                                 Variable                    Below -5 ◦C                IRRa  p-     95%
+mial multivariable regression models of the time series data that                                            -5 to 5 ◦C                       Value  Confidence
+controlled for seasonality via five or seven harmonics per year (Table 3).       Community Ab                6–15 ◦C                    Ref          Interval
+The temperature variables retained in the final models, as well as the           Mean temperature lagged     Above 15                   0.72  <0.05
+direction and magnitude of the associations of temperature variables                                         ◦C                         0.65  0.05   0.53–0.97
+with the incidence rate of daily mental health-related clinic visits, varied       one day                                              0.96  <0.90  0.42–1.00
+substantially by community (Table 3; Fig. 4). The negative binomial                                          Below -5 ◦C                             0.56–1.66
+models fit substantially better (i.e. lower AIC) compared to the Poisson         Community Bc                -5 to 5 ◦C                 Ref.  0.96
+models, including smaller and more normally distributed residuals                Mean temperature one day    6–15 ◦C                    0.99  <0.05  0.67–1.47
+despite some remaining temporal autocorrelation.                                                             Above 15                   2.06  <0.01  1.17–3.64
+                                                                                   prior                     ◦C                         3.27         1.61–6.67
+4. Discussion
+                                                                                 Average DTRd three days                         ◦      Ref.  <0.05  0.52–0.93
+    This study found significant associations between warm tempera­                prior                                                0.69  <0.01  0.39–0.78
+tures (i.e. above -5ᵒC) and increased incidence rate of daily mental                                         |0 to 5| C
+health-related clinic visits across the Nunatsiavut region. This study also                                                          ◦
+found that the types of temperature variables, as well as the direction
+and magnitude of associations, varied by community. Place appeared to                                        |6 to 10| C
+modify the effects of temperature on mental health-related clinic visits.
+This result quantitatively supports the important role that place has in                                     |Greater ◦                 0.55
+climate change impacts on mental health. This study adds to the limited                                      than 10| C
+body of epidemiological evidence on the association between meteoro­
+logical factors and mental health outcomes, and provides the first               Day with max Temperature 0 (days                       Ref.
+quantitative estimates of the effects of air temperature on mental health
+in an Indigenous region (Middleton et al., 2020b). Our results align with        in historical seasonal 95th below 95th
+qualitative research on the mental health impacts of climate change in
+Indigenous communities and provide quantitative estimates of the                 percentile (95th p)         p)
+magnitude and direction of the effect (Cunsolo Willox et al., 2014;
+Middleton et al., 2020b; Tschakert et al., 2019).                                                            1–2 days                   0.45  <0.05 0.21–0.96
+
+    By examining mental health-related clinic visits, the present study                                      within 95th
+explored one facet of Inuit mental wellness (Inuit Tapiriit Kanatami,
+2014). Inuit mental wellness is a key social determinant of overall                                          p
+health, and itself encompasses a range of factors including mental
+health, mental illness, reduction and prevention of suicide and substance                                    3–4 days                   0.49  0.16   0.18–1.32
+abuse, as well as physical, emotional, and spiritual wellness, and strong
+cultural identity (Inuit Tapiriit Kanatami, 2014). In addition to policy                                     within 95th
+and programming that support cultural knowledge, food security, rec­
+reational activities, and self-development, appropriate and timely                                                             p
+mental health care is a key component of Inuit mental wellness (Inuit            Community Cb
+Tapiriit Kanatami, 2014, 2016a; Snowshoe et al., 2017). However, ac­
+cess to such care is a chronic challenge for many Inuit communities that         None of the independent variables were significant in the    final model (p > 0.05)
+is exacerbated with environmental changes (Harper et al., 2015; Healey,          Community Dc
+2015). For example, poor weather (e.g. storms) and mild winters can
+cause risky travel conditions or power outages and internet connectivity         Average mean temperature Below -5 ◦C Ref.
+issues that impact communities’ access to specialized or virtual care
+(Harper et al., 2015). The same weather conditions can also directly             two weeks prior             -5 to 5 ◦C                 2.25  <0.05  1.41–3.59
+induce distress, boredom, and sadness as people see the land change                                                                           <0.01  2.26–10.11
+around them (e.g. Cunsolo Willox et al., 2013a, 2012), fear for loved                                        6–15 ◦C                    4.78  0.28   0.49–12.35
+ones in risky travel conditions (e.g. Dowsley et al., 2010), and/or
+themselves are isolated in their communities (e.g. Cunsolo Willox et al.,                                    Above 15                   2.45
+2013b; Middleton et al., 2020a). Inuit have identified that environ­
+mental change and related cultural changes in the form of lost or altered        Average DTR one week prior  ◦C                         Ref.
+land-based roles and activities can be a driver of mental illness and in­                                    |0 to 5|ᵒC                 1.33
+crease needs for mental health support (Cunsolo Willox et al., 2013a;                                                                         <0.05  1.06–1.66
+Kral et al., 2011). Previous research from Nunatsiavut has found that                                                                ◦        <0.05  1.15–2.81
+climate-related mental distress does not just manifest over years, but is
+also felt day-to-day, week-to-week, and season-to-season through in­                                         |6 to 10| C
+teractions with weather (Middleton et al., 2020a). Our study provides
+further support and new quantitative evidence of the connection be­                                          |Greater ◦                 1.80
+tween environmental conditions and mental health in the Circumpolar                                          than 10| C
+North.                                                                           Community Eb
+
+    At a regional level, prolonged exposure to warm temperatures, but            Average mean temperature Below -5 ◦C Ref.
+
+                                                                                 one week prior              -5 to 5 ◦C                 0.56  <0.05  0.33–0.94
+                                                                                                                                              <0.01  0.15–0.69
+                                                                                                             6–15 ◦C                    0.33  <0.01  0.08–0.69
+
+                                                                                                             Above 15                   0.24
+
+                                                                                 Same day DTR                ◦C                         Ref.
+                                                                                                             |0 to 5|ᵒC                 0.84
+                                                                                                                                              0.13   0.68–1.05
+                                                                                                                                     ◦
+
+                                                                                                             |6 to 10| C
+
+                                                                                                             |Greater ◦                 1.18  0.24   0.90–1.55
+                                                                                                             than 10| C
+
+                                                                                 All independent variables were globally significant in the final model (p < 0.05).
+                                                                                   a Incidence rate ratio (IRR) calculated as the exponentiated model coefficient.
+                                                                                   b 5 harmonics (i.e. 6 cosine and sine terms each) per year were used to control
+
+                                                                                 for seasonality.
+                                                                                   c 7 harmonics (i.e. 8 cosine and sine terms each) per year were used to control
+
+                                                                                 for seasonality.
+                                                                                   d The DTR was calculated by subtracting the daily minimum temperature (◦C)
+
+                                                                                 from the daily maximum temperature (◦C).
+
+                                                                                 not acute extreme heat events, was associated with increased incidence
+                                                                                 rates of mental health-related visits in Nunatsiavut. Research in tropical
+                                                                                 (Trang et al., 2016) and temperate (e.g. Carlsen et al., 2019; Hansen
+                                                                                 et al., 2008) regions showed that increases in mental health-related
+                                                                                 admissions and mortality for non-Indigenous populations were associ­
+                                                                                 ated with acute- and/or extreme heat events. In the Inuit region in
+                                                                                 Labrador, this research found that longer periods (i.e. two weeks) of
+                                                                                 warm temperatures, not extreme heat events, significantly increased
+                                                                                 mental health-related visits to community clinics. In part, this finding
+                                                                                 may be explained by universal mechanisms such as air temperature
+                                                                                 impacting heat regulation and altering pre-existing physical or mental
+
+                                                                              6
+J. Middleton et al.                                                               Environmental Research 198 (2021) 111166
+
+Fig. 4. Infographic of significant associations and the direction of relationships between temperature variables and incidence rate of daily mental health-related
+visits by Nunatsiavut community (2012–2018).
+
+health conditions (Wang et al., 2014). In Nunatsiavut, prolonged periods          Huet et al., 2017; Riedlsperger, 2014). Increased land use may be an
+of warm temperatures can also mean reduced snow depth and cover                   adaptive response to stress or anxiety in anticipation of the loss of or
+(Jacobs et al., 2014), changes in sea ice quality and quantity (Mudryk            limited access to environmental resources, such as wood paths and
+et al., 2018), altered health and distribution of flora and fauna (e.g.           trapping lines (e.g. Middleton et al., 2020a; Riedlsperger, 2014).
+Anderson et al., 2018; Pufall et al., 2011), and other environmental              Furthermore, CTR aligns with the roll-out and use of different commu­
+changes that can have direct or downstream impacts on transportation              nity public health programming. For example, CTR represents milder
+safety and community health. Participation in land-based activities such          temperatures across seasons that are ideal for the community walking
+as berry picking, fishing, hunting, having a boil-up (i.e. campfire), and         programs (Nunatsiavut Government, 2013). Engaging in community
+visiting cabins are essential for mental wellness in Nunatsiavut and for          programming and increasing land-based activities within the CTR may
+Inuit elsewhere in Canada (e.g. Cunsolo Willox et al., 2013a; Durkalec            support mental wellness, potentially reducing LGH mental
+et al., 2015; Riedlsperger, 2014; Sawatzky et al., 2019).                         health-related community clinic visits.
+
+    These results also illustrated that shorter exposures (i.e. days) of mild         Across Nunatsiavut, it appears that up to a week’s exposure of
+(i.e. CTR) temperatures were associated with decreased mental health-             warming and more extreme temperature events produces mixed effects
+related visits across the region. The CTR often marks important shifts            on the daily rate of mental health-related visits (Fig. 4). The varied re­
+in land, water, and sea ice trail access during the fall freeze-up and            lationships between temperature and clinic visits may be reflective of
+spring break-up (Clark et al., 2016; Ford et al., 2019). During these             adaptive responses to changes in community and land-based activities
+periods, many families in Nunatsiavut spend more time on the land in              found regionally with critical temperature ranges. Importantly, the di­
+preparation for shoulder-seasons (i.e. sea ice breakup and freeze-up)             versity in direction, magnitude, and types of temperature-mental health
+when safe access to land, water, and ice decreases (Ford et al., 2019;            associations across communities highlights the importance of place in
+
+                                                                               7
+J. Middleton et al.                                                                                                                         Environmental Research 198 (2021) 111166
+
+environmental epidemiology and climate-related health research. There              As the first study to statistically examine relationships between
+are meaningful differences across Nunatsiavut communities’ physical,           temperature and mental health-related clinic visits in an Inuit region,
+social, and cultural environments that lead to differential pathways           the modeling applied here was exploratory in nature; we investigated
+through which climate change can impact Inuit mental wellness. While           many temperature variables that are known to be important to wellness
+all Nunatsiavut communities are northern, coastal, and remote, the             in Nunatsiavut. As a result, this research serves as an important first step
+physical environment of each community is markedly different                   for building more precise and explanatory models to understand the
+(Table 1). The extensive trail-based systems in the region facilitates         mental health impacts of climate change (Berry et al., 2018). To advance
+access to land-based activities, and therefore, land-based health and          knowledge about the mental health impacts of climate change, epide­
+wellness. In Postville and Makkovik, most subsistence activities such as       miological research should explore relationships between meteorolog­
+wooding, trapping, and fishing, require relatively short trips compared        ical factors and mental health risks, protective factors, and outcomes.
+to Hopedale and Nain (Riedlsperger, 2014). Trail systems are sensitive         For example, examining other meteorological variables identified by
+in different ways to changes in temperature and produce varied access          Inuit as important to land use and access such as precipitation, sea ice,
+and availability of resources both within and beyond communities. The          wind, and visibility will be important (Durkalec et al., 2015; Middleton
+trail systems also alter socio-cultural environments and mental wellness       et al., 2020a; Riedlsperger, 2014). It would also be useful for future
+supports across the region (Cunsolo Willox et al., 2013a; Durkalec,            research to investigate climate-sensitive associations by different mental
+2013).                                                                         health outcomes such as suicide, mood and anxiety disorders, and sub­
+                                                                               stance abuse, as well as measures of relationship stress (Hsiang et al.,
+    There are also notable differences in population size, demographics,       2013). Previous regional and international research suggests that spe­
+health needs, and the availability of programs and services between            cific mental health outcomes vary by season, with certain temperature
+Nunatsiavut communities (Nunatsiavut Government, 2013). Although               thresholds, and duration and intensity of exposure (e.g. Basu et al.,
+there is a collective history for Nunatsiavut Inuit, there are important       2017; Middleton et al., 2020a; OBrien et al., 2014; Thompson et al.,
+differences between communities in terms of the experience and con­            2018). Investigating how mental health risks and outcomes manifest
+sequences of colonization. There is varied history and timing of settle­       across different seasons, genders, and age-groups will be key in
+ment, relationships with missionaries and non-Indigenous governments,          addressing the multidimensional nature of mental health and assessing
+trading relationships, and exposure to traumatic experiences such as           the relevance of the present findings to other places and populations
+forced community relocations and residential schooling (Brice-Bennett,         (Bjo¨rnberg and Hansson, 2013; Durkalec, 2013; McNamara and West­
+2017; Crawford, 2014; Natcher et al., 2012). These different colonial          oby, 2011; Rigby et al., 2011). Additionally, projecting these
+histories have shaped determinants of mental wellness such as the              climate-mental health associations under future climate scenarios is an
+preservation and transmission of culture, language, and economic op­           important next-step to guide policy, programming, and infrastructure
+portunities (Inuit Tapiriit Kanatami, 2014, 2016a; Kral et al., 2011).         decisions that protect population mental health in the context of
+Overall, these place-based differences in the socio-environmental de­          long-term environmental change (Anderson et al., 2019; Ebi et al.,
+terminants of health may predispose certain communities to be more             2018).
+sensitive to or differentially experience meteorological-mental health
+impacts.                                                                           By building upon years of Inuit-led research and employing a
+                                                                               community-driven epidemiological approach (Cunsolo Willox et al,
+    The significant associations between temperature and mental health-        2013a, 2013b; Harper et al., 2015; Smylie et al., 2012), this research
+related clinic visits observed in Nunatsiavut are an added pressure on an      demonstrated how epidemiological methods can respond to Indigenous
+“already stressed society” (Inuit Tapiriit Kanatami, 2016b, p. 28). Inuit      goals and priorities (Harper et al., 2015; Inuit Tapiriit Kanatami,
+and other Indigenous Peoples across the Circumpolar North face mul­            2016b), incorporate more holistic and contextualized understandings of
+tiple, complex risks that threaten mental health including persistent          health (Jaworsky, 2019; Richmond and Ross, 2009), while advancing
+social inequities and intergenerational trauma (Inuit Tapiriit Kanatami,       global understandings of health and climate change (Berry et al., 2018).
+2016a). In the context of overlapping and compounding threats to               Concurrently, it is important to note some limitations of this study
+mental wellness (Inuit Tapiriit Kanatami, 2014), evidence that warm            including the potential exposure misclassification in assuming in­
+temperatures are associated with increased mental health-related clinic        dividuals who visited the community clinics for reasons related to
+visits supports growing concern in the Circumpolar North for mental            mental health were uniformly exposed to community-specific temper­
+wellness in the context of climate change (Cunsolo Willox et al., 2014;        ature data over long lag periods. Furthermore, in the present study there
+Jaakkola et al., 2018). Indeed, climate change’s role as a “stress multi­      were missing temperature data both within and across communities.
+plier” (Ebi, 2020, p. 11), that it is amplifying pre-existing health and       However, given that there were multiple weather stations used in this
+social issues, is a global concern (Kjellstrom and McMichael, 2013).           study, these data were still representative of the range and average
+                                                                               conditions experienced over the study period, and reflects the spatial use
+    Globally, Indigenous Peoples and communities are considered to be          of meteorological data in other climate-health research (Carlsen et al.,
+highly sensitive to climate change impacts on physical and mental              2019; Smith et al., 2014). Additionally, given the exploratory goal of this
+health (Clayton et al., 2017; Smith et al., 2014). However, evidence in        research, we investigated many temperature-related variables at various
+this area often does not tease out place-based differences between             lag periods which may have impacted type one error rates. However,
+communities’ physical environments, cultures, or histories (Middleton          discussing statistical significance in the context of local and cultural
+et al., 2020b). The results of our community-driven epidemiological            significance of weather improved the interpretation of these findings
+study demonstrate that place matters in the context of climate change          and how they may be built upon for future research.
+and mental health. The cumulative evidence from Nunatsiavut high­
+lights a need for place-specific interventions to promote mental wellness          Regarding the use of healthcare data, there are both selection and
+and adapt to the challenges posed by climate change (Cunsolo Willox et         information biases since it only represents people who attend commu­
+al, 2012, 2013a, 2014; Durkalec et al., 2015; Harper et al., 2015;             nity clinics (e.g. gendered patterns in help-seeking behaviour and few
+Sawatzky et al., 2019). This finding aligns with calls for place-based         individuals accounting for higher visit counts), and among those seeking
+approaches to research and policy across the climate-mental health             help, people whose health concerns are ultimately coded as mental
+literature. Place-based approaches will not only be able to identify novel     health-related (Carlsen et al., 2019; Pollock et al., 2016). Notably,
+and evolving mental health challenges such as ecological grief and sol­        research is not the primary purpose of medical record systems, which
+astalgia (Cunsolo and Ellis, 2018; Ellis and Albrecht, 2017), but also         means that there are numerous ways in which selection and information
+identify how research, policy, and programing can move forward in a            bias can occur between data capture and analyses (Chan et al., 2010).
+way that reflects local values and knowledge (Cunsolo et al., 2020;            Despite these challenges, healthcare data provide invaluable insights on
+Tschakert et al., 2017).
+
+                                                                            8
+J. Middleton et al.                                                            Environmental Research 198 (2021) 111166
+
+environmental health relationships that are not possible with other data       interests or personal relationships that could have appeared to influence
+sources (Casey et al., 2016) including robust estimates on how health          the work reported in this paper.
+will be impacted by climate change (Smith et al., 2014). Finally, while
+there was some residual temporal autocorrelation in some of the final          Acknowledgements
+best fit models, this is expected within time series at shorter lags and
+would not have impacted the direction or magnitude of the model as­                Thank you to Labrador-Grenfell Health, clinical, and nursing staff
+sociations (Bhaskaran et al., 2013).                                           that have advised on the healthcare context. A sincere thank you to both
+                                                                               Dr. Katherine Bishop Williams and Kaitlin Patterson who provided sta­
+5. Conclusion                                                                  tistical advice. We would also like to express our deepest thanks to our
+                                                                               many collaborators and community participants from across the
+    This study was the first to assess the association between meteoro­        Nunatsiavut region, whose generosity in sharing their knowledge and
+logical factors and Inuit mental health and Indigenous mental health           stories and commitment to improving wellness amongst their commu­
+more broadly (Middleton et al., 2020b). This study found that exposure         nities have made this work possible. Lastly, thank you for the funding
+to temperature ranges that are critical for land-based activities, such as     contributions provided by the Canadian Institutes of Health Research,
+hunting and fishing, was associated with lower rates of mental                 Polar Knowledge Canada, the Northern Scientific Training Program, and
+health-related visits. Analyses also found that longer periods of warm         the Arthur D. Latornell Graduate Travel Grant.
+temperatures were associated with increased rates of mental
+health-related clinic visits across Nunatsiavut. Importantly,                  References
+community-level modeling found that there are quantitatively signifi­
+cant differences in how these temperature-mental health associations           AMAP, 2015. AMAP Assessment 2015: Human Health in the Arctic. Arctic Monitoring
+manifest across Nunatsiavut, demonstrating the importance of consid­                and Assessment Programme (AMAP) (Oslo, Norway).
+ering the role of place in climate change and health research. These
+results underscore the need to consider localized differences in the           Anderson, D., Ford, J.D., Way, R.G., 2018. The impacts of climate and social changes on
+health impacts of climate change, support place-based approaches to                 cloudberry (bakeapple) picking: a case study from Southeastern Labrador. Hum.
+promoting mental wellness, and point to the need to better understand               Ecol. 46, 849–863. https://doi.org/10.1007/s10745-018-0038-3.
+mental health under projected climate scenarios (Anderson et al., 2019;
+Burke et al., 2018; Carleton, 2017). Ongoing, integrative,                     Anderson, G.B., Barnes, E.A., Bell, M.L., Dominici, F., 2019. The future of climate
+community-driven research approaches will be essential in coordinating              epidemiology: opportunities for advancing health research in the context of climate
+effective mental health and climate change adaptation to reduce phys­               change. Am. J. Epidemiol. 188, 866–872. https://doi.org/10.1093/aje/kwz034.
+ical and emotional burdens to individuals, families, communities, and
+whole populations (Berry et al., 2018).                                        Basu, R., Gavin, L., Pearson, D., Ebisu, K., Malig, B., 2017. Examining the association
+                                                                                    between apparent temperature and mental health-related emergency room visits in
+Funding                                                                             California. Am. J. Epidemiol. 187, 726–735.
+
+    This work was supported by the Canadian Institutes of Health               Berry, H.L., Bowen, K., Kjellstrom, T., 2010. Climate change and mental health: a causal
+Research, Polar Knowledge Canada, the Northern Scientific Training                  pathways framework. Int. J. Publ. Health 55, 123–132. https://doi.org/10.1007/
+Program, and the Arthur D. Latornell Graduate Travel Grant.                         s00038-009-0112-0.
+
+Ethics                                                                         Berry, H.L., Waite, T.D., Dear, K.B.G., Capon, A.G., Murray, V., 2018. The case for
+                                                                                    systems thinking about climate change and mental health. Nat. Clim. Change 8,
+    Research approvals were obtained from the provincial Health                     282–290. https://doi.org/10.1038/s41558-018-0102-4.
+Research Ethics Authority; Labrador Grenfell Health Research Review
+Committee; the Nunatsiavut Government’s Research Advisory Com­                 Bhaskaran, K., Gasparrini, A., Hajat, S., Smeeth, L., Armstrong, B., 2013. Time series
+mittee; the University of Guelph Research Ethics Board; and the Uni­                regression studies in environmental epidemiology. Int. J. Epidemiol. 42, 1187–1195.
+versity of Alberta Research Ethics Board.                                           https://doi.org/10.1093/ije/dyt092.
+
+CRediT author statement                                                        Bjo¨rnberg, K.E., Hansson, S.O., 2013. Gendering local climate adaptation. Local Environ.
+                                                                                    Int. J. Justice Sustain. 18, 217–232. https://doi.org/10.1080/
+    Jacqueline Middleton, Conceptualization, Methodology, Data cura­                13549839.2012.729571.
+tion, Investigation, Formal analysis, Writing – original draft, Investiga­
+tion, Visualization. Ashlee Cunsolo, Conceptualization, Methodology,           Brice-Bennett, C., 2017. Dispossessed: the Eviction of Inuit from Hebron. Labrador.
+Investigation, Resources, Project administration, Funding acquisition,              Imaginaire | Nord, Montreal.
+Validation, Supervision, Writing – reviewing and editing. Nathaniel
+Pollock, Methodology, Validation, Writing – reviewing and editing.             Burke, M., Gonza´lez, F., Baylis, P., Heft-Neal, S., Baysan, C., Basu, S., Hsiang, S., 2018.
+Andria Jones-Bitton, Supervision, Writing – reviewing and editing.                  Higher temperatures increase suicide rates in the United States and Mexico. Nat.
+Michele Wood, Conceptualization, Project administration, Methodol­                  Clim. Change 8, 723–729. https://doi.org/10.1038/s41558-018-0222-x.
+ogy, Investigation, Validation, Writing – reviewing and editing. Inez
+Shiwak, Methodology, Data curation, Validation, Writing – reviewing            Cameron, M., Andersson, N., Mcdowell, I., Ledogar, R.J., 2010. Culturally safe
+and editing. Charlie Flowers, Methodology, Data curation, Validation,               epidemiology: oxymoron or scientific imperative. Pimatisiwin 8, 89–116.
+Writing – reviewing and editing. Sherilee L. Harper, Conceptualization,
+Methodology, Investigation, Resources, Project administration, Funding         Carleton, T.A., 2017. Crop-damaging temperatures increase suicide rates in India. Proc.
+acquisition, Validation, Supervision, Writing – reviewing and editing.              Natl. Acad. Sci. U.S.A. 114, 8746–8751. https://doi.org/10.1073/pnas.1701354114.
+
+Declaration of competing interest                                              Carlsen, H.K., Oudin, A., Steingrimsson, S., Åstro¨m, D.O., 2019. Ambient temperature
+                                                                                    and associations with daily visits to a psychiatric emergency unit in Sweden. Int. J.
+    The authors declare that they have no known competing financial                 Environ. Res. Publ. Health 16, 286. https://doi.org/10.3390/ijerph16020286.
+
+                                                                               Casey, J.A., Schwartz, B.S., Stewart, W.F., Adler, N.E., 2016. Using electronic health
+                                                                                    records for population health research: a review of methods and applications. Annu.
+                                                                                    Rev. Publ. Health 37, 61–81. https://doi.org/10.1146/annurev-publhealth-032315-
+                                                                                    021353.
+
+                                                                               Chan, K.S., Fowles, J.B., Weiner, J.P., 2010. Electronic health records and the reliability
+                                                                                    and validity of quality measures: a review of the literature. Med. Care Res. Rev. 67,
+                                                                                    503–527.
+
+                                                                               Clark, D.G., Ford, J.D., Berrang-Ford, L., Pearce, T., Kowal, S., Gough, W.A., 2016. The
+                                                                                    role of environmental factors in search and rescue incidents in Nunavut. Canada 4,
+                                                                                    4–4. https://doi.org/10.1016/j.puhe.2016.06.003.
+
+                                                                               Clayton, S., Manning, C.M., Krygsman, K., Speiser, M., 2017. Mental Health and Our
+                                                                                    Changing Climate: Impacts, Implications, and Guidance. American Psychological
+                                                                                    Association, and ecoAmerica, Washington, D.C.
+
+                                                                               Crawford, A., 2014. “The trauma experienced by generations past having an effect in
+                                                                                    their descendants”: narrative and historical trauma among Inuit in Nunavut, Canada.
+                                                                                    Transcult. Psychiatr. 51, 339–369. https://doi.org/10.1177/1363461512467161.
+
+                                                                               Cunsolo, A., Ellis, N.R., 2018. Ecological grief as a mental health response to climate
+                                                                                    change-related loss. Nat. Clim. Change 8, 275–281. https://doi.org/10.1038/
+                                                                                    s41558-018-0092-2.
+
+                                                                               Cunsolo, A., Harper, S.L., Minor, K., Hayes, K., Williams, K.G., Howard, C., 2020.
+                                                                                    Ecological grief and anxiety: the start of a healthy response to climate change?
+                                                                                    Lancet 4, e261–e263. https://doi.org/10.1016/S2542-5196(20)30144-3.
+
+                                                                               Cunsolo Willox, A., Harper, S.L., Edge, V.L., Landman, K., Houle, K., Ford, J.D., Rigolet
+                                                                                    Inuit Community Government, 2013a. The land enriches the soul: on climatic and
+                                                                                    environmental change, affect, and emotional health and well-being in Rigolet,
+
+                                                                            9
+J. Middleton et al.                                                                                                                                            Environmental Research 198 (2021) 111166
+
+     Nunatsiavut, Canada. Emot. Sp. Soc. 6, 14–24. https://doi.org/10.1016/j.                     Inuit Tapiriit Kanatami, 2014. Social Determinants of Inuit Health in Canada. Inuit
+     emospa.2011.08.005.                                                                               Tapiriit Kanatami, Ottawa, ON.
+Cunsolo Willox, A., Harper, S.L., Ford, J.D., Edge, V.L., Landman, K., Houle, K., Blake, S.,
+     Wolfrey, C., 2013b. Climate change and mental health: an exploratory case study              Inuit Tapiriit Kanatami, 2016a. National Inuit Suicide Prevention Strategy. Ottawa, ON.
+     from Rigolet, Nunatsiavut, Canada. Climatic Change 121, 255–270. https://doi.org/            Inuit Tapiriit Kanatami, 2016b. Inuit Priorities for Canada’s Climate Strategy: A
+     10.1007/s10584-013-0875-4.
+Cunsolo Willox, A., Harper, S.L., Ford, J.D., Landman, K., Houle, K., Edge, V.L., Rigolet              Canadian Inuit Vision for Our Common Future in Our Homelands. Inuit Tapiriit
+     Inuit Community Government, 2012. “From this place and of this place:” Climate                    Kanatami, Ottawa, ON.
+     change, sense of place, and health in Nunatsiavut, Canada. Soc. Sci. Med. 75,                Jaakkola, J.J.K., Juntunen, S., Na¨kk¨ala¨ja¨rvi, K., 2018. The holistic effects of climate
+     538–547. https://doi.org/10.1016/j.socscimed.2012.03.043.                                         change on the culture, well-being, and health of the Saami, the only Indigenous
+Cunsolo Willox, A., Stephenson, E., Allen, J., Bourque, F., Drossos, A., Elgarøy, S.,                  people in the European Union. Curr. Environ. Heal. Reports 5, 401–417. https://doi.
+     Kral, M.J., Mauro, I., Moses, J., Pearce, T., Petrasek MacDonald, J., Wexler, L., 2014.           org/10.1007/s40572-018-0211-2.
+     Examining relationships between climate change and mental health in the                      Jacobs, J.D., Chan, S., Sutton, E., 2014. Climatology of the forest-tundra ecotone at a
+     Circumpolar North. Reg. Environ. Change 15, 169–182. https://doi.org/10.1007/                     maritime subarctic-alpine site, Mealy Mountains, Labrador. Arctic 67, 28–42.
+     s10113-014-0630-z.                                                                                https://doi.org/10.14430/arctic4358.
+Cusack, L., de Crespigny, C., Athanasos, P., 2011. Heatwaves and their impact on people           Jaworsky, D., 2019. An allied research paradigm for epidemiology research with
+     with alcohol, drug and mental health conditions: a discussion paper on clinical                   Indigenous peoples. Arch. Publ. Health 77. https://doi.org/10.1186/s13690-019-
+     practice considerations. J. Adv. Nurs. 67, 915–922. https://doi.org/10.1111/j.1365-               0353-1.
+     2648.2010.05551.x.                                                                           Kinney, P.L., Schwartz, J., Pascal, M., Petkova, E., Le Tertre, A., Medina, S., Vautard, R.,
+Dowsley, M., Gearheard, S., Johnson, N., Inksetter, J., 2010. Should we turn the tent?                 2015. Winter season mortality: will climate warming bring benefits? Environ. Res.
+     Inuit women and climate change. E´tudes Inuit Stud. 34, 151–165. https://doi.org/                 Lett. 10, 064016 https://doi.org/10.1088/1748-9326/10/6/064016.
+     10.7202/045409ar.                                                                            Kjellstrom, T., McMichael, A.J., 2013. Climate change threats to population health and
+Durkalec, A., 2013. Understanding the Role of Environment for Indigenous Health: A                     well-being: the imperative of protective solutions that will last. Glob. Health Action
+     Case Study of Sea Ice as a Place of Health and Risk in the Inuit Community of Nain,               6, 20816. https://doi.org/10.3402/gha.v6i0.20816.
+     Nunatsiavut. Trent University.                                                               Kral, M.J., Idlout, L., Minore, J.B., Dyck, R.J., Kirmayer, L.J., 2011. Unikkaartuit:
+Durkalec, A., Furgal, C., Skinner, M.W., Sheldon, T., 2015. Climate change influences on               meanings of well-being, unhappiness, health, and community change among Inuit in
+     environment as a determinant of Indigenous health: relationships to place, sea ice,               Nunavut, Canada. Am. J. Community Psychol. 48, 426–438. https://doi.org/
+     and health in an Inuit community. Soc. Sci. Med. 136–137, 17–26. https://doi.org/                 10.1007/s10464-011-9431-4.
+     10.1016/j.socscimed.2015.04.026.                                                             McNamara, K.E., Westoby, R., 2011. Solastalgia and the gendered nature of climate
+Ebi, K.L., 2020. Mechanisms, policies, and tools to promote health equity and effective                change: an example from Erub Island, Torres Strait. EcoHealth 8, 233–236. https://
+     governance of the health risks of climate change. J. Publ. Health Pol. 41, 11–13.                 doi.org/10.1007/s10393-011-0698-6.
+     https://doi.org/10.1057/s41271-019-00212-2.                                                  Meredith, M., Sommerkorn, M., Cassotta, S., Derksen, C., Ekaykin, A., Hollowed, A.,
+Ebi, K.L., Hasegawa, T., Hayes, K., Monaghan, A., Paz, S., Berry, P., 2018. Health risks of            Kofinas, G., Mackintosh, A., Melbourne-Thomas, J., Muelbert, M.M.C., Ottersen, G.,
+     warming of 1.5 ◦C, 2 ◦C, and higher, above pre-industrial temperatures. Environ.                  Pritchard, H., Schuur, E.A.G., 2019. Polar regions. In: Po¨rtner, H.-O., Roberts, D.C.,
+     Res. Lett. 13, 063007 https://doi.org/10.1088/1748-9326/aac4bd.                                   Masson-Delmotte, V., Zhai, P., Tignor, M., Poloczanska, E., Mintenbeck, K.,
+Ellis, N.R., Albrecht, G.A., 2017. Climate change threats to family farmers’ sense of place            Alegría, A., Nicolai, M., Okem, A., Petzold, J., Rama, B., Weyer, N.M. (Eds.), IPCC
+     and mental wellbeing: a case study from the Western Australian Wheatbelt. Soc. Sci.               Special Report on the Ocean and Cryosphere in a Changing Climate, pp. 203–320 (in
+     Med. 175, 161–168. https://doi.org/10.1016/j.socscimed.2017.01.009.                               press).
+Ford, J.D., Beaumier, M., 2010. Feeding the family during times of stress: experience and         Middleton, J., Cunsolo, A., Jones-Bitton, A., Shiwak, I., Wood, M., Pollock, N.,
+     determinants of food insecurity in an Inuit community. Geogr. J. 177, 44–61.                      Flowers, C., Harper, S.L., 2020a. “We’re people of the snow:” Weather, climate
+     https://doi.org/10.1111/j.1475-4959.2010.00374.x.                                                 change, and Inuit mental wellness. Soc. Sci. Med. 262, 113137. https://doi.org/
+Ford, J.D., Clark, D., Pearce, T., Berrang-Ford, L., Copland, L., Dawson, J., New, M.,                 10.1016/j.socscimed.2020.113137.
+     Harper, S.L., 2019. Changing access to ice, land and water in Arctic communities.            Middleton, J., Cunsolo, A., Jones-Bitton, A., Wright, C.J., Harper, S.L., 2020b. Indigenous
+     Nat. Clim. Change 9, 335–339. https://doi.org/10.1038/s41558-019-0435-7.                          mental health in a changing climate: a systematic scoping review of the global
+Fullilove, M.T.T., 2013. “The frayed knot”: what happens to place attachment in the                    literature. Environ. Res. Lett. 15, 053001 https://doi.org/10.1088/1748-9326/
+     context of serial forced displacement? In: Manzo, L., Devine-Wright, P. (Eds.), Place             ab68a9.
+     Attachment: Advances in Theory, Method and Applications. Routledge, Abingdon,                Mudryk, L.R., Derksen, C., Howell, S., Lalibert´e, F., Thackeray, C., Sospedra-Alfonso, R.,
+     England, pp. 141–153. https://doi.org/10.4324/9780203757765-23.                                   Vionnet, V., Kushner, P.J., Brown, R., 2018. Canadian snow and sea ice: historical
+Hanrahan, M., 2008. Tracing social change among the Labrador Inuit and Inuit-M´etis.                   trends and projections. Cryosphere 12, 1157–1176. https://doi.org/10.5194/tc-12-
+     Food Cult. Soc. 11, 315–333. https://doi.org/10.2752/175174408X347883.                            1157-2018.
+Hansen, A., Bi, P., Nitschke, M., Ryan, P., Pisaniello, D., Tucker, G., 2008. The effect of       Natcher, D.C., Felt, L., Procter, A.H., 2012. Settlement, subsistence and change among
+     heat waves on mental health in a temperate Australian city. Environ. Health                       the Labrador Inuit: the Nunatsiavummiut experience. In: Contemporary Studies on
+     Perspect. 116, 1369–1375. https://doi.org/10.1289/ehp.11339.                                      the North, vol. 2. University of Manitoba Press, Winnipeg.
+Harper, S.L., Edge, V.L., Schuster-Wallace, C.J., Ar-Rushdi, M., Ewen, C., 2011.                  Nunatsiavut Government, 2013. Healthy Individuals, Families and Communities,
+     Improving Aboriginal health data capture: evidence from a health registry                         Regional Health Plan 2013-2018. Nunatsiavut Government, Happy Valley-Goose
+     evaluation. Epidemiol. Infect. 139, 1774–1783. https://doi.org/10.1017/                           Bay, NL.
+     S095026881000275X.                                                                           OBrien, L.V., Berry, H.L., Coleman, C., Hanigan, I.C., 2014. Drought as a mental health
+Harper, S.L., Edge, V.L., Cunsolo Willox, A., Rigolet Inuit Community Government, 2012.                exposure. Environ. Res. 131, 181–187. https://doi.org/10.1016/j.
+     “Changing climate, changing health, changing stories” profile: using an EcoHealth                 envres.2014.03.014.
+     approach to explore impacts of climate change on Inuit health. EcoHealth 9, 89–101.          Ostapchuk, J., Harper, S., Cunsolo Willox, A., Edge, V.L., Rigolet Inuit Community
+     https://doi.org/10.1007/s10393-012-0762-x.                                                        Government, 2015. Exploring Elders’ and seniors’ perceptions of how climate
+Harper, S.L., Edge, V.L., Ford, J., Cunsolo Willox, A., Wood, M., , IHACC Research Team,               change is impacting health and well-being in Rigolet, Nunatsiavut ᕿᒥᕐᕈᓂᖅ ᐃᓐᓇᐃᑦ
+     RICG, McEwen, S.A., 2015. Climate-sensitive health priorities in Nunatsiavut,                     ᐊᒻᒪᓗ ᐃᓄᑐᖃᐃᑦ ᐃᓱᒪᔾᔪᓯᖏᓐᓂᒃ ᕆᒍᓚᑦ, ᓄᓇᑦᓯᐊᕗᒻᒥ ᓯᓚᐅᑉ ᐊᓯᔾᔨᐸᓪᓕᐊᓂᖓᓂᒃ
+     Canada. BMC Publ. Health 15, 605. https://doi.org/10.1186/s12889-015-1874-3.                      ᐊᑦᑐᐃᓂᖃᖅᑎᓪᓗᒍ ᐃᓗᓯᕐᒥᒃ ᐊᒻᒪᓗ ᖃᓄᐃᓐᖏᓂᖏᓐᓂᒃ. J. Aborig. Heal. 9, 6–24.
+Hayes, K., Poland, B., 2018. Addressing mental health in a changing climate:                      Petrasek MacDonald, J., Cunsolo Willox, A., Ford, J.D., Shiwak, I., Wood, M., IMHACC
+     incorporating mental health indicators into climate change and health vulnerability               Team, Rigolet Inuit Community Government, 2015. Protective factors for mental
+     and adaptation assessments. Int. J. Environ. Res. Publ. Health 15, 1806. https://doi.             health and well-being in a changing climate: perspectives from Inuit youth in
+     org/10.3390/ijerph15091806.                                                                       Nunatsiavut. Labrador. Soc. Sci. Med. 141, 133–141. https://doi.org/10.1016/j.
+Healey, G., 2015. Exploring Health-Related Indicators of Climate Change in Nunavut.                    socscimed.2015.07.017.
+     Qaujigiartiit Health Research Center, Iqaluit, NU.                                           Petrasek MacDonald, J., Harper, S.L., Cunsolo Willox, A., Edge, V.L., Rigolet Inuit
+Hess, J.J., Malilay, J.N., Parkinson, A.J., 2008. Climate change: the importance of place.             Community Government, 2013. A necessary voice: climate change and lived
+     Am. J. Prev. Med. 35, 468–478. https://doi.org/10.1016/j.amepre.2008.08.024.                      experiences of youth in Rigolet, Nunatsiavut, Canada. Global Environ. Change 23,
+Hiltunen, L., Haukka, J., Ruuhela, R., Suominen, K., Partonen, T., 2014. Local daily                   360–371. https://doi.org/10.1016/j.gloenvcha.2012.07.010.
+     temperatures, thermal seasons, and suicide rates in Finland from 1974 to 2010.               Pollock, N.J., Mulay, S., Valcour, J., Jong, M., 2016. Suicide rates in aboriginal
+     Environ. Health Prev. Med. 19, 286–294. https://doi.org/10.1007/s12199-014-                       communities in labrador, Canada. Am. J. Publ. Health 106, 1309–1315. https://doi.
+     0391-9.                                                                                           org/10.2105/AJPH.2016.303151.
+Hirsch, R., Furgal, C., Hackett, C., Sheldon, T., Bell, T., Angnatok, D., Winters, K.,            Pufall, E.L., Jones, A.Q., Mcewen, S.A., Lyall, C., Peregrine, A.S., Edge, V.L., 2011.
+     Pamak, C., 2016. Going Off, Growing Strong: a program to enhance individual youth                 Perception of the importance of traditional country foods to the physical, mental,
+     and community resilience in the face of change in Nain. Nunatsiavut. E´tudes/Inuit/               and spiritual health of Labrador Inuit. Arctic 64, 242–250.
+     Studies 40, 63–84. https://doi.org/10.7202/1040145ar.                                        Richmond, C.A.M., Ross, N.A., 2009. The determinants of First Nation and Inuit health: a
+Hsiang, S.M., Burke, M., Miguel, E., 2013. Quantifying the influence of climate on human               critical population health approach. Health Place 15, 403–411. https://doi.org/
+     conflict. Science (80-. ) 341, 1235367. https://doi.org/10.1126/science.1235367.                  10.1016/j.healthplace.2008.07.004.
+Huet, C., Ford, J.D., Edge, V.L., Shirley, J., King, N., Harper, S.L., 15 June 2017. Food         Riedlsperger, R., 2014. Vulnerability to Changes in Winter Trails and Travelling: A Case
+     insecurity and food consumption by season in households with children in an Arctic                Study from Nunatisavut. Memorial University of Newfoundland.
+     city: a cross-sectional study. BMC Publ. Health 17. https://doi.org/10.1186/s12889-          Rigby, C.W., Rosen, A., Berry, H.L., Hart, C.R., 2011. If the land’s sick, we’re sick: the
+     017-4393-6, 2017.                                                                                 impact of prolonged drought on the social and emotional well-being of Aboriginal
+                                                                                                       communities in rural New South Wales. Aust. J. Rural Health 19, 249–254. https://
+                                                                                                       doi.org/10.1111/j.1440-1584.2011.01223.x.
+
+                                                                                              10
+J. Middleton et al.                                                                                                                                             Environmental Research 198 (2021) 111166
+
+Roelen, C.A.M., Norder, G., Koopmans, P.C., Van Rhenen, W., Van Der Klink, J.J.L.,                 Trang, P.M., Rocklo¨v, J., Giang, K.B., Kullgren, G., Nilsson, M., 2016. Heatwaves and
+     Bültmann, U., 2012. Employees sick-listed with mental disorders: who returns to                    hospital admissions for mental disorders in Northern Vietnam. PloS One 11,
+     work and when? J. Occup. Rehabil. 22, 409–417. https://doi.org/10.1007/s10926-                     e0155609. https://doi.org/10.1371/journal.pone.0155609.
+     012-9363-3.
+                                                                                                   Tschakert, P., Barnett, J., Ellis, N., Lawrence, C., Tuana, N., New, M., Elrick-Barr, C.,
+Sawatzky, A., Cunsolo, A., Gillis, D., Shiwak, I., Flowers, C., Cook, O., Wood, M., , Rigolet           Pandit, R., Pannell, D., 2017. Climate change and loss, as if people mattered: values,
+     Inuit Community Government, Harper, S., 2017. Profiling the eNuk program: an                       places, and experiences. Wiley Interdiscip. Rev. Clim. Chang. 8, 1–19. https://doi.
+     Inuit-led strategy for monitoring and responding to the impacts of environmental                   org/10.1002/wcc.476.
+     change on health and wellbeing in Rigolet. Nunatsiavut. North. Public Aff. 18–22.
+                                                                                                   Tschakert, P., Ellis, N.R., Anderson, C., Kelly, A., Obeng, J., 2019. One thousand ways to
+Sawatzky, A., Cunsolo, A., Harper, S.L., Shiwak, I., Wood, M., IMHACC Team, 2019. “We                   experience loss: a systematic analysis of climate-related intangible harm from
+     have our own way:” Exploring pathways for wellbeing among Inuit in Nunatsiavut,                    around the world. Global Environ. Change 55, 58–72. https://doi.org/10.1016/j.
+     Labrador, Canada. In: Fleming, C., Manning, M. (Eds.), Handbook of Indigenous                      gloenvcha.2018.11.006.
+     Wellbeing. Routledge, United Kingdom.
+                                                                                                   Wang, X., Lavigne, E., Ouellette-Kuntz, H., Chen, B.E., 2014. Acute impacts of extreme
+Sistili, B., Metatawabin, M., Iannucci, G., Tsuji, L.J.S., 2006. An Aboriginal perspective              temperature exposure on emergency room admissions related to mental and
+     on the remediation of Mid-Canada Radar Line sites in the subarctic: a partnership                  behavior disorders in Toronto, Canada. J. Affect. Disord. 155, 154–161. https://doi.
+     evaluation. Arctic 59, 142–154. https://doi.org/10.14430/arctic337.                                org/10.1016/j.jad.2013.10.042.
+
+Slaunwhite, A.K., Ronis, S.T., Peters, P.A., Miller, D., 2019. Seasonal variations in              Watts, N., Amann, M., Arnell, N., Ayeb-Karlsson, S., Belesova, K., Boykoff, M., Byass, P.,
+     psychiatric admissions to hospital. Can. Psychol. Can. 60, 155–164.                                Cai, W., Campbell-Lendrum, D., Capstick, S., Chambers, J., Dalin, C., Daly, M.,
+                                                                                                        Dasandi, N., Davies, M., Drummond, P., Dubrow, R., Ebi, K.L., Eckelman, M.,
+Smith, K.R., Woodward, A., Campbell-Lendrum, D., Chadee, D.D., Honda, Y., Liu, Q.,                      Ekins, P., Escobar, L.E., Fernandez Montoya, L., Georgeson, L., Graham, H.,
+     Olwoch, J.M., Revich, B., Sauerborn, R., 2014. Human health: impacts, adaptation,                  Haggar, P., Hamilton, I., Hartinger, S., Hess, J., Kelman, I., Kiesewetter, G.,
+     and co-benefits. In: Field, C.B., Barros, V.R., Dokken, D.J., Mach, K.J.,                          Kjellstrom, T., Kniveton, D., Lemke, B., Liu, Y., Lott, M., Lowe, R., Odhiambo
+     Mastrandrea, M.D., Bilir, T.E., Chatterjee, M., Ebi, K.L., Estrada, Y.O., Genova, R.C.,            Sewe, M., Martinez-Urtaza, J., Maslin, M., McAllister, L., McGushin, A., Jankin
+     Girma, B., Kissel, E.S., Levy, A.N., MacCracken, S., Mastrandrea, P.R., White, L.L.                Mikhaylov, S., Milner, J., Moradi-Lakeh, M., Morrissey, K., Murray, K., Munzert, S.,
+     (Eds.), Climate Change 2014: Impacts, Adaptation, and Vulnerability. Part A: Global                Nilsson, M., Neville, T., Oreszczyn, T., Owfi, F., Pearman, O., Pencheon, D.,
+     and Sectoral Aspects. Contribution of Working Group II to the Fifth Assessment                     Phung, D., Pye, S., Quinn, R., Rabbaniha, M., Robinson, E., Rocklo¨v, J., Semenza, J.
+     Report of the Intergovernmental Panel of Climate Change. Cambridge University                      C., Sherman, J., Shumake-Guillemot, J., Tabatabaei, M., Taylor, J., Trinanes, J.,
+     Press, Cambridge, United Kingdom and New York, NY, USA, pp. 709–754.                               Wilkinson, P., Costello, A., Gong, P., Montgomery, H., 2019. The 2019 report of the
+                                                                                                        Lancet Countdown on health and climate change: ensuring that the health of a child
+Smylie, J., Lofters, A., Firestone, M., O’Campo, P., 2012. Population-based data and                    born today is not defined by a changing climate. Lancet 394, 1836–1878. https://
+     community empowerment. In: O’Campo, P., Dunn, J.R. (Eds.), Rethinking Social                       doi.org/10.1016/S0140-6736(19)32596-6.
+     Epidemiology: towards a Science of Change. Springer Netherlands, Dordrecht,
+     pp. 67–92. https://doi.org/10.1007/978-94-007-2138-8_4.                                       Way, R.G., Viau, A.E., 2015. Natural and forced air temperature variability in the
+                                                                                                        Labrador region of Canada during the past century. Theor. Appl. Climatol. 121,
+Snowshoe, A., Crooks, C.V., Tremblay, P.F., Hinson, R.E., 2017. Cultural connectedness                  413–424. https://doi.org/10.1007/s00704-014-1248-2.
+     and its relation to mental wellness for First Nations Youth. J. Prim. Prev. 38, 67–86.
+     https://doi.org/10.1007/s10935-016-0454-3.                                                    Whiteford, H.A., Degenhardt, L., Rehm, J., Baxter, A.J., Ferrari, A.J., Erskine, H.E.,
+                                                                                                        Charlson, F.J., Norman, R.E., Flaxman, A.D., Johns, N., Burstein, R., Murray, C.J.L.,
+Statistics Canada, 2013. Nunatsiavut, Inuit Region, Newfoundland and Labrador.                          Vos, T., 2013. Global burden of disease attributable to mental and substance use
+     National Household Survey (NHS) Aboriginal Population Profile, 2011 Census.                        disorders: findings from the Global Burden of Disease Study 2010. Lancet 382,
+     Statistics Canada. http://www12.statcan.gc.ca/nhs-enm/2011/dp-pd/aprof/index.                      1575–1586.
+     cfm?Lang=E.
+                                                                                                   Xue, T., Zhu, T., Geng, G., Zhang, Q., 2019. Association between pregnancy loss and
+Statistics Canada, 2017. Division No. 11, CDR [Census Division], Newfoundland and                       ambient PM2.5 using survey data in Africa: a longitudinal case-control study,
+     Labrador and Newfoundland and Labrador. Census Profile, 2016 Census. Statistics                    1998–2016. Lancet Planet Heal 3, e219–225. https://doi.org/10.1016/S2542-5196
+     Canada, 2016 Census. https://www12.statcan.gc.ca/census-recensement/2016/d                         (19)30047-6.
+     p-pd/prof/index.cfm?Lang=E.
+                                                                                                   Ye, X., Wolff, R., Yu, W., Vaneckova, P., Pan, X., Tong, S., 2012. Ambient temperature
+Thompson, R., Hornigold, R., Page, L., Waite, T., 2018. Associations between high                       and morbidity: a review of epidemiological evidence. Environ. Health Perspect. 120,
+     ambient temperatures and heat waves with mental health outcomes: a systematic                      19–28. https://doi.org/10.1289/ehp.1003198.
+     review. Publ. Health 161, 171–191. https://doi.org/10.1016/j.puhe.2018.06.008.
+
+                                                                                               11

@@ -1,0 +1,9 @@
+# Notes: vin-001 (Brahmali, Bhikkhunī Pātimokkha and start of Bhikkhunī Vibhaṅga), haiku-schema
+
+**Coverage.** I read the whole chunk (1076 lines). I picked 60 records; a script confirmed every quote appears exactly in its segment and is at most 40 words. Most rules govern nuns, so the people tags centre on nuns. Trainees, novices, the sick, the enslaved and householders appear as the people the rules act on. Lay women speak in their own right only as passers-by in the origin story.
+
+**Where the translator's voice shows.** "Cookies or crackers" (pm:188.1) is a modern snack register for a food item; I could not check the Pali from here. "Venerables" and "The Sakyan daughters" keep a formal address. The "Are you pure in this?" formula reads as ritual rather than interrogation. Lines with inline `<i lang='pi'>` markup (np1 2.1.9 to 2.1.19) were not quoted.
+
+**Where the schema was clumsy.** `speaker` is hard for recitation texts, where the reciting nun, the Buddha and the narrator share one frame. `woman_voice` is ambiguous for standard formulas, so I used it only for a nun's own quoted words. There is no tag for a person urged towards death, an unborn child, an implied infant, or a trainee or novice nun; I used `other:` and said so in `doesnt_fit`. `precondition` reads "none noticed" for many rules, which may be a genre effect. `layers` flattens multi-layer passages.
+
+**Most surprising.** The text measures women's private bodies and lives in units: two finger joints of intimate washing, twenty nuns for rehabilitation, age twelve or twenty for ordination, two years of following a senior. How often a woman's body or dependence becomes a recited measure is the striking part. Ordinary household life also keeps surfacing as the offence: spinning, serving a householder, receiving massage, giving food to a wanderer. The rules never say what those women would otherwise be doing, so the chunk shows the boundary without the life it encloses.

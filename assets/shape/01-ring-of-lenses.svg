@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="t d">
+<title id="t">A ring of lenses around something no one sees whole</title>
+<desc id="d">Six lenses sit in a ring around a shape in the middle. Each lens lights a different part of it, in its own tint. Where beams overlap, that part is seen better. One part of the shape, upper left, is lit by no lens at all.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15263f"/><stop offset="1" stop-color="#0a1322"/></linearGradient>
+<clipPath id="blob"><path d="M587.7,317.1 Q592.0,335.0 588.2,353.0 Q584.3,371.0 575.3,386.5 Q566.2,402.1 555.1,415.5 Q543.9,428.9 530.4,439.9 Q516.9,450.9 500.7,457.2 Q484.4,463.5 467.2,464.7 Q450.0,466.0 432.8,464.6 Q415.7,463.2 398.2,459.1 Q380.7,455.1 364.9,445.5 Q349.0,436.0 339.1,420.4 Q329.2,404.8 325.9,386.9 Q322.6,369.1 322.3,352.1 Q322.0,335.0 322.8,318.1 Q323.5,301.1 328.0,284.1 Q332.4,267.1 342.7,252.5 Q353.0,238.0 367.4,227.5 Q381.9,217.0 398.2,209.8 Q414.5,202.7 432.3,199.3 Q450.0,196.0 467.8,199.2 Q485.5,202.4 500.6,211.8 Q515.7,221.3 527.8,233.1 Q540.0,245.0 551.5,257.4 Q563.0,269.8 573.2,284.5 Q583.4,299.2 587.7,317.1 Z"/></clipPath>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#dbe5f1}
+.cap{font-size:11px;letter-spacing:2.2px;fill:#8fa3b8}
+.nm{font-size:13px}
+.co{font-size:14px;fill:#f1f5fa}
+.cs{font-size:12.5px;fill:#9fb2c7}
+.ln{stroke:#c4d2e3;stroke-width:1.2;fill:none;stroke-opacity:.75}
+</style><radialGradient id="g0" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5fd3c4" stop-opacity=".85"/><stop offset=".6" stop-color="#5fd3c4" stop-opacity=".35"/><stop offset="1" stop-color="#5fd3c4" stop-opacity="0"/></radialGradient><radialGradient id="g1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2c46b" stop-opacity=".85"/><stop offset=".6" stop-color="#f2c46b" stop-opacity=".35"/><stop offset="1" stop-color="#f2c46b" stop-opacity="0"/></radialGradient><radialGradient id="g2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9b8cf0" stop-opacity=".85"/><stop offset=".6" stop-color="#9b8cf0" stop-opacity=".35"/><stop offset="1" stop-color="#9b8cf0" stop-opacity="0"/></radialGradient><radialGradient id="g3" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f08a7e" stop-opacity=".85"/><stop offset=".6" stop-color="#f08a7e" stop-opacity=".35"/><stop offset="1" stop-color="#f08a7e" stop-opacity="0"/></radialGradient><radialGradient id="g4" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7db8f5" stop-opacity=".85"/><stop offset=".6" stop-color="#7db8f5" stop-opacity=".35"/><stop offset="1" stop-color="#7db8f5" stop-opacity="0"/></radialGradient><radialGradient id="g5" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a6d98a" stop-opacity=".85"/><stop offset=".6" stop-color="#a6d98a" stop-opacity=".35"/><stop offset="1" stop-color="#a6d98a" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="640" rx="18" fill="url(#bg)"/>
+<path d="M587.7,317.1 Q592.0,335.0 588.2,353.0 Q584.3,371.0 575.3,386.5 Q566.2,402.1 555.1,415.5 Q543.9,428.9 530.4,439.9 Q516.9,450.9 500.7,457.2 Q484.4,463.5 467.2,464.7 Q450.0,466.0 432.8,464.6 Q415.7,463.2 398.2,459.1 Q380.7,455.1 364.9,445.5 Q349.0,436.0 339.1,420.4 Q329.2,404.8 325.9,386.9 Q322.6,369.1 322.3,352.1 Q322.0,335.0 322.8,318.1 Q323.5,301.1 328.0,284.1 Q332.4,267.1 342.7,252.5 Q353.0,238.0 367.4,227.5 Q381.9,217.0 398.2,209.8 Q414.5,202.7 432.3,199.3 Q450.0,196.0 467.8,199.2 Q485.5,202.4 500.6,211.8 Q515.7,221.3 527.8,233.1 Q540.0,245.0 551.5,257.4 Q563.0,269.8 573.2,284.5 Q583.4,299.2 587.7,317.1 Z" fill="#10192a" stroke="#c4d2e3" stroke-opacity=".7" stroke-width="1.8"/>
+
+<path d="M450.0,114.0 L450.0,200.0" stroke="#5fd3c4" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polygon points="450.0,114.0 480.0,251.3 420.0,251.3" fill="#5fd3c4" fill-opacity=".10"/>
+<path d="M619.3,192.9 L553.4,248.2" stroke="#f2c46b" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polygon points="619.3,192.9 533.4,304.2 494.8,258.2" fill="#f2c46b" fill-opacity=".10"/>
+<path d="M667.6,373.4 L582.9,358.4" stroke="#9b8cf0" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polygon points="667.6,373.4 527.2,379.1 537.6,320.0" fill="#9b8cf0" fill-opacity=".10"/>
+<path d="M560.5,526.4 L517.5,451.9" stroke="#f08a7e" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polygon points="560.5,526.4 465.9,422.5 517.8,392.5" fill="#f08a7e" fill-opacity=".10"/>
+<path d="M374.4,542.7 L403.8,461.9" stroke="#7db8f5" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polygon points="374.4,542.7 393.2,403.4 449.6,423.9" fill="#7db8f5" fill-opacity=".10"/>
+<path d="M242.3,410.6 L323.1,381.2" stroke="#a6d98a" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polygon points="242.3,410.6 361.1,335.4 381.6,391.8" fill="#a6d98a" fill-opacity=".10"/>
+<g clip-path="url(#blob)"><circle cx="450.0" cy="251.3" r="66" fill="url(#g0)"/><circle cx="514.1" cy="281.2" r="66" fill="url(#g1)"/><circle cx="532.4" cy="349.5" r="66" fill="url(#g2)"/><circle cx="491.9" cy="407.5" r="66" fill="url(#g3)"/><circle cx="421.4" cy="413.7" r="66" fill="url(#g4)"/><circle cx="371.3" cy="363.6" r="66" fill="url(#g5)"/></g>
+<g transform="translate(450.0,100.0) rotate(-90)"><path d="M0,-40 Q15,0 0,40 Q-15,0 0,-40 Z" fill="#5fd3c4" fill-opacity=".22" stroke="#5fd3c4" stroke-width="2.4"/></g>
+<g transform="translate(630.0,183.9) rotate(-40)"><path d="M0,-40 Q15,0 0,40 Q-15,0 0,-40 Z" fill="#f2c46b" fill-opacity=".22" stroke="#f2c46b" stroke-width="2.4"/></g>
+<g transform="translate(681.4,375.8) rotate(10)"><path d="M0,-40 Q15,0 0,40 Q-15,0 0,-40 Z" fill="#9b8cf0" fill-opacity=".22" stroke="#9b8cf0" stroke-width="2.4"/></g>
+<g transform="translate(567.5,538.5) rotate(60)"><path d="M0,-40 Q15,0 0,40 Q-15,0 0,-40 Z" fill="#f08a7e" fill-opacity=".22" stroke="#f08a7e" stroke-width="2.4"/></g>
+<g transform="translate(369.6,555.8) rotate(110)"><path d="M0,-40 Q15,0 0,40 Q-15,0 0,-40 Z" fill="#7db8f5" fill-opacity=".22" stroke="#7db8f5" stroke-width="2.4"/></g>
+<g transform="translate(229.2,415.4) rotate(160)"><path d="M0,-40 Q15,0 0,40 Q-15,0 0,-40 Z" fill="#a6d98a" fill-opacity=".22" stroke="#a6d98a" stroke-width="2.4"/></g>
+<text class="nm" x="450" y="52" text-anchor="middle">therapy science</text>
+<text class="nm" x="656" y="155" text-anchor="start">Buddhist thought</text>
+<text class="nm" x="719" y="389" text-anchor="start">economics</text>
+<text class="nm" x="580" y="579" text-anchor="start">women's and</text><text class="nm" x="580" y="596" text-anchor="start">children's voices</text>
+<text class="nm" x="366" y="609" text-anchor="end">neuroscience</text>
+<text class="nm" x="194" y="437" text-anchor="end">songs and stories</text>
+<path class="ln" d="M245,145 L383.64868441259165,288.54030865556524"/><circle cx="383.64868441259165" cy="288.54030865556524" r="3" fill="#c4d2e3"/><text class="co" x="40" y="150" text-anchor="start">no lens we have reaches here</text>
+<path class="ln" d="M700,501 L459.4128202167471,442.5890273939085"/><circle cx="459.4128202167471" cy="442.5890273939085" r="3" fill="#c4d2e3"/><text class="co" x="860" y="505" text-anchor="end">each lens lights its own side,</text><text class="cs" x="860" y="523" text-anchor="end">in its own colour</text>
+<path class="ln" d="M700,258 L551.7119895082388,307.74635455070455"/><circle cx="551.7119895082388" cy="307.74635455070455" r="3" fill="#c4d2e3"/><text class="co" x="860" y="262" text-anchor="end">where lenses overlap,</text><text class="cs" x="860" y="280" text-anchor="end">they can check each other</text>
+<text class="co" x="450" y="504" text-anchor="middle" style="font-style:italic;font-family:Georgia,serif;fill:#c4d2e3">what is actually there</text>
+</svg>

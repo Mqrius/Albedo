@@ -1,0 +1,11 @@
+# Footer: 005-drew-refugee-1856-p2
+
+**Skimmed or not told.** I read the whole chunk (lines 1 to 2246, from the end of George Johnson's narrative through Charles Peyton Lucas). OCR noise is heavy: "1" for "I", stray hyphens at line ends, and garbled names ("S G", "M W"). Where a quote needed a hyphen join, I cut it short rather than guess.
+
+**Where the editor's voice shapes the wording.** Drew's frame is visible in the Toronto preface ("Their evidence is as reliable as any which can be obtained"; "Those who have succeeded... may fairly be expected to give a very dark picture"), in the bracketed notes on Lindsey's wealth and on Atkinson's tears, and in the footnote to Johnson. Drew tidied dialect and punctuation, so the narrators' syntax is mostly standard, but the frame's claims about reliability and about the purpose of the book are his. I recorded the frame's sentences as separate records from the speakers' words, as the addendum asks.
+
+**Schema friction.** `agency` takes one value for a whole passage, which fails when a passage has both an owner and an enslaved speaker. `layers` values are tight, so the precondition words (food, rest, schooling, a birth record) had to go into `precondition`. Several passages are adult narrators recalling childhood; I tagged the child and flagged it in `doesnt_fit`. `consent` is "none noticed" in most records, which is itself a finding for these narratives.
+
+**Counts.** 60 records; all quotes pass the checker after repair (11 fixed on the first run, mostly double spacing and hyphen breaks).
+
+**Most surprising, in plain sentences.** Several of the most striking passages are choices made by the enslaved speakers against the owner's plan. Henry Banks runs deliberately into a worse sale because he would rather be sold away than stay with the man who owns him. Patrick Snead asks his master to sell him because he will not do the work. David West reports that when the enslaved were asked if they wanted freedom, they said no, because a yes could get them sold to other heirs. The chunk also contains a direct claim that ignorance, not fear, keeps people enslaved (Snead), which is at odds with the fear-based accounts elsewhere in the same book.

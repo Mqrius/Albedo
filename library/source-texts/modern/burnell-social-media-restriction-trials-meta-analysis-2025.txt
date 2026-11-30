@@ -1,0 +1,1024 @@
+SOURCE: burnell-social-media-restriction-trials-meta-analysis-2025
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+                                                                                   SSM - Mental Health 7 (2025) 100459
+
+                                                                        Contents lists available at ScienceDirect
+
+                                          SSM - Mental Health
+
+                                                   journal homepage: www.journals.elsevier.com/ssm-mental-health
+
+Review
+
+The effects of social media restriction: Meta-analytic evidence from
+randomized controlled trials
+
+Kaitlyn Burnell a,e,* , Diana J. Meter b, Fernanda C. Andrade c, Ashley N. Slocum a,
+Madeleine J. George d
+
+a University of North Carolina at Chapel Hill, Chapel Hill, NC, USA
+b Utah State University, Logan, UT, USA
+c Duke University, Durham, NC, USA
+d RTI International, Durham, NC, USA
+e The Winston Center on Technology and Brain Development, Chapel Hill, NC, USA
+
+ARTICLE INFO                  ABSTRACT
+
+Handling Editor: Dr A C Tsai  Calls to limit social media use permeate public discourse, with the fundamental assumption that limiting social
+                              media use will improve subjective well-being. This meta-analysis quantifies whether social media restriction
+Keywords:                     affects subjective well-being. Included studies were those that were randomized controlled trials, instructed
+Social media                  participants to limit or entirely abstain from social media use for a discrete period, and had at least one subjective
+Meta-analysis                 well-being outcome. Thirty-two articles fit our criteria and were included in analyses (5544 individuals; 91 effect
+Subjective well-being         sizes). All studies included college student or adult samples (Mage = 23.38) and samples skewed female (70 %).
+Mental health                 Random effects models revealed that restricting social media use significantly improved subjective well-being (ḡ
+Digital technology            = 0.17, 95 % CI [0.08, 0.27]). Effects were observed across both positive subjective well-being indicators (ḡ =
+                              0.17, 95 % CI [0.04, 0.29]) and negative subjective well-being indicators (ḡ = 0.18, 95 % CI [0.08, 0.27]). There
+                              was some variability in estimates based on individual indicators (e.g., life satisfaction, depressive symptoms).
+                              Moderation by study characteristics (age, gender, length of intervention, type of intervention) was not consistent.
+                              Although significant, the pooled estimates were small in magnitude, suggesting only weak support for the
+                              effectiveness of restricting social media use. Implications are discussed in the context of theoretical mechanisms
+                              in which negative (and positive) social media effects are expected to emerge. Future studies should focus on these
+                              mechanisms, rather than broadly restricting time spent using social media.
+
+1. Introduction                                                               restriction may promote (or be detrimental to) subjective well-being is
+                                                                              inconclusive (Plackett et al., 2023; Radtke et al., 2022). The aim of this
+    Public narratives regarding social media effects are typically nega­      meta-analysis was to quantify the extent to which social media restric­
+tive (Haidt, 2024). Accordingly, digital detoxes, in which time spent on      tion, defined as limiting or abstaining from social media use, influences
+social media is restricted, are often voiced as solutions to these perceived  subjective well-being. In addition to overall subjective well-being, we
+negative effects (Radtke et al., 2022). To date, studies examining how        examined if these effects varied based on positive (e.g., life satisfaction)
+social media use relates to well-being are mixed. Whereas                     and negative (e.g., depressive symptoms) well-being indicators. We also
+cross-sectional studies often find a small yet significant negative link      consider a range of study moderators: gender, age, type of intervention
+(Cunningham et al., 2021), longitudinal research finds little support for     (limited use versus full abstinence), and length of intervention.
+robust linkages between social media use and poorer well-being (Coyne
+et al., 2020; Steinsbekk et al., 2023). Experimental work that more           1.1. Social media and well-being
+directly attests to cause-and-effect relations between social media use
+and well-being have similarly yielded mixed results (Ferguson, 2024).             Restricting social media use may promote well-being through several
+                                                                              mechanisms. First, the displacement hypothesis suggests that social
+    Despite the popularity of digital detoxes, existing research on how
+
+  * Corresponding author. 235 E Cameron Ave, Chapel Hill, NC, 27514, USA.
+     E-mail address: burnellk@unc.edu (K. Burnell).
+
+https://doi.org/10.1016/j.ssmmh.2025.100459
+Received 14 November 2024; Received in revised form 31 March 2025; Accepted 4 May 2025
+Available online 6 May 2025
+2666-5603/© 2025 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+K. Burnell et al.                                                                                                                                      SSM - Mental Health 7 (2025) 100459
+
+technologies can displace face-to-face interactions (Kraut et al., 1998),         1.2. Possible moderators of the effects of social media restriction
+which are critical for health and well-being (Umberson et al., 2010). For
+example, in-person socializing has declined in recent years among ad­                 Sample characteristics and study methods may help explain some of
+olescents (Borodovsky et al., 2021), who report particularly high levels          these mixed findings. In this research, we considered the moderating
+of social media engagement (Faverio and Sidoti, 2024). However, the               role of several characteristics. First, we examined sample age. Social
+evidence suggesting that social media use is displacing rich, face-to-face        media may be particularly relevant for younger individuals due to
+interactions is mixed (Hall and Liu, 2022; Vanden Abeele et al., 2024).           developmentally normative social transitions and challenges (Benvenuti
+Digital communication with friends and peers predicts social closeness            et al., 2023), although meta-analytic evidence examining how age may
+and connectedness above and beyond face-to-face interactions (e.g.,               moderate links between social media use and well-being is typically null
+Garrett et al., 2023), iindicating possible social benefits however, these        (Cunningham et al., 2021; Marciano et al., 2024b; Saiphoo et al., 2020).
+associations can vary dramatically person-to-person (Pouwels et al.,              Second, we explored sample gender distribution. Social media use may
+2021a, 2021b). Collectively, it is plausible that restricting social media        be more consequential for girls and women compared to boys and men
+may hurt or help subjective well-being due to its effects on social               (Twenge et al., 2022). Again, however, there is no consistent
+relationships.                                                                    meta-analytic evidence that gender moderates associations between
+                                                                                  social media use and well-being (Cunningham et al., 2021; Marciano
+    Similarly, social media use may displace aspects of physical health           et al., 2024b; Saiphoo et al., 2020). Nonetheless, because associations
+that are crucial for well-being, including sleep (Bauducco et al., 2024)          have been inconsistent, we consider age and gender as moderators.
+and physical activity (Brailovskaia et al., 2020). Reviews indicate that
+social media use is associated with poorer sleep health (e.g., Brautsch               Third, we considered whether a study instructed participants to
+et al., 2023), including meta-analytic evidence indicating a small, sig­          restrict their social media use, or to fully abstain from use. Some studies
+nificant longitudinal association with poorer sleep (Pagano et al., 2023).        suggest that a moderate amount of digital device use is optimal for
+Moreover, experimental research indicates that abstaining from smart­             subjective well-being (Przybylski and Weinstein, 2017), and
+phone use (a common conduit for social media access; Brailovskaia                 within-subjects research indicates that restricting social media use is
+et al., 2023c) and social media use (Brailovskaia et al., 2020) increases         associated with declines in reports of social connection (Mitev et al.,
+physical activity. Thus, restricting social media use may free time that          2021a; Sheldon et al., 2011). Studies in which participants can have
+can be used to improve physical health and therefore subjective                   some social media access to fulfill social needs, in comparison to full
+well-being.                                                                       abstinence, may show the strongest effects on subjective well-being (e.
+                                                                                  g., Hunt et al., 2018). Digital device access may also alleviate new forms
+    Another possibility is that because the content that social media             of stress. For example, social media checking may be facilitated by the
+users post tends to skew positive, browsing this content evokes upward            fear of missing out (FoMO), which is the perception that others are
+social comparisons in which people perceive that others are better off            having rewarding experiences from which one is absent (Hall et al.,
+than oneself (Verduyn et al., 2022). Making social comparisons on social          2021a). Being able to maintain some connection to view others’ social
+media is associated with poorer well-being (Yoon et al., 2019), and               experiences may alleviate feelings of FoMO. Indeed, one school-based
+experimental work demonstrates that browsing social media content                 restriction study found that students who were unable to access their
+increases the engagement in upward social comparisons, which in turn              mobile device during school reported increased anxiety (Gajdics and
+lowers self-evaluations (Midgley et al., 2021). Because the content on            Jagodics, 2022).
+social media is often highly appearance-oriented and depicts idealized
+beauty standards, browsing this content may evoke appearance com­                     Fourth, we explored intervention length. Qualitative evidence sug­
+parisons that are particularly negative for body image (e.g., Engeln              gests that abstaining from digital device usage requires an adjustment
+et al., 2020; Seekis and Lawrence, 2023), which in turn has cascading             period (Agadullina et al., 2020) in which individuals grow accustomed
+consequences for mental health (Choukas-Bradley et al., 2022). Indeed,            to not automatically reaching for their devices, especially during periods
+effects tend to be stronger for those with a greater tendency to make             of negative affect (e.g., boredom; Gomes et al., 2021). After this period,
+appearance comparisons (e.g., Brown and Tiggemann, 2020; Sumter                   positive effects have been reported (Agadullina et al., 2020; Gomes
+et al., 2022). Together, this suggests that restricting social media use          et al., 2021). There may be differential effects on subjective well-being
+may improve subjective well-being by reducing exposure to negative                depending on the length of the social media restriction period, as in­
+social comparison stimuli.                                                        dividuals may need time to adjust their habits and behaviors with the
+                                                                                  removal of a high frequency activity. Because of this adjustment period,
+    Restricting social media use may also reduce exposure to content that         it is plausible that longer intervention periods may incur more positive
+directly affects well-being. This includes a variety of content, such as          effects (Folk and Dunn, 2024).
+exposure to non-suicidal self-injurious content (Nesi et al., 2021),
+pro-disordered eating content (Griffiths et al., 2024), or victimizing (i.e.,         Subjective well-being is multidimensional, representing both nega­
+cyberbullying victimization), hateful or discriminatory content (Copp             tive (i.e., ill-being) and positive indices (Diener et al., 2017). These di­
+et al., 2021; Fisher et al., 2024). Moreover, well-being both influences          mensions are not simply opposites: high ratings on negative indices do
+and is influenced by online content, in that those who report more                not mean low ratings on positive indices. As such, emerging media ef­
+negative mood seek more negative content online, which in turn further            fects reviews have begun to parse associations based on the type of
+predicts negative mood (Kelly and Sharot, 2024). Restricting social               well-being indicator assessed, with distinctions made between in­
+media use would thereby result in reduced access to this negative                 dicators of ill-being versus indicators of well-being (Meier and Reinecke,
+content.                                                                          2021; Valkenburg et al., 2022). Indeed, digital interventions may
+                                                                                  differentially affect well-being depending on the outcome of focus, with
+    Although the association between social media use and well-being is           past meta-analytic work finding that although general social media use
+often assumed to be negative, the effects of restricting social media use         is linked with greater negative indicators of subjective well-being
+are mixed. Participants report both positive and negative effects from            (Cunningham et al., 2021), associations with positive well-being are
+temporarily quitting social media (Brown and Kuss, 2020; Pennington,              closer to zero (Marciano et al., 2024b). With the goal of exploring if
+2021). Within-subjects research, which examines effects of social media           social media restriction effects are isolated to specific metrics of
+restriction by comparing participants to themselves pre- and                      well-being, we consider the effects on the following indicators: a) an
+post-intervention, has also found mixed effects. Social media restriction         overall index of subjective well-being, b) aggregated positive indicators,
+has been found to reduce feelings of social connection (Mitev et al.,             c) aggregated negative indicators, and d) individual indicators. We
+2021; Sheldon et al., 2011), increase well-being (Brown and Kuss, 2020;           consider indicators that are both centrally relevant to subjective
+Hinsch and Sheldon, 2013), and have no effects on well-being                      well-being (i.e., life satisfaction, positive affect, negative affect,
+(Przybylski et al., 2021; Stieger and Lewetz, 2018).
+
+                                                                               2
+K. Burnell et al.                                                                                                 SSM - Mental Health 7 (2025) 100459
+
+happiness), as well as mental health components that are closely linked          2. Method
+to these classic subjective well-being facets (e.g., depressive symptoms,        2.1. Literature Search strategy
+anxiety symptoms; Diener et al., 2017).
+
+1.3. Conclusions from similar reviews                                                An initial search in March 2023 was conducted by three trained
+                                                                                 research assistants using the following terms: (quit or detox or vacation
+    This study aims to extend several recent reviews that have been              or abstain or abstinence or break or timeout or pause or fast or unplug or
+conducted to evaluate the effects of social media restriction in­                restraint or holiday or cleanse) AND (social media or social network*
+terventions. Radtke and colleagues (2022) conducted a systematic re­             site or Facebook or Instagram or Twitter or Snapchat or TikTok). The
+view of digital detox interventions, in which electronic device use was          search was limited to articles published in 2004 and later, to coincide
+limited for a discrete period. This review suggested vast heterogeneity in       with the introduction of Facebook, the most widely used social media
+digital detox intervention studies, and that effects on subjective               platform to date (Gottfried, 2024). The same search terms were applied
+well-being (amongst other outcomes) varied (Radtke et al., 2022).                across databases. This search yielded 2503 records, with 2475 records
+Although promising, this study did not pool estimates across studies,            remaining after duplicates were removed (Fig. 1). Titles and abstracts
+leaving the need to quantify social media restriction effects, and               were scanned for relevance. This process was complemented with
+included a broad range of studies that investigated factors outside of           backward searches of reference lists of eligible studies and scans of the
+social media use. Given that social media use is often targeted as a single      reference lists of relevant reviews (Herriman et al., 2024; Plackett et al.,
+cause of poorer well-being, separate from other digital media activities         2023; Radtke et al., 2022).
+(Haidt, 2024; Twenge et al., 2022), there is a necessity to isolate social
+media effects. This limitation was partially addressed by Plackett et al.            Thirty-nine articles were selected for full review. These articles were
+(2023), who conducted a systematic review of interventions imple­                reviewed by the first author, and articles included in the final meta-
+mented to investigate the effects of social media use. In this review, the       analysis were selected based on the following criteria: a) used a ran­
+authors identified interventions that either restricted social media use (i.     domized controlled trial design with clear treatment and control groups
+e., through full abstinence or limiting use) or employed therapy-based           in which the treatment group was instructed to limit or abstain from
+components such as cognitive-behavioral therapy while continuing                 social media, b) included at least one index of subjective well-being as an
+use. Although this work indicated that the effectiveness of social media         outcome, and c) published in English.1 Our initial search resulted in 21
+restriction intervention on subjective well-being was mixed, several             articles included in the meta-analysis. An updated search in April 2024,
+limitations challenge the interpretability of findings. Specifically, this       limited to articles published in 2023 and 2024, yielded 7 additional
+review a) did not pool estimates across studies, which is needed to              studies. A final search was conducted in March 2025, resulting in 5
+quantify the effectiveness of restriction studies, b) combined both              additional studies. During this process, we re-reviewed the inclusion of
+within- and between-person studies, clouding the ability to make                 one key study (Allcott et al., 2020). Upon communication with the study
+meaningful conclusions from gold standard randomized controlled tri­             authors (H. Allcott, personal communication, February 14, 2025), we
+als, and c) featured one study published after 2021, necessitating an            opted to exclude this study from the meta-analysis as the control group
+up-to-date review of social media restriction studies given the prolifer­        was also given restriction instructions related to social media (i.e.,
+ation of this area of research in recent years. One recent study addresses       deactivate from Facebook) albeit for a shorter period of time relative to
+the first limitation by pooling estimates across interventions targeting         the treatment condition (i.e., 24 h compared to 4 weeks). Although brief,
+the negative impact of highly visual social media use; however, these            we ultimately excluded this study because the control condition still
+estimates were limited due to the diversity of studies included                  involved some level of restriction, in contrast to the other studies
+(Herriman et al., 2024).                                                         included in our meta-analysis.
+
+    Two recent meta-analyses quantified the effects of social media ex­          2.2. Data extraction
+periments on well-being (Ansari et al., 2024; Ferguson, 2024). The
+present meta-analysis diverges from these reviews in several important               Each article was double coded by trained undergraduate research
+ways. First, given the aim to evaluate social media experimental work            assistants. After coding, the first author compared the extracted data and
+more generally, estimates in Ferguson (2024) combined effects from               resolved any discrepancies between the two research assistants, with the
+studies on social media restriction with those that involved short-term          assistance of the third author. Research assistants extracted the
+laboratory-based social media use, meaning that the results did not              following data: (1) sample size (for both the treatment and control
+distinguish effects of social media restriction in daily life from those in      group), (2) population of sample, (3) platform(s) where social media
+laboratory studies. Second, Ansari et al. (2024) included several studies        was limited/abstained from (e.g., Facebook, Instagram, all social
+that assessed digital media generally, rather than social media, also            media), and (4) whether the research team verified that participants
+muddying the conclusions pertaining to experimental social media re­             followed study instructions (all αs > 0.92). An overview of studies is in
+striction. Third, both studies included a variety of study designs,              the supplement.
+including randomized controlled trials and within-subject interventions.
+The current research focuses exclusively on randomized controlled tri­           2.2.1. Moderators
+als, which is the gold standard for being able to make causal inferences             We extracted information on the following moderators (all αs >
+about an intervention (Hariton and Locascio, 2018). Both studies note a
+moderate-to-substantial degree of heterogeneity in observed effects              0.94). Sample gender represented the percentage of the total sample that
+(Ansari et al., 2024; Ferguson, 2024); by focusing on randomized                 was female. Average sample age was recorded. Type of intervention was
+controlled trials that target social media use exclusively, the current          based on if the treatment group was instructed to abstain from social
+research extends these previous studies by providing a more precise              media (or a particular platform; coded 1) or limit use (coded 0) to a
+causal estimate of the effects of social media restriction. Moreover, the        predetermined amount of time per day.
+two existing meta-analyses come to diverging conclusions. Ferguson
+(2024) suggests that social media experiments yield no practical effect              We also extracted information on length of intervention, defined as the
+on subjective well-being, whereas Ansari and colleagues (2024)
+conclude that digital detoxes improves both subjective and psycholog­              1 Our initial search also included gray literature. However, this only yielded
+ical well-being. Thus, additional work is needed to reconcile these              one unpublished thesis, which reported data that overlapped with one of the
+contrasting findings.                                                            included published works (Thai et al., 2021). Thus, we included only published
+                                                                                 literature.
+
+                                                                              3
+K. Burnell et al.                                                              SSM - Mental Health 7 (2025) 100459
+
+                   Fig. 1. PRISMA flowchart of literature search.
+
+amount of time participants were instructed to follow the treatment            emotions, comprising both negative and positive indices (Diener et al.,
+group instructions. We treated this moderator slightly differently than        2017). In line with the conceptualization presented by Diener and col­
+the others, as studies differed on the number of measurement points that       leagues (2017), we included assessments pertaining to overall appraisals
+they included in their design. Although most studies involved pre-test/        of experiences (e.g., life satisfaction) and specific emotional expressions
+post-test designs, nine studies included intermediate time points in           (e.g., positive and negative affect). Given that mental health symptoms
+which they assessed subjective well-being in the middle of treatment.          are tied to appraisal of experiences and emotional expression (e.g.,
+Because these intermediate measurements can attest to study effects            depressive symptoms, anxiety symptoms; Diener et al., 2017), we also
+after a specific number of days, separate from the total length of inter­      included these outcomes in our analysis. With the goal of obtaining a
+vention, we included these effect sizes when examining length of               comprehensive understanding of the state of literature, we opted for
+intervention as a moderator. We did not include these effect sizes in our      inclusivity in our outcome measures and considered all metrics relevant
+main effects analyses, as completing intermediate measures of well-            to this definition so long as they were included in two or more featured
+being is qualitatively different than completing end-of-intervention           studies (for example, although quality of day is relevant to subjective
+measures (e.g., responses may be influenced if the participant knows           well-being, it was not included as it was only featured in one study, Hall
+that their social media restriction period is complete). In addition, we       et al., 2021b).
+only examined length of intervention as a moderator for our three main
+outcomes (overall subjective well-being, positive subjective well-being,           Positive subjective well-being indices included in the current
+negative subjective well-being). With the inclusion of intermediate time       research were mental well-being (coded so that higher values indicated
+points, several specific outcomes (e.g., depressive symptoms) are largely      higher well-being), happiness, life satisfaction, positive affect, and self-
+driven by effect sizes collected by the same research team (Hunt et al.,       esteem. Negative subjective well-being indices were loneliness, depres­
+2018, 2021, 2023). Because this is a unique confound not shared by the         sive symptoms, anxiety symptoms, negative affect, and stress. No spe­
+other moderators (sample age, percent female, type of intervention), we        cific measures of these indices were required; indeed, measurement was
+focus results on the three main outcomes (i.e., those with the most effect     often quite consistent across studies. For example, seven out of nine
+sizes) to ensure that effect sizes are not primarily driven by a subset of     studies that measured affect used a version of the Positive and Negative
+related studies.                                                               Affect Schedule (Watson et al., 1988) and eight out of the 13 studies that
+                                                                               measured life satisfaction used the Satisfaction with Life Scale (Diener
+2.2.2. Outcomes                                                                et al., 1985).
+    Subjective well-being is a multifaceted perception of one’s life and
+
+                                                                            4
+K. Burnell et al.                                                                SSM - Mental Health 7 (2025) 100459
+
+2.3. Quality check                                                               for each outcome (10 models) and by type of well-being (positive or
+                                                                                 negative; 2 models). Accounting for non-independence of effect sizes
+    The primary aim of this meta-analysis was to quantify the existing           within studies, we report the overall effect of social media restriction as
+literature on social media restriction effects on subjective well-being. To      a Hedge’s g with the 95 % confidence intervals. We report tau-squared
+enhance our understanding of the state of this literature, we conducted a        from the individual models, which do not account for non-
+quality check of the included articles by following the criteria proposed        independence, as an estimate of heterogeneity of effect sizes around
+by Kmet and colleagues (2004). Two coders (the first and fourth author)          the mean. We tested whether effects of restriction varied by age, percent
+independently reviewed each included article and rated the extent to             of female participants, type of intervention (limited use versus complete
+which each article fulfilled criteria on a 0–2 scale. Agreement between          restriction), and length of intervention (in days). To improve estimates
+the coders was strong across categories (αs = 0.76–1.00; average α =             in light of small cluster sizes (e.g., number of effect sizes for a given
+.96). Discrepancies were reviewed and a final code was determined after          outcome), we used robust estimation with the robust() function of met­
+consultation. Articles could score up to 24 (see supplement). The                afor to obtain all final estimates and their confidence intervals. The
+average score was 17, signifying moderate quality. Across studies, the           function uses a sandwich-type estimator to adjust parameters in the
+most common quality issues were biased sample selection (with studies            covariance matrix.
+generally featuring convenience samples, often of college students),
+inadequate sample size, and inadequate information about variance                    We performed several sensitivity analyses to examine estimates’
+estimation.                                                                      robustness to the inclusion of potentially problematic effect sizes. These
+                                                                                 were effect sizes from studies that reported failure in random assignment
+2.4. Transparency and openness                                                   (negative affect in Fioravanti et al., 2020; anxiety and depressive
+                                                                                 symptoms in Thai et al., 2021), manipulation failure (positive and
+    We adhered to the MARS guidelines for meta-analytic reporting                negative affect in Van Wezel et al., 2021), compliance failure (i.e.,
+(Appelbaum et al., 2018). Study data, analytic code, and supplemental            participants could resume use if full abstinence was too difficult; Turel
+materials are on Open Science Framework: https://osf.io/2ahwk/. All              et al., 2018), and a daily abstinence requirement that differed from other
+analyses were run in R (Version 4.2.2; R Core Team, 2024). This study            studies (i.e., abstaining from social media for a 2.5 h block) combined
+was not pre-registered.                                                          with a cognitive-behavioral therapy component (Zhou et al., 2021). We
+                                                                                 inspected for evidence of publication bias with a funnel plot of the
+2.5. Plan of analysis                                                            overall model as well as Egger’s regression coefficient. We also inspected
+                                                                                 for influential cases using one-study-removed analyses, including the
+    Analyses focused on post-intervention differences between a treat­           standardized residuals and the number of standard deviations, hat
+ment group (restricting or abstaining from social media) and a control           values, and Cook’s distance by which estimated effects deviated from
+group. Several studies involved multiple treatment groups, with the              the overall effect when cases were removed from the analysis, one at a
+additional groups involving different or additional instruction. These           time (Cook and Weisberg, 1982; Viechtbauer & Cheung, 2010). Studies
+conditions were removed to strictly focus on social media restriction (see       associated with a 3 SD or higher change in estimated effect size were
+supplement for details). Post-treatment means and standard deviations            considered outliers and possibly influential.
+were extracted, and Hedges’ g values were computed. In instances in
+which essential information to compute the Hedges’ g values was                  3. Results
+missing, study authors were contacted. Constructs that were only re­
+ported at the daily level were excluded (e.g., Hall et al., 2021b), and, due     3.1. Descriptive statistics of included studies
+to our interest in examining immediate post-intervention effects, sur­
+veys collected in a follow-up (e.g., Brailovskaia et al., 2020) were                 Participants included 5544 individuals across 32 studies, with 91
+excluded.                                                                        total effect sizes included. Sample size across studies varied widely
+                                                                                 (Minimum = 33, Maximum = 888), with a median sample size of 122.
+    We performed all analyses in RStudio (v1.4.1103; R Studio Team,              The average proportion of females across studies was 69.5 %. The
+2019) using the multivariate function of metafor (i.e., rma.mv function).        average age across studies was limited to emerging/early adulthood (M
+As most studies featured two or more effect sizes, we accounted for non-         = 23.38 years, SD = 3.87; Minimum = 18.80, Maximum = 34). Of the 32
+independence of effect sizes through random effects meta-analyses with           studies, 18 (56 %) used college student samples and 14 studies (44 %)
+effect sizes nested within study (Viechtbauer, 2024). When means and             used adult samples; no studies used community youth samples. The
+standard deviations could be derived from papers or study authors (all           adult samples predominantly featured young adults, with only two
+but one effect size), we estimated average Hedges’ g effect sizes using the      studies having an average sample age over 30 (Hanley et al., 2019;
+escalc() function of metafor. We computed the remaining effect size              Tromholt, 2016). Seventeen studies (53 %) asked participants to limit
+(Turel et al., 2018) by estimating the t-value corresponding to the              their use of a particular social media platform or platform(s), 14 (44 %)
+p-value provided for the between-group difference at post-test, and then         asked participants to fully abstain from use, and one study with two
+converted the t-value to Hedges’ g.                                              treatment conditions asked participants to limit or abstain, depending
+                                                                                 on condition (Seekis et al., 2025). Length of intervention varied (Mini­
+    We estimated several random effects models to examine the average            mum = 5 days, Maximum = 90 days); half of studies (17; 53 %)
+estimated effect of social media restriction on well-being. First, we            instructed a treatment length of seven days. One study (Hall et al.,
+examined the effect of social media restriction on overall well-being by         2021b) had four treatment conditions of varying length (one week, two
+estimating a single aggregate model including all possible outcomes,             weeks, three weeks, four weeks); as this study did not find differences by
+with outcomes nested within studies; negative outcomes were reverse-             length of intervention, these conditions were collapsed into one large
+scored. To examine whether effects of restriction varied by type of              treatment group, both in the original study and in this meta-analysis.
+outcome (positive versus negative), we estimated the previous model
+with type of outcome as a moderator. These three models provide esti­                Twenty-two studies (69 %) explicitly instructed participants to limit/
+mates of the overall effect of restriction and the effect of restriction on      abstain from Facebook. Of these studies, sixteen also targeted Instagram,
+aggregated positive and negative outcomes while accounting for the               twelve targeted Snapchat, eleven targeted Twitter/X, six targeted Tik­
+non-independence of effects. However, they do not provide all infor­             Tok, one targeted YouTube, and one targeted two Russia-specific social
+mation necessary for characterizing the effect size distributions by             media platforms. Of the remaining studies, six targeted social media in
+outcome type (e.g., the effect size variance within each type of                 general, two targeted Instagram only, and one had participants limit
+outcome). We obtained these statistics by estimating individual models           their top three most used social media apps. One study had two
+
+                                                                              5
+K. Burnell et al.                                                                                                                        SSM - Mental Health 7 (2025) 100459
+                                                                                                     Fig. 2. Funnel plot for effect sizes.
+conditions that were of interest; one condition required participants to
+restrict Instagram and TikTok use and the other required abstaining                                         Fig. 3. Standardized residuals plot.
+from social media in general (Seekis et al., 2025). Overall, eight studies
+focused on only one platform: six focused exclusively on Facebook and           average effect of social media restriction on overall well-being remained
+two focused exclusively on Instagram. Justification for only focusing on        significant after removing these problematic effect sizes (ḡ = 0.17 [0.09,
+a single platform of interest varied. For example, Asimovic et al. (2021)       0.25]; also see Table 2).
+targeted Facebook use in Bosnia and Herzegovina, noting that Facebook
+covers 99 % of the social media market share in the country. Turel et al.       3.1.2. Overall positive subjective well-being
+(2018) only recruited participants whose preferred social media plat­               Thirty-eight effect sizes from 25 studies referred to the posttest dif­
+form was Facebook. Other studies justified their methodological choice
+by stating that Facebook is the largest social media platform worldwide         ference in levels of any indicator of positive subjective well-being be­
+(e.g., Vanman et al., 2018) or highly popular in the country of interest        tween treatment and control groups. Social media restriction was
+(e.g., Tromholt, 2016) without explicit comparisons to other platforms          significantly associated with higher overall levels of positive well-being
+used among the targeted population.                                             (ḡ = 0.17 [0.04, 0.29], τ2 = 0.07), meaning that restricting social media
+                                                                                use improved positive well-being. This effect was lower when poten­
+    Fifteen studies (47 %) had participants submit screenshots of device        tially problematic effect sizes were removed but remained significant (ḡ
+usage to confirm limited/abstained use of social media (e.g., Graham            = 0.13 [0.04, 0.21]). The average estimated effect was not moderated by
+et al., 2021; Hunt et al., 2018, 2021, 2023). Ten studies (31 %) had            gender, age, or type of intervention. Length of intervention did not
+participants self-report whether they complied (e.g., Brailovskaia et al.,      moderate this effect when including all effect sizes, although significant
+2020, 2023a, 2023b; Tromholt, 2016). Three studies friended or fol­             moderation was observed with the exclusion of potentially problematic
+lowed participants’ social media accounts to monitor that participants          effect sizes (β = − 0.005 [− 0.01, − 0.0004]).
+did not engage in active use (e.g., comments, posts; Hall et al., 2021b).
+Five studies used intensive methods to confirm deactivation, such as
+through apps blocking use (e.g., Collis and Eggers, 2022) or frequent
+checks to ensure accounts of interest stayed deactivated (e.g., Mosquera
+et al., 2020).
+
+3.1.1. Overall subjective well-being
+    Ninety-one effect sizes from 32 studies were included in our estimate
+
+of the average mean difference between the treatment and control
+groups at posttest for overall subjective well-being. Estimated within-
+study and between-study variance for the overall model were low, at
+σ2 = 0.003 and τ2 = 0.04, respectively. The small within-study variance
+likely owes, at least in part, to the fact that most studies contained few
+outcomes (Median = 2.50). Coefficients associated with negative well-
+being outcomes were multiplied by − 1 so that larger positive effects
+indicate stronger beneficial effects of restriction on overall well-being.
+Overall, social media restriction significantly improved subjective
+well-being, ḡ = 0.17, 95 % CI = [0.08, 0.27], although effects varied by
+outcome (Table 1). We observed no moderation effects by method or
+sample characteristics (age, gender distribution, length of intervention,
+type of intervention).
+
+    A visual inspection of the funnel plot and Kendall’s τ did not suggest
+publication bias (τ2 = − 0.05, p = 0.448; Fig. 2). The inspection for
+influential cases indicated that none of the effect sizes were associated
+with changes above 0.26 SD change. However, the standardized residual
+estimates suggested potentially influential effect sizes pertaining to
+loneliness and life satisfaction in Vally and D’Souza (2019), depressive
+symptoms in Reed et al. (2023) and mental well-being in Lambert et al.
+(2022) and for one of the conditions in Seekis et al. (2025; Fig. 3). For
+this reason, we excluded these five effects in addition to excluding the
+studies outlined in our analytic plan for sensitivity analyses (henceforth,
+collectively referred to as problematic effect sizes). The estimated
+
+Table 1                                                                         Table 2
+Social media restriction effects by individual outcomes.                        Social media restriction effects by individual outcome, problematic cases
+                                                                                removed.
+
+Outcome              k     ḡ        95 % CI               S.E.  τ2              Outcome              k     ḡ        95 % CI        S.E.  τ2
+
+Anxiety symptoms     10       0.22  [0.06, 0.38]          0.08  0.02            Anxiety symptoms        9     0.28  [0.13, 0.43]   0.07  0.01
+
+Depressive symptoms  16       0.17  [0.04, 0.30]          0.06  0.02            Depressive symptoms  14       0.19  [0.07, 0.32]   0.06  0.02
+
+Loneliness           14       0.12  [-0.02, 0.26]         0.07  0.02            Loneliness           13       0.16  [0.04, 0.28]   0.06  0.00
+
+Negative Affect         7     0.10  [-0.12, 0.31]         0.10  0.07            Negative Affect         5     0.14  [-0.15, 0.42]  0.14  0.09
+
+Stress                  6     0.21  [0.004, 0.42]         0.10  0.05            Stress                  5     0.23  [0.04, 0.42]   0.09  0.03
+
+Happiness               2  − 0.02   [-0.17, 0.13]         0.07  0.00            Happiness               2  − 0.02   [-0.17, 0.13]  0.07  0.00
+
+Life Satisfaction    13       0.06  [-0.07, 0.20]         0.07  0.03            Life Satisfaction    11       0.07  [-0.06, 0.20]  0.06  0.02
+
+Positive Affect         9     0.16  [0.02, 0.30]          0.07  0.03            Positive Affect         8     0.15  [-0.01, 0.31]  0.07  0.04
+
+Self-Esteem             6     0.17  [0.03, 0.31]          0.07  0.00            Self-Esteem             6     0.17  [0.03, 0.31]   0.07  0.00
+
+Well-being              8     0.40  [0.06, 0.74]          0.17  0.20            Well-being              5     0.22  [0.05, 0.39]   0.08  0.02
+
+                                                                             6
+K. Burnell et al.                                                                 SSM - Mental Health 7 (2025) 100459
+
+3.1.3. Overall negative subjective well-being                                     control groups. Social media restriction was significantly associated
+    Fifty-three effect sizes from 26 studies referred to the posttest dif­        with posttest improvement (i.e., decrease) in depressive symptoms (ḡ =
+                                                                                  0.17 [0.04, 0.30], τ2 = 0.02), meaning that social media restriction
+ference in levels of any indicator of negative subjective well-being be­          improved depressive symptoms. This estimate was comparable with the
+tween treatment and control groups. Social media restriction was                  removal of problematic cases (ḡ = 0.19 [0.07, 0.32], k = 14). There was
+significantly associated with lower overall levels of negative well-being         no evidence of moderation by type of intervention, percent of female
+(ḡ = 0.18 [0.08, 0.27], τ2 = 0.04), meaning that restricting social media         participants, or age.
+use improved negative well-being. No meaningful change occurred
+when potentially problematic effect sizes were removed (ḡ = 0.20 [0.12,           3.2.2.2. Loneliness. Fourteen effect sizes pertained to the posttest dif­
+0.29]). There was no moderation by age, gender, or type or length of              ference in loneliness between the treatment and control groups. Social
+intervention.                                                                     media restriction was not significantly associated with loneliness (ḡ =
+                                                                                  0.12 [− 0.02, 0.26], τ2 = 0.02), meaning that social media restriction did
+3.2. Individual outcomes                                                          not affect loneliness. However, this association was significant with the
+                                                                                  removal of one problematic effect size (ḡ = 0.16 [0.04, 0.28], τ2 = 0.00,
+3.2.1. Positive subjective well-being                                             k = 13). We found no evidence of moderation by type of intervention,
+                                                                                  percent of female participants, or age.
+3.2.1.1. Life satisfaction. Thirteen effect sizes referred to the posttest
+difference in life satisfaction between the treatment and control groups.         3.2.2.3. Anxiety. Ten effect sizes referred to the posttest difference in
+Social media restriction was not significantly associated with life satis­        anxiety between the treatment and control groups. Social media re­
+faction (ḡ = 0.06 [− 0.07, 0.20], τ2 = 0.03), meaning that restricting            striction was significantly associated with posttest improvement in
+social media use had no effect. This estimate did not change with the             anxiety symptoms (ḡ = 0.22 [0.06, 0.38], τ2 = 0.02), meaning that social
+removal of problematic cases (ḡ = 0.07 [− 0.06, 0.20], τ2 = 0.02, k =             media restriction improved anxiety symptoms. This estimate increased
+11). There was no evidence of moderation by type of intervention or               with the removal of problematic effect sizes (ḡ = 0.28 [0.13, 0.43], k =
+percent of female participants, but age emerged as a significant                  9). There was no moderation by type of intervention, percent of female
+moderator. Older participants reported greater post-test life satisfaction        participants, or age.
+than younger participants (β = 0.03 [0.01, 0.04]). This moderating ef­
+fect remained significant after removing problematic cases (β = 0.02              3.2.2.4. Negative affect. Seven effect sizes pertained to the posttest
+[0.01, 0.04]).                                                                    difference in negative affect between the treatment and control groups.
+                                                                                  Social media restriction was not significantly associated with negative
+3.2.1.2. Positive affect. Nine effect sizes referred to the posttest differ­      affect (ḡ = 0.10 [− 0.12, 0.31], τ2 = 0.07), indicating no effect. The es­
+ence in positive affect between the treatment and control groups. Social          timate remained non-significant with the removal of problematic effect
+media restriction was significantly associated with higher levels of              sizes (ḡ = 0.14 [− 0.15, 0.42], k = 5). There was no evidence of
+positive affect (ḡ = 0.16 [0.02, 0.30], τ2 = 0.03), meaning that                  moderation by type of intervention, percent of female participants, or
+restricting social media use increased positive affect. With the removal          age.
+of problematic cases, the estimate was no longer significant but dropped
+only trivially (ḡ = 0.15 [-0.01, 0.31], k = 8). There was no moderation           3.2.2.5. Stress. Six effect sizes referred to the posttest difference in
+by type of intervention, percent of female participants, or age.                  stress between the treatment and control groups. Social media restric­
+                                                                                  tion was significantly associated with posttest differences in stress levels
+3.2.1.3. Mental well-being. Eight effect sizes referred to the posttest           (ḡ = 0.21 [0.00 to 0.004, 0.42], τ2 = 0.05), meaning that social media
+difference in well-being between the treatment and control groups. So­            restriction improved stress levels. This estimate increased slightly with
+cial media restriction was significantly associated with higher levels of         the removal of problematic effect sizes (ḡ = 0.23 [0.04, 0.42], k = 5).
+mental well-being (ḡ = 0.40 [0.06, 0.74], τ2 = 0.20), meaning that                Social media restriction was associated with improved (i.e., lower)
+restricting social media use increased mental well-being. This estimate           levels of stress as average age increased (β = 0.05 [0.01, 0.09]).
+notably dropped, but was still significant, with the removal of prob­             Removing potentially problematic cases did not change the moderating
+lematic cases (ḡ = 0.22 [0.05, 0.39], k = 5). There was no moderation by          effect of age (β = 0.05 [0.04, 0.07]). There was no moderation by
+type of intervention, percent of female participants, or age.                     percent of female participants or type of intervention.
+
+3.2.1.4. Self-esteem. Six effect sizes referred to the posttest difference in     4. Discussion
+self-esteem between the treatment and control groups. Social media
+restriction was significantly associated with higher levels of self-esteem            With a heavily negative public discourse surrounding the effects of
+(ḡ = 0.17 [0.03, 0.31], τ2 = 0), meaning that social media restriction            social media use, there are calls for individuals to restrict use. Recent
+increased self-esteem. There was no moderation by type of intervention            reviews suggest that the effects of such restrictions on subjective well-
+or age, but the estimated effect of restriction was stronger in samples           being are mixed (Herriman et al., 2024; Plackett et al., 2023; Radtke
+with a higher percent of female participants (β = 0.02 [0.01, 0.03]).             et al., 2022). To date, a quantitative synthesis isolating the effects of
+                                                                                  randomized controlled trials assessing social media restriction has not
+3.2.1.5. Happiness. Two effect sizes referred to the posttest difference in       yet been conducted (but see Ansari et al., 2024; Ferguson, 2024; for
+happiness between the treatment and control groups. Social media re­              similar meta-analyses). The current research found that social media
+striction was not significantly associated with levels of happiness (ḡ =          restriction yields significant but small positive effects on subjective
+− 0.02 [− 0.17, 0.13], τ2 = 0), meaning that social media restriction did         well-being.
+not affect happiness. Moderation tests were not run with only two effect
+sizes.                                                                            4.1. Quantitative findings
+
+3.2.2. Negative subjective well-being                                             4.1.1. Main effects
+                                                                                      There was a significant association between restricting social media
+3.2.2.1. Depressive symptoms. Sixteen effect sizes referred to the post­
+test difference in depressive symptoms between the treatment and                  use and improved overall subjective well-being. Levels of practical
+
+                                                                               7
+K. Burnell et al.                                                                  SSM - Mental Health 7 (2025) 100459
+
+significance for digital media effects have been hotly debated (Orben              in samples with a higher percentage of female participants. This is line
+and Przybylski, 2019; Twenge et al., 2022), and currently, there is no             with some studies suggesting that girls and women may be more nega­
+consensus in the field on what effect size warrants practical significance.        tively impacted by social media compared to boys and men (Orben and
+Ferguson (2009, 2024) had previously recommended interpreting                      Przybylski, 2019; Twenge et al., 2022). Girls and women may be more
+values ranging from 0.21 to 0.41 as being of minimum practical sig­                sensitive to experiences amplified by social media, such as social com­
+nificance, and that lower values are likely not meaningful (Ferguson and           parison (particularly appearance comparison; e.g., Choukas-Bradley
+Heene, 2021). However, even small effects can accumulate to have                   et al., 2022) and pro-disordered eating content (Griffiths et al., 2024).
+larger, long-term consequences (Funder and Ozer, 2019). If previous                If restricting social media use reduces exposure to this content, then
+conventions are used, then the association between restricting social              subsequent boosts in self-esteem may occur. However, this conjecture is
+media use and subjective well-being observed in the current study is               highly speculative, particularly as moderation was only observed for
+quite small.                                                                       self-esteem and no other outcome. Additional research is needed that
+                                                                                   specifically compares how restricting social media use may differentially
+    Findings were consistent when aggregating across positive (i.e.,               affect processes relevant to gender socialization. Importantly, gender
+happiness, life satisfaction, positive affect, self-esteem, mental well-           moderation was limited by how most studies skewed female, which may
+being) and negative indices of well-being (i.e., anxiety symptoms,                 have reduced power to detect differences. Given this limitation and
+depressive symptoms, loneliness, negative affect, stress). However, ef­            because gender differences in relation to social media use and well-being
+fect sizes varied when considering each outcome in isolation. Significant          are not always observed (Cunningham et al., 2021), more research is
+improvements were observed for positive affect, mental well-being, and             needed to determine if and how social media effects may vary by gender.
+self-esteem. Only mental well-being was within the threshold of being
+practically significant based on Ferguson’s (2009, 2024) conventions;                  Type of intervention (abstinence versus limiting use) was not a sig­
+however, the effect size substantially dropped with the removal of                 nificant moderator in any analysis, a notable finding given past rec­
+problematic cases. No significant improvement was observed for life                ommendations suggesting that reducing use may be more impactful than
+satisfaction or happiness, although the latter was based on only two               full abstinence (Marciano et al., 2024a). Importantly, the studies that
+effect sizes. Although people fluctuate in their reports of life satisfaction,     only limited social media use varied greatly in the amount of time
+this dimension of subjective well-being tends to be relatively stable              participants were allowed to use social media per day, with some studies
+(Fujita and Diener, 2005) and thus may be less malleable to change after           allowing only 10 min of use per day (e.g., Hunt et al., 2018), others
+a short-term social media intervention. Overall, these findings suggest            allowing 60 min (e.g., Davis and Goldfield, 2024), and others instructing
+that small improvements in positive subjective well-being may occur                a reduction relative to usual daily use (e.g., van Wezel et al., 2021).
+after social media restriction, particularly for indices that are more             Theoretical justification for instructions was not always provided, and
+sensitive to day-to-day fluctuations.                                              the distinction between abstinence versus reduction is further muddied
+                                                                                   by how several studies that required abstinence included participants
+    Negative subjective well-being outcomes similarly varied. Although             who did not fully comply (e.g., Tromholt, 2016). Similarly, there was no
+improvements were observed for depressive symptoms, anxiety symp­                  consistent moderation effect by length of intervention, a critical finding
+toms, and stress, no significant changes were observed for negative                given claims that studies involving longer treatment periods exert
+affect and findings with loneliness were inconsistent. The lack of robust          stronger effects than those with shorter periods (YouthNex, 2024).
+improvement in loneliness could be because social media is often used to           Again, the selection of length was often not strongly justified, a necessity
+socially connect with others (Taylor et al., 2022). For example, peer              given evidence suggesting that the first several days of abstaining from
+communication over social media is associated with higher social                   social media require adjustment as individuals refrain from a behavior
+connectedness (Garrett et al., 2023), although importantly, the benefits           that is often habitual (Agadullina et al., 2020; Gomes et al., 2021).
+gained from digital communication may lag behind those from
+face-to-face communication (Kafetsios et al., 2017; Sacco and Ismail,                  The displacement hypothesis suggests that a dose-response relation
+2014).                                                                             exists between social media use and subjective well-being, in that with
+                                                                                   each unit of time increase in social media use, a greater impairment in
+4.1.2. Moderation                                                                  subjective well-being is observed (e.g., Liu et al., 2022). The lack of
+    Moderation effects by age, gender, and type of intervention were               moderation by both type of intervention (in which it would be expected
+                                                                                   that abstinence would incur greater benefits than limiting use) and
+generally non-significant, with some exceptions. First, older participants         length of intervention (in which it would be expected that longer in­
+reported greater improvements in post-test life satisfaction and stress            terventions would incur greater benefits) calls this dose-response rela­
+than younger participants. These results counter popular narratives that           tion into question. Social media use explains relatively little variance in
+suggest that younger people may be particularly vulnerable to the                  overall well-being compared to other key (often in-person) factors
+negative effects of social media use and thus may benefit the most from            (Panayiotou et al., 2023), and social media experiences are highly het­
+social media restriction (Haidt, 2024). Theoretical perspectives target­           erogeneous with effects contingent on individual differences (Maheux
+ing adolescents highlight how social media use transforms young peo­               et al., 2025). Because of this, more fruitful interventions may be ones
+ple’s social experiences for better and for worse (Nesi et al., 2018; see          that target theoretical principles outside of displacement, a point dis­
+also Maheux et al., 2025). These social transformations likely extend to           cussed at length below (see Section 4.2.2).
+emerging adulthood as well, with emerging adults facing many of the
+same (if not amplified) developmental tasks as adolescents (Arnett,                4.2. Future directions: where we go from here
+2000). Emerging adults’ social media use is extraordinarily high
+(Gottfried, 2024) and restricting access to what has become a funda­               4.2.1. Methodological advancements
+mental component of their social landscape could pose greater detri­                   Although positive improvements in subjective well-being were
+ment in comparison to adults, who report lower use (Gottfried, 2024).
+Conclusions about age moderation are limited as most studies predom­               observed, associations were small and inconsistent across individual
+inantly featured young adults in their 20s and studies to date fail to             outcomes. We implore caution before interpreting our pooled estimates
+capture potentially critical developmental windows of sensitivity. For             as definitive evidence that social media use, broadly defined, is harming
+example, adolescents facing transition points (e.g., puberty, entry into           individuals. We synthesized studies that compared restriction to regular
+college) may be vulnerable to negative social media effects (Orben et al.,         social media use. Results only speak to effects related to restricting
+2022), whereas older adults may be more likely to benefit from social              regular use and do not reflect the effect of social media non-users
+media use (Cotten et al., 2022).                                                   engaging in social media. From a methodological standpoint, more
+                                                                                   must be done to recruit larger, representative samples that sample from
+    Second, improvements in self-esteem from restriction were stronger
+
+                                                                                8
+K. Burnell et al.                                                                  SSM - Mental Health 7 (2025) 100459
+
+all genders and multiple age groups. The focus on age is perhaps espe­             may drive social media ill-effects. By focusing on these mechanisms, we
+cially important. Meta-analytic evidence suggests limited support for the          can better understand the conditions in which social media restriction
+correlation between social media use and mental health varying by age              may help (or harm) subjective well-being. This is important given that
+(e.g., Cunningham et al., 2021); therefore, it is plausible that our find­         the instruction to not do something is ambiguous, and without infor­
+ings may generalize to adolescents. However, without any representa­               mation on what individuals may be doing in place of social media, it is
+tion of adolescents in the current research, it is difficult to conclude that      unclear what activities and behaviors may affect well-being (Magnusson
+the observed effects would generalize to this population.                          et al., 2024). Moreover, a focus on specific mechanisms rather than
+                                                                                   general use may be more practical given that participants report that
+    Additional concerns include the rigor in which studies tested for              social media use is difficult to abstain from and use increases again
+treatment group compliance, controlled for demand characteristics, and             post-intervention (Wadsley and Ihssen, 2023), suggesting that long-term
+included self-selected samples. Several studies relied on self-reports of          restriction may be difficult for many.
+whether participants complied with experimental instructions. This lack
+of a rigorous manipulation check is concerning as there is evidence that               To this end, we draw on the theory-driven mechanisms reviewed in
+non-compliers can vary based on key variables, including higher social             our introduction. First, the displacement hypothesis assumes that social
+media use (Schwarz et al., 2022) and age (Hall et al., 2021b). Almost no           media use replaces other activities that are more beneficial for psycho­
+studies accounted for demand characteristics (also see Ferguson, 2024).            social health. However, the few social media restriction studies that
+One study found that when participants suspected that the research                 tested displacement find mixed results, in that those who forego social
+team had an agenda, 91 % believed that the researchers were trying to              media may fill this time with other digital activities (e.g., Collis and
+show that Facebook is bad for people (Allcott et al., 2020). If partici­           Eggers, 2022); likewise, improvements for sleep are inconsistent (e.g.,
+pants believe that restricting social media will improve well-being, then          Graham et al., 2021). Inconsistencies may be due to unmeasured person-
+this may be reflected in their responses on self-report well-being mea­            or situation-specific variables, or differences in methodologies or study
+sures as well as their compliance with study instructions.                         instructions. For example, in terms of physical activity displacement,
+                                                                                   restricting social media has been found to increase physical activity
+    Moreover, given that the included studies generally relied on self-            (Brailovskaia et al., 2020). However, stronger effects emerge when
+selected, convenience samples in which participants may be particu­                participants are explicitly instructed to increase their physical activity in
+larly willing to take a social media break, this may further inflate effect        tandem with decreasing their social media use, relative to simply
+sizes (also see Ferguson, 2024). Indeed, one study in which some of the            instructing them to decrease their social media use (Brailovskaia et al.,
+largest effect sizes were observed specifically recruited those who were           2023b). Indeed, when participants are instructed to simply limit their
+“willing to stop using [social media] for 1 week” (Lambert et al., 2022, p.        social media use, their changes in physical activity are often indistin­
+288). How restriction may positively influence well-being is often in the          guishable from a control group during and immediately following the
+framing of a study itself, with this behavior stylized as a detox or cleanse       intervention (Brailovskaia et al., 2020, 2023b).
+or vacation (Radtke et al., 2022; Vanden Abeele and Nguyen, 2022;
+Vialle et al., 2023). Framing a study as one assessing how one spends                  Social media interventions must explicitly test how these sources of
+their time may be a fruitful control (Hall et al., 2021b); alternatively,          variability may influence effects, such as by measuring person- or
+measuring predictions of study hypotheses and controlling for or                   situation-specific variables and incorporating various methodologies,
+removing these cases can be done (Ferguson, 2024).                                 including manipulating instructions. Tests of mediation or moderation
+                                                                                   should confirm if participating in these activities either explain links
+4.2.2. The need for theory to inform social media experiments                      between social media restriction and well-being outcomes, or if these
+    The small effects observed in this study could suggest that merely             links are strengthened among those who engage in these behaviors.
+                                                                                   Studies should carefully assess the role that individual differences may
+restricting social media use may not be the most effective strategy for            play in attenuating or exacerbating effects. For example, positive effects
+improving subjective well-being. Declines in well-being, especially                of social media restriction may be enhanced for excessive or problematic
+among young people, have been observed in recent decades (Goodwin                  social media users (Turel et al., 2018). These individuals may be unique
+et al., 2022) with social media often a source of central blame (Haidt,            in that they have heightened neurobiological sensitivity to social media
+2024). It is imperative that future studies identify what factors may              stimuli and rewards (e.g., likes, comments) and altered brain func­
+cause these declines and rigorously test casual links.                             tioning compared to those not classified as excessive or problematic
+                                                                                   users (Flannery et al., 2023). Heightened reward sensitivity is a partic­
+    Based on our findings, we argue that, although well-intended, calls            ularly notable area of study, given that similar neurobiological patterns
+for blind reduction of social media use may distract from more fruitful            (i.e., amygdala activation) are linked to both heightened reward sensi­
+action that targets more specific sources of mental health strife. Recent          tivity and greater problematic social media use (da Silva Pinho et al.,
+data indicate that social media plays a minimal role in predicting                 2024). Emerging research suggests that linkages between social media
+adolescent mental health (Panayiotou et al., 2023). We worry that such             use and well-being are contingent on neurobiological sensitivity to so­
+blanket calls may be potentially dangerous for some individuals,                   cial stimuli (Maza et al., 2024). Future research should extend the
+particularly young people. For example, a subset of LGBTQ + youth                  application of these neurobiological methods to examine how neural
+report that social media provides an essential avenue for identity                 sensitivity may moderate the effects of social media restriction.
+exploration, community connection, and social support (Coyne et al.,
+2023; Fisher et al., 2024). Removing this avenue, particularly for those               Second, social media intervention studies can target social compar­
+who may be lacking in-person support, could be catastrophic for these              ison processes. The few social media restriction studies that have
+individuals.2 In one study, taking breaks from smartphones was asso­               examined social comparison have found inconsistent results on how
+ciated with greater depressive symptoms for LGBTQ + adolescents, but               restriction impacts comparison (e.g., Davis and Goldfield, 2024; Fior­
+lower depressive symptoms for cisgender adolescents (Coyne et al.,                 avanti et al., 2020; Hunt et al., 2018, 2023; Tromholt, 2016). Not all
+2023).                                                                             social comparisons are negative (Park and Baek, 2018), and individuals
+                                                                                   low in comparison tendencies can experience positive effects when
+    Rather than impose general restrictions on social media use, exper­            engaging in comparison-evoking activities (de Vries et al., 2018).
+imental interventions should specifically target the mechanisms that               Because of this diversity, restriction may be helpful for some (e.g., those
+                                                                                   who experience harmful social comparisons), but it may be unhelpful for
+  2 This claim should not be interpreted as one arguing that social media is a     others (e.g., those who experience social comparison via inspiration).
+safe haven for all LGBTQ + individuals, as many report encountering                Rather than uniformly restricting social media, a more fruitful approach
+discriminatory and hateful content online (Coyne et al., 2023; Fisher et al.,      could be to directly target the comparisons that individuals may make
+2024).
+
+                                                                                9
+K. Burnell et al.                                                                  SSM - Mental Health 7 (2025) 100459
+
+while online. For example, one pilot study encouraged college students             studies specifically targeted emotionally distressed individuals (Davis
+to engage in social savoring when encountering upward comparisons on               and Goldfield, 2024; Thai et al., 2021). Some studies advertised social
+social media and found promising results, such that engaging in this               media restriction intentions (e.g., Lambert et al., 2022), whereas others
+behavior increased performance self-esteem (Andrade et al., 2023).                 masked the purpose of the study (e.g., Hall et al., 2021b). Some studies
+                                                                                   provided tip sheets and recommendations for how to be successful in
+    Finally, social media intervention studies can target content that is          restricting use (e.g., Walsh et al., 2024), whereas the engagement in
+explicitly negative, such as exposure to non-suicidal self-injurious con­          these strategies was unclear in other studies. Because the specific details
+tent, disordered eating, and cyberbullying or hateful content. Restricting         of how the intervention was implemented were often unclear, we
+exposure to this type of content is a logical solution to improving sub­           considered specific implementation instructions only when details were
+jective well-being, as there are few imaginable cases in which this                consistently reported across studies (e.g., length of intervention, in­
+exposure would be beneficial to users. However, uniform social media               struction to abstain from versus limit social media use). In addition, to
+restriction may also backfire when the same individuals who are                    reduce heterogeneity in analyses and for consistency, we focused our
+vulnerable to this exposure may be using social media as a tool to con­            analyses on differences between the treatment and control group on
+nect with supportive communities (Branley and Covey, 2017; Fisher                  post-test outcomes. Our effect sizes occasionally differed from those
+et al., 2024; Lavis and Winter 2020). Existing mental health struggles,            reported in the original study, especially in the rare instance in which
+other vulnerabilities, and using social media as a tool to seek social             random assignment failed (Thai et al., 2021).
+support should be explored in future studies and considered when rec­
+ommending social media abstinence. Other interventions, such as media                  Because of our focus on randomized controlled trials and post-test
+literacy programs that teach individuals how to block and best respond             outcomes, we did not include daily assessments in our analysis, nor
+psychologically to such content, may also be helpful.                              did we include within-person studies that did not feature a “business-as-
+                                                                                   usual” control group. Particularly given methodological advancements
+    We conclude with several recommendations.                                      that allow for fine-grained, momentary tracking of data (e.g., passive
+                                                                                   sensing techniques), ambulatory assessments are needed to understand
+1. Researchers should include multiple assessments of subjective well-             immediate, day-to-day effects of social media restrictions. A focus on
+    being when examining social media restriction effects. Our findings            which conditions benefits (or harms) may occur is especially essential.
+    suggest that the strength of associations may vary depending on                Additionally, the conclusions from this meta-analysis must be made in
+    outcome (more dynamic facets may have stronger associations than               consideration of attrition biases that may have occurred with the
+    more stable facets such as life satisfaction).                                 included studies. Digital restriction interventions are particularly
+                                                                                   vulnerable to such biases. One of our included studies (Seekis et al.,
+2. Before conclusions are drawn about specific age groups and genders,             2025) deliberately oversampled in the intervention conditions to ac­
+    research must be conducted that represents the population of inter­            count for expected attrition, and a recent study found that less than half
+    est. For example, adolescents may experience social media differ­              of participants were compliant in deactivating the internet on their
+    ently relative to older ages (Nesi et al., 2018). Because of this, it may      smartphones (Castelo et al., 2025). A fundamental assumption of ran­
+    not be appropriate to draw causal conclusions on how social media              domized controlled trials is that attrition is not associated with key
+    affects adolescent subjective well-being when these studies remain             outcomes (Wadha and Cook, 2019). Although many of our included
+    absent (for a relevant exception, see Roberts et al., 2022).                   studies examined attrition biases based on assessed variables (e.g., de­
+                                                                                   mographics), it is highly plausible that attrition, as well as recruitment
+3. Careful attention must be given to study instructions, in terms of how          efforts, were biased by unmeasured variables (e.g., motivations for
+    participants are instructed to limit or abstain from social media use.         participation or desire to reduce social media use). Thus, effect sizes may
+    Full abstinence may not be practical in a hyperconnected world.                be biased in that they are inflated in favor of the beneficial effects of
+    Moderate levels of social media use may be optimal for well-being              social media interventions.
+    and that some use may be an important method for mood manage­
+    ment (Brown and Kuss, 2020; Kardefelt-Winther, 2014). Additional                   Conclusions must be drawn in the context of study quality. Studies
+    research is needed that directly compares if variations in minutes             varied greatly in terms of quality, with some rated fairly low and few
+    spent impacts results.                                                         rated highly. Studies relied heavily on small convenience samples, often
+                                                                                   drawing on college student populations and not fully measuring or
+4. Length of intervention should be carefully justified. Direct compar­            reporting on key metrics that may bias study results (e.g., in that effect
+    isons on if and how length impacts results are needed, ideally                 sizes may be inflated if samples predominantly include individuals who
+    drawing on existing theory. Studies could draw on existing media               are motivated to reduce social media use). Future research must account
+    effects theory indicating how social media use is highly habitual              for attrition and sampling bias in study designs to help inform definitive
+    (Aagaard, 2021) and, thus, account for how initial effects may differ          conclusions on the effects of social media restriction.
+    from effects accrued later in treatment due to an adjustment period.
+                                                                                       Conclusions must be interpreted with consideration of how short-
+5. Rigorous designs, with multiple follow-ups, are needed to under­                term social media interventions may reasonably be expected to affect
+    stand the accumulation of effects. The observed effect sizes in this           well-being long-term. Social media is engrained in contemporary soci­
+    meta-analysis were classified as small based on previous conventions           ety, particularly among the young adults who were centrally featured in
+    (Ferguson, 2009, 2024), but it is possible that these small effects            the included studies (Gottfried, 2024). For example, social media con­
+    accumulate over time (Funder and Ozer, 2019).                                  tent is featured heavily in traditional news and political discourse,
+                                                                                   meaning that even those who limit use are still exposed to content (e.g.,
+6. Future social media intervention research must be carefully guided              politician posts on Twitter/X). Likewise, taking action to limit use does
+    by existing theory. Theory-driven hypotheses should be explicitly              not necessarily negate previous effects of use. Indeed, emerging evi­
+    tested (e.g., displacement, social comparison, exposure to harmful             dence indicates that social media plays a role in cultivating and shaping
+    content) and confirmed.                                                        attitudes and beliefs (Hermann et al., 2023). This implies that the effects
+                                                                                   of previous social media use may carry beyond a period of social media
+4.3. Limitations                                                                   restriction. Moreover, relative to other factors, social media use plays
+                                                                                   only a small role in predicting subjective well-being (Panayiotou et al.,
+    The included studies were quite diverse in methodologies, which                2023), suggesting that other factors must be considered in understand­
+likely boosted heterogeneity. We considered four moderators to explain             ing detriments (and benefits) to well-being. As aforementioned, studies
+this heterogeneity, but could not do additional analyses due to power              restricting social media access should carefully assess what activities
+limitations. We could not test individual difference moderators (e.g.,
+participants’ engagement in social comparison). Sample characteristics
+also varied, likely introducing heterogeneity that our analyses could not
+account for and where moderation could not be fully explored. Some
+
+                                                                               10
+K. Burnell et al.                                                                                                                                                      SSM - Mental Health 7 (2025) 100459
+
+may replace the time previously allocated to social media use, and how                            Andrade, F.C., Erwin, S., Burnell, K., Jackson, J., Storch, M., Nicholas, J., Zucker, N.,
+these specific activities may uniquely contribute to well-being. Overall,                              2023. Intervening on social comparisons on social media: electronic daily diary pilot
+social media use does not exist in a vacuum, and future research should                                study. JMIR Ment. Health 10, e42024. https://doi.org/10.2196/42024.
+begin to measure how various sources of influence, both past and pre­
+sent, may affect how individuals respond to the short-term interventions                          Ansari, S., Iqbal, N., Azeem, A., Danyal, K., 2024. Improving well-being through digital
+examined in this study.                                                                                detoxification among social media users: a systematic review and meta-analysis.
+                                                                                                       Cyberpsychology, Behavior, and Social Networking. Advance Online Publication.
+5. Conclusions                                                                                         https://doi.org/10.1089/cyber.2023.0742.
+
+    Despite finding a significant, positive effect of social media restric­                       Appelbaum, M., Cooper, H., Kline, R.B., Mayo-Wilson, E., Nezu, A.M., Rao, S.M., 2018.
+tion on subjective well-being, the small observed effect sizes suggest that                            Journal article reporting standards for quantitative research in psychology: the APA
+restriction is likely not the most effective method of improving subjec­                               Publications and Communications Board task force report. Am. Psychol. 73, 3–25.
+tive well-being in today’s digital age. Social media can undoubtedly                                   https://doi.org/10.1037/amp0000191.
+have negative effects depending on users’ individual differences, the
+content they are exposed to on social media, and how they are inter­                              Arnett, J.J., 2000. Emerging adulthood: a theory of development from the late teens
+acting with this content. In some cases, social media restriction may                                  through the twenties. Am. Psychol. 55, 469.
+prove successful. However, without rigorous evidence that explicitly
+tests specific mechanisms and individual differences, it is premature to                          * Asimovic, N., Nagler, J., Bonneau, R., Tucker, J.A., 2021. Testing the effects of
+conclude that social media restriction is a solution for all.                                          Facebook usage in an ethnically polarized setting. Proc. Natl. Acad. Sci. USA 118,
+                                                                                                       e2022819118. https://doi.org/10.1073/pnas.2022819118.
+CRediT authorship contribution statement
+                                                                                                  Bauducco, S., Pillion, M., Bartel, K., Reynolds, C., Kahn, M., Gradisar, M., 2024.
+    Kaitlyn Burnell: Writing – original draft, Validation, Project                                     A bidirectional model of sleep and technology use: a theoretical review of How
+administration, Methodology, Investigation, Data curation, Conceptu­                                   much, for whom, and which mechanisms. Sleep Med. Rev. 76, 101933. https://doi.
+alization. Diana J. Meter: Writing – review & editing, Visualization,                                  org/10.1016/j.smrv.2024.101933.
+Formal analysis, Conceptualization. Fernanda C. Andrade: Writing –
+review & editing, Visualization, Validation, Formal analysis, Data                                Benvenuti, M., Arnett, J.J., Mazzoni, E., 2023. Emerging adulthood and media use: latest
+curation. Ashley N. Slocum: Formal analysis, Writing – review &                                        research and future directions. J. Media Psychol. 35, 253–255. https://doi.org/
+editing. Madeleine J. George: Writing – review & editing,                                              10.1027/1864-1105/a000393.
+Conceptualization.
+                                                                                                  Borodovsky, J.T., Krueger, R.F., Agrawal, A., Elbanna, B., de Looze, M., Grucza, R.A.,
+Author note                                                                                            2021. US trends in adolescent substance use and conduct problems and their relation
+                                                                                                       to trends in unstructured in-person socializing with peers. J. Adolesc. Health 69,
+    Study data, analytic code, and supplemental materials are on Open                                  432–439. https://doi.org/10.1016/j.jadohealth.2020.12.144.
+Science Framework: https://osf.io/2ahwk/.
+                                                                                                  * Brailovskaia, J., Becherer, I., Wicker, V., Schillack, H., Margraf, J., 2023a. Less social
+Funding statement                                                                                      media use – more satisfied, work-engaged and mentally healthy employees: an
+                                                                                                       experimental intervention study. Behav. Inf. Technol. 1–13. https://doi.
+    KB is supported by the Winston Family Foundation.                                                  org/10.1080/0144929X.2023.2286529.
+
+Declaration of competing interest                                                                 Brailovskaia, J., Delveaux, J., John, J., Wicker, V., Noveski, A., Kim, S., Schillack, H.,
+                                                                                                       Margraf, J., 2023c. Finding the “sweet spot” of smartphone use: reduction or
+    The authors declare the following financial interests/personal re­                                 abstinence to increase well-being and healthy lifestyle?! An experimental
+lationships which may be considered as potential competing interests:                                  intervention study. J. Exp. Psychol. Appl. 29 (1), 149–161. https://doi.org/
+Kaitlyn Burnell reports a relationship with ongoing social media litiga­                               10.1037/xap0000430.
+tion efforts that includes: paid consulting or advisory. If there are other
+authors, they declare that they have no known competing financial in­                             * Brailovskaia, J., Stro¨se, F., Schillack, H., Margraf, J., 2020. Less Facebook use – more
+terests or personal relationships that could have appeared to influence                                well-being and a healthier lifestyle? An experimental intervention study. Comput.
+the work reported in this paper.                                                                       Hum. Behav. 108, 106332. https://doi.org/10.1016/j.chb.2020.106332.
+
+Appendix A. Supplementary data                                                                    * Brailovskaia, J., Swarlik, V.J., Grethe, G.A., Schillack, H., Margraf, J., 2023b.
+                                                                                                       Experimental longitudinal evidence for causal role of social media use and physical
+    Supplementary data to this article can be found online at https://doi.                             activity in COVID-19 burden and mental health. J. Publ. Health 31 (11), 1885–1898.
+org/10.1016/j.ssmmh.2025.100459.                                                                       https://doi.org/10.1007/s10389-022-01751-x.
+
+References                                                                                        Branley, D.B., Covey, J., 2017. Pro-ana versus pro-recovery: a content analytic
+                                                                                                       comparison of social media users’ communication about eating disorders on twitter
+References marked with an asterisk were included in the meta-analysis                                  and tumblr. Front. Psychol. 8, 1356. https://doi.org/10.3389/fpsyg.2017.01356.
+Aagaard, J., 2021. Beyond the rhetoric of tech addiction: why we should be discussing
+                                                                                                  Brautsch, L. As, Lund, L., Andersen, M.M., Jennum, P.J., Folker, A.P., Andersen, S., 2023.
+     tech habits instead (and how). Phenomenol. Cognitive Sci. 20 (3), 559–572. https://               Digital media use and sleep in late adolescence and young adulthood: a systematic
+     doi.org/10.1007/s11097-020-09669-z.                                                               review. Sleep Med. Rev. 68, 101742. https://doi.org/10.1016/j.smrv.2022.101742.
+* Agadullina, E.R., Lovakov, A., Kiselnikova, N.V., 2020. Does quitting social networks
+     change feelings of loneliness among freshmen? An experimental study. J. Appl. Res.           Brown, L., Kuss, D.J., 2020. Fear of missing out, mental wellbeing, and social
+     High Educ. 13 (1), 149–163. https://doi.org/10.1108/JARHE-11-2019-0283.                           connectedness: a seven-day social media abstinence trial. Int. J. Environ. Res. Publ.
+Allcott, H., Braghieri, L., Eichmeyer, S., Gentzkow, M., 2020. The welfare effects of social           Health 17 (12), 4566. https://doi.org/10.3390/ijerph17124566.
+     media. Am. Econ. Rev. 110 (3), 629–676. https://doi.org/10.1257/aer.20190658.
+                                                                                                  Brown, Z., Tiggemann, M., 2020. A picture is worth a thousand words: the effect of
+                                                                                                       viewing celebrity Instagram images with disclaimer and body positive captions on
+                                                                                                       women’s body image. Body Image 33, 190–198. https://doi.org/10.1016/j.
+                                                                                                       bodyim.2020.03.003.
+
+                                                                                                  Castelo, N., Kushlev, K., Ward, A.F., Esterman, M., Reiner, P.B., 2025. Blocking mobile
+                                                                                                       internet on smartphones improves sustained attention, mental health, and subjective
+                                                                                                       well-being. PNAS Nexus 4, pgaf017. https://doi.org/10.1093/pnasnexus/pgaf017.
+
+                                                                                                  Choukas-Bradley, S., Roberts, S.R., Maheux, A.J., Nesi, J., 2022. The perfect storm: a
+                                                                                                       developmental–sociocultural framework for the role of social media in adolescent
+                                                                                                       girls’ body image concerns and mental health. Clin. Child Fam. Psychol. Rev. 25 (4),
+                                                                                                       681–701. https://doi.org/10.1007/s10567-022-00404-5.
+
+                                                                                                  * Collis, A., Eggers, F., 2022. Effects of restricting social media usage on wellbeing and
+                                                                                                       performance: a randomized control trial among students. PLoS One 17 (8),
+                                                                                                       e0272416. https://doi.org/10.1371/journal.pone.0272416.
+
+                                                                                                  Cook, R.D., Weisberg, S., 1982. Criticism and influence analysis in regression. Sociology.
+                                                                                                       Methodol. 13, 313–361.
+
+                                                                                                  Copp, J.E., Mumford, E.A., Taylor, B.G., 2021. Online sexual harassment and
+                                                                                                       cyberbullying in a nationally representative sample of teens: prevalence, predictors,
+                                                                                                       and consequences. J. Adolesc. 93 (1), 202–211. https://doi.org/10.1016/j.
+                                                                                                       adolescence.2021.10.003.
+
+                                                                                                  Cotten, S.R., Schuster, A.M., Seifert, A., 2022. Social media use and well-being among
+                                                                                                       older adults. Curr. Opin. Psychol. 45, 101293. https://doi.org/10.1016/j.
+                                                                                                       copsyc.2021.12.005.
+
+                                                                                                  Coyne, S.M., Rogers, A.A., Zurcher, J.D., Stockdale, L., Booth, M., 2020. Does time spent
+                                                                                                       using social media impact mental health?: an eight year longitudinal study. Comput.
+                                                                                                       Hum. Behav. 104, 106160. https://doi.org/10.1016/j.chb.2019.106160.
+
+                                                                                                  Coyne, S.M., Weinstein, E., Sheppard, J.A., James, S., Gale, M., Van Alfen, M., Ririe, N.,
+                                                                                                       Monson, C., Ashby, S., Weston, A., Banks, K., 2023. Analysis of social media use,
+                                                                                                       mental health, and gender identity among US youths. JAMA Network Open 6,
+                                                                                                       e2324389. https://doi.org/10.1001/jamanetworkopen.2023.24389.
+
+                                                                                                  Cunningham, S., Hudson, C.C., Harkness, K., 2021. Social media and depression
+                                                                                                       symptoms: a meta-analysis. Research on Child and Adolescent Psychopathology 49
+                                                                                                       (2), 241–253. https://doi.org/10.1007/s10802-020-00715-7.
+
+                                                                                              11
+K. Burnell et al.                                                                                                                                                        SSM - Mental Health 7 (2025) 100459
+
+da Silva Pinho, A., C´espedes Izquierdo, V., Lindstro¨m, B., van den Bos, W., 2024. Youths’         Hariton, E., Locascio, J., 2018. Randomised controlled trials – the gold standard for
+     sensitivity to social media feedback: a computational account. Sci. Adv. 10,                        effectiveness research. BJOG An Int. J. Obstet. Gynaecol. 125, 1716. https://doi.org/
+     eadp8775. https://doi.org/10.1126/sciadv.adp8775.                                                   10.1111/1471-0528.15199.
+
+* Davis, C.G., Goldfield, G.S., 2024. Limiting social media use decreases depression,               Herriman, Z., Taylor, A.M., Roberts, R.M., 2024. Interventions to reduce the negative
+     anxiety, and fear of missing out in youth with emotional distress: a randomized                     impact of online highly visual social networking site use on mental health outcomes:
+     controlled trial. Psychology of Popular Media https://doi.                                          a scoping review. Psychology of Popular Media 13 (1), 111–139. https://doi.org/
+     org/10.1037/ppm0000536.                                                                             10.1037/ppm0000455.
+
+de Vries, D.A., Mo¨ller, A.M., Wieringa, M.S., Eigenraam, A.W., Hamelink, K., 2018.                 Hinsch, C., Sheldon, K.M., 2013. The impact of frequent social Internet consumption:
+     Social comparison as the thief of joy: emotional consequences of viewing strangers’                 increased procrastination and lower life satisfaction. J. Consum. Behav. 12 (6),
+     instagram posts. Media Psychol. 21 (2), 222–245. https://doi.org/10.1080/                           496–505. https://doi.org/10.1002/cb.1453.
+     15213269.2016.1267647.
+                                                                                                    * Hunt, M., All, K., Burns, B., Li, K., 2021. Too much of a good thing: who we follow,
+Diener, E., Emmons, R.A., Larsen, R.J., Griffin, S., 1985. Development of the satisfaction               what we do, and how much time we spend on social media affects well-being. J. Soc.
+     with life scale. J. Pers. Assess. 49, 71–75.                                                        Clin. Psychol. 40 (1), 46–68. https://doi.org/10.1521/jscp.2021.40.1.46.
+
+Diener, E., Heintzelman, S.J., Kushlev, K., Tay, L., Wirtz, D., Lutes, L.D., Oishi, S., 2017.       * Hunt, M.G., Marx, R., Lipson, C., Young, J., 2018. No more FOMO: limiting social
+     Findings all psychologists should know from the new science on subjective well-                     media decreases loneliness and depression. J. Soc. Clin. Psychol. 37 (10), 751–768.
+     being. Can. Psychol./Psychol. Canad. 58 (2), 87–104. https://doi.org/10.1037/                       https://doi.org/10.1521/jscp.2018.37.10.751.
+     cap0000063.
+                                                                                                    * Hunt, M.G., Xu, E., Fogelson, A., Rubens, J., 2023. Follow friends one hour a day:
+Engeln, R., Loach, R., Imundo, M.N., Zola, A., 2020. Compared to Facebook, Instagram                     limiting time on social media and muting strangers improves well-being. J. Soc. Clin.
+     use causes more appearance comparison and lower body satisfaction in college                        Psychol. 42 (3), 187–213. https://doi.org/10.1521/jscp.2023.42.3.187.
+     women. Body Image 34, 38–45. https://doi.org/10.1016/j.bodyim.2020.04.007.
+                                                                                                    Kafetsios, K., Chatzakou, D., Tsigilis, N., Vakali, A., 2017. Experience of emotion in face
+Faverio, M., Sidoti, O., 2024. Teens, social media and technology 2024. Retrieved from.                  to face and computer-mediated social interactions: an event sampling study.
+     https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-tech                         Comput. Hum. Behav. 76, 287–293. https://doi.org/10.1016/j.chb.2017.07.033.
+     nology-2024/.
+                                                                                                    Kardefelt-Winther, D., 2014. A conceptual and methodological critique of internet
+Ferguson, C.J., 2009. An effect size primer: a guide for clinicians and researchers. Prof.               addiction research: towards a model of compensatory internet use. Comput. Hum.
+     Psychol. Res. Pract. 40, 532–538. https://doi.org/10.1037/a0015808.                                 Behav. 31, 351–354. https://doi.org/10.1016/j.chb.2013.10.059.
+
+Ferguson, C.J., 2024. Do social media experiments prove a link with mental health: a                Kelly, C.A., Sharot, T., 2024. Web-browsing patterns reflect and shape mood and mental
+     methodological and meta-analytic review. Psychology of Popular Media. https://doi.                  health. Nat. Hum. Behav. 9, 133–146. https://doi.org/10.1038/s41562-024-02065-
+     org/10.1037/ppm0000541.                                                                             6.
+
+Ferguson, C.J., Heene, M., 2021. Providing a lower-bound estimate for psychology’s                  Kmet, L.M., Cook, L.S., Lee, R.C., 2004. Standard Quality Assessment Criteria for
+     “crud factor”: the case of aggression. Prof. Psychol. Res. Pract. 52 (6), 620–626.                  Evaluating Primary Research Papers from a Variety of Fields.
+     https://doi.org/10.1037/pro0000386.
+                                                                                                    Kraut, R., Patterson, M., Lundmark, V., Kiesler, S., Mukophadhyay, T., Scherlis, W., 1998.
+* Fioravanti, G., Prostamo, A., Casale, S., 2020. Taking a short break from instagram: the               Internet paradox: a social technology that reduces social involvement and
+     effects on subjective well-being. Cyberpsychol., Behav. Soc. Netw. 23 (2), 107–112.                 psychological well-being? Am. Psychol. 53 (9), 1017–1031. https://doi.org/
+     https://doi.org/10.1089/cyber.2019.0400.                                                            10.1037/0003-066X.53.9.1017.
+
+Fisher, C.B., Tao, X., Ford, M., 2024. Social media: a double-edged sword for LGBTQ+                * Lambert, J., Barnstable, G., Minter, E., Cooper, J., McEwan, D., 2022. Taking a
+     youth. Comput. Hum. Behav. 156, 108194. https://doi.org/10.1016/j.                                  one-week break from social media improves well-being, depression, and anxiety: a
+     chb.2024.108194.                                                                                    randomized controlled trial. Cyberpsychol., Behav. Soc. Netw. 25 (5), 287–293.
+                                                                                                         https://doi.org/10.1089/cyber.2021.0324.
+Flannery, J.S., Maza, M.T., Kilic, Z., Telzer, E.H., 2023. Cascading bidirectional
+     influences of digital media use and mental health in adolescence. Adv. Child Dev.              Lavis, A., Winter, R., 2020. #Online harms or benefits? An ethnographic analysis of the
+     Behav. 64, 255–287. JAI.                                                                            positives and negatives of peer-support around self-harm on social media. JCPP (J.
+                                                                                                         Child Psychol. Psychiatry) 61 (8), 842–854. https://doi.org/10.1111/jcpp.13245.
+Folk, D., Dunn, E., 2024. How can people become happier? A systematic review of
+     preregistered experiments. Annu. Rev. Psychol. 75, 467–493. https://doi.org/                   Liu, M., Kamper-DeMarco, K.E., Zhang, J., Ziao, J., Dong, D., Xue, P., 2022. Time spent
+     10.1146/annurev-psych-022423-030818.                                                                on social media and risk of depression in adolescents: a dose-response meta-analysis.
+                                                                                                         Int. J. Environ. Res. Publ. Health 19, 5164. https://doi.org/10.3390/
+Fujita, F., Diener, E., 2005. Life satisfaction set point: stability and change. J. Pers. Soc.           ijerph19095164.
+     Psychol. 88, 158. https://doi.org/10.1037/0022-3514.88.1.158.
+                                                                                                    Magnusson, K., Johansson, F., Przybylski, A.K., 2024. Harmful compared to what? The
+Funder, D.C., Ozer, D.J., 2019. Evaluating effect size in psychological research: sense and              problem of gaming and ambiguous causal questions. Addiction. https://doi.org/
+     nonsense. Adv. Methods Pract. Psychol. Sci. 2, 156–168. https://doi.org/10.1177/                    10.1111/add.16516. Advance Online Publication.
+     2515245919847202.
+                                                                                                    Maheux, A.J., Burnell, K., Maza, M.T., Fox, K.A., Telzer, E.H., Prinstein, M.J., 2025.
+Gajdics, J., Jagodics, B., 2022. Mobile phones in school: with or without you?                           Annual Research Review: adolescent social media use is not a monolith: toward the
+     Comparison of students’ anxiety level and class engagement after regular and                        study of specific social media components and individual differences. JCPP (J. Child
+     mobile-free school days. Technol. Knowl. Learn. 27, 1095–1113. https://doi.org/                     Psychol. Psychiatry) 66, 440–459. https://doi.org/10.1111/jcpp.14085.
+     10.1007/s10758-021-09539-w.
+                                                                                                    Marciano, L., Jindal, S., Viswanath, K., 2024a. Digital detox and well-being. Pediatrics
+Garrett, S.L., Burnell, K., Armstrong-Carter, E.L., Prinstein, M.J., Telzer, E.H., 2023.                 154, e2024066142. https://doi.org/10.1542/peds.2024-066142.
+     Linking video chatting, phone calling, text messaging, and social media with peers to
+     adolescent connectedness. J. Res. Adolesc. 33 (4), 1222–1234. https://doi.org/                 Marciano, L., Lin, J., Sato, T., Saboor, S., Viswanath, K., 2024b. Does social media use
+     10.1111/jora.12871.                                                                                 make us happy? A meta-analysis on social media and positive well-being outcomes.
+                                                                                                         SSM – Mental Health 6, 100331. https://doi.org/10.1016/j.ssmmh.2024.100331.
+Gomes, M.E., Kime, L., Bush, J.M., Myers, A.B., 2021. The electronic media fast and
+     student well-being: an exercise in transformational teaching. Teach. Psychol. 48 (4),          Maza, M.T., Kwon, S.J., Jorgensen, N.A., Capella, J., Prinstein, M.J., Lindquist, K.A.,
+     351–357. https://doi.org/10.1177/0098628320965260.                                                  Telzer, E.H., 2024. Neurobiological sensitivity to popular peers moderates daily links
+                                                                                                         between social media use and affect. Developmental Cognitive Neuroscience 65,
+Goodwin, R.D., Dierker, L.C., Wu, M., Galea, S., Hoven, C.W., Weinberger, A.H., 2022.                    101335. https://doi.org/10.1016/j.dcn.2023.101335.
+     Trends in U.S. Depression prevalence from 2015 to 2020: the widening treatment
+     gap. Am. J. Prev. Med. 63 (5), 726–733. https://doi.org/10.1016/j.                             Meier, A., Reinecke, L., 2021. Computer-Mediated communication, social media, and
+     amepre.2022.05.014.                                                                                 mental health: a conceptual and empirical meta-review. Commun. Res. 48 (8),
+                                                                                                         1182–1209. https://doi.org/10.1177/0093650220958224.
+Gottfried, J., 2024. Americans’ social media use. Retrieved from. https://www.pewr
+     esearch.org/internet/2024/01/31/americans-social-media-use/.                                   Midgley, C., Thai, S., Lockwood, P., Kovacheff, C., Page-Gould, E., 2021. When every day
+                                                                                                         is a high school reunion: social media comparisons and self-esteem. J. Pers. Soc.
+* Graham, S., Mason, A., Riordan, B., Winter, T., Scarf, D., 2021. Taking a break from                   Psychol. 121, 285–307. https://doi.org/10.1037/pspi0000336.
+     social media improves wellbeing through sleep quality. Cyberpsychol., Behav. Soc.
+     Netw. 24 (6), 421–425. https://doi.org/10.1089/cyber.2020.0217.                                Mitev, K., Weinstein, N., Karabeliova, S., Nguyen, T., Law, W., Przybylski, A., 2021.
+                                                                                                         Social media use only helps, and does not harm, daily interactions and well-being.
+Griffiths, S., Harris, E.A., Whitehead, G., Angelopoulos, F., Stone, B., Grey, W., Dennis, S.,           Technology, Mind, and Behavior 2 (1). https://doi.org/10.1037/tmb0000033.
+     2024. Does TikTok contribute to eating disorders? A comparison of the TikTok
+     algorithms belonging to individuals with eating disorders versus healthy controls.             * Mosquera, R., Odunowo, M., McNamara, T., Guo, X., Petrie, R., 2020. The economic
+     Body Image 51, 101807. https://doi.org/10.1016/j.bodyim.2024.101807.                                effects of Facebook. Exp. Econ. 23 (2), 575–602. https://doi.
+                                                                                                         org/10.1007/s10683-019-09625-y.
+Haidt, J., 2024. The Anxious Generation: How the Great Rewiring of Childhood Is
+     Causing an Epidemic of Mental Illness. Random House.                                           Nesi, J., Burke, T.A., Bettis, A.H., Kudinova, A.Y., Thompson, E.C., MacPherson, H.A.,
+                                                                                                         Fox, K.A., Lawrence, H.R., Thomas, S.A., Wolff, J.C., Altemus, M.K., Soriano, S.,
+Hall, J.A., Liu, D., 2022. Social media use, social displacement, and well-being. Curr.                  Liu, R.T., 2021. Social media use and self-injurious thoughts and behaviors: a
+     Opin. Psychol. 46, 101339. https://doi.org/10.1016/j.copsyc.2022.101339.                            systematic review and meta-analysis. Clin. Psychol. Rev. 87, 102038. https://doi.
+                                                                                                         org/10.1016/j.cpr.2021.102038.
+Hall, J.A., Steele, R.G., Christofferson, J.L., Mihailova, T., 2021a. Development and
+     initial evaluation of a multidimensional digital stress scale. Psychol. Assess. 33 (3),        Nesi, J., Choukas-Bradley, S., Prinstein, M.J., 2018. Transformation of adolescent peer
+     230–242. https://doi.org/10.1037/pas0000979.                                                        relations in the social media context: Part 1—a theoretical framework and
+                                                                                                         application to dyadic peer relationships. Clin. Child Fam. Psychol. Rev. 21 (3),
+* Hall, J.A., Xing, C., Ross, E.M., Johnson, R.M., 2021b. Experimentally manipulating                    267–294. https://doi.org/10.1007/s10567-018-0261-x.
+     social media abstinence: results of a four-week diary study. Media Psychol. 24 (2),
+     259–275. https://doi.org/10.1080/15213269.2019.1688171.                                        Orben, A., Lucas, R.E., Fuhrmann, D., Kievit, R.A., 2022. Trajectories of adolescent life
+                                                                                                         satisfaction. R. Soc. Open Sci. 9 (8), 211808. https://doi.org/10.1098/rsos.211808.
+* Hanley, S.M., Watt, S.E., Coventry, W., 2019. Taking a break: the effect of taking a
+     vacation from Facebook and Instagram on subjective well-being. PLoS One 14 (6),
+     e0217743. https://doi.org/10.1371/journal.pone.0217743.
+
+                                                                                                12
+K. Burnell et al.                                                                                                                                                       SSM - Mental Health 7 (2025) 100459
+
+Orben, A., Przybylski, A.K., 2019. The association between adolescent well-being and                    heterosexual and nonheterosexual men’s body image. Psychology of Popular Media
+     digital technology use. Nat. Hum. Behav. 3, 173–182. https://doi.org/10.1038/                      11 (2), 125–138. https://doi.org/10.1037/ppm0000355.
+     s41562-018-0506-1.                                                                            Taylor, S.H., Zhao, P., Bazarova, N.N., 2022. Social media and close relationships: a
+                                                                                                        puzzle of connection and disconnection. Curr. Opin. Psychol. 45, 101292. https://
+Pagano, M., Bacaro, V., Crocetti, E., 2023. “Using digital media or sleeping … that is the              doi.org/10.1016/j.copsyc.2021.12.004.
+     question”. A meta-analysis on digital media use and unhealthy sleep in adolescence.           * Thai, H., Davis, C.G., Stewart, N., Gunnell, K.E., Goldfield, G.S., 2021. The effects of
+     Comput. Hum. Behav. 146, 107813. https://doi.org/10.1016/j.chb.2023.107813.                        reducing social media use on body esteem among transitional-aged youth. J. Soc.
+                                                                                                        Clin. Psychol. 40 (6), 481–507. https://doi.org/10.1521/jscp.2021.40.6.481.
+Panayiotou, M., Black, L., Carmichael-Murphy, P., Qualter, P., Humphrey, N., 2023.                 * Tromholt, M., 2016. The Facebook experiment: quitting Facebook leads to higher levels
+     Time spent on social media among the least influential factors in adolescent mental                of well-being. Cyberpsychol., Behav. Soc. Netw. 19 (11), 661–666. https://doi.
+     health: preliminary results from a panel network analysis. Nature Mental Health                    org/10.1089/cyber.2016.0259.
+     316–326. https://doi.org/10.1038/s44220-023-00063-7.                                          * Turel, O., Cavagnaro, D.R., Meshi, D., 2018. Short abstinence from online social
+                                                                                                        networking sites reduces perceived stress, especially in excessive users. Psychiatry
+Park, S.Y., Baek, Y.M., 2018. Two faces of social comparison on Facebook: the interplay                 Res. 270, 947–953. https://doi.org/10.1016/j.psychres.2018.11.017.
+     between social comparison orientation, emotions, and psychological well-being.                Twenge, J.M., Haidt, J., Lozano, J., Cummins, K.M., 2022. Specification curve analysis
+     Comput. Hum. Behav. 79, 83–93. https://doi.org/10.1016/j.chb.2017.10.028.                          shows that social media use is linked to poor mental health, especially among girls.
+                                                                                                        Acta Psychol. 224, 103512. https://doi.org/10.1016/j.actpsy.2022.103512.
+Pennington, N., 2021. Quitting social media: a qualitative exploration of communication            Umberson, D., Crosnoe, R., Reczek, C., 2010. Social relationships and health behavior
+     outcomes. Qual. Res. Rep. Commun. 22 (1), 30–38. https://doi.org/10.1080/                          across the life course. Annu. Rev. Sociol. 36 (1), 139–157. https://doi.org/10.1146/
+     17459435.2020.1817140.                                                                             annurev-soc-070308-120011.
+                                                                                                   Valkenburg, P.M., Meier, A., Beyens, I., 2022. Social media use and its impact on
+Plackett, R., Blyth, A., Schartau, P., 2023. The impact of social media use interventions               adolescent mental health: an umbrella review of the evidence. Curr. Opin. Psychol.
+     on mental well-being: systematic review. J. Med. Internet Res. 25, e44922. https://                44, 58–68. https://doi.org/10.1016/j.copsyc.2021.08.017.
+     doi.org/10.2196/44922.                                                                        * Vally, Z., D’Souza, C.G., 2019. Abstinence from social media use, subjective well-being,
+                                                                                                        stress, and loneliness. Psychiatr. Care 55 (4), 752–759. https://doi.
+Pouwels, J.L., Valkenburg, P.M., Beyens, I., Van Driel, I.I., Keijsers, L., 2021a. Social               org/10.1111/ppc.12431.
+     media use and friendship closeness in adolescents’ daily lives: an experience                 * Van Wezel, M.M.C., Abrahamse, E.L., Vanden Abeele, M.M.P., 2021. Does a 7-day
+     sampling study. Dev. Psychol. 57 (2), 309–323. https://doi.org/10.1037/                            restriction on the use of social media improve cognitive functioning and emotional
+     dev0001148.                                                                                        well-being? Results from a randomized controlled trial. Addictive Behaviors Reports
+                                                                                                        14, 100365. https://doi.org/10.1016/j.abrep.2021.100365.
+Pouwels, J.L., Valkenburg, P.M., Beyens, I., Van Driel, I.I., Keijsers, L., 2021b. Some            Vanden Abeele, M.M.P., Nguyen, M.H., 2022. Digital well-being in an age of mobile
+     socially poor but also some socially rich adolescents feel closer to their friends after           connectivity: an introduction to the Special Issue. Mobile Media; Commun. 10 (2),
+     using social media. Sci. Rep. 11 (1), 21176. https://doi.org/10.1038/s41598-021-                   174–189. https://doi.org/10.1177/20501579221080899.
+     99034-0.                                                                                      Vanden Abeele, M.M.P., Vandebosch, H., Koster, E.H.W., De Leyn, T., Van Gaeveren, K.,
+                                                                                                        De Segovia Vicente, D., Van Bruyssel, S., Van Timmeren, T., De Marez, L., Poels, K.,
+Przybylski, A.K., Nguyen, T.T., Law, W., Weinstein, N., 2021. Does taking a short break                 DeSmet, A., De Wever, B., Verbruggen, M., Baillien, E., 2024. Why, how, when, and
+     from social media have a positive effect on well-being? Evidence from three                        for whom does digital disconnection work? A process-based framework of digital
+     preregistered field experiments. J. Technol. Behav. Sci. 6 (3), 507–514. https://doi.              disconnection. Commun. Theory 34 (1), 3–17. https://doi.org/10.1093/ct/qtad016.
+     org/10.1007/s41347-020-00189-w.                                                               * Vanman, E.J., Baker, R., Tobin, S.J., 2018. The burden of online friends: the effects of
+                                                                                                        giving up Facebook on stress and well-being. J. Soc. Psychol. 158 (4), 496–508.
+Przybylski, A.K., Weinstein, N., 2017. A large-scale test of the goldilocks hypothesis:                 https://doi.org/10.1080/00224545.2018.1453467.
+     quantifying the relations between digital-screen use and the mental well-being of             Verduyn, P., Gugushvili, N., Kross, E., 2022. Do social networking sites influence well-
+     adolescents. Psychol. Sci. 28 (2), 204–215. https://doi.org/10.1177/                               being? The extended active-passive model. Curr. Dir. Psychol. Sci. 31, 62–68.
+     0956797616678438.                                                                                  https://doi.org/10.1177/09637214211053637.
+                                                                                                   Vialle, S.J., Machin, T., Abel, S., 2023. Better than scrolling: digital detox in the search
+Radtke, T., Apel, T., Schenkel, K., Keller, J., Von Lindern, E., 2022. Digital detox: an                for the ideal self. Psychology of Popular Media. https://doi.org/10.1037/
+     effective solution in the smartphone era? A systematic literature review. Mobile                   ppm0000496.
+     Media; Commun. 10 (2), 190–215. https://doi.org/10.1177/20501579211028647.                    Viechtbauer, W., 2024. Metafor documentation. Retrieved from. https://rdrr.io/cran/
+                                                                                                        metafor/man/influence.rma.uni.html.
+* Reed, P., Fowkes, T., Khela, M., 2023. Reduction in social media usage produces                  Wadha, M., Cook, T.D., 2019. The set of assumptions randomized control trials make and
+     improvements in physical health and wellbeing: an RCT. J. Technol. Behav. Sci. 8,                  their implications for the role of such experiments in evidence-based child and
+     140–147. https://doi.org/10.1007/s41347-023-00304-7.                                               adolescent development research. N. Dir. Child Adolesc. Dev. 167, 17–37. https://
+                                                                                                        doi.org/10.1002/cad.20313.
+Roberts, T.-A., Daniels, E.A., Weaver, J.M., Zanovitch, L.S., 2022. “Intermission!” A              Wadsley, M., Ihssen, N., 2023. Restricting social networking site use for one week
+     short-term social media fast reduces self-objectification among pre-teen and teen                  produces varied effects on mood but does not increase explicit or implicit desires to
+     dancers. Body Image 43, 125–131. https://doi.org/10.1016/j.bodyim.2022.08.015.                     use SNSs: findings from an ecological momentary assessment study. PLoS One 18
+                                                                                                        (11), e0293467. https://doi.org/10.1371/journal.pone.0293467.
+Sacco, D.F., Ismail, M.M., 2014. Social belongingness satisfaction as a function of                * Walsh, L.C., Regan, A., Okabe-Miyamoto, K., Lyubomirsky, S., 2024. Does putting
+     interaction medium: face-to-face interactions facilitate greater social belonging and              down your smartphone make you happier? The effects of restricting digital media on
+     interaction enjoyment compared to instant messaging. Comput. Hum. Behav. 36,                       well-being. PLoS One 19, e0306910. https://doi.org/10.1371/journal.
+     359–364. https://doi.org/10.1016/j.chb.2014.04.004.                                                pone.0306910.
+                                                                                                   Watson, D., Clark, L.A., Tellegen, A., 1988. Development and validation of brief
+Saiphoo, A.N., Dahoah Halevi, L., Vahedi, Z., 2020. Social networking site use and self-                measures of positive and negative affect: the PANAS scales. J. Pers. Soc. Psychol. 54,
+     esteem: a meta-analytic review. Pers. Indiv. Differ. 153, 109639. https://doi.org/                 1063.
+     10.1016/j.paid.2019.109639.                                                                   Yoon, S., Kleinman, M., Mertz, J., Brannick, M., 2019. Is social network site usage related
+                                                                                                        to depression? A meta-analysis of Facebook–depression relations. J. Affect. Disord.
+* Schwarz, D., Steinau, K., Kraus, L., In-Albon, T., 2022. The effect of a 1-week abstinence            248, 65–72. https://doi.org/10.1016/j.jad.2019.01.026.
+     from instagram on mental health in youth and young adults. Kindh. Entwickl. 31 (4),           YouthNex, 2024. Making Sense Of the Research On Social Media & Youth Mental Health
+     200–210. https://doi.org/10.1026/0942-5403/a000392.                                                [video]. YouTube. https://www.youtube.com/watch?v=Ewxe4pWOH-I&t=1s.
+                                                                                                   * Zhou, X., Rau, P.-L.P., Yang, C.-L., Zhou, X., 2021. Cognitive behavioral therapy-based
+Seekis, V., Lawrence, R.K., 2023. How exposure to body neutrality content on TikTok                     short-term abstinence intervention for problematic social media use: improved
+     affects young women’s body image and mood. Body Image 47, 101629. https://doi.                     well-being and underlying mechanisms. Psychiatr. Q. 92 (2), 761–779. https://doi.
+     org/10.1016/j.bodyim.2023.101629.                                                                  org/10.1007/s11126-020-09852-0.
+
+* Seekis, V., Mulgrew, K.E., Prichard, I., Manning, H., Wood, I., Stevenson, C., 2025. To
+     detox or not to detox? The impact of different approaches to social media detox
+     strategies on body image and wellbeing. Body Image 52, 101849. https://doi.
+     org/10.1007/s41347-023-00304-7.
+
+Sheldon, K.M., Abad, N., Hinsch, C., 2011. A two-process view of Facebook use and
+     relatedness need-satisfaction: disconnection drives use, and connection rewards it.
+     J. Pers. Soc. Psychol. 100 (4), 766–775. https://doi.org/10.1037/a0022407.
+
+Steinsbekk, S., Nesi, J., Wichstrøm, L., 2023. Social media behaviors and symptoms of
+     anxiety and depression. A four-wave cohort study from age 10–16 years. Comput.
+     Hum. Behav. 147, 107859. https://doi.org/10.1016/j.chb.2023.107859.
+
+Stieger, S., Lewetz, D., 2018. A week without using social media: results from an
+     ecological momentary intervention study using smartphones. Cyberpsychol., Behav.
+     Soc. Netw. 21 (10), 618–624. https://doi.org/10.1089/cyber.2018.0070.
+
+Sumter, S.R., Cingel, D., Hollander, L., 2022. Navigating a muscular and sexualized
+     Instagram feed: an experimental study examining how Instagram affects both
+
+                                                                                               13

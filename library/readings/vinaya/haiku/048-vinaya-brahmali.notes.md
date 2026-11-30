@@ -1,0 +1,9 @@
+# Footer: 048-vinaya-brahmali (Pali Vinaya, Kd 6 "Resting Places", Brahmali translation)
+
+**Coverage.** I read the whole chunk (lines 1 to 1371, in three parts) and picked 60 records. I used one line of the verse summary at the end. The checker reports zero quote failures.
+
+**Tags I could not settle.** "girls" in the spirit's verse (4.3.8) has no age, so I tagged it `teen` with a doubt noted. The novices (21.3.23) have no stated age, so `child` is a guess. The chunk contains no clearly marked children at all. Women never speak in the chunk. The only women are named in lists of disqualifications, in a donor's building project and in one painted figure. Enslaved people appear only as labour in a feast scene.
+
+**Translator's voice.** The translation uses "Sakyan monastics" and "monastics" where "monks" would also fit, and "gynandromorph" and "paṇḍaka" are left unglossed. Those are the terms the translator chose, and I reproduced them rather than guess their meaning. The phrase "The Buddha consented by remaining silent" is the translator's rendering of a formula, and it makes consent look like a quiet yes.
+**Where the schema was clumsy.** `agency` is hard to fill when the first non-householder group is a list of animals, a dead person, or a claimed illness. "Consent" mixes a refusal with the fear that produced it (8.3). The `_voice` suffix needed `outsider_voice` and `animal_or_nonhuman_voice`, which are not on the closed list.
+**Most surprising.** Most of this chunk's rules answer harm to bodies rather than arguments about conduct: snakes come into unlatched rooms, a monk is bitten on a low bed, and sick monks are lifted up and dropped by their fellows so that the best bed can be taken. Sleep, rain and the sun decide the shape of the rules more than any idea of who deserves what. The text keeps returning to who may sit where, and the one place a woman is named as an exception is in a seating rule, not in a passage where she speaks.

@@ -1,0 +1,989 @@
+SOURCE: orellano-short-term-pm-no2-o3-mortality-meta-analysis-environ-int-2020
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+                                 Environment International 142 (2020) 105876
+                                  Contents lists available at ScienceDirect
+
+                          Environment International
+
+                     journal homepage: www.elsevier.com/locate/envint
+
+Review article
+
+Short-term exposure to particulate matter (PM10 and PM2.5), nitrogen                                                         T
+
+dioxide (NO2), and ozone (O3) and all-cause and cause-specific mortality:
+
+Systematic review and meta-analysis
+
+Pablo Orellanoa,⁎, Julieta Reynosob, Nancy Quarantac,d, Ariel Bardache, Agustin Ciapponie
+
+a Centro de Investigaciones y Transferencia San Nicolás, Universidad Tecnológica Nacional (CONICET), San Nicolás, Argentina
+b Hospital General “San Felipe”, San Nicolás, Argentina
+c Facultad Regional San Nicolás, Universidad Tecnológica Nacional, San Nicolás, Argentina
+
+d Comisión de Investigaciones Científicas de la Provincia de Buenos Aires, La Plata, Argentina
+e Instituto de Efectividad Clínica y Sanitaria (IECS-CONICET), Buenos Aires, Argentina
+
+ARTICLE INFO         ABSTRACT
+
+Keywords:            Background: Air pollution is a leading cause of mortality and morbidity worldwide. Short-term exposure (from
+Air pollutants       one hour to days) to selected air pollutants has been associated with human mortality. This systematic review
+Mortality            was conducted to analyse the evidence on the effects of short-term exposure to particulate matter with aero-
+Time series studies  dynamic diameters less or equal than 10 and 2.5 µm (PM10, PM2.5), nitrogen dioxide (NO2), and ozone (O3), on
+Observational study  all-cause mortality, and PM10 and PM2.5 on cardiovascular, respiratory, and cerebrovascular mortality.
+Systematic review    Methods: We included studies on human populations exposed to outdoor air pollution from any source, ex-
+Meta-analysis        cluding occupational exposures. Relative risks (RRs) per 10 µg/m3 increase in air pollutants concentrations were
+                     used as the effect estimates. Heterogeneity between studies was assessed using 80% prediction intervals. Risk of
+                     bias (RoB) in individual studies was analysed using a new domain-based assessment tool, developed by a
+                     working group convened by the World Health Organization and designed specifically to evaluate RoB within
+                     eligible air pollution studies included in systematic reviews. We conducted subgroup and sensitivity analyses by
+                     age, sex, continent, study design, single or multicity studies, time lag, and RoB. The certainty of evidence was
+                     assessed for each exposure-outcome combination. The protocol for this review was registered with PROSPERO
+                     (CRD42018087749).
+                     Results: We included 196 articles in quantitative analysis. All combinations of pollutants and all-cause and
+                     cause-specific mortality were positively associated in the main analysis, and in a wide range of sensitivity
+                     analyses. The only exception was NO2, but when considering a 1-hour maximum exposure. We found positive
+                     associations between pollutants and all-cause mortality for PM10 (RR: 1.0041; 95% CI: 1.0034–1.0049), PM2.5
+                     (RR: 1.0065; 95% CI: 1.0044–1.0086), NO2 (24-hour average) (RR: 1.0072; 95% CI: 1.0059–1.0085), and O3
+                     (RR: 1.0043; 95% CI: 1.0034–1.0052). PM10 and PM2.5 were also positively associated with cardiovascular,
+                     respiratory, and cerebrovascular mortality. We found some degree of heterogeneity between studies in three
+                     exposure-outcome combinations, and this heterogeneity could not be explained after subgroup analysis. RoB was
+                     low or moderate in the majority of articles. The certainty of evidence was judged as high in 10 out of 11
+                     combinations, and moderate in one combination.
+                     Conclusions: This study found evidence of a positive association between short-term exposure to PM10, PM2.5,
+                     NO2, and O3 and all-cause mortality, and between PM10 and PM2.5 and cardiovascular, respiratory and cere-
+                     brovascular mortality. These results were robust through several sensitivity analyses. In general, the level of
+                     evidence was high, meaning that we can be confident in the associations found in this study.
+
+1. Introduction                                                   combustion processes (Goldberg et al., 2003). Particularly for the most
+    A high proportion of ambient air pollution is generated from  studied and widespread air pollutants, i.e. particles with aerodynamic
+                                                                  diameters under 10 and 2.5 µm (PM10 and PM2.5), ozone (O3), sulphur
+
+  ⁎ Corresponding author at: Colon 332, San Nicolas, Provincia de Buenos Aires, ZIP 2900, Argentina.
+    E-mail address: porellano@frsn.utn.edu.ar (P. Orellano).
+
+https://doi.org/10.1016/j.envint.2020.105876
+Received 19 December 2019; Received in revised form 1 June 2020; Accepted 3 June 2020
+0160-4120/ © 2020 Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license
+(http://creativecommons.org/licenses/BY-NC-ND/4.0/).
+P. Orellano, et al.                                                                                                                      Environment International 142 (2020) 105876
+
+dioxide (SO2), nitrogen dioxide (NO2), and carbon monoxide (CO), air           2. Methods
+quality standards including safe thresholds have been established (Suh
+et al., 2000).                                                                 2.1. Protocol, registration, and reporting standards
+
+    Air pollution has a widely recognized impact on human health, and              The protocol for this study was registered with PROSPERO (http://
+there is a broad body of evidence that relates the exposure to air pol-        www.crd.york.ac.uk/PROSPERO/) under registration number
+lution and a wide range of adverse effects (WHO Regional Office for            CRD42018087749, before the formal screening of search results
+Europe, 2013). Short- and long-term exposure to ambient air pollution          (Supplementary File S.1). The reporting complied with the Preferred
+contributes to disease burden through an increase in mortality risk,           Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)
+years of life lost, and years lived with disability (Ostro et al., 2018).      standards (Moher et al., 2009), with slight adaptations, since these were
+According to the Global Burden of Disease (GBD) study estimates,               originally intended for health care intervention evaluation. The
+around 4.2 million total deaths were directly attributable to particulate      PRISMA checklist for this study can be seen in Table A.1 (Appendix).
+matter smaller than 2.5 µm (PM2.5) ambient air pollution in 2015
+(Cohen et al., 2017). Evidence of the effects of the short-term exposure       2.2. Research question
+(from one hour to days) to air pollutants are conclusive for all-cause,
+respiratory, and cardiovascular mortality, and also for hospital admis-            A summary of the Population, Exposure, Comparator, and Outcomes
+sions or emergency department visits (WHO|Air quality guidelines -             (PECO) question (Morgan et al., 2018) is presented below:
+global update 2005,” 2018). A number of recent systematic reviews and
+meta-analyses have demonstrated the effect of PM (Atkinson et al.,                 P: Among human population, what is the effect of
+2015, 2014; Bell et al., 2013; Shah et al., 2015), NO2, NOx (Newell                E: Short-term exposure to ambient air pollutants (PM10, PM2.5, NO2,
+et al., 2018; Shah et al., 2013), and O3 (Bell et al., 2014) on all-cause      O3) versus
+and cause-specific mortality. In general, time-series studies have been            C: Exposure to lower levels of air pollution (difference of 10 µg/m3)
+useful to provide substantial information to derive ambient air quality        on
+guidelines and standards for acute exposure (Goldberg et al., 2003). In            O: All-cause, cardiovascular, respiratory, and cerebrovascular mor-
+fact, this evidence is in consonance with the air quality guidelines           tality.
+(AQGs) published by the World Health Organization (WHO), a primary
+reference for air pollution standards worldwide (Landrigan et al.,             2.3. Eligibility criteria
+2018). These are useful documents accessible to health professionals
+and decision makers, which provide recommendations for key air pol-                Our study population consisted of general human population, in-
+lutants, based on global synthesis of scientific evidence. However, nu-        cluding subgroups at risk, i.e. children, pregnant women, the elderly,
+merous recent studies have been published that analyse associations            and patients with particular conditions, of all ages, developed and de-
+between pollutants and outcomes in the short-term, and the exact shape         veloping areas, both urban and rural settings. We have not imposed
+of the concentration–response functions (CRFs) is unknown or in-               geographical restrictions.
+sufficiently defined for many pollutants and outcomes (Landrigan et al.,
+2018).                                                                             We considered only short-term exposures, defined in the order of
+                                                                               one hour to 7 days (Shah et al., 2013), to ambient air PM10, PM2.5, NO2,
+    As new scientific evidence is generated, AQGs need to be periodi-          and O3, from any source, expressed in a concentration unit (e.g. µg/m3,
+cally revised and, where necessary, updated. As a result of the vast           ppb). Articles evaluating NOx were also included in the calculations,
+amount of evidence published in recent years, especially on the lower          using a factor of 0.44 for the conversion from NOx to NO2 (Anderson
+and upper bounds of the air pollution exposure distribution, WHO has           et al., 2013). The exposure to the pollutant of interest had to be via
+convened a Guideline Development Group to revise the last version of           inhalation through outdoor ambient air predominantly. For PM10 and
+the guidelines published in 2006.                                              PM2.5, daily (24-hour) averages were considered, while 8-hour or 24-
+                                                                               hour maximum concentrations were included together for O3. In the
+    Our systematic review was commissioned by the WHO in order to              case of NO2, two separate analyses were performed, one for 24-hour
+generate evidence to support the new update of the AQGs, with the aim          average, and one for daily 1-hour maximum. The comparison was with
+of providing updated evidence-based numerical concentration levels             the same population exposed to a lower level of air pollutants, con-
+(i.e. guidelines) and, where possible, an indication of the shape of the       sidering a given difference in a standardized concentration (10 µg/m3).
+CRFs for a number of ambient air pollutants, for relevant averaging
+times (i.e. long- and short-term exposure duration) and in relation to             The outcomes were classified using the International Statistical
+critical health outcomes. In particular, the objective of this systematic      Classification of Diseases and Related Health Problems (ICD), and en-
+review and meta-analysis was to synthetize the worldwide evidence on           compassed all-cause natural mortality (ICD-10: A00 to R99), cause-
+the effects of short-term exposure to PM (PM2.5 and PM10), NO2, and            specific mortality including cardio (ICD-10: I01 to I59) and cere-
+O3, on all-cause and/or cause-specific mortality, including cardiovas-         brovascular (ICD-10: I60 to I69), and respiratory mortality (ICD-10: J00
+cular, respiratory, and cerebrovascular mortality. We aimed to fill the        to J99) (WHO|International Classification of Diseases (ICD)
+gap in the knowledge in this field, as previous studies were focused on        Information Sheet,” n.d.). We defined an exposure-outcome combina-
+specific air pollutants or outcomes, publication dates varied, or searches     tion as a pair comprising one of the pollutants selected, and one of the
+were more restricted. Based on previous evidence, the exposure-out-            outcomes. Based on previous evidence, the exposure-outcome combi-
+come combinations that were analysed included PM, NO2, and O3 – all-           nations that were analysed included PM, NO2, and O3 – all-cause
+cause mortality, and PM – cardiovascular, respiratory and cere-                mortality, and PM – cardiovascular, respiratory, and cerebrovascular
+brovascular mortality. SO2 was not included in this study, as this pol-        mortality.
+lutant was specifically addressed in a different systematic review. This
+systematic review was guided by the requirements outlined in the WHO               As for study designs, we included human epidemiological studies,
+Handbook for Guideline Development, 2nd edition (WHO Handbook                  i.e. ecological time-series (ETS), case-crossover (CCO), cohort, and
+for Guideline Development – 2nd Edition, 2014).                                panel studies; systematic reviews of the above studies were used to scan
+                                                                               for references. A glossary of definitions used in this study can be seen in
+
+                                                                            2
+P. Orellano, et al.                                                              Environment International 142 (2020) 105876
+
+Table A.2 (Appendix). Studies were excluded if they evaluated the ex-            2.5. Data extraction and process
+posure in occupational settings, or as a result of indoor exposure ex-
+clusively; qualitative studies, reviews, methodological papers, and non-             Data from selected studies was extracted by one reviewer and
+human studies (i.e. in vivo, in vitro), were also excluded. These ex-            checked by a second. The data was then transferred to electronic ex-
+clusions were made at the title-abstract screening stage. Other reasons          traction forms developed in Microsoft Excel®. The bibliography was
+for exclusions were in the case of studies with partial or complete              managed using the software Zotero (Ahmed and Al Dhubaib, 2011).
+geographical and temporal overlap verified during meta-analysis, in              Extracted data included study details, exposures, outcomes, and data
+order to avoid double-counting participants (Shah et al., 2015). In case         analysis. Association measures were relative risks (RRs), odds ratios
+of total or partial overlapping data, the article for inclusion was selected     (ORs), and percentage excess (increment) or change in mortality (Perc-
+according to the following criteria: 1) wider geographical distribution;         Incr). The data on pollutants concentrations included the mean or
+2) longer duration of the study period; 3) more recent publishing date.          median, standard deviation (SD), range, interquartile range (IQR), and
+When multiple reports of the same study were detected, all articles were         percentiles. Due to the relevance of the 5th percentile as a proxy for the
+included in a first stage, and previously mentioned criteria were used to        lowest level of exposure in a given study, these values were registered,
+prevent double-counting. After the selection of the more informative             when available. If a given study did not report the 5th percentile, but
+article, the rest of the articles were excluded from the analysis. Re-           the SD or the 10th percentile were available, we estimated the 5th
+garding lag times, when multiple lag-estimates were reported in papers,          percentile using a normal approximation. If only the range was avail-
+the framework proposed by Atkinson et al. (Atkinson et al., 2014) was            able, we estimated the SD as the range divided by four (Hozo et al.,
+followed: if only one lag estimate for a given pollutant/outcome pair is         2005).
+reported, it was included in the analysis. If multiple lag-estimates were
+reported, the selection algorithm was: 1) the most frequently used lag in            All included articles contributed with at least one effect size (i.e.
+all selected studies (0 and 1 days in this systematic review); 2) single         RR) to each exposure-outcome combinations for the main or the sub-
+lags, but not cumulative/distributed lags.                                       group analyses. In some cases, one article contributed with two or more
+                                                                                 effect sizes to the same combination; for example, one study might have
+2.4. Studies search and selection                                                reported independent results from different cities, or from rural and
+                                                                                 urban settings. In these situations, the number of effect sizes could have
+    Studies were searched comprehensively in the following biblio-               been higher than the number of articles, for a given exposure-outcome
+graphic databases and citation indexes: Medical Literature Analysis and          combination. Moreover, one article might have contributed with evi-
+Retrieval System Online (MEDLINE) via PubMed, and Scopus via                     dence for two or more exposure-outcome combinations. These defini-
+Elsevier. Moreover, regional databases in English and other languages            tions can be seen in Table A.2 (Appendix).
+as Literatura Latinoamericana y del Caribe en Ciencias de la Salud
+(LILACS), Western Pacific Region Index Medicus (WPRIM), Index                    2.6. Risk of bias
+Medicus for South-East Asia Region (IMSEAR), Index Medicus for the
+Eastern Mediterranean Region (IMEMR), and African Index Medicus                      The risk of bias (RoB) assessment of included studies was conducted
+(AIM) were searched to retrieve additional articles and grey literature.         using a new domain-based RoB assessment tool, developed by a group
+WHO Regional Databases are open access resources that comprises                  of experts convened by the WHO. A detailed description of this tool can
+journal indexes of locally produced information, especially some de-             be seen in the WHO website (Risk of bias assessment instrument for
+veloping country health journals and other reports, and complement               systematic reviews informing WHO global air quality guidelines, 2020).
+the internationally known bibliographic databases. References of                 The instrument allows rating sections according to 13 items grouped in
+identified relevant articles were scanned to identify additional reports         six domains: confounding, selection bias, exposure assessment, outcome
+matching the research question.                                                  measurement, missing data, and selective reporting (Morgan et al.,
+                                                                                 2019). Each item can be judged as having low, moderate, or high RoB.
+    Data search included studies from January 1990 up to November                For the item of potential confounders that were accounted for in the
+2017. We performed an update of the data search in September 2018, in            analysis, four critical confounders (temperature, seasonality, day-of-
+order to incorporate relevant studies that might have been published             the-week, long-term trends) and two additional confounders (holidays,
+shortly before the finalization of the review.                                   influenza epidemics) were considered. If all these confounders were
+                                                                                 included, the item was classified as having low RoB; if one or two of the
+    We developed a literature search strategy for each database, using           additional confounders were not included, but the four critical con-
+free text and medical subject headings (MeSH) terms, and considering             founders were incorporated, the item was classified as having moderate
+all the eligibility criteria. An example of the search strategy applied to       RoB; otherwise, a high RoB rating was assigned. Touloumi and collea-
+PubMed can be seen in Table A.3 (Appendix). In addition, a manual                gues have demonstrated that for cardiovascular diseases, the estimates
+search in reference lists from other systematic reviews was performed            of models that fail in the inclusion of influenza epidemics as a con-
+to find additional relevant studies. The strategy was developed by PO,           founder are consistent with models that include this factor, and thus we
+with input from the systematic review team, and reviewed by JR and               considered this potential confounder as not critical, i.e. the absence of
+NQ.                                                                              that confounder led to moderate RoB (Touloumi et al., 2005). The re-
+                                                                                 sults for each domain were analysed separately, without considering a
+    PO and JR independently screened titles and abstracts, and poten-            single result for the whole article/dataset. If only one item of the same
+tially eligible studies were assessed again by the same reviewers based          domain was judged as having high RoB, the entire domain was classi-
+on the full-text, to ensure that those met all the eligibility criteria. Any     fied as having high RoB. The same logic was applied to moderate vs.
+disagreement on inclusion was resolved by discussion and, if no con-             low RoB. In the same article, judgments regarding the RoB were as-
+sensus was reached, a third reviewer (NQ) was consulted. Reasons for             sessed separately for each exposure-outcome combination. The assess-
+excluding articles at this stage were recorded, and registered in an             ment of RoB across studies was performed as one of the sensitivity
+electronic extraction form developed in Microsoft Excel®. When the               analyses, as will be detailed later.
+same study population was used in several publications, only the largest
+and the most complete study (i.e. multicity studies, or studies with             2.7. Data synthesis and analysis
+wider temporal or geographical coverage) was included. In all cases,
+multicity studies were preferred over single-city studies. When full-texts           We used RRs as the common association measure in pooled ana-
+were not available, the original authors were contacted via email, using         lyses. Meta-analyses input data were RRs for a standardized increment
+the author information section. If no response from the author was
+received, the article was excluded from the analysis.
+
+                                                                              3
+P. Orellano, et al.                                                              Environment International 142 (2020) 105876
+
+in pollutant concentration (10 µg/m3), assuming a linear exposure-               the measured covariates, to fully explain away a specific ex-
+outcome relationship (Shah et al., 2013), and taking into account the            posure–outcome association. It takes into account the association of the
+original increment of the pollutant, as for the following equation:              unmeasured confounder with the exposure (RREU) and with the disease
+                                                                                 (RRUD). We have chosen temperature as an example of unmeasured
+RR(standardized) = eLn(RR (original))x10/Increment (original)                    confounder, and focused on the association between temperature and
+                                                                                 mortality (RRU). We selected RRU values of temperature for each spe-
+    The effects expressed as interquartile (or quintile, or percentile           cific mortality cause from a systematic review on temperature and
+differences) were converted into effects per concentration unit increase         mortality as reported in the review by Song and colleagues (Song et al.,
+with the previous equation. When ORs were reported in a study, they              2017). In order to be conservatives, the higher values of different
+were supposed to approach the RRs, under the “rare disease assump-               central estimates reported in that paper were selected. Then a com-
+tion” (Greenland and Thomas, 1982; Knol et al., 2008; Pace and                   parison was made between the RRU and the RRs calculated by means of
+Multani, 2018), given the fact that a cumulative incidence of the out-           meta-analysis in this study (RRobserved), but considering a wider range of
+come lower than 10% was demonstrated or assumed in all articles for              pollutants increase (50 µg/m3). The E-value was then calculated using
+all-cause and cause-specific mortality. Effects expressed as Perc-Incr           the following equation:
+were also recalculated to reflect a RR for a concentration unit increase
+in the pollutant, assuming a linear relationship, according to the fol-          E value = RRobserved + RRobserved × (RRobserved 1)
+lowing equation:
+                                                                                     For each exposure-outcome combination, the rule was that when
+    RR = Perc Incr 100 + 1                                                       the RRU was higher than the lower confidence limit of the E-value,
+    For the summary measure (pooled RRs), a random-effects (RE)                  comparatively weaker confounder associations could explain away the
+model was employed, assuming that the included studies were a                    observed association, i.e. the presence of unmeasured confounders is
+random selection of all possible results. The DerSimonian-Laird esti-            plausible.
+mator was used for the pooled RRs (DerSimonian and Laird, 1986), a
+straightforward method that allows the incorporation of heterogeneity                The potential for publication bias was assessed through two
+in the analysis. When the pooled effect size was calculated from 20 or           methods. First, the visual examination of funnel plots asymmetry
+less effect sizes, the Hartung and Knapp adjustment was employed                 (Sterne et al., 2011). Second, a numerical evaluation of the potential for
+(Hartung and Knapp, 2001).                                                       publication bias was performed by means of the Egger’s regression test
+    Heterogeneity between studies was assessed using 80% prediction              (Egger et al., 1997).
+intervals (PI), this parameter used to estimate the 80% interval in which
+the true RR in a new air pollution study will lie (Chiolero et al., 2012).           The shape of the CRFs was analysed for each exposure-outcome
+We have chosen not to measure heterogeneity using the I2 parameter,              combination, to assess the suitability of linear assumptions regarding
+because this statistic is a relative measure, and it is difficult to make a      the RRs calculations, and the possibility of thresholds occurrence. The
+judgement about the absolute amount of heterogeneity. Further, the               CRF can be displayed as a graph that shows the relationship between
+main problem with the I2 parameter is that it can be artificially inflated       levels of adverse health responses in exposed populations (vertical axis)
+when increasing the sample size (number of included studies), or when            and levels of ambient concentrations of a pollutant (horizontal axis),
+increasing the precision of the estimates from primary studies (Rücker           and is widely used to predict the public health impacts of proposed
+et al., 2008). On the contrary, the use of the PI has been strongly ad-          reductions in air pollutants (Cox, 2017).
+vocated in the literature (Borenstein, 2019; Borenstein et al., 2011), as
+it provides an estimate of the distribution of the true effect sizes. This           The interaction between pollutants was analysed by means of the
+parameter shows whether the effect is consistent, or if it varies sub-           inclusion of co-pollutant models, considering only studies that ad-
+stantially; it also shows if the effect is harmful in all populations, or if     dressed the effect of the main pollutant controlled by the inclusion of
+there is no effect in some populations. The rule was that when the PI            one or more co-pollutants in the regression model.
+included the null effect (IntHout et al., 2016), some degree of hetero-
+geneity was suspected. In this situation, an attempt was made to explain             All analyses and graphics were performed using the “meta” package
+the source of heterogeneity by subgroup analyses, using readily avail-           (version 4.9–2) (Schwarzer et al., 2015) in the statistical software R,
+able study information (age group, sex, and geographical area). Sub-             version 3.4.4 (https://www.r-project.org/) (Albert and Rizzo, 2012).
+groups were statistically compared using the χ2 test. Chosen subgroups           The script used for the analysis can be seen in Supplementary File S.2.
+were assumed to explain the heterogeneity if statistical differences were        Only one example for each exposure-outcome combination analysis is
+found between subgroup effect sizes. Severe heterogeneity was assumed            presented in the script, as the same structure can be replicated with
+when PI included the null effect, and at the same time this 80% PI was           slight modifications to cover the rest of the combinations.
+larger than the 95% CI by a factor of two.
+    Sensitivity analysis was carried out in order to assess the extent to        2.8. Certainty of evidence across studies
+which model assumptions could have influenced the association mea-
+sures. This assessment included six analyses, i.e. the inclusion of effect           The certainty of evidence (CoE) for each exposure-outcome com-
+sizes that considered only lags of 0, 1 and 0–1 days, an analysis by             bination was judged using an adaptation of the Grading of
+epidemiological study design (e.g. ETS, CCO), an analysis excluding              Recommendations Assessment, Development and Evaluation (GRADE)
+papers with declared conflicts of interest (CoI), an analysis comparing          approach (Balshem et al., 2011; Guyatt et al., 2011; Morgan et al.,
+articles showing high RoB in some of the 6 domains versus articles with          2016), developed by a group of experts convened by the WHO. The
+low or moderate RoB, and an analysis comparing multicity versus                  approach is briefly described here, and its full version can be seen in
+single-city studies. This last analysis was not previously reported in the       Supplementary File S.3. The CoE was assessed across five domains:
+protocol. The sixth sensitivity analysis was the evaluation of potential         limitations in studies, indirectness, inconsistency, imprecision, and
+unmeasured confounders through the calculation of the E-value                    publication bias. In short, the procedure was as follows: an evidence
+(VanderWeele and Ding, 2017). This type of sensitivity analysis con-             related to an exposure-outcome combination based on a number of
+siders a potential unmeasured confounder, which is associated with the           articles was initially judged as being of moderate CoE, and then was
+exposure and with the disease. The E-value is the minimum strength of            potentially downgrading according to these five domains. The approach
+association, measured as RR, that an unmeasured confounder would                 implies that there is always a risk of unmeasured confounding in ob-
+need to have with both the exposure and the outcome, conditional on              servational studies. Therefore, it starts at moderate certainty. After this
+                                                                                 first analysis, three other domains were evaluated, allowing the possi-
+                                                                                 bility of upgrading the CoE. These additional domains were the large
+                                                                                 magnitude of the effect, the occurrence of all possible confounding
+
+                                                                              4
+P. Orellano, et al.                                                                        Environment International 142 (2020) 105876
+
+                     Identification  Records identified through               Additional records identified
+                                           database search                        through other sources
+
+                                              (n = 2,412)                                 (n = 54)
+
+                                     Total records retrieved                               Duplicate records
+                                            (n = 2,466)                                         removed
+
+                                                                                                (n = 834)
+
+                     Screening       Records screened                                      Records excluded
+                                        (n = 1,632)                                            (n = 1,232)
+
+                     Eligibility     Full-text articles assessed for            Full-text articles
+                                                 eligibility                        excluded
+                     Included                    (n = 400)                          (n = 204)
+
+                                           Studies included in                Data overlap (n = 112)
+                                     qualitative/quantitative review          Not found (n = 25)
+                                                                              Duplicate (n = 15)
+                                              (meta-analysis)                 Other (n = 52)*
+                                                 (n = 196)                    * See text (results).
+
+                                     Fig. 1. Flowchart of assessment of eligible studies.
+
+factors shifting towards the null effect, and the evidence of a con-          the original question.
+centration–response gradient (equivalent to CRFs). After applying this            Inconsistency: the evidence was downgraded if severe heterogeneity
+tool, the overall certainty was rated as: high, meaning that further re-
+search is very unlikely to change the confidence in the estimate of the       was detected, i.e. the PI included unity and was more than twice the
+effect; moderate, meaning that further research is likely to have an          random effects meta-analysis confidence interval.
+important impact on the confidence in the estimate of the effect; low,
+meaning that further research is very likely to have an important im-             Imprecision: the evidence was downgraded if the number of mor-
+pact on the confidence in the estimate of the effect; or very low,            tality cases used when calculating the pooled effect size was below
+meaning that the estimate of the effect is very uncertain. Some domains       100,000. This number is lower than the value proposed in the adapted
+of this tool were evaluated using results of the RoB, heterogeneity,          GRADE approach (Supplementary File S.3), because that value was
+sensitivity, and publication bias analyses, which were previously de-         computed for rate ratios in long-term studies. We have decided to use
+scribed in the methodology.                                                   our own cut-off point for short-term studies, using data from selected
+                                                                              multi-city studies (Chiusolo et al., 2011; Taneepanichskul et al., 2018;
+    Limitations in studies: the level of evidence was downgraded if there     Ueda et al., 2009), in which significant positive effect sizes were found
+were statistical differences between studies showing high versus mod-         considering approximately 100,000 events (deaths) or less. The idea
+erate or low RoB in the sensitivity analysis. However, we also analysed       behind this reasoning is that if the number of events is sufficient for a
+the number of studies and the impact they had in the meta-analysis. For       given study to derive significant effect sizes, the same number will be
+example, the presence of small studies with high RoB but limited in-          adequate for meta-analysis.
+fluence on the meta-analysis was not a reason to downgrade. If the
+sensitivity analysis for RoB showed a considerable influence on the               Publication bias: the evidence was downgraded if publication bias
+pooled effect-size, the conclusions were based on the high-quality stu-       was detected by visual inspection of the funnel plot or through the
+dies only, and the evidence was not downgraded. This was a judgement          Egger’s test. However, if analyses comparing multicity versus single-city
+and there were no clear pre-set cut-off points.                               studies did not show statistical differences, publication bias was dis-
+                                                                              missed, and the evidence was not downgraded.
+    Indirectness: the evidence was not downgraded based on this do-
+main, as the research question in the included studies always reflected           Large effect size: unmeasured confounders and the results of the E-
+                                                                              value were used, i.e. when the RRU between air temperature and
+                                                                              mortality was higher than the lower confidence limit of the E-value (the
+
+                                                                           5
+P. Orellano, et al.                                                             Environment International 142 (2020) 105876
+
+presence of unmeasured confounders is plausible), the evidence was not          (5), long-term exposure only (4), incomplete data (4), not a paper or
+upgraded. Otherwise, the evidence was upgraded.                                 scientific publication (2), and only protocol presented (2)
+                                                                                (Supplementary File S.5). Regarding exclusions due to overlapping, in
+    Confounding domain: the evidence was not upgraded using this do-            all cases multicity studies were replaced by other multicity studies with
+main, as several potential confounders could shift the RR in both di-           wider geographical or temporal coverage (See Supplementary File S.6
+rections.                                                                       for details on replacements due to overlap between multicity studies).
+
+    Concentration- response gradient domain: the evidence was upgraded              The mean/median concentration of pollutants ranged from 14.0 to
+when estimations of CRFs were statistically significant, and thus a po-         245.0 µg/m3 (PM10), from 5.7 to 176.7 µg/m3 (PM2.5), from 18.4 to
+sitive linear or nonlinear association can be assumed.                          99.2 µg/m3 (NO2 24-hour average), from 40.0 to 161.2 µg/m3 (NO2 1-
+                                                                                hour max.), and from 15.2 to 206.0 µg/m3 (O3). Fifth (5th) percentiles
+3. Results                                                                      reported in the articles or estimated in this study ranged from 0.0 to
+                                                                                221.0 µg/m3 (PM10), from 0.0 to 26.15 µg/m3 (PM2.5), from 0.0 to
+3.1. Studies included                                                           63.8 µg/m3 (NO2 24-hour average), from 0.0 to 65.8 µg/m3 (NO2 1-
+                                                                                hour max.), and from 0.0 to 93.1 µg/m3 (O3). All these data regarding
+    Database searches retrieved 2,412 studies, and 54 additional articles       included studies can be seen in Supplementary File S.4.
+that we identified through reference lists of selected systematic reviews
+(Achilleos et al., 2017; Atkinson et al., 2014; Bell et al., 2014, 2013;        3.2. Risk of bias
+DeVries et al., 2017; Fajersztajn et al., 2017; Li et al., 2016; Lu et al.,
+2015a; Mills et al., 2015; Newell et al., 2017; Shang et al., 2013; Wang            In three out of 6 domains, the RoB was found to be only low or
+et al., 2014; Zhang et al., 2018). After removing duplicates, 1,632 re-         moderate. These domains were selection bias, exposure assessment, and
+cords were screened by title and abstract, and 400 articles were selected       selective responding. For example, in the selective responding domain,
+for full-text eligibility assessment. Finally, we included 196 articles in      21% (77) of the exposure-outcome combinations (31 articles) were
+quantitative analysis, showing at least one specific combination of ex-         classified as moderate RoB because they reported a subset or re-analysis
+posure, outcome, age-group and sex (Fig. 1). These 196 articles re-             of data that was already published in a previous article, or because
+presented 796 effect sizes. From the 54 additional articles found in            reported results are preliminary analyses (in both cases, regardless of
+selected systematic reviews, only 15 were effectively incorporated in           being non-overlapping data). In the other three domains, a variable
+this quantitative analysis, in general due to duplicate data or analysis,       proportion of articles were found to have high RoB. The domain with a
+to overlapping with more recent articles, or to differences in the se-          higher proportion of high RoB was missing data (59% of exposure-
+lected exposures or outcomes.                                                   outcome combinations presenting high RoB), while confounding and
+                                                                                outcome measurement showed low proportions of high RoB (7% and
+    Extracted information from included articles can be seen in                 2% of exposure-outcome combinations with high RoB, respectively).
+Supplementary File S.4. These articles comprised a period of publica-           The reasons for the high RoB in the missing data domain were related to
+tion of 27 years, between 1992 and 2019. The mean duration of the               the lack of information on the number of missing values in the ex-
+studies was 5.76 years (SD: 4.38, range: 1–31). The majority of studies         posure, or to the absence of information regarding imputation methods.
+were carried out in Asia (73), Europe (69), and America (45). Other             The same judgment was applied when the number of missing data was
+continents were less represented, for example Oceania (5), or Africa (1),       higher than 5%. A summary of the results of the RoB analysis can be
+while 3 studies comprised more than one continent. Among selected               seen in Fig. 2. The description of the RoB analysis per item and domain
+articles, 62 reported results of multicenter collaborative studies, e.g.        in individual studies, together with the rationale to justify each judg-
+APHEA, APHENA, EpiAir, EMECAM, ESCALA, MED-PARTICLES,                           ment, are presented in Supplementary File S.7.
+NMMAPS, PAPA. The most frequently used study designs were ETS
+studies (1 4 3), followed by CCO (47) and cohort (6) studies. However,          3.3. Meta-analysis
+the few studies evaluating a cohort of patients were, in all cases, ana-
+lysed using common methods from ETS or CCO designs, i.e. generalized                The detailed results regarding pooled effect sizes (RRs) for a 10 µg/
+additive models (GAMs) and conditional logistic regression (CLR).               m3 increase in pollutants, p-values, heterogeneity, and funnel plot
+There were no studies self-defined as panel studies. Almost all studies         asymmetry can be seen in Table 1. We found positive associations be-
+considered mortality in general populations (1 8 9); conversely, 7 stu-         tween pollutants and all-cause mortality for PM10 (RR: 1.0041; 95% CI:
+dies estimated the influence of air pollution on mortality in specific          1.0034–1.0049), PM2.5 (RR: 1.0065; 95% CI: 1.0044–1.0086), NO2 (24-
+populations, i.e. persons with cardiovascular diseases, congestive heart        hour average) (RR: 1.0072; 95% CI: 1.0059–1.0085), and O3 (RR:
+failure, hypertension, chronic obstructive pulmonary disease (COPD),            1.0043; 95% CI: 1.0034–1.0052). On the contrary, the association was
+or asthma. Some studies reported more than one effect size per ex-              non-significant for NO2 (1-hour max.) (RR: 1.0024; 95% CI:
+posure-outcome combination, for the same sex and age groups. In these           0.9995–1.0053). PM10 and PM2.5 were also positively associated with
+cases, different effect sizes represented separate areas (e.g. rural vs.        cardiovascular, respiratory, and cerebrovascular mortality (Table 1).
+urban settings), cities, or countries, and were taken as independent            The forest plots for these analyses are shown in Figs. A.1 to A.11 (Ap-
+samples in the meta-analysis.                                                   pendix).
+
+    Regarding individual characteristics of cases considered in the ex-             In the majority of the exposure-outcome combinations, the 80% PIs
+posure-outcome combinations, 550 effect sizes were retrieved for all-           excluded the null effect; this means that the heterogeneity between
+ages or adults, 207 for elderly people, and 38 for children or newborns.        studies was not substantial. All these values can be seen in Table 1.
+Only 183 effect sizes were sex-specific, while 612 effect sizes con-            Conversely, in the associations between PM2.5 and respiratory or cere-
+sidered both sexes. All combinations of selected pollutants and out-            brovascular mortality, and between NO2 (1-hour max.) and all-cause
+comes were well represented, with 7 or more effect sizes (range: 7–66           mortality, the 80% PIs included the null effect. This suggests hetero-
+effect sizes). Conversely, in the full-text selection stage, 204 articles       geneity to some extent, sufficient to find some populations in which the
+were excluded due to different reasons, i.e. total or partial geographical      effects of these pollutants on the outcome could be null. The three ex-
+or temporal data overlap (1 1 2), full-text articles not found (25), du-        posure-outcome combinations that displayed some degree of hetero-
+plicate data or analysis (15), differences in the applied methodology           geneity between studies in the main analysis did not show statistical
+(e.g. multiple Pearson correlation, principal component analysis, in-           differences between subgroups in the subgroup analysis by age, sex, and
+strumental variable models) (13), pollutants or exposures other than            continent. In this sense, heterogeneity could not be explained by means
+selected (11), lack of data on pollutant’s increase (6), a different asso-
+ciation measure or analytic model (5), lack of reporting on error terms
+
+                                                                             6
+P. Orellano, et al.                                                                                      Environment International 142 (2020) 105876
+
+                                                  Fig. 2. Summary of the RoB assessment.
+
+of differences in subpopulations, at least in the subgroups that were         Appendix), but not for CCO (Table A.7 of the Appendix), probably due
+considered in this review. The results of these subgroup analyses can be      to the small number of studies. This design also showed in general
+seen in Table A.4 (Appendix).                                                 higher values of heterogeneity. When considering only multicity stu-
+                                                                              dies, the associations were positive in the same exposure-outcome
+    The visual inspection of funnel plots gave, in the majority of cases,     combinations as in the main analysis, with the exception of two (PM10
+subtle to pronounced indication of asymmetry for PM10, with the ex-           and PM2.5 with cerebrovascular mortality), probably due to the small
+ception of the combination PM10 - respiratory mortality. In the case of       number of effect sizes (Table A.8 of the Appendix). NO2 (1-hour max.)
+PM2.5, the asymmetry in the funnel plot was only evident for all-cause        was not analysed because the number of studies was too small.
+mortality. We also found evidence of asymmetric funnel plots for O3           Differences between multicity and single-city studies were observed in
+and NO2 (24-hour average). All these results were confirmed by the            only one exposure-outcome combination (PM10 – respiratory mor-
+Egger’s test (Table 1), when this test could be performed (exposure-          tality). In the analysis using only studies with low or moderate RoB, the
+outcome combinations with 10 or more effect sizes). Funnel plots for          results were similar to the main analysis (Table A.9 of the Appendix).
+exposure-outcome combinations with 10 or more effect sizes can be             Still, statistical differences between studies with low/moderate versus
+seen in Fig. 3.                                                               high RoB were found in the combinations PM2.5 – all-cause mortality,
+                                                                              PM2.5 – cerebrovascular mortality, and NO2 (24-hour average) – all-
+    The sensitivity analysis by lag showed positive associations in the       cause mortality. The analysis by declared CoI was not performed, as
+same exposure-outcome combinations as in the main analysis, with two          only one of the included papers declared potential conflicts.
+exceptions, i.e. PM2.5 and cerebrovascular mortality, and NO2 (1-hour
+max.) and all-cause mortality (Table A.5 of the Appendix). The same               E-values with 95% CIs and RRUs can be seen in (Table A.10 of the
+occurred with the analysis by study design for ETS (Table A.6 of the
+
+Table 1
+Exposures, outcomes and pooled effect sizes.
+
+Pollutant              Outcome                    Number of effect sizes      RR               p-value   PI             Egger's test
+                                                                              (95% CI)                                  (p-value)
+
+PM10                   All-cause mortality        66                          1.0041           < 0.0001  1.0013–1.0070  < 0.001
+                                                                              (1.0034–1.0049)  < 0.0001  1.0016–1.0105  0.024
+PM10                   Cardiovascular mortality   44                          1.0060           < 0.0001  1.0017–1.0166  0.209
+                                                                              (1.0044–1.0077)  0.0005    1.0001–1.0087  < 0.001
+PM10                   Respiratory mortality      41                          1.0091           < 0.0001  1.0017–1.0114  0.015
+                                                                              (1.0063–1.0119)  < 0.0001  1.0026–1.0158  0.803
+PM10                   Cerebrovascular mortality  20                          1.0044           0.0023    0.9998–1.0148  0.606
+                                                                              (1.0022–1.0066)  0.0257    0.9953–1.0192  N/A
+PM2.5                  All-cause mortality        29                          1.0065           < 0.0001  1.0031–1.0113  0.048
+                                                                              (1.0044–1.0086)  0.0892    0.9985–1.0064  0.154
+PM2.5                  Cardiovascular mortality   28                          1.0092           < 0.0001  1.0013–1.0073  0.001
+                                                                              (1.0061–1.0123)
+PM2.5                  Respiratory mortality      20                          1.0073
+                                                                              (1.0029–1.0116)
+PM2.5                  Cerebrovascular mortality  7                           1.0072
+                                                                              (1.0012–1.0132)
+NO2 (24-hour average)  All-cause mortality        54                          1.0072
+                                                                              (1.0059–1.0085)
+NO2 (1-hour max.)      All-cause mortality        10                          1.0024
+                                                                              (0.9995–1.0053)
+O3                     All-cause mortality        48                          1.0043
+                                                                              (1.0034–1.0052)
+
+RR, pooled relative risks; 95% CI, 95% confidence interval; p-value, significance of the association or statistical tests; PI, 80% prediction interval; N/A, not applicable
+(< 10 studies).
+
+                                                                           7
+P. Orellano, et al.                                                      Environment International 142 (2020) 105876
+
+Fig. 3. Funnel plots to explore publication bias for each exposure-outcome combination. (a) PM10 – all-cause mortality; (b) PM10 – cardiovascular mortality; (c) PM10
+– respiratory mortality; (d) PM10 – cerebrovascular mortality; (e) PM2.5 – all-cause mortality; (f) PM2.5 – cardiovascular mortality; (g) PM2.5 – respiratory mortality;
+(h) NO2 (24-hour average) – all-cause mortality; (i) NO2 (1-hour max.) – all-cause mortality; (j) O3 – all-cause mortality.
+
+Appendix). In all exposure-outcome combinations except two, the RRUs     RRU above the lower limit of the E-value, and thus the presence of
+were below the lower limit of the E-value, meaning that unmeasured       unmeasured confounders that explain away the exposure-outcome as-
+confounders are not supposed to have a major influence on the asso-      sociations cannot be ruled out.
+ciation. The exceptions were the combinations PM2.5 – respiratory
+mortality and NO2 (1-hour) – all-cause mortality, which showed the
+
+                                                                      8
+   Table 2                                                                                                                                                                                                                              P. Orellano, et al.
+   Certainty of evidence profile for each exposure-outcome combination.
+
+   Exposure - Outcome           Limitations in studies     Indirectness          Inconsistency            Imprecision      Publication bias       Large effect size       Confounding            Concentration-           Certainty of
+                                                                                                                                                                                                 response gradient        evidence
+                                                                                                                                                  Upgrade
+                                Downgrade
+                                                                                                                                                  (+1)
+   PM10 – all-cause mortality   (0)                        (0)                   (0)                      (0)              (0)                    Unmeasured              (0)                    (+1)                     High
+                                No differences between     The research          80% prediction           Number of        Publication bias       confounding would       Several potential      Significant positive     ⊗⊗⊗⊗
+                                studies with low/moderate  question in the       interval did not         mortality cases  detected, but no       not suffice to explain  confounders that       association detected in
+                                versus high RoB            studies reflects the  include unity.           higher than      difference between     away the effect         would shift the RR in  the main analysis.
+                                                           original question.                             100,000.         multicity and single-  estimate.               both directions.
+                                                                                                                           city studies was
+   PM10 – cardiovascular        (0)                        (0)                   (0)                      (0)              observed.              (+1)                    (0)                    (+1)                     High
+        mortality               No differences between     The research          80% prediction           Number of                               Unmeasured              Several potential      Significant positive     ⊗⊗⊗⊗
+                                studies with low/moderate  question in the       interval did not         mortality cases  (0)                    confounding would       confounders that       association detected in
+                                versus high RoB            studies reflects the  include unity.           higher than      Publication bias       not suffice to explain  would shift the RR in  the main analysis.
+                                                           original question.                             100,000.         detected, but no       away the effect         both directions.
+                                                                                                                           difference between     estimate.
+   PM10 – respiratory           (0)                        (0)                   (0)                      (0)              multicity and single-                          (0)                    (+1)                     High
+        mortality               No differences between     The research          80% prediction           Number of        city studies was       (+1)                    Several potential      Significant positive     ⊗⊗⊗⊗
+                                studies with low/moderate  question in the       interval did not         mortality cases  observed.              Unmeasured              confounders that       association detected in
+   PM10 –cerebrovascular        versus high RoB            studies reflects the  include unity.           higher than      (0)                    confounding would       would shift the RR in  the main analysis.
+        mortality                                          original question.                             100,000.         Publication bias was   not suffice to explain  both directions.
+                                                                                                                           not detected.          away the effect
+9                               (0)                        (0)                   (0)                      (0)                                     estimate.               (0)                    (+1)                     High
+                                No differences between     The research          80% prediction           Number of        (0)                    (+1)                    Several potential      Significant positive     ⊗⊗⊗⊗
+                                studies with low/moderate  question in the       interval did not         mortality cases  Publication bias       Unmeasured              confounders that       association detected in
+                                and high RoB               studies reflects the  include unity.           higher than      detected, but no       confounding would       would shift the RR in  the main analysis.
+                                                           original question.                             100,000.         difference between     not suffice to explain  both directions.
+                                                                                                                           multicity and single-  away the effect
+   PM2.5 – all-cause mortality  (0)                        (0)                   (0)                      (0)              city studies was       estimate.               (0)                    (+1)                     High
+                                Statistical differences    The research          80% prediction           Number of        observed.                                      Several potential      Significant positive     ⊗⊗⊗⊗
+   PM2.5 – cardiovascular       between studies with low/  question in the       interval did not         mortality cases  (0)                    (+1)                    confounders that       association detected in
+        mortality               moderate versus high RoB,  studies reflects the  include unity.           higher than      Publication bias       Unmeasured              would shift the RR in  the main analysis.
+                                but studies showing high   original question.                             100,000.         detected, but no       confounding would       both directions.
+                                RoB had small weight on                          (0)                                       difference between     not suffice to explain
+                                the results                (0)                   80% prediction           (0)              multicity and single-  away the effect         (0)                    (+1)                     High
+                                (0)                        The research          interval did not         Number of        city studies was       estimate.               Several potential      Significant positive     ⊗⊗⊗⊗
+                                No differences between     question in the       include unity.           mortality cases  observed.                                      confounders that       association detected in
+                                studies with low/moderate  studies reflects the                           higher than      (0)                    (+1)                    would shift the RR in  the main analysis.                     Environment International 142 (2020) 105876
+                                versus high RoB            original question.                             100,000.         Publication bias was   Unmeasured              both directions.
+                                                                                                                           not detected.          confounding would
+   PM2.5 – respiratory          (0)                        (0)                   (0)                      (0)                                     not suffice to explain  (0)                    (+1)                     High
+        mortality               No differences between     The research          80% prediction           Number of        (0)                    away the effect         Several potential      Significant positive     ⊗⊗⊗⊗
+                                studies with low/moderate  question in the       interval included        mortality cases  Publication bias was   estimate.               confounders that       association detected in
+   PM2.5 – cerebrovascular      versus high RoB            studies reflects the  unity, but is not twice  higher than      not detected.          (0)                     would shift the RR in  the main analysis.
+        mortality                                          original question.    the confidence           100,000.                                Unmeasured              both directions.
+                                (-1)                                             interval.                                 (0)                    confounding could
+                                Statistical differences    (0)                   (0)                      (0)              Publication bias was   influence the effect    (0)                    (+1)                     High
+                                between studies with low/  The research          80% prediction           Number of        not detected.          estimate.               Several potential      Significant positive     ⊗⊗⊗⊗
+                                moderate versus high RoB   question in the       interval included        mortality cases                                                 confounders that       association detected in
+                                                                                 unity, but is not twice                                          (+1)                                           the main analysis.
+                                                                                                                                                  Unmeasured
+                                                                                                                                                  confounding would
+                                                                                                                                                  not suffice to explain
+
+                                                                                                                                                                                                 (continued on next page)
+                                                                                                                                                                                                                               P. Orellano, et al.
+
+    Table 2 (continued)
+
+    Exposure - Outcome        Limitations in studies     Indirectness          Inconsistency     Imprecision      Publication bias       Large effect size       Confounding            Concentration-           Certainty of
+                                                                                                                                                                                        response gradient        evidence
+
+                              Downgrade                                                                                                  Upgrade
+
+    NO2 (24-hour average) –   (-1)                       studies reflects the  the confidence    higher than      (0)                    away the effect         would shift the RR in  (+1)                     High
+         all-cause mortality  Statistical differences    original question.    interval.         100,000.         Publication bias       estimate.               both directions.       Significant positive     ⊗⊗⊗⊗
+                              between studies with low/  (0)                   (0)               (0)              detected, but no       (+1)                    (0)                    association detected in
+                              moderate versus high RoB   The research          80% prediction    Number of        difference between     Unmeasured              Several potential      the main analysis.
+                                                         question in the       interval did not  mortality cases  multicity and single-  confounding would       confounders that
+                                                         studies reflects the  include unity.    higher than      city studies was       not suffice to explain  would shift the RR in
+                                                         original question.                      100,000.         observed.              away the effect         both directions.
+                                                                                                                  (0)                    estimate.
+10  NO2 (1-hour max.) – all-  (0)                        (0)                   (0)               (0)              Publication bias was                           (0)                    (0)                      Moderate
+         cause mortality      No differences between     The research          80% prediction    Number of        not detected.          (0)                     Several potential      No significant           ⊗⊗○○
+                              studies with low/moderate  question in the       interval did not  mortality cases                         Unmeasured              confounders that       association detected in
+    O3 – all-cause mortality  versus high RoB            studies reflects the  include unity.    higher than      (0)                    confounding could       would shift the RR in  the main analysis.       High
+                                                         original question.                      100,000.         Publication bias       influence the effect    both directions.                                ⊗⊗⊗⊗
+                              (0)                        (0)                   (0)               (0)              detected, but no       estimate.               (0)                    (+1)
+                              No differences between     The research          80% prediction    Number of        difference between     (+1)                    Several potential      Significant positive
+                              studies with low/moderate  question in the       interval did not  mortality cases  multicity and single-  Unmeasured              confounders that       association detected in
+                              versus high RoB            studies reflects the  include unity.    higher than      city studies was       confounding would       would shift the RR in  the main analysis.
+                                                         original question.                      100,000.         observed.              not suffice to explain  both directions.
+                                                                                                                                         away the effect
+                                                                                                                                         estimate.
+
+    Certainty of evidence, starting from moderate certainty (⊗⊗⊗○); CRFs, concentration–response functions; (), between brackets is the downgrading of levels in that domain; RoB, risk of bias in individual studies; RR,
+    relative risk.
+
+                                                                                                                                                                                                                               Environment International 142 (2020) 105876
+P. Orellano, et al.                                                             Environment International 142 (2020) 105876
+
+3.4. Concentration-response functions                                           outcome combinations was the limitations regarding RoB in the articles
+                                                                                (in two combinations). On the other hand, the evidence was upgraded
+    In all papers, the description regarding concentrations only included       due to large effect size (9 combinations), and the assumption of con-
+full-period averages, ranges and dispersion of the pollutants, but not          centration–response curves in all but one of the exposure-outcome
+daily values. Accordingly, only a description regarding the shape of the        combinations, i.e. the relation between NO2 (1-hour max.) and all-cause
+concentration–response curves and potential thresholds in a daily basis         mortality. As for the final judgment regarding the CoE, it was high in 10
+was carried out, in those papers in which this analysis was performed.          combinations, and moderate in one combination (NO2 (1-hour max.) –
+The linearity assumptions were investigated in 40 of the included ar-           all-cause mortality). The descriptions associated with this analysis, to-
+ticles, in general by means of semi-parametric regressions (GAMs). The          gether with explanations of the rationale behind the judgements made,
+existence of non-linear behaviour and potential thresholds were mainly          can be seen in Table 2.
+analysed through visual inspection of the graphics produced by the
+GAMs, and occasionally through statistical tests (e.g. using the Akaike         4. Discussion
+Information Criterion). The papers analysing the CRFs are mentioned in
+Supplementary File S.4, where a specific column was added to show in            4.1. Summary of evidence
+which articles evidence of deviation from linearity was found. The in-
+dividual studies that analysed the CRF in specific cities reported, in              This systematic review and meta-analysis found evidence of a po-
+general, linear associations between daily (24-hour) mean PM10 and all-         sitive association between short-term exposure to PM10, PM2.5, NO2
+cause and cause-specific mortality (18 out of 21 articles that analysed         (24-hour average) and O3 and all-cause mortality in humans, and be-
+linearity assumptions), and no threshold was detected. The exceptions           tween PM10, PM2.5 and cardiovascular, respiratory and cerebrovascular
+were three papers that showed some non-linearity for all-cause, cardi-          mortality. Conversely, NO2 (1-hour max.) has shown a positive but non-
+ovascular, respiratory, and cerebrovascular mortality (Chen et al.,             significant association with all-cause mortality. These analyses,
+2008; Dong et al., 2018; Li et al., 2013), with no references to potential      showing an increased risk of all-cause and cause-specific mortality as-
+thresholds. In the same line, the CRF between daily (24-hour) mean              sociated with short-term exposure to air pollutants, are in consonance
+PM2.5 and all-cause and cause-specific mortality was analysed in 11             with previous evidence of published meta-analyses for PM (Atkinson
+articles, all of them showing indication of a linear behaviour, and with        et al., 2015, 2014; Bell et al., 2013; Shah et al., 2015), O3 (Bell et al.,
+no indication of potential thresholds. The behaviour of the NO2 (24-            2014), and NO2 or NOx (Newell et al., 2018; Shah et al., 2015). In the
+hour average) CRF was analysed in 16 papers, among which 13 did not             same line, the Integrated Science Assessment for Particulate Matter, a
+show evidence of deviations from linearity. In three papers, the curve          comprehensive review of the United States Environmental Protection
+was found to be non-linear (Guo et al., 2017), especially at higher             Agency, found that the newly published evidence from multiple high
+concentrations (Lu et al., 2015b), with a potential threshold at 37.6 µg/       quality studies reinforces the causal relationship between PM2.5 ex-
+m3 in the daily concentration of this pollutant (Moolgavkar et al.,             posure and mortality, with biological plausibility for PM2.5-related
+2013). There were no papers dealing with CRFs for NO2 (1-hour max.).            cardiovascular and respiratory morbidity (U.S. EPA, 2019). They also
+As for O3 (8-hour or 24-hour max.), the CRF was analysed in 11 articles,        found evidence of an independent effect of PM2.5 from co-pollutant
+showing evidence of non-linear behaviour in 5 of them (Collart et al.,          models, and a linear CRF with no-threshold. Additionally, a recent
+2018; Maji et al., 2017; Pascal et al., 2012; Qian et al., 2007; Williams       study that evaluated short-term associations of PM10 and PM2.5 with all-
+et al., 2014). Non-linear models with thresholds at 100 µg/m3 (Pascal           cause mortality in 652 cities has reported evidence of a positive re-
+et al., 2012) and at 60 to 80 µg/m3 (Collart et al., 2018) were hy-             lationship, with RRs very close to the values found in our study (Liu
+pothesized, as well as linear models with thresholds at 65 µg/m3 (in            et al., 2019). In fact, that study analysed data from many of the cities
+urban settings) (Atkinson et al., 2012) and 85 µg/m3 (Collart et al.,           that were included in our study, but the authors accessed the original
+2018).                                                                          data, while our study used RRs from published results. Anyway, the
+                                                                                obtained RRs are similar, although less precise in our study. By contrast,
+3.5. Co-pollutant models                                                        we were able to perform many subgroup and sensitivity analyses, which
+                                                                                were inputs to further evaluate heterogeneity, publication bias, and the
+    In general, two-pollutant models showed non-significant associa-            CoE. The same occurred with a recent study analysing the effects of O3
+tions for PM10, PM2.5, and O3 and mortality, when adjusting for a               on mortality in 406 locations, which also found a positive effect
+second air pollutant. This fact could be related to the low number of           (Vicedo-Cabrera et al., 2020).
+studies analysing co-pollutant models, which in turn impacts the sta-
+tistical power of the tests. However, some exposure-outcome combi-                  Comparing to previous systematic reviews and multicity studies, our
+nations showed positive associations, i.e. the association between PM10         research had the advantage of including international and local in-
+and all-cause mortality and between PM2.5 and respiratory mortality             formation published in several databases, which contains articles
+when adjusted by NO2, and the association between NO2 (24-hour                  communicating national or sub-national data. This comprehensive
+average) and all-cause mortality when adjusted by PM or by O3 (Table            search allowed us a better control of publication bias, even though this
+A.11 of the Appendix). Association values were higher than single-              issue could not be completely controlled. Furthermore, our study
+pollutant models in some combinations, and lower in others, irrespec-           comprehensively analysed several air pollutants and outcomes, con-
+tive of the statistical significance. Three-pollutant models were not           sidering numerous subgroup analyses to evaluate the source of het-
+evaluated, as in all the articles we haven’t found more than two effect         erogeneity, and sensitivity analyses to assess the influence of model
+sizes reporting adjustments by the same combination of two pollutants,          assumptions in the associations.
+while a minimum of three effect sizes was required for meta-analysis.
+On the other hand, in a high proportion of articles the correlations                The magnitude of the associations was, as expected, lower than the
+between multiple pollutants were moderate to high (correlation coef-            associations between mortality and the exposure to these same air
+ficient > 0.4) (Dai and Zhou, 2017), which might threaten the validity          pollutants in the long-term; however, in epidemiology small risks ap-
+of co-pollutant models (Supplementary File S.4).                                plied to large populations are likely to represent a major health pro-
+                                                                                blem. Larger magnitudes in long-term studies might be attributable to
+3.6. Certainty of evidence                                                      cumulative effects (Beverland et al., 2012), due to the fact that short-
+                                                                                term exposure studies only take into account a small proportion of the
+    The only reason for downgrading the CoE in the different exposure-          health effects; in addition, adverse effects are dependent of both con-
+                                                                                centration and length of the exposure (Pope, 2007). As for the study
+                                                                                design, time series studies capture cases in which air pollution increases
+
+                                                                            11
+P. Orellano, et al.                                                               Environment International 142 (2020) 105876
+
+both the risk of underlying diseases leading to frailty and the short-term        publication bias could have inflated the size of the true effect, but it
+risk of death among the frail, and cases in which air pollution is un-            could not have affected the general conclusion, i.e. a positive effect of
+related to risk of chronic diseases but short-term exposure increases             air pollutants in mortality, as previously concluded in an article that
+mortality among persons who are frail (Künzli et al., 2001). In this              assessed publication bias for PM (Anderson et al., 2005).
+sense, short-term exposure to air pollution might be acting as a trigger
+of long-term exposure deaths, or as a trigger of deaths related to un-                We found that the sensitivity analysis did not modify the results of
+derlying susceptibility from other causes.                                        the main analysis substantially, indicating that structural modelling
+                                                                                  decisions have not influenced the associations. The exception was for
+    Heterogeneity between studies was detected in some of the ex-                 CCO designs, which showed less evident associations. This fact could be
+posure-outcome combinations. However, heterogeneity in a certain                  related to small statistical power, as the number of CCO studies is no-
+degree is expected in epidemiological studies on air pollution, due to            tably lower than ETS studies. However, it should be noted that CCO
+differences in populations, exposures, and study conditions (Goodman              designs could be less prone to bias when compared with Poisson time-
+et al., 2015). Further, if the CRFs between the pollutants and the out-           series designs (Carracedo-Martínez et al., 2010), and thus these differ-
+comes are non-linear, e.g. if the size of the effect depends on the mean          ences could be reflecting more than merely methodological issues. This
+level of air pollution in the area, as shown in the article by Liu and            point deserves future confirmatory research.
+colleagues for PM (Liu et al., 2019), some unexplained heterogeneity
+may emerge. In addition, although the large majority of studies were                  In general, linear CRFs were found for PM10 and PM2.5 associated
+conducted in the general population, at least one study among patients            with all-cause and cause-specific mortality. In contrast, some articles
+with co-morbidities was included in quantitative analysis for almost all          found a non-linear behaviour for NO2 (24-hour average), with a po-
+the exposure-outcome combinations. This might have been another                   tential threshold at 37.6 µg/m3 average daily concentration. For O3, a
+source of heterogeneity. Subgroup analyses were carried-out to explain            number of articles also found a non-linear behaviour, with potential
+potential sources of heterogeneity, in those exposure-outcome combi-              thresholds in the range of 60–100 µg/m3. The linear behaviour of some
+nations that showed some degree of heterogeneity. These combinations              of the associations is consistent with the idea of a negative effect of
+included the associations between PM2.5 and respiratory and cere-                 pollutants even at low or background ambient concentrations, as was
+brovascular mortality, and the association between NO2 (1-hour max.)              previously observed for PM2.5, PM10, and NO2 (Kelly and Fussell, 2015;
+and all-cause mortality. In none of these associations the heterogeneity          Li et al., 2015). This apparent absence of a safe level of air pollution
+was reduced after control for some co-variables, i.e. age group, sex, and         below which health detrimental effects are negligible has deep im-
+continent, meaning that other unmeasured factors might possibly be                plications for the development of ambient concentration limits in air
+acting as moderators.                                                             quality guidelines, as even small reductions in air pollution levels might
+                                                                                  have a considerable impact in preventing mortality (Medina et al.,
+    The RoB in individual studies was high in a considerable proportion           2004). A linear association and the absence of thresholds were found
+of articles, but only in the missing data domain. In this domain, several         for O3 in a recent paper, although levels of this pollutant below 70 μg/
+studies did not report methods used to impute missing data, nor de-               m3 might be attributed to non-anthropogenic sources (Vicedo-Cabrera
+clared the proportion or number of missing days for the exposure. Other           et al., 2020).
+domains were more stable, mainly due to the high standardization in
+time-series studies analysing short-term exposure to air pollutants.              4.2. Co-pollutant models
+Other domain that influenced the RoB was the confounding domain,
+but in a small proportion of studies. However, the direction of the as-               Commonly, co-pollutant models show problems in the validity of
+sociations did not change after excluding articles showing high RoB, as           associations between pollutants and mortality or morbidity outcomes,
+demonstrated in the sensitivity analysis. A known confounder of the               due to multicollinearity between pollutants. This is particularly re-
+association between air pollution and mortality is ambient air tem-               cognized when high values of correlations between pollutants, mea-
+perature. This confounder has a recognized influence both on air pol-             sured as Pearson or Spearman correlation coefficients, are observed
+lution levels and mortality. In this line, we considered this factor as a         (Dominici et al., 2010). In many cases the multicollinearity between
+critical confounder in the RoB domain, and in the E-value assessment.             predictors has the effect of inflating the standard errors, leading to type
+                                                                                  II errors (Mason and Perreault, 1991). However, in this study the as-
+    As for publication bias, in 6 out of 11 combinations of outcomes and          sociations were observed even after the adjustment by a second pollu-
+pollutants some asymmetries in the funnel plots were detected. This               tant, at least in some combinations of pollutants and outcomes. In al-
+suggests that small studies showing non-significant effects could remain          most all the associations, problems might have arisen with statistical
+unpublished, and thus the true effect could be overestimated (Rothstein           power, as only a small proportion of studies analysed two or three-
+et al., 2008). However, these methods are indications of publication              pollutant models. In fact, the analysis of three-pollutant models was not
+bias, but in some circumstances funnel plots can show misleading evi-             possible, due to the reduced number of articles assessing these asso-
+dence of publication bias that is in fact related to heterogeneity (Levine        ciations (two or fewer studies per combination). Moreover, the results
+et al., 2009; Peters et al., 2007; Terrin et al., 2003), as commonly ob-          of these co-pollutant models should be interpreted with caution, given
+served in air pollution studies (Anderson et al., 2005). It is possible that      the high correlation between pollutants, and the known influence that
+the cause behind funnel plots asymmetry in this meta-analysis can be              multicollinearity has in model estimates (Stafoggia et al., 2017). Sev-
+partially related to this explanation. A procedure that was implemented           eral statistical methods have been developed recently to analyse the
+to reduce the potential effect of publication bias was to carry out a             effect of co-pollutant models, and at the same time dealing with mul-
+comprehensive literature review, which encompassed an inclusive                   ticollinearity issues (Stafoggia et al., 2017); nevertheless, these methods
+search strategy and the search in regional databases, and allowed us the          are not currently widespread, and none of the articles that were in-
+possibility of including other sources commonly considered gray lit-              cluded in this review adopted these approaches. Independently of sta-
+erature (Rothstein et al., 2008). Nevertheless, the effect of publication         tistical issues, the challenges of multi-pollutant models are, first, to
+bias was not completely avoided in all exposure-outcome combinations.             differentiate the direct effect of each pollutant from the spurious as-
+However, the RRs of the exposure-outcome combinations were con-                   sociations due to pollutants acting as surrogate of others (Billionnet
+sistent in the main analysis and in the multicity sensitivity analysis, i.e.      et al., 2012). Second, multi-pollutant exposures might affect multiple
+the associations were positive in all multicity analyses with the ex-             target organs, leading to higher health risks. To achieve a better un-
+ception of cerebrovascular mortality. In this sense, the asymmetry of             derstanding of the effect of multiple pollutants, more research on the
+funnel plots could be more related to heterogeneity than to publication           biological mechanisms of each pollutant should be carried out, pre-
+bias, as the probability of not publishing multicity studies due to ad-           ferably grouping pollutants according to their mode of action.
+verse results is assumed to be minimal. All things considered,
+
+                                                                              12
+P. Orellano, et al.                                                                                                                          Environment International 142 (2020) 105876
+
+4.3. Strengths and limitations of the review                                       5. Conclusions
+
+    There are a few strengths that are worth being mentioned in relation               Despite the limitations of this review, it was shown that an increase
+to this review. First, the efforts made at different stages of the review, in      in outdoor concentrations of PM10, PM2.5, NO2 and O3 increases the risk
+order to overcome publication bias. This encompasses the inclusive                 of all-cause and cause-specific mortality in humans. These associations
+search strategy, the query in regional databases that included gray lit-           were proved to be stable through a number of sensitivity analyses,
+erature, and the consideration of different study designs, i.e. ETS, CCO,          which enhance the validity of the conclusions presented here. As for
+panel and cohort studies. Second, sensitivity analyses showed that the             CRFs, these curves have shown for NO2 and O3 non-linearity effects,
+associations reported in the main analyses were stable in different si-            and some evidence of thresholds, in line with previous estimates. The
+tuations, which contributed to the reliability of results. In the majority         high consistency in the direction of the associations, and the high or
+of cases, the main results were stable in relation to methodological               moderate CoE reinforce the hypothesis of a positive association be-
+choices, i.e. the lag structure, the study design, and the RoB in some             tween air pollution and human mortality.
+domains. Third and more relevant, the CoE was high in 10 out of 11
+combinations, and moderate in one combination.                                     Declaration of Competing Interest
+
+    On the other hand, this review was subject to several limitations.                 The authors declare that they have no known competing financial
+First, the use of non-randomized observational studies made the ana-               interests or personal relationships that could have appeared to influ-
+lyses more prone to bias, related to failure in the control of potential           ence the work reported in this paper.
+confounders. This issue is common with other reviews that assess non-
+interventional studies. Second, several articles were potentially selected         Acknowledgements
+for inclusion after reading the title or the abstract, but the full-texts
+were not found. However, it should be mentioned that in all the missing                The systematic review was funded by the World Health
+articles in which the abstract was accessible, the associations between            Organization Regional Office for Europe, supported by the European
+pollutants and mortality were positive. In this sense, it is reasonable to         Commission (DG Environment), Federal Ministry for the Environment,
+consider that the inclusion of these articles in quantitative analyses             Nature Conservation and Nuclear Safety (Germany), Federal Ministry of
+would not modify the direction of the associations. Third, the use of the          Health (Germany), Government of the Republic of Korea, Federal Office
+E-value as an indication for the presence of an unmeasured confounder              for the Environment (Switzerland) and United States Environmental
+in the context of air pollution epidemiology is debatable, because the             Protection Agency, and delivered as part of the evidence base that in-
+RRs estimated from these studies are typically lower than the associa-             forms the ongoing development of WHO global air quality guidelines.
+tion between outcomes and potential confounders. The use of the ori-               All rights in the work, including ownership of the original work and
+ginal cut-off point proposed in the standard GRADE approach                        copyright thereof, are vested in WHO. The authors alone are re-
+(RR > 2) is not feasible for the same reason. Fourth, in some judge-               sponsible for the views expressed in this publication and they do not
+ments for the CoE assessment we had no other option than using ar-                 necessarily represent the decisions or the stated policy of the World
+bitrary thresholds. An example of this was the cut-off point of 100,000            Health Organization. The authors would like to recognize the valuable
+deaths for the imprecision domain. More assessments to develop sui-                contribution of Jos Verbeek, Román Pérez Velasco, Hanna Yang, Dorota
+table criteria are to be developed in the future, in order to judge the            Jarosińska, Rebecca Morgan, and experts from the Guideline
+minimum number of cases in short-term studies for precision evalua-                Development Group (GDG). They all provided a consistent support
+tion. Finally, there were differences in the representation between                during the full extension of the project, along with guidance, evalua-
+continents. For example, the number of studies from North America,                 tion, and useful suggestions. The authors also recognize the contribu-
+Europe and Asia was much higher than the number of studies from                    tion of Jiankun Fang, Yutong Zhu, and Ingu Kim, for the translation of
+Latin America or Africa. Given the influence of several moderators in              four articles in Chinese and Korean.
+the associations, it is difficult that global estimates can be extrapolated
+to all regions. It is worth noting that low and middle economies were              Appendix A. Supplementary material
+not fully represented in studies, and it is not clear if some variables,
+characteristic of these areas, could have an influence on the associa-                 Supplementary data to this article can be found online at https://
+tions between pollutants and mortality. However, this fact is not a                doi.org/10.1016/j.envint.2020.105876.
+limitation of this particular study, but rather a shortcoming of research
+in this field. To overcome this deficiency, more resources should be               References
+allocated to research in these areas, preferably in the form of multi-
+collaborative projects.                                                            Achilleos, S., Kioumourtzoglou, M.-A., Wu, C.-D., Schwartz, J.D., Koutrakis, P.,
+                                                                                        Papatheodorou, S.I., 2017. Acute effects of fine particulate matter constituents on
+    The results of this systematic review contribute evidence on the                    mortality: A systematic review and meta-regression analysis. Environ. Int. 109,
+influence of selected air pollutants on general and specific mortality,                 89–100. https://doi.org/10.1016/j.envint.2017.09.010.
+which is meant to be used for the update of the WHO Air Quality
+Guidelines. First, this information includes numerical values for the              Ahmed, K.K.M., Al Dhubaib, B.E., 2011. Zotero: A bibliographic assistant to researcher. J.
+associations between air pollutants and specific risks, in order to be                  Pharmacol. Pharmacother. 2, 303–305. https://doi.org/10.4103/0976-500X.85940.
+used in studies on the economic and disease burden attributable to air
+pollution, risk assessments, and other analyses. Second, consideration             Albert, J., Rizzo, M., 2012. R by Example, Use R!. Springer-Verlag, New York.
+about single and multiple-pollutant exposures can be considered to                 Anderson, H.R., Atkinson, R.W., Peacock, J.L., Sweeting, M.J., Marston, L., 2005.
+discuss about unifactorial and multifactorial causation. Third, the re-
+sults about CRFs and thresholds are useful for determination of air                     Ambient particulate matter and health effects: publication bias in studies of short-
+pollution limits in international recommendations, and national or local                term associations. Epidemiol. Camb. Mass 16, 155–163.
+legislations. Fourth, subgroup analyses contribute to evaluation of the            Anderson, H.R., Favarato, G., Atkinson, R.W., 2013. Long-term exposure to air pollution
+differential risk associated with different subpopulations. Finally, the                and the incidence of asthma: meta-analysis of cohort studies. Air Qual. Atmosphere
+assessment of the CoE of the different exposure-outcome combinations                    Health 6, 47–56. https://doi.org/10.1007/s11869-011-0144-5.
+is relevant to understand the quality of the evidence presented in this            Atkinson, R.W., Kang, S., Anderson, H.R., Mills, I.C., Walton, H.A., 2014. Epidemiological
+review and in future guidelines.                                                        time series studies of PM2.5 and daily mortality and hospital admissions: a systematic
+                                                                                        review and meta-analysis. Thorax 69, 660–665. https://doi.org/10.1136/thoraxjnl-
+                                                                                        2013-204492.
+                                                                                   Atkinson, R.W., Mills, I.C., Walton, H.A., Anderson, H.R., 2015. Fine particle components
+                                                                                        and health–a systematic review and meta-analysis of epidemiological time series
+                                                                                        studies of daily mortality and hospital admissions. J. Expo. Sci. Environ. Epidemiol.
+                                                                                        25, 208–214. https://doi.org/10.1038/jes.2014.63.
+
+                                                                               13
+P. Orellano, et al.                                                                                  Environment International 142 (2020) 105876
+
+Atkinson, R.W., Yu, D., Armstrong, B.G., Pattenden, S., Wilkinson, P., Doherty, R.M.,                Guo, Y., Ma, Y., Zhang, Y., Huang, S., Wu, Y., Yu, S., Zou, F., Cheng, J., 2017. Time series
+     Heal, M.R., Anderson, H.R., 2012. Concentration-response function for ozone and                      analysis of ambient air pollution effects on daily mortality. Environ. Sci. Pollut. Res.
+     daily mortality: results from five urban and five rural U.K. populations. Environ.                   Int. 24, 20261–20272. https://doi.org/10.1007/s11356-017-9502-7.
+     Health Perspect. 120, 1411–1417. https://doi.org/10.1289/ehp.1104108.
+                                                                                                     Guyatt, G., Oxman, A.D., Akl, E.A., Kunz, R., Vist, G., Brozek, J., Norris, S., Falck-Ytter, Y.,
+Balshem, H., Helfand, M., Schünemann, H.J., Oxman, A.D., Kunz, R., Brozek, J., Vist,                      Glasziou, P., DeBeer, H., Jaeschke, R., Rind, D., Meerpohl, J., Dahm, P., Schünemann,
+     G.E., Falck-Ytter, Y., Meerpohl, J., Norris, S., Guyatt, G.H., 2011. GRADE guidelines:               H.J., 2011. GRADE guidelines: 1. Introduction-GRADE evidence profiles and sum-
+     3. Rating the quality of evidence. J. Clin. Epidemiol. 64, 401–406. https://doi.org/                 mary of findings tables. J. Clin. Epidemiol. 64, 383–394. https://doi.org/10.1016/j.
+     10.1016/j.jclinepi.2010.07.015.                                                                      jclinepi.2010.04.026.
+
+Bell, M.L., Zanobetti, A., Dominici, F., 2014. Who is more affected by ozone pollution? A            Hartung, J., Knapp, G., 2001. A refined method for the meta-analysis of controlled clinical
+     systematic review and meta-analysis. Am. J. Epidemiol. 180, 15–28. https://doi.org/                  trials with binary outcome. Stat. Med. 20, 3875–3889.
+     10.1093/aje/kwu115.
+                                                                                                     Hozo, S.P., Djulbegovic, B., Hozo, I., 2005. Estimating the mean and variance from the
+Bell, M.L., Zanobetti, A., Dominici, F., 2013. Evidence on vulnerability and susceptibility               median, range, and the size of a sample. BMC Med. Res. Methodol. 5, 13. https://doi.
+     to health risks associated with short-term exposure to particulate matter: a systematic              org/10.1186/1471-2288-5-13.
+     review and meta-analysis. Am. J. Epidemiol. 178, 865–876. https://doi.org/10.
+     1093/aje/kwt090.                                                                                IntHout, J., Ioannidis, J.P.A., Rovers, M.M., Goeman, J.J., 2016. Plea for routinely pre-
+                                                                                                          senting prediction intervals in meta-analysis. BMJ Open 6, e010247. https://doi.org/
+Beverland, I.J., Cohen, G.R., Heal, M.R., Carder, M., Yap, C., Robertson, C., Hart, C.L.,                 10.1136/bmjopen-2015-010247.
+     Agius, R.M., 2012. A Comparison of Short-term and Long-term Air Pollution Exposure
+     Associations with Mortality in Two Cohorts in Scotland. Environ. Health Perspect.               Kelly, F.J., Fussell, J.C., 2015. Air pollution and public health: emerging hazards and
+     120, 1280–1285. https://doi.org/10.1289/ehp.1104509.                                                 improved understanding of risk. Environ. Geochem. Health 37, 631–649. https://doi.
+                                                                                                          org/10.1007/s10653-015-9720-1.
+Billionnet, C., Sherrill, D., Annesi-Maesano, I., GERIE study, 2012. Estimating the health
+     effects of exposure to multi-pollutant mixture. Ann. Epidemiol. 22, 126–141. https://           Knol, M.J., Vandenbroucke, J.P., Scott, P., Egger, M., 2008. What do case-control studies
+     doi.org/10.1016/j.annepidem.2011.11.004.                                                             estimate? Survey of methods and assumptions in published case-control research.
+                                                                                                          Am. J. Epidemiol. 168, 1073–1081. https://doi.org/10.1093/aje/kwn217.
+Borenstein, M., 2019. Common Mistakes in Meta-Analysis: And How to Avoid Them.
+     Biostat, Incorporated.                                                                          Künzli, N., Medina, S., Kaiser, R., Quénel, P., Horak, F., Studnicka, M., 2001. Assessment
+                                                                                                          of deaths attributable to air pollution: should we use risk estimates based on time
+Borenstein, M., Hedges, L.V., Higgins, J.P.T., Rothstein, H.R., 2011. Introduction to Meta-               series or on cohort studies? Am. J. Epidemiol. 153, 1050–1055. https://doi.org/10.
+     Analysis Edición: 1, first ed. Wiley.                                                                1093/aje/153.11.1050.
+
+Carracedo-Martínez, E., Taracido, M., Tobias, A., Saez, M., Figueiras, A., 2010. Case-               Landrigan, P.J., Fuller, R., Acosta, N.J.R., Adeyi, O., Arnold, R., Basu, N.N., Baldé, A.B.,
+     crossover analysis of air pollution health effects: a systematic review of methodology               Bertollini, R., Bose-O’Reilly, S., Boufford, J.I., Breysse, P.N., Chiles, T., Mahidol, C.,
+     and application. Environ. Health Perspect. 118, 1173–1182. https://doi.org/10.                       Coll-Seck, A.M., Cropper, M.L., Fobil, J., Fuster, V., Greenstone, M., Haines, A.,
+     1289/ehp.0901485.                                                                                    Hanrahan, D., Hunter, D., Khare, M., Krupnick, A., Lanphear, B., Lohani, B., Martin,
+                                                                                                          K., Mathiasen, K.V., McTeer, M.A., Murray, C.J.L., Ndahimananjara, J.D., Perera, F.,
+Chen, G., Song, G., Jiang, L., Zhang, Y., Zhao, N., Chen, B., Kan, H., 2008. Short-term                   Potočnik, J., Preker, A.S., Ramesh, J., Rockström, J., Salinas, C., Samson, L.D.,
+     effects of ambient gaseous pollutants and particulate matter on daily mortality in                   Sandilya, K., Sly, P.D., Smith, K.R., Steiner, A., Stewart, R.B., Suk, W.A., van Schayck,
+     Shanghai. China. J. Occup. Health 50, 41–47.                                                         O.C.P., Yadama, G.N., Yumkella, K., Zhong, M., 2018. The Lancet Commission on
+                                                                                                          pollution and health. Lancet Lond. Engl. 391, 462–512. https://doi.org/10.1016/
+Chiolero, A., Santschi, V., Burnand, B., Platt, R.W., Paradis, G., 2012. Meta-analyses: with              S0140-6736(17)32345-0.
+     confidence or prediction intervals? Eur. J. Epidemiol. 27, 823–825. https://doi.org/
+     10.1007/s10654-012-9738-y.                                                                      Levine, T.R., Asada, K.J., Carpenter, C., 2009. Sample Sizes and Effect Sizes are
+                                                                                                          Negatively Correlated in Meta-Analyses: Evidence and Implications of a Publication
+Chiusolo, M., Cadum, E., Stafoggia, M., Galassi, C., Berti, G., Faustini, A., Bisanti, L.,                Bias Against NonSignificant Findings. Commun. Monogr. 76, 286–302. https://doi.
+     Vigotti, M.A., Dessì, M.P., Cernigliaro, A., Mallone, S., Pacelli, B., Minerba, S.,                  org/10.1080/03637750903074685.
+     Simonato, L., Forastiere, F., EpiAir Collaborative Group, 2011. Short-Term Effects of
+     Nitrogen Dioxide on Mortality and Susceptibility Factors in 10 Italian Cities: The              Li, G.X., Zhou, M.G., Zhang, Y.J., Cai, Y., Pan, X.C., 2013. Seasonal effects of PM10
+     EpiAir Study. Environ. Health Perspect. 119, 1233–1238. https://doi.org/10.1289/                     concentrations on mortality in Tianjin, China: a time-series analysis. J. Public Health
+     ehp.1002904.                                                                                         21, 135–144. https://doi.org/10.1007/s10389-012-0529-4.
+
+Cohen, A.J., Brauer, M., Burnett, R., Anderson, H.R., Frostad, J., Estep, K., Balakrishnan,          Li, H., Chen, R., Meng, X., Zhao, Z., Cai, J., Wang, C., Yang, C., Kan, H., 2015. Short-term
+     K., Brunekreef, B., Dandona, L., Dandona, R., Feigin, V., Freedman, G., Hubbell, B.,                 exposure to ambient air pollution and coronary heart disease mortality in 8 Chinese
+     Jobling, A., Kan, H., Knibbs, L., Liu, Y., Martin, R., Morawska, L., Pope, C.A., Shin, H.,           cities. Int. J. Cardiol. 197, 265–270. https://doi.org/10.1016/j.ijcard.2015.06.050.
+     Straif, K., Shaddick, G., Thomas, M., van Dingenen, R., van Donkelaar, A., Vos, T.,
+     Murray, C.J.L., Forouzanfar, M.H., 2017. Estimates and 25-year trends of the global             Li, M.-H., Fan, L.-C., Mao, B., Yang, J.-W., Choi, A.M.K., Cao, W.-J., Xu, J.-F., 2016. Short-
+     burden of disease attributable to ambient air pollution: an analysis of data from the                term Exposure to Ambient Fine Particulate Matter Increases Hospitalizations and
+     Global Burden of Diseases Study 2015. The Lancet 389, 1907–1918. https://doi.org/                    Mortality in COPD: A Systematic Review and Meta-analysis. Chest 149, 447–458.
+     10.1016/S0140-6736(17)30505-6.                                                                       https://doi.org/10.1378/chest.15-0513.
+
+Collart, P., Dramaix, M., Levêque, A., Mercier, G., Coppieters, Y., 2018. Concentration-             Liu, C., Chen, R., Sera, F., Vicedo-Cabrera, A.M., Guo, Y., Tong, S., Coelho, M.S.Z.S.,
+     response curve and cumulative effects between ozone and daily mortality: an analysis                 Saldiva, P.H.N., Lavigne, E., Matus, P., Valdes Ortega, N., Osorio Garcia, S., Pascal,
+     in Wallonia. Belgium. Int. J. Environ. Health Res. 28, 147–158. https://doi.org/10.                  M., Stafoggia, M., Scortichini, M., Hashizume, M., Honda, Y., Hurtado-Díaz, M., Cruz,
+     1080/09603123.2018.1453050.                                                                          J., Nunes, B., Teixeira, J.P., Kim, H., Tobias, A., Íñiguez, C., Forsberg, B., Åström, C.,
+                                                                                                          Ragettli, M.S., Guo, Y.-L., Chen, B.-Y., Bell, M.L., Wright, C.Y., Scovronick, N.,
+Cox, L.A.T., 2017. Do causal concentration-response functions exist? A critical review of                 Garland, R.M., Milojevic, A., Kyselý, J., Urban, A., Orru, H., Indermitte, E., Jaakkola,
+     associational and causal relations between fine particulate matter and mortality. Crit.              J.J.K., Ryti, N.R.I., Katsouyanni, K., Analitis, A., Zanobetti, A., Schwartz, J., Chen, J.,
+     Rev. Toxicol. 47, 603–631. https://doi.org/10.1080/10408444.2017.1311838.                            Wu, T., Cohen, A., Gasparrini, A., Kan, H., 2019. Ambient Particulate Air Pollution
+                                                                                                          and Daily Mortality in 652 Cities. N. Engl. J. Med. 381, 705–715. https://doi.org/10.
+Dai, Y.-H., Zhou, W.-X., 2017. Temporal and spatial correlation patterns of air pollutants                1056/NEJMoa1817364.
+     in Chinese cities. PloS One 12, e0182724. https://doi.org/10.1371/journal.pone.
+     0182724.                                                                                        Lu, F., Xu, D., Cheng, Y., Dong, S., Guo, C., Jiang, X., Zheng, X., 2015a. Systematic review
+                                                                                                          and meta-analysis of the adverse health effects of ambient PM2.5 and PM10 pollution
+DerSimonian, R., Laird, N., 1986. Meta-analysis in clinical trials. Control. Clin. Trials 7,              in the Chinese population. Environ. Res. 136, 196–204. https://doi.org/10.1016/j.
+     177–188.                                                                                             envres.2014.06.029.
+
+DeVries, R., Kriebel, D., Sama, S., 2017. Outdoor Air Pollution and COPD-Related                     Lu, F., Zhou, L., Xu, Y., Zheng, T., Guo, Y., Wellenius, G.A., Bassig, B.A., Chen, X., Wang,
+     Emergency Department Visits, Hospital Admissions, and Mortality: A Meta-Analysis.                    H., Zheng, X., 2015b. Short-term effects of air pollution on daily mortality and years
+     COPD 14, 113–121. https://doi.org/10.1080/15412555.2016.1216956.                                     of life lost in Nanjing. China. Sci. Total Environ. 536, 123–129. https://doi.org/10.
+                                                                                                          1016/j.scitotenv.2015.07.048.
+Dominici, F., Peng, R.D., Barr, C.D., Bell, M.L., 2010. Protecting human health from air
+     pollution: shifting from a single-pollutant to a multipollutant approach. Epidemiol.            Maji, S., Ahmed, S., Siddiqui, W.A., Ghosh, S., 2017. Short term effects of criteria air
+     Camb. Mass 21, 187–194. https://doi.org/10.1097/EDE.0b013e3181cc86e8.                                pollutants on daily mortality in Delhi. India. Atmos. Environ. 150, 210–219. https://
+                                                                                                          doi.org/10.1016/j.atmosenv.2016.11.044.
+Dong, H., Yu, Y., Yao, S., Lu, Y., Chen, Z., Li, G., Yao, Y., Yao, X., Wang, S.-L., Zhang, Z.,
+     2018. Acute effects of air pollution on ischaemic stroke onset and deaths: a time-              Mason, C.H., Perreault, W.D., 1991. Collinearity, Power, and Interpretation of Multiple
+     series study in Changzhou. China. BMJ Open 8, e020425. https://doi.org/10.1136/                      Regression Analysis. J. Mark. Res. 28, 268–280. https://doi.org/10.2307/3172863.
+     bmjopen-2017-020425.
+                                                                                                     Medina, S., Plasencia, A., Ballester, F., Mücke, H.G., Schwartz, J., 2004. Apheis: public
+Egger, M., Davey Smith, G., Schneider, M., Minder, C., 1997. Bias in meta-analysis de-                    health impact of PM10 in 19 European cities. J. Epidemiol. Community Health 58,
+     tected by a simple, graphical test. BMJ 315, 629–634.                                                831–836. https://doi.org/10.1136/jech.2003.016386.
+
+Fajersztajn, L., Saldiva, P., Pereira, L.A.A., Leite, V.F., Buehler, A.M., 2017. Short-term          Mills, I.C., Atkinson, R.W., Kang, S., Walton, H., Anderson, H.R., 2015. Quantitative
+     effects of fine particulate matter pollution on daily health events in Latin America: a              systematic review of the associations between short-term exposure to nitrogen di-
+     systematic review and meta-analysis. Int. J. Public Health 62, 729–738. https://doi.                 oxide and mortality and hospital admissions. BMJ Open 5, e006946. https://doi.org/
+     org/10.1007/s00038-017-0960-y.                                                                       10.1136/bmjopen-2014-006946.
+
+Goldberg, M.S., Burnett, R.T., Stieb, D., 2003. A review of time-series studies used to              Moher, D., Liberati, A., Tetzlaff, J., Altman, D.G., PRISMA Group, 2009. Preferred re-
+     evaluate the short-term effects of air pollution on human health. Rev. Environ. Health               porting items for systematic reviews and meta-analyses: the PRISMA statement. BMJ
+     18, 269–303.                                                                                         339https://doi.org/10.1136/bmj.b2535. b2535.
+
+Goodman, J.E., Petito Boyce, C., Sax, S.N., Beyer, L.A., Prueitt, R.L., 2015. Rethinking             Moolgavkar, S.H., McClellan, R.O., Dewanji, A., Turim, J., Luebeck, E.G., Edwards, M.,
+     Meta-Analysis: Applications for Air Pollution Data and Beyond. Risk Anal. Off. Publ.                 2013. Time-series analyses of air pollution and mortality in the United States: a
+     Soc. Risk Anal. 35, 1017–1039. https://doi.org/10.1111/risa.12405.                                   subsampling approach. Environ. Health Perspect. 121, 73–78. https://doi.org/10.
+
+Greenland, S., Thomas, D.C., 1982. On the need for the rare disease assumption in case-
+     control studies. Am. J. Epidemiol. 116, 547–553.
+
+                                                                                                 14
+P. Orellano, et al.                                                                                                                                             Environment International 142 (2020) 105876
+
+     1289/ehp.1104507.                                                                                     2013. Systematic review of Chinese studies of short-term exposure to air pollution
+Morgan, R.L., Thayer, K.A., Bero, L., Bruce, N., Falck-Ytter, Y., Ghersi, D., Guyatt, G.,                  and daily mortality. Environ. Int. 54, 100–111. https://doi.org/10.1016/j.envint.
+                                                                                                           2013.01.010.
+     Hooijmans, C., Langendam, M., Mandrioli, D., Mustafa, R.A., Rehfuess, E.A., Rooney,              Song, X., Wang, S., Hu, Y., Yue, M., Zhang, T., Liu, Y., Tian, J., Shang, K., 2017. Impact of
+     A.A., Shea, B., Silbergeld, E.K., Sutton, P., Wolfe, M.S., Woodruff, T.J., Verbeek, J.H.,             ambient temperature on morbidity and mortality: An overview of reviews. Sci. Total
+     Holloway, A.C., Santesso, N., Schünemann, H.J., 2016. GRADE: Assessing the quality                    Environ. 586, 241–254. https://doi.org/10.1016/j.scitotenv.2017.01.212.
+     of evidence in environmental and occupational health. Environ. Int. 92–93, 611–616.              Stafoggia, M., Breitner, S., Hampel, R., Basagaña, X., 2017. Statistical Approaches to
+     https://doi.org/10.1016/j.envint.2016.01.004.                                                         Address Multi-Pollutant Mixtures and Multiple Exposures: the State of the Science.
+U.S. EPA. Integrated Science Assessment (ISA) for Particulate Matter (Final Report, 2019).                 Curr. Environ. Health Rep. 4, 481–490. https://doi.org/10.1007/s40572-017-0162-z.
+     U.S. Environmental Protection Agency, Washington, DC, EPA/600/R-19/188, 2019.                    Sterne, J.A.C., Sutton, A.J., Ioannidis, J.P.A., Terrin, N., Jones, D.R., Lau, J., Carpenter, J.,
+Morgan, R.L., Thayer, K.A., Santesso, N., Holloway, A.C., Blain, R., Eftim, S.E., Goldstone,               Rücker, G., Harbord, R.M., Schmid, C.H., Tetzlaff, J., Deeks, J.J., Peters, J., Macaskill,
+     A.E., Ross, P., Ansari, M., Akl, E.A., Filippini, T., Hansell, A., Meerpohl, J.J., Mustafa,           P., Schwarzer, G., Duval, S., Altman, D.G., Moher, D., Higgins, J.P.T., 2011.
+     R.A., Verbeek, J., Vinceti, M., Whaley, P., Schünemann, H.J., GRADE Working Group,                    Recommendations for examining and interpreting funnel plot asymmetry in meta-
+     2019. A risk of bias instrument for non-randomized studies of exposures: A users’                     analyses of randomised controlled trials. BMJ 343, d4002. https://doi.org/10.1136/
+     guide to its application in the context of GRADE. Environ. Int. 122, 168–184. https://                bmj.d4002.
+     doi.org/10.1016/j.envint.2018.11.004.                                                            Suh, H.H., Bahadori, T., Vallarino, J., Spengler, J.D., 2000. Criteria air pollutants and
+Morgan, R.L., Whaley, P., Thayer, K.A., Schünemann, H.J., 2018. Identifying the PECO: A                    toxic air pollutants. Environ. Health Perspect. 108 (Suppl 4), 625–633. https://doi.
+     framework for formulating good questions to explore the association of environ-                       org/10.1289/ehp.00108s4625.
+     mental and other exposures with health outcomes. Environ. Int. 121, 1027–1031.                   Taneepanichskul, N., Gelaye, B., Grigsby-Toussaint, D.S., Lohsoonthorn, V., Jimba, M.,
+     https://doi.org/10.1016/j.envint.2018.07.015.                                                         Williams, M.A., 2018. Short-term effects of particulate matter exposure on daily
+Newell, K., Kartsonaki, C., Lam, K.B.H., Kurmi, O., 2018. Cardiorespiratory health effects                 mortality in Thailand: a case-crossover study. Air Qual. Atmosphere Health 11,
+     of gaseous ambient air pollution exposure in low and middle income countries: a                       639–647. https://doi.org/10.1007/s11869-018-0571-7.
+     systematic review and meta-analysis. Environ. Health Glob. Access Sci. Source 17, 41.            Terrin, N., Schmid, C.H., Lau, J., Olkin, I., 2003. Adjusting for publication bias in the
+     https://doi.org/10.1186/s12940-018-0380-3.                                                            presence of heterogeneity. Stat. Med. 22, 2113–2126. https://doi.org/10.1002/sim.
+Newell, K., Kartsonaki, C., Lam, K.B.H., Kurmi, O.P., 2017. Cardiorespiratory health ef-                   1461.
+     fects of particulate ambient air pollution exposure in low-income and middle-income              Touloumi, G., Samoli, E., Quenel, P., Paldy, A., Anderson, R.H., Zmirou, D., Galan, I.,
+     countries: a systematic review and meta-analysis. Lancet Planet. Health 1,                            Forsberg, B., Schindler, C., Schwartz, J., Katsouyanni, K., 2005. Short-term effects of
+     e368–e380. https://doi.org/10.1016/S2542-5196(17)30166-3.                                             air pollution on total and cardiovascular mortality: the confounding effect of influ-
+Ostro, B., Spadaro, J.V., Gumy, S., Mudu, P., Awe, Y., Forastiere, F., Peters, A., 2018.                   enza epidemics. Epidemiol. Camb. Mass 16, 49–57. https://doi.org/10.1097/01.ede.
+     Assessing the recent estimates of the global burden of disease for ambient air pol-                   0000142152.62400.13.
+     lution: Methodological changes and implications for low- and middle-income coun-                 Ueda, K., Nitta, H., Ono, M., 2009. Effects of fine particulate matter on daily mortality for
+     tries. Environ. Res. 166, 713–725. https://doi.org/10.1016/j.envres.2018.03.001.                      specific heart diseases in Japan. Circ. J. Off. J. Jpn. Circ. Soc. 73, 1248–1254. https://
+Pace, N.D., Multani, J.K., 2018. On the Reporting of Odds Ratios and Risk Ratios.                          doi.org/10.1253/circj.cj-08-1149.
+     Nutrients 10. https://doi.org/10.3390/nu10101512.                                                VanderWeele, T.J., Ding, P., 2017. Sensitivity Analysis in Observational Research:
+Pascal, M., Wagner, V., Chatignoux, E., Falq, G., Corso, M., Blanchard, M., Host, S.,                      Introducing the E-Value. Ann. Intern. Med. 167, 268–274. https://doi.org/10.7326/
+     Larrieu, S., Pascal, L., Declercq, C., 2012. Ozone and short-term mortality in nine                   M16-2607.
+     French cities: Influence of temperature and season. Atmos. Environ. 62, 566–572.                 Vicedo-Cabrera, A.M., Sera, F., Liu, C., Armstrong, B., Milojevic, A., Guo, Y., Tong, S.,
+     https://doi.org/10.1016/j.atmosenv.2012.09.009.                                                       Lavigne, E., Kyselý, J., Urban, A., Orru, H., Indermitte, E., Pascal, M., Huber, V.,
+Peters, J.L., Sutton, A.J., Jones, D.R., Abrams, K.R., Rushton, L., 2007. Performance of the               Schneider, A., Katsouyanni, K., Samoli, E., Stafoggia, M., Scortichini, M., Hashizume,
+     trim and fill method in the presence of publication bias and between-study hetero-                    M., Honda, Y., Ng, C.F.S., Hurtado-Diaz, M., Cruz, J., Silva, S., Madureira, J.,
+     geneity. Stat. Med. 26, 4544–4562. https://doi.org/10.1002/sim.2889.                                  Scovronick, N., Garland, R.M., Kim, H., Tobias, A., Íñiguez, C., Forsberg, B., Åström,
+Pope, C.A., 2007. Mortality effects of longer term exposures to fine particulate air pol-                  C., Ragettli, M.S., Röösli, M., Guo, Y.-L.L., Chen, B.-Y., Zanobetti, A., Schwartz, J.,
+     lution: review of recent epidemiological evidence. Inhal. Toxicol. 19 (Suppl 1),                      Bell, M.L., Kan, H., Gasparrini, A., 2020. Short term association between ozone and
+     33–38. https://doi.org/10.1080/08958370701492961.                                                     mortality: global two stage time series study in 406 locations in 20 countries. BMJ
+Qian, Z., He, Q., Lin, H.-M., Kong, L., Liao, D., Yang, N., Bentley, C.M., Xu, S., 2007. Short-            368, m108. https://doi.org/10.1136/bmj.m108.
+     term effects of gaseous pollutants on cause-specific mortality in Wuhan. China. J. Air           Wang, Y., Eliot, M.N., Wellenius, G.A., 2014. Short-term changes in ambient particulate
+     Waste Manag. Assoc. 1995 (57), 785–793.                                                               matter and risk of stroke: a systematic review and meta-analysis. J. Am. Heart Assoc.
+Risk of bias assessment instrument for systematic reviews informing WHO global air                         3. https://doi.org/10.1161/JAHA.114.000983.
+     quality guidelines (2020) [WWW Document], 2020. URL http://www.euro.who.int/                     WHO | Air quality guidelines - global update 2005 [WWW Document], 2018. . WHO. URL
+     en/health-topics/environment-and-health/air-quality/publications/2020/risk-of-                        https://www.who.int/phe/health_topics/outdoorair/outdoorair_aqg/en/ (accessed
+     bias-assessment-instrument-for-systematic-reviews-informing-who-global-air-                           11.12.18).
+     quality-guidelines-2020 (accessed 3.17.20).                                                      WHO|International Classification of Diseases (ICD) Information Sheet [WWW Document],
+Rothstein, H.R., Sutton, A.J., Borenstein, M. (Eds.), 2008. Publication Bias in Meta-                      n.d. . WHO. URL http://www.who.int/classifications/icd/factsheet/en/ (accessed
+     Analysis: Prevention, Assessment and Adjustments, 1 edition. ed. Wiley.                               11.12.18).
+Rücker, G., Schwarzer, G., Carpenter, J.R., Schumacher, M., 2008. Undue reliance on I(2)              WHO Regional Office for Europe, 2013. Review of evidence on health aspects of air
+     in assessing heterogeneity may mislead. BMC Med. Res. Methodol. 8, 79. https://doi.                   pollution – REVIHAAP Project: Technical Report. WHO Regional Office for Europe,
+     org/10.1186/1471-2288-8-79.                                                                           Copenhagen.
+Schwarzer, G., Carpenter, J.R., Rücker, G., 2015. Meta-Analysis with R, Use R!. Springer              Williams, M.L., Atkinson, R.W., Anderson, H.R., Kelly, F.J., 2014. Associations between
+     International Publishing.                                                                             daily mortality in London and combined oxidant capacity, ozone and nitrogen di-
+Shah, A.S.V., Langrish, J.P., Nair, H., McAllister, D.A., Hunter, A.L., Donaldson, K.,                     oxide. Air Qual. Atmosphere Health 7, 407–414. https://doi.org/10.1007/s11869-
+     Newby, D.E., Mills, N.L., 2013. Global association of air pollution and heart failure: a              014-0249-8.
+     systematic review and meta-analysis. Lancet Lond. Engl. 382, 1039–1048. https://                 Zhang, Z., Wang, J., Lu, W., 2018. Exposure to nitrogen dioxide and chronic obstructive
+     doi.org/10.1016/S0140-6736(13)60898-3.                                                                pulmonary disease (COPD) in adults: a systematic review and meta-analysis. Environ.
+Shah, A.S.V., Lee, K.K., McAllister, D.A., Hunter, A., Nair, H., Whiteley, W., Langrish, J.P.,             Sci. Pollut. Res. Int. 25, 15133–15145. https://doi.org/10.1007/s11356-018-1629-7.
+     Newby, D.E., Mills, N.L., 2015. Short term exposure to air pollution and stroke:                 WHO Handbook for Guideline Development – 2nd Edition, 2014. URL https://apps.who.
+     systematic review and meta-analysis. BMJ 350, h1295. https://doi.org/10.1136/bmj.                     int/iris/handle/10665/145714 (accessed 3.25.20).
+     h1295.
+Shang, Y., Sun, Z., Cao, J., Wang, X., Zhong, L., Bi, X., Li, H., Liu, W., Zhu, T., Huang, W.,
+
+                                                                                                  15

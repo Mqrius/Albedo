@@ -1,0 +1,387 @@
+SOURCE: Income and emotional well-being: Evidence for well-being plateauing around $200,000 per year (Bennedsen 2024)
+FETCHED-FROM: https://arxiv.org/pdf/2401.05347
+MATCHED-AS: Income and emotional well-being: Evidence for well-being plateauing around $200,000 per year (2024) https://doi.org/10.1016/j.econlet.2024.111730
+
+                                                                        Income and emotional well-being:
+                                                  Evidence for well-being plateauing around $200,000 per year
+arXiv:2401.05347v2 [econ.GN] 24 Jan 2024
+
+
+
+
+                                                                                         Mikkel Bennedsen∗
+
+                                                                                         January 25, 2024
+
+
+
+                                                                                              Abstract
+
+                                                       Is emotional well-being monotonically increasing in the level of income or does it reach a
+                                                   plateau at some income threshold, whereafter additional income does not contribute to further
+                                                   well-being? Conflicting answers to this question has been suggested in the academic literature.
+                                                   In a recent paper, using an income threshold of $100,000 per year, Killingsworth et al. (2023)
+                                                   appears to have resolved these conflicts, concluding that emotional well-being is monotoni-
+                                                   cally increasing in income for all but the unhappiest individuals. In this paper, we show that
+                                                   this conclusion is sensitive to the placement of the income threshold at which the relationship
+                                                   between emotional well-being and income is allowed to plateau. Using standard econometric
+                                                   methods, we propose a data-driven approach to detect the placement of the threshold. Using
+                                                   this data-driven income threshold, a flat relationship between household income and emotional
+                                                   well-being above a threshold around $200,000 per year is found. While our analysis relaxes
+                                                   the assumption of a pre-specified income threshold, it relies on a number of other assumptions,
+                                                   which we briefly discuss. We conclude that although the analysis of this paper provides some
+                                                   evidence for well-being plateauing around $200,000 per year, more research is needed before
+                                                   any definite conclusions about the relationship between emotional well-being and income can
+                                                   be drawn.
+
+
+
+                                                   JEL Classification: C13; C21; I31.
+
+                                                   Keywords: Well-being; Income; Structural break; Quantile regression.
+
+
+                                             ∗
+                                                 Department of Economics and Business Economics, Aarhus University, Fuglesangs Allé 4, 8210 Aarhus V, Den-
+                                           mark. E-mail: mbennedsen@econ.au.dk
+
+
+                                                                                                   1
+1    Introduction
+
+Is well-being monotonically increasing in the level of income or does it reach a plateau at some
+income threshold? The answer to this question has important implications for both personal choice
+and public policy. Two measures of well-being are generally distinguished between in the literature,
+namely emotional well-being and evaluative well-being (e.g. Diener et al., 2010). Emotional well-
+being refers to how an individual experiences their everyday life, while evaluative well-being refers
+to how an individual evaluates her own life as a whole. It has been found that evaluative well-
+being is monotonically increasing in the level of income (e.g. Kahneman and Deaton, 2010), but
+the relationship between emotional well-being and income is more disputed.
+    In a seminal paper, Kahneman and Deaton (2010) analyzed a survey of more than 450,000 US
+citizens and found that emotional well-being increases linearly with household log-income up to a
+certain threshold, determined to be around $75,000 per year, whereafter additional income does
+not increase well-being further. A similar conclusion was reached in Jebb et al. (2018). Later, ana-
+lyzing data sampled in real time using smartphone notifications, Killingsworth (2021) re-examined
+this question and found that emotional well-being increases monotonically with log-income with-
+out reaching a plateau. Recently, in a notable instance of “adversarial collaboration”, Daniel
+Kahneman and Matthew Killingsworth teamed up to resolve the apparent conflict between these
+findings (Killingsworth et al., 2023). Using linear regression, Killingsworth et al. (2023) validates
+the findings of Killingsworth (2021), i.e. that emotional well-being increases monotonically with
+log-income without reaching a plateau. Using quantile regression, Killingsworth et al. (2023) finds
+that emotional well-being does in fact plateau at the threshold $100,000 per year, but only for
+the most unhappy individuals in the sample. ($100,000 being the inflation-adjusted value of the
+$75,000 threshold used in Kahneman and Deaton, 2010) For the remaining parts of the sample,
+however, it is again found that emotional well-being increases monotonically with log-income with-
+out reaching a plateau. For the happiest individuals, an “accelerating” pattern is even found,
+where the relationship between emotional well-being and log-income becomes even stronger above
+the threshold.
+    The analyses in the above-mentioned papers rest on two crucial assumptions. The first as-
+sumption is that the relationship between well-being and log-income is piecewise linear with one
+change in both intercept and slope. The second assumption is that the change occurs at the income
+threshold $100,000 (or $75,000) per year. In this paper, we examine the effects on the analysis
+
+
+
+                                                 2
+when we retain the first assumption and relax the second. We use standard econometric meth-
+ods to detect the placement of a structural break in a linear model (e.g. Bai and Perron, 1998;
+Perron, 2006). Re-doing the linear regression analysis of Killingsworth et al. (2023) with a data-
+driven placement of the threshold, we find that emotional well-being does in fact plateau, but the
+threshold is found to be between $175,000 and $250,000, substantially higher than the $100,000
+used in Killingsworth (2021) and Killingsworth et al. (2023). Then, using the data-driven thresh-
+old, we re-do the quantile regression analysis of Killingsworth et al. (2023) and find evidence of
+a plateau in the relationship between emotional well-being and log-income, regardless of the part
+(quantile) of the well-being distribution considered. Although the analysis presented in this paper
+relaxes a crucial assumption compared to the previous literature, it still imposes a number of quite
+stringent assumptions. We close the paper by briefly discussing these assumptions and argue that
+more research is needed before any definite conclusions about the relationship between emotional
+well-being and income can be drawn.
+
+
+2        Data
+
+In this paper, we use the data made available by Killingsworth et al. (2023).1 These data are
+constructed from 1,725,944 experience-sampling reports from 33,391 employed adults aged 18 to 65
+living in the United States, collected using smartphone notifications to obtain real-time evaluations
+of experienced (i.e. emotional) well-being. Well-being was reported on a continuous scale between
+“Very bad” and “Very good”, converted into a number between 0 and 100, and subsequently an
+average number was constructed for each individual, leading to 33,391 data points. The only
+explanatory variable used in Killingsworth et al. (2023) was annual pre-tax household income,
+which was bracketed into 15 income groups labeled $15000, $25000, $35000, $45000, $55000, $65000,
+$75000, $85000, $95000, $112500, $137500, $175000, $250000, $400000, and $625000. We refer to
+Killingsworth (2021) for further details on the data.
+
+
+3        Empirical analysis
+
+In Section 3.1 we use ordinary least squares regression to examine the relationship between the
+conditional mean of emotional well-being and log-income. In Section 3.2 we use quantile regression
+    1
+        Data   can   be   found   at   https://osf.io/qye4a/,   last   accessed   November   13,   2023.   See   also
+https://go.trackyourhappiness.org/ for information about the smartphone app used to collect the data.
+
+
+                                                           3
+to examine the relationship between the conditional quantiles of emotional well-being and log-
+income. We reproduce the analyses of Killingsworth et al. (2023) by inserting a structural break
+in the linear relationship at the pre-specified threshold $100,000 per year, and compare with an
+alternative analysis using a threshold that has been chosen in a data-driven way using standard
+econometric methods.
+
+
+3.1   Ordinary least squares regression analysis
+
+We consider the following model
+
+      E(zi |xi ) = (a + bxi )I(exp(xi ) ≤ τ ) + (c + dxi )I(exp(xi ) > τ ),   i = 1, 2, . . . , 33391,   (1)
+
+where a, b, c, d ∈ R, zi is a measure of well-being of individual i, xi is the log-income of individual
+i, E(zi |xi ) is the mean of zi , conditional on xi , and I(A) is the indicator function of the event
+A, i.e. it is equal to one if A is true and zero otherwise. We follow Killingsworth (2021) and
+Killingsworth et al. (2023) and let zi be the z-scored well-being level reported by individual i, i.e.
+
+              yi − y
+      zi :=          ,
+                sy
+                     PN                                                       PN
+where y := N −1                                         2
+                         i=1 yi is the sample mean and sy := (N − 1)
+                                                                    −1                      2
+                                                                                i=1 (yi − y) is the sample
+
+variance of the reported well-being levels, with N = 33,391 being the sample size.
+   The model for the conditional mean of zi in (1) is piecewise linear in log-income xi . It features a
+structural break in both intercept and slope at the threshold value τ ; for exp(xi ) ≤ τ the intercept is
+a and slope is b, while for exp(xi ) > τ the intercept is c and slope d. This model has been extensively
+used in the literature (e.g. Kahneman and Deaton, 2010; Killingsworth, 2021; Killingsworth et al.,
+2023) but the value for the threshold τ has arguably been chosen rather arbitrarily. For instance,
+τ is set equal to $100,000 in Killingsworth (2021) and Killingsworth et al. (2023), which is simply
+the inflation-adjusted value used on a different data set in Kahneman and Deaton (2010), where
+τ = $75,000.
+   For a given value of τ , the parameters a, b, c, d in (1) may be estimated via ordinary least squares
+regression. We follow the econometrics literature on detecting “structural breaks” in regression
+models and propose to choose the threshold τ as the place where the sum of squared residuals of
+the regression analysis is minimized (Bai and Perron, 1998; Perron, 2006). The sum of squared
+residuals for various placements of the threshold are shown in the left panel of Figure 1. The
+optimal threshold is found to be between $175,000 and $250,000. In the right panel of Figure
+
+                                                      4
+1, we plot the estimated relationship (1) between well-being and log-income using this optimal
+threshold. For comparison, the middle panel of Figure 1 presents the estimated relationship using
+the $100,000 threshold. The latter is a replication of the results from Killingsworth et al. (2023)
+and shows a consistently increasing pattern, but the former shows that choosing the threshold in
+a data-driven way leads to a flat relationship between income and well-being above the threshold.
+
+
+3.2   Quantile regression analysis
+
+We now consider the following model
+
+      Qyi |xi (p) = (a + bxi )I(exp(xi ) ≤ τ ) + (c + dxi )I(exp(xi ) > τ ),   i = 1, 2, . . . , 33391,   (2)
+
+where a, b, c, d ∈ R, I(·) and τ as above, and Qyi |xi (p) is the p’th quantile of yi , conditional on
+xi , with p ∈ (0, 1). Note that we here follow Killingsworth et al. (2023) and consider the level of
+well-being yi as the dependent variable, and not the z-scored version zi as we did in (1). Otherwise,
+the model (2) is similar to (1), except that it is a model of the conditional quantile, instead of the
+conditional mean, of the well-being measure.
+    For given values of τ and p, the parameters a, b, c, d in (2) may be estimated via standard
+quantile regression methods (e.g. Koenker, 2005). Following Killingsworth et al. (2023), we con-
+sider the quantiles p = 15%, 30%, 50%, 70%, 85% of the well-being distribution. The left panel
+of Figure 2 presents the results with the τ = $100,000 threshold, which is a replication of the
+results from Killingsworth et al. (2023) and shows a consistently increasing pattern for all but the
+unhappiest individuals in the sample. For the happiest individuals, the slope even increases above
+the threshold, pointing to an “accelerating” pattern, where the happiest individuals appear to
+get relatively higher well-being benefits from additional income when their income is already very
+high. The right panel of Figure 2 presents the results with the τ = $200,000 threshold suggested
+by our previous analysis, and shows that choosing the threshold in a data-driven way leads to a
+flat relationship between income and well-being above the threshold, regardless of the part of the
+well-being distribution considered.
+
+
+4     Conclusion
+
+The analysis of this paper challenges the finding of a monotonically increasing relationship between
+emotional well-being and income for all but the most unhappy people, recently reported in the lit-
+erature (Killingsworth et al., 2023). Indeed, our analysis shows that this conclusion rests crucially
+
+                                                      5
+on pre-specifying the income threshold at $100,000 per year; by choosing the threshold in a data-
+driven way, a flat relationship between emotional well-being and income above a threshold around
+$200,000 is found, regardless of the part (i.e. quantile) of the well-being distribution considered.
+To put this threshold number in perspective, we note that slightly more than 9% of the sample
+reported household incomes of $250,000 or higher. The incomes in the sample matches the US
+census distribution closely (Killingsworth, 2021).
+   The analysis of the present paper, in turn, rests on the assumption that the relationship between
+emotional well-being and log-income is linear with one structural break in both intercept and slope.
+While this assumption has been routinely imposed in the literature, it is not given that it is satisfied
+in practice. Another potential drawback of the analysis conducted here (and elsewhere) is the
+bracketing of incomes into income groups, which may introduce biases in the results due censoring
+of the explanatory (income) variable. Further, it is generally believed that well-being depends
+on a multitude of factors besides income (e.g. Diener, 2000; Diener et al., 2002), leading to the
+conjecture that there may be omitted variables in the regression equations (1) and (2). What the
+effects of these omissions and shortcomings are to the analysis of the relationship between emotional
+well-being and income remains unknown. Thus, although the analysis of this paper provides some
+evidence for emotional well-being plateauing around $200,000 per year, more careful research is
+needed before any definite conclusions about this relationship can be drawn with confidence.
+
+
+References
+Bai, J. and P. Perron (1998). Estimating and testing linear models with multiple structural changes.
+  Econometrica 66 (1), 47–78.
+
+Diener, E. (2000). Subjective well-being: The science of happiness and a proposal for a national index.
+  American Psychologist 55 (1), 34–43.
+
+Diener, E., R. E. Lucas, and S. Oishi (2002). Sujective well-being: The science of happiness and life
+  satisfaction. In C. R. Snyder and S. J. Lopez (Eds.), Handbook of positive psychology, pp. 463–473.
+  Oxford University Press.
+
+Diener, E., W. Ng, J. Harter, and R. Arora (2010). Wealth and happiness across the world: Material
+  prosperity predicts life evaluation, whereas psychosocial prosperity predicts positive feeling. Journal of
+  Personality and Social Psychology 99 (1), 52–61.
+
+
+
+
+                                                     6
+Jebb, A. T., L. Tay, E. Diener, and S. Oishi (2018). Happiness, income satiation and turning points around
+  the world. Nature Human Behaviour 2 (1), 33–38.
+
+Kahneman, D. and A. Deaton (2010). High income improves evaluation of life but not emotional well-being.
+  Proceedings of the National Academy of Sciences 107 (38), 16489–16493.
+
+Killingsworth, M. A. (2021). Experienced well-being rises with income, even above $75,000 per year. Pro-
+  ceedings of the National Academy of Sciences 118 (4).
+
+Killingsworth, M. A., D. Kahneman, and B. Mellers (2023). Income and emotional well-being: A conflict
+  resolved. Proceedings of the National Academy of Sciences 120 (10).
+
+Koenker, R. (2005). Quantile Regression. Cambridge University Press.
+
+Koenker,    R.   (2019).        Quantile    regression    in   R:   A   vignette.       Technical    report,
+  https://cran.r-project.org/web/packages/quantreg/vignettes/rq.pdf.
+
+Perron, P. (2006). Dealing with structural breaks. In K. Patterson and T. C. Mills (Eds.), Palgrave Handbook
+  of Econometrics, Vol. 1: Econometric Theory, pp. 278–352. Palgrave Macmillan.
+
+
+
+
+                                                     7
+Figure 1: Ordinary least squares regression results from (1). Left panel: Sum of squared residuals
+as a function of the income threshold τ . Middle panel: Threshold at $100,000. Right panel:
+Threshold at $200,000. Standard errors in parentheses. Note: black dots in the middle and right
+panels are sample averages of well-being levels in each income brackets.
+                               33138                                                                                                                                                                               0.2
+                                                                                                                      0.2                                                                                                                       Slope = −0.002 ( 0.054 )
+                               33137
+                                                                                                                                                   Slope = 0.109 ( 0.021 )
+                                                                                                                                                                                                                   0.1
+    Sum of squared residuals
+
+
+
+
+                                                                                             Well−being (z−scored)
+
+
+
+
+                                                                                                                                                                                          Well−being (z−scored)
+
+
+
+
+                                                                                                                      0.1
+                               33136
+
+                                                                                                                                                                                                                   0.0     Slope = 0.111 ( 0.009 )
+                                                                                                                      0.0     Slope = 0.112 ( 0.013 )
+                               33135
+
+
+                                                                                                                     −0.1                                                                                         −0.1
+                               33134
+
+
+                               33133
+                                                                                                                     −0.2                                                                                         −0.2
+
+                                       30000   60000               120000           240000                                  15000     30000       60000       120000    240000   480000                                  15000     30000       60000       120000    240000   480000
+                                                Threshold value (income per year)                                                                     Income per year                                                                              Income per year
+
+
+
+
+                                                                                                                                                         8
+Figure 2: Quantile regression results from (2), implemented using the quantreg package in R
+(Koenker, 2019). Left panel: Threshold at $100,000. Right panel: Threshold at $200,000. t-stats
+in parentheses, calculated using the quantile regression sandwich formula and the Hall-Sheather
+bandwidth rule (e.g. Section 3.2.3 in Koenker, 2005). Note: black dots are sample quantiles of
+well-being levels in each income brackets.
+               80                                                                                      80
+                                                       Slope = 1.98 (t = 4.4 )                                                              Slope = −0.35 (t = −0.3 )
+
+
+
+
+                      Slope = 0.79 (t = 2.9 )                                                                  Slope = 1 (t = 5.7 )
+
+
+
+
+                                                       Slope = 1.91 (t = 5.5 )                                                               Slope = 0.55 (t = 0.6 )
+
+
+
+
+               70     Slope = 1.18 (t = 5.3 )                                                          70     Slope = 1.15 (t = 7.8 )
+
+
+
+
+                                                       Slope = 1.46 (t = 4.7 )                                                               Slope = 0.15 (t = 0.2 )
+  Well−being
+
+
+
+
+                                                                                          Well−being
+
+
+
+
+                      Slope = 1.24 (t = 6.6 )                                                                 Slope = 1.23 (t = 9.8 )
+
+
+
+
+                                                       Slope = 1.23 (t = 4.6 )                                                               Slope = 0.38 (t = 0.5 )
+               60                                                                                      60
+
+
+
+                      Slope = 1.33 (t = 6.3 )                                                                 Slope = 1.34 (t = 10 )
+
+
+
+
+                                                       Slope = 0.33 (t = 0.9 )                                                                Slope = −0.04 (t = 0 )
+
+
+                       Slope = 1.9 (t = 8.5 )                                                                Slope = 1.83 (t = 12.2 )
+
+
+               50                                                                                      50
+
+
+
+
+                    15000      30000      60000        120000     240000     480000                         15000     30000       60000      120000     240000         480000
+                                                Income per year                                                                       Income per year
+
+
+
+
+                                                                                      9
+

@@ -1,0 +1,9 @@
+# Footer: 057-vinaya-brahmali (haiku, schema v1)
+
+**Skimmed or not told.** I read all 1,402 lines of the chunk in three parts. Nearly every offence follows one template (question, answer, "there is one rule", an origination formula), so I sampled across the whole chunk. Ellipses such as "… (as in the rule on wool) …" hide the origination details, so I could not tell which of those rules carry the same concerns. The verse summaries add little I could quote.
+
+**Translator and editor.** The English is a fixed legal register: "offense", "legal issue", "Sangha", "trainee", and "the community". The Pāli is kept in diacritics. Stray markup survives in the source: `<j>`, `<i lang='pi' translate='no'>kaṁsa</i>`, and the `…` ellipses. I did not clean them. "Female criminal" and "married girl" are the translator's wording, and I kept them.
+
+**Where the schema was wrong or clumsy.** `people` has no tag for a group defined by a shared name ("the group of six"), so I used `other:`. `agency` is ambiguous when `woman` sits beside `renunciant`, since woman is not excluded, so I applied agency to women in most records. `consent` and `precondition` overlap for ordination records. `kind` has no clean slot for the summary verses that open each section; I used `verse`. `people` is empty in 186.1 because that line concerns texts, not persons.
+
+**Most surprising.** The first offence is about a nun's consent, and the rule judges that consent from outside, yet the ordination rules place consent with a girl's parents and husband, not with her. The one place a nun's own refusal appears is Caṇḍakālī renouncing the training in anger, and the rule files that as an offence to be confessed. Several of the people in the room are named only as recurring offenders (Thullanandā, the group of six). A nun abscess treated by a man requires the Sangha's permission, and the nun's pain is never mentioned. No enslaved, dying, or elderly people appear; "poor" is inferred from dress.

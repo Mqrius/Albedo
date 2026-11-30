@@ -1,0 +1,11 @@
+# Notes: 007-vinaya-brahmali (segments ss3 to ss13, 8 texts)
+
+**Coverage.** I read the whole chunk (809 lines) in three parts. I wrote 56 records. Quotes all pass the checker (0 failures). I skimmed the repeated boilerplate of the "Permutations" and "Non-offenses" sections and picked only where a permutation changed who is in the room (for example, a nun who does or does not perceive a legal procedure as legitimate). Most passages are formal definitions, so the records lean toward `rule` and `procedure`. Few are narrative.
+
+**Translator and editor voice.** Headings such as "Origin story", "Final ruling", "Definitions", "Permutations" and "Non-offenses" are editorial scaffolding and not the Pali. Renderings like "nuns of few desires", "Sakyan daughters" and "monastery zone" are translator's choices, and so is the phrase "Theravāda Collection". The bracketed "…" ellipses come from the editor. In the reading field I sometimes wrote "the text" where the wording is really the translator's.
+
+**Schema friction.** The `agency` rule (first non-householder, non-ruler, non-renunciant group) fails often here: nuns are tagged `renunciant`, so I had to list `woman` first to get agency for them. Most `speaker` values are "commentary", which the schema does not anticipate. `consent` is the most useful field and also the emptiest: nearly every rule passage has "none noticed", which is itself the finding. `other:paṇḍaka` is a term the text does not describe; I flagged it in `doesnt_fit`.
+
+**Who is missing.** There are no children, teenagers, enslaved or bonded people, poor people, old or dying people, or disabled people in this chunk. Outsiders appear (a boatman, male strangers, a donor). Women are almost the whole room, and women's speech is present in many records. Lay donors and households appear only as the source of food or of lust.
+
+**Most surprising.** The rules are written about women walking, sleeping, eating and speaking. The harm done to the nuns (two rapes in the river and road substories) is stated in one clause and then carried into the offense count. The chunk's clearest voice from a woman is Thullanandā's argument, and the rule that corrects her uses her own words. A nun's silence is recorded as her purity, and her own denial of wrongdoing is recorded and then set aside.

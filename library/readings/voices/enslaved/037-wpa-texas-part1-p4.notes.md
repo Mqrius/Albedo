@@ -1,0 +1,10 @@
+# Footer: 037-wpa-texas-part1-p4 (Texas Narratives Part 1, chunk lines 1-2151)
+
+Read the whole chunk. Wrote 60 records from about 20 narrators. The chunk opens mid-narrative, so the first passage has no name; its ref is the closing ID 420243. Each narrative ends with a bare numeric ID line (e.g. 420059 closes Amos Clark), and I used that ID as ref. A later reader needs the ID-to-name mapping to make sense of a record. William Davis's narrative runs past the chunk end, so his refs are his header line.
+
+No child speaks at the time. Every child voice is an adult recalling childhood, as the manifest says. About 50 of the 60 records are enslaved or former-enslaved people speaking in their own words, which clears the addendum's 15-record threshold.
+
+Editor and interviewer voice: the unsigned header paragraphs recast people ("memory is poor", "superstitions", "fairly well educated", "After emancipation, John was a share-cropper"). I recorded those as frame records beside the speakers' own words, as the addendum asks (Eli Coleman, Harriet Collins). Will Daily's interviewer question sits in the frame, not in his words. Eye-dialect and slurs are kept as printed.
+Schema problems: `agency` is defined by the first non-householder group in `people`, which fails when the speaker describes someone else being acted on (Eli's chained man, Campbell's uncle); I noted this in `doesnt_fit`. `layers` has no slot for a kindness that is also control (the mistress's secret Christmas cakes), so I used `effect`. The ID-as-ref convention makes records hard to read without the header.
+
+Most surprising: Preely Coleman, a child, is sold with his mother, and the sentence reads "They pays $1,500 for my mammy and I was throwed in." He is priced as an attachment to her and given no price of his own. A second surprise: Carey Davenport, a boy, refuses a flat order to catch a sow's pigs, is beaten for it. Elsewhere in the same narrative he says he could never understand his master's religion, because the master cursed them out right after morning prayer.

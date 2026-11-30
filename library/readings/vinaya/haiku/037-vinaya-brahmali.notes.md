@@ -1,0 +1,10 @@
+# Footer: 037-vinaya-brahmali (Theravāda Collection on Monastic Law, Great Division, chapter on robes plus the Jīvaka account)
+
+**Coverage.** I read the whole chunk in three parts (segments 0.1 to 32.1.105). I wrote 60 records, which is the top of the 25 to 60 range. Records lean toward the Jīvaka stories and sick-nursing rules, which carry the most people and money. Most robe-rule lists (dye, sitting mat, sheet) are skipped, and so are the Upananda passages.
+
+**Who is in the room.** The chunk is not empty of vulnerable people. It has a courtesan's infant exposed on a trash heap, a bonded runner who is given a fruit as a test, a merchant's wife who is treated as a price, five hundred women whose ornaments become a fee, a sick monk lying in his own filth, and a naked monk who asks for nakedness. Enslaved people appear as fees and as goods, not as speakers. A child speaks once (Jīvaka asking about his mother).
+
+**Translator and editor.** The translator's voice is visible in "Buddhas don't grant favors", in "monastics" for the monks and nuns, and in "Sakyan Sage". Several Pali words are left in italic markup (paṇḍaka, gynandromorph), which makes the list of disqualifying statuses look more clinical than the Pali may be.
+**Where the schema was wrong or clumsy.** The agency rule misfires when women are the passive party in a passage about a ruler, since it picks the woman, not the ruler's victim. Consent is hard to fill for rules that never mention the person, such as the charnel-ground rags, where the `dead` tag is my inference. There is no layer for gift or fee, so payments in people and goods had to go into `institution` or `household`.
+
+**Most surprising.** The physician's fees are counted in the same clause as coins, carriages, slaves and five hundred women's ornaments. The most ordinary-looking clause in the Jīvaka story, "he took those sixteen thousand coins, as well as the male and female slaves and the carriage with horses", is the one that makes the cure a transaction in persons.

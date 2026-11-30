@@ -1,0 +1,705 @@
+SOURCE: thompson-ambient-temperature-mental-health-lancet-planet-health-2023
+FETCHED-FROM: hand download by Mars, second batch, 26 Nov 2026
+EXTRACTED-BY: pdftotext
+
+                                                                                                                                     Articles
+
+Ambient temperature and mental health: a systematic
+review and meta-analysis
+
+Rhiannon Thompson*, Emma L Lawrance*, Lily F Roberts, Kate Grailey, Hutan Ashrafian, Hendramoorthy Maheswaran, Mireille B Toledano,
+Ara Darzi
+
+Summary                                                                                                                              Lancet Planet Health 2023;
+                                                                                                                                     7: e580–89
+Background Increasing evidence indicates that ambient outdoor temperature could affect mental health, which is
+especially concerning in the context of climate change. We aimed to comprehensively analyse the current evidence                     This online publication has
+regarding the associations between ambient temperature and mental health outcomes.                                                   been corrected. The corrected
+                                                                                                                                     version first appeared at
+Methods We did a systematic review and meta-analysis of the evidence regarding associations between ambient                          thelancet.com/planetary-
+outdoor temperature and changes in mental health outcomes. We searched WebOfScience, Embase, PsychINFO, and                          health on August 9, 2023
+PubMed for articles published from database origin up to April 7, 2022. Eligible articles were epidemiological,
+observational studies in humans of all ages, which evaluated real-world responses to ambient outdoor temperature,                    *Joint first authors
+and had mental health as a documented outcome; studies of manipulated or controlled temperature or those with
+only physical health outcomes were excluded. All eligible studies were synthesised qualitatively. If three or more                   School of Public Health
+studies reported the same or equivalent effect statistics and if they had equivalent exposure, outcome, and metrics,                 (R Thompson PhD,
+the studies were pooled in a random-effects meta-analysis. The risk of bias for individual studies was assessed using                Prof M B Toledano PhD),
+the Newcastle-Ottawa Scale. The quality of evidence across studies was assessed using the Office of Health Assessment                Institute of Global Health
+and Translation (OHAT) approach.                                                                                                     Innovation (E L Lawrance DPhil,
+                                                                                                                                     L F Roberts MPH, K Grailey PhD,
+Findings 144 studies were included in the systematic review, of which 19 were suitable for meta-analysis. Three meta-                Prof H Ashrafian PhD,
+analyses were conducted for suicide outcomes: a 1°C increase in mean monthly temperature was associated with an                      H Maheswaran PhD,
+increase in incidence of 1·5% (95% CI 0·8–2·2, p<0·001; n=1 563 109, seven effects pooled from three studies);                       Prof A Darzi MD), and Mohn
+a 1°C increase in mean daily temperature was associated with an increase in incidence of 1·7% (0·3–3·0, p=0·014;                     Centre for Children’s Health
+n=113 523, five effects pooled from five studies); and a 1°C increase in mean monthly temperature was associated with                and Wellbeing, School of Public
+a risk ratio of 1·01 (95% CI 1·00–1·01, p<0·001; n=111 794, six effects pooled from three studies). Three meta-analyses              Health (Prof M B Toledano),
+were conducted for hospital attendance or admission for mental illness: heatwaves versus non-heatwave periods were                   Imperial College London,
+associated with an increase in incidence of 9·7% (95% CI 7·6–11·9, p<0·001; n=362 086, three studies); the risk ratio                London, UK; Mental Health
+at the 99th percentile of daily mean temperature compared with the 50th percentile was 1·02 (95% CI 1·01–1·03,                       Innovations, London, UK
+p=0·006; n=532 296, three studies); and no significant association was found between a 10°C increase in daily mean                   (E L Lawrance)
+temperature and hospital attendance. In a qualitative narrative synthesis, we found that ambient outdoor temperature
+(including absolute temperatures, temperature variability, and heatwaves) was positively associated with attempted                   Correspondence to:
+and completed suicides (86 studies), hospital attendance or admission for mental illness (43 studies), and worse                     Dr Emma L Lawrance, Institute of
+outcomes for community mental health and wellbeing (19 studies), but much of the evidence was of low certainty                       Global Health Innovation,
+with high heterogeneity.                                                                                                             Imperial College London,
+                                                                                                                                     London W2 1NY, UK
+                                                                                                                                     e.lawrance@imperial.ac.uk
+
+Interpretation Increased temperature and temperature variability could be associated with increased cases of suicide
+and suicidal behaviour, hospital attendance or admission for mental illness, and poor community health and
+wellbeing. Climate change is likely to increase temperature anomalies, variability, and heatwaves as well as average
+temperatures; as such, health system leaders and policy makers must be adequately prepared and should develop
+adaptation strategies. More high-quality, standardised research is required to improve our understanding of these
+effects.
+
+Funding None.
+
+Copyright © 2023 The Author(s). Published by Elsevier Ltd. This is an Open Access article under the CC BY-NC-ND
+4.0 license.
+
+Introduction                                               outcomes,2,3 the implications of rising temperatures and
+                                                           more frequent heatwaves on mental health is insufficiently
+Climate change is increasingly recognised as a health      understood.4 Evidence gaps regarding the mental health
+emergency, with rising temperatures and extreme weather    consequences of increased global temperature remain,
+events demonstrably disrupting health systems and          alongside low awareness levels among mental health
+societies.1 Although a robust body of literature outlines  system professionals, public health leaders, and policy
+the impact of climate-related disasters on mental health
+
+www.thelancet.com/planetary-health Vol 7 July 2023                                                                                             e580
+      Articles
+
+                Research in context                                                 quantitatively and qualitatively. Additionally, no previous
+                                                                                    investigation has been done of the effects of temperature on
+                Evidence before this study                                          a broader spectrum of mental health outcomes, such as
+                We conducted a scoping review of the field as part of               emotional wellbeing across the population.
+                a previously published briefing paper and narrative review on
+                climate change and mental health; on Nov 15, 2019, we               Added value of this study
+                searched WebofScience, PsycINFO, Embase, PubMed, and                We conducted both a quantitative and qualitative synthesis of
+                Google Scholar using the terms “temperature”, “heat”,               the literature for a complete understanding of the current
+                “heatwave”, “warming”, “season, “hot”, “mental health”,             evidence base. We also examined a broad range of mental
+                “mental illness”, “wellbeing”, “suicide”, “psychosis”, “anxiety”,   health outcomes, including self-reported mental health and
+                and “depression”, with no date restrictions. We included only       wellbeing, that have not been included in previous reviews.
+                articles published in English. This search identified a gap in the  Furthermore, we provide a novel mapping of the
+                literature for an up-to-date systematic review and meta-            heterogeneous metrics and methods used in the literature to
+                analysis on temperature and mental health. The association          date and identify the key gaps in evidence. This mapping can be
+                between ambient temperature and mental health has been              used to guide further standardised research needed across
+                widely researched with mixed results. Several previous              different global contexts.
+                systematic reviews have explored the impact of ambient
+                temperature (including average temperatures, heatwaves, and         Implications of all the available evidence
+                temperature variation or anomalous temperatures) on mental          In our quantitative and qualitative syntheses, we found positive
+                health outcomes (including suicides, attempted suicides,            associations between increased absolute, variable (relative), and
+                hospitalisations for mental illness, and severity of symptoms).     extreme temperatures and a range of mental health outcomes,
+                These reviews have highlighted that ambient temperature is          including suicide, hospital attendance or admission for mental
+                associated with changes in mental health outcomes, and they         illness, and community mental health and wellbeing. Of note,
+                have typically focused on suicide and hospital attendance,          many of the studies of absolute temperature metrics also
+                largely finding positive associations. These previous reviews       controlled for season, month, or other temporal trends during
+                have either limited their appraisal to studies suitable for         the analysis. Therefore, these exposures might be interpreted as
+                a quantitative meta-analysis or only provided a qualitative         reflecting the impact of anomalous temperature (warm for that
+                synthesis, only included suicide as a mental health outcome,        season or time of year). The results of our narrative synthesis
+                or solely focused on indoor temperature as the exposure.            and meta-analysis highlight the need for evidence-based policy
+                Individual studies suggest increased temperatures are               to address and mitigate the mental health impacts of increased
+                associated with increased mental health risks and worse             climatic temperatures, temperature anomalies, temperature
+                individual outcomes, but they exhibit variability in effect sizes   variation, and extreme temperatures, particularly for
+                and moderating factors. As such, the overall mental health risks    communities and individuals most likely to be susceptible to
+                of ambient outdoor temperature and reasons for variation in         the biological, societal, and economic stressors of high
+                reported effect sizes have not been robustly interrogated.          temperatures.
+                Before the current study, no comprehensive overview of the
+                state and strength of evidence had been done both
+
+                experts.5 Theoretically, temperature could affect mental            in 1990 to 125·3 million in 2019.10 To adequately build
+                health via several mechanisms. These include physio­                climate resilience into mental and public health systems,
+                logical changes (such as alterations in blood flow or               and to account for the true costs and benefits of climate
+                serotonin levels), cognitive changes (resulting from                mitigation and adaptation, it is vital to understand the
+                disrupted sleep at high temperatures and the effects of             impact of ambient outdoor temperature on mental health.
+                temperature on functional brain connectivity6), or societal         This understanding must incorporate a broad range of
+                changes (such as heightened aggression, stress resulting            mental health outcomes, and it should encompass non-
+                from reduced economic and agricultural outputs, and                 clinical outcomes, such as community mental health and
+                increased alcohol consumption).6–8 Temperature could                wellbeing, as well as clinically recognised mental illnesses
+                differentially affect the physiology of individuals with pre-       (eg, depression and psychosis).
+                existing mental illnesses, in part due to impairments in
+                thermoregulation caused by psychiatric medications.9                  A 2019 meta-analysis observed an association between
+                                                                                    increasing ambient outdoor temperatures and completed
+                  The increasing burden of mental health disorders                  suicide, although it did not evaluate other mental health
+                is a global challenge. A systematic review from 2022                outcomes, include all relevant articles, or provide
+                showed that mental health disorders are consistently in             a synthesis of studies that were not meta-analysed.11
+                the top ten leading causes of disease burden worldwide.10           Another comprehensive systematic review showed
+                The total number of disability-adjusted life-years due to           associations between ambient temperature and suicide,
+                mental health disorders increased from 80·8 million                 and between ambient temperature and hospitalisations for
+
+e581                                                                                www.thelancet.com/planetary-health Vol 7 July 2023
+                                                                                                                                Articles
+
+mental illness. However, this review did not include           not limited to mental illness, suicide, psychosis, anxiety,
+commun­ity mental health and wellbeing, nor a meta-            depression, or wellbeing). The following studies were
+analysis.12 Since 2020, a further six systematic reviews have  excluded: experimental studies of the effects of
+been published exploring associations between mental           manipulated or controlled temperature; studies using
+health and changes in ambient temperature.13–18 Of             indoor temperat­ure, body temperature, or subjective
+these six, three focused exclusively on suicide as the         temperature as an interv­ention or exposure variable;
+outcome measure,13–15 one used only indoor temperature as      animal studies; studies exploring neurodevelopmental,
+an exposure variable16 and none incorporated a substantial     neurodegenerative, organic, or behavioural disorders;
+breadth of mental health outcomes. All reviews were            studies with only physical health outcomes.
+consistent in their findings that ambient temperature has
+an effect on suicide risk.                                       The study team made a pragmatic decision to focus on
+                                                               psychiatric conditions and mental health outcomes.
+  Our aim was to conduct a systematic review, incor­           Given the debate regarding whether conditions such as
+porating a qualitative narrative synthesis and quantitative    behavioural and developmental disorders (eg, autism)
+meta-analysis, of the current evidence regarding the           should be classified as mental health disorders at all, we
+effects of ambient outdoor temperature across a full           elected to exclude these papers. The exclusion criteria
+spectrum of mental health outcomes, including clinically       were designed to improve the feasibility of this review,
+relevant outcomes (such as suicide or symptoms of              and to increase the likelihood of presenting a cohesive
+mental illness) and non-clinical outcome variables (such       argument regarding the impact of ambient outdoor
+as community wellbeing).                                       temperature on mental health.
+
+Methods                                                          The literature search and article selection processes
+                                                               were conducted in duplicate and independently by
+Search strategy and selection criteria                         RT and LFR to reduce bias. Articles were initially included
+We conducted a systematic review and meta-analysis of          based on title screening. After removal of duplicates,
+the evidence regarding associations between ambient            abstracts were assessed against the inclusion and exclu­
+outdoor temperature and changes in mental health               sion criteria. If the abstract lacked sufficient detail to
+outcomes. The initial searches, data extraction, and           assess alignment with eligibility criteria, full-text screening
+analysis were conducted on March 20, 2020. An updated          was conducted. All studies were screened and selected for
+search and analysis occurred on April 6, 2022.                 eligibility by two independent reviewers (RT and LFR),
+                                                               with discrepancies resolved by a third reviewer (ELL). If an
+  The search strategy was developed using the Population,      article or effect size was not available, authors were
+Exposure, Comparator, and Outcomes (PECO) approach             contacted for this information.
+to question formulation19 and was designed to ensure all
+papers relating to mental health outcomes and their              The study protocol was registered on the PROSPERO
+association with ambient outdoor temperature were              database (CRD42022324885).
+identified. Mental health is a broad term incorporating
+a wide range of clinically defined conditions, as well as      Data analysis                                                    See Online for appendix
+more broadly defined and multi-faceted manifestations,         Once selected for inclusion, the full texts of all articles
+such as wellbeing.20 Because this systematic review relied     were reviewed. Reviewers (RT and LFR) extracted the
+on using other researchers’ definitions, the search strategy   following fields: authors, year, population outcomes
+was kept deliberately broad to account for both clinically     investigated, outcome measure and data source, location
+focused mental health definitions and outcomes                 and time period of study, study design and analysis,
+(eg, suicide and recognised mental illnesses), and non-        temperature measure and data source, variables controlled
+clinical mental health and wellbeing across the popula­        for, results, and effect. These were verified for accuracy by
+tion (eg, positive affect, depressive symptoms in the          another reviewer (RT, LFR, or ELL). Any missing fields
+community).                                                    were marked as unknown.
+
+  We searched WebOfScience, Embase, PsychINFO, and               The quality of individual studies was assessed by
+PubMed for articles published from database origin to          two reviewers (RT and LFR) using a modified version
+April 7, 2022. Search terms were selected after a review of    of the Newcastle-Ottawa Scale.21 Selection of the
+titles and keywords in known eligible literature. The full     appropriate subset of relevant scale items for each
+search strategy and explosion terms developed in line with     study design gave maximum scores of 8–12, depending
+the PECO approach are available in the appendix (pp 2–3).      on the sources of potential bias present in each design.
+Reference lists of review articles and identified studies      Scores were stan­dardised to create a final quality score
+were also scanned for additional relevant studies. Studies     out of 8 for each article. Studies were classified as
+were included within the systematic review if they met the     having a high risk of bias if the score was less than or
+following criteria: epidemiological, observational studies     equal to 6, a moderate risk of bias if the score was
+of real-world responses to ambient outdoor temperature;        greater than 6 and less than or equal to 7, and a low risk
+studies of human beings of all ages; studies that had          of bias if the score was greater than 7, in accordance
+mental health as a documented outcome (including but           with previous literature.22,23 Two points could be
+
+www.thelancet.com/planetary-health Vol 7 July 2023                                                                                                       e582
+      Articles
+
+                2053 records identiﬁed through  58 records identiﬁed through                                 optimal choice for systematically reviewing this literature.
+                      database searching           review articles and references                            Associations (between each combination of exposure and
+                                                                                                             outcome assessed) were given initial certainty ratings
+                                        2111 records screened                                                based on the number of the following design
+                                                                                                             characteristics that were met (moderate rating if all three
+                                                                         1847 excluded                       were met, low rating if two were met, very low rating if
+                                                                                259 duplicates               one was met): comparisons were made between
+                                                                                                             participants at various exposure levels; data were
+                                                                               1588 did not meet             individual-level; and it was a longitudinal study (the fourth
+                                                                                     eligibility criteria    design characteristic in the OHAT approach, controlled
+                                                                                                             exposure, was not applicable to this literature). In this
+                                         264 full-text articles assessed for eligibility                     approach, association certainty could then be downgraded
+                                                                                                             based on risk of bias concerns (based on Newcastle-Ottawa
+                                                                          104 excluded                       Scale rating), inconsistency (disagreement or apparently
+                                                                               21 ineligible article type    contradictory findings within or between studies),
+                                                                                   (review or commentary)    imprecision (wide confidence intervals or small number
+                                                                                8 duplicates                 of studies), or indir­ectness (if the methods were not
+                                                                               75 ineligible exposure or     directly measuring the exposures or outcomes of interest
+                                                                                   outcome                   or used heterogeneous metrics reflecting differing
+                                                                                                             outcomes). Association certainty could be upgraded if
+                                         160 eligible studies                                                associations in the literature showed a dose-response
+                                                                                                             relationship, exhibited large effect sizes, or if any apparent
+                                                                            16 excluded due to inaccessible  biases were likely to reduce (not increase) the observed
+                                                                               or insuﬃcient data            effect. After the initial rating and possible downgrading
+                                                                                                             and upgrading, associations received a final rating (high,
+                                         144 studies included in qualitative                                 moderate, low, or very low) reflecting our confidence in
+                                              synthesis                                                      the body of evidence presented by the literature and the
+                                                                                                             overall conclusions that could be drawn from it.
+                                          19 studies included in meta-analysis
+                                                                                                               The mental health outcomes and exposure metrics
+                Figure 1: Study selection                                                                    reported within selected studies were tabulated,
+                                                                                                             reviewed for similarities, and allocated into outcome
+                allocated for controlling of appropriate confounders,                                        groups and exposure categories. A narrative synthesis
+                with one of these points available only if effects were                                      was conducted for each outcome group and papers
+                adjusted for a time variable or time-trend that was likely                                   were further stratified within these syntheses according
+                to co-vary with mental health outcomes. We planned to                                        to the temperature exposure category they evaluated.
+                assess publication bias using funnel plots and Egger’s                                       Studies were sum­marised with respect to their location,
+                regression test.                                                                             quality, and findings.
+
+                  Ambient temperature exposures and identified mental                                          Articles were deemed appropriate for meta-analysis if
+                health outcomes were categorised, synthesised, and                                           three or more separate studies reported the same or
+                reviewed for any evidence of associations quantitatively                                     equivalent effect statistics, and if they had an equivalent
+                and qualitatively. The overall certainty of collective                                       exposure, outcome, and metrics, such that effects could
+                evidence across associations (for each outcome-exposure                                      be meaningfully and interpretably pooled. Statistics
+                category) was subsequently assessed by applying                                              with the same meaning were converted to the same
+                the US National Toxicology Program Office of                                                 scale (eg, incidence expressed as per 100 000 population
+                Health Assessment and Translation (OHAT) approach.24                                         could be converted to a percentage of the population).
+                The Grading of Recommendations, Assessment,                                                  Some temperature metrics were also converted
+                Developm­ ent, and Evaluations (GRADE) framework25 is                                        from °F to °C. If an article reported several estimates
+                the gold-standard evaluation tool for evidence certainty in                                  derived using different models, but these applied to
+                medicine, but it is more suited to experimental designs,                                     the same popu­lation or sample, we included the
+                such as randomised controlled trials, and penalises                                          estimate from the model including the most covariates
+                observational design characteristics. The OHAT approach                                      in the meta-analysis. The DerSimonian and Laird
+                is designed to apply GRADE to environmental and                                              inverse-variance random-effects model was estimated
+                occupational health by basing initial ratings on design                                      using Stata 13. p<0·05 was considered to indicate
+                considerations specific to this field;26 therefore it is the                                 statistical significance.
+
+                                                                                                             Role of the funding source
+                                                                                                             There was no funding source for this study.
+
+e583                                                                                                         www.thelancet.com/planetary-health Vol 7 July 2023
+                                                                                                                             Articles
+
+Results                                                          A                                                         Eﬀect size (95% CI)     Weight (%)
+
+Our search identified 2053 articles, with an additional          Qi et al (2014)                                           −0·00 (−0·00 to −0·00)   14·32
+58 records identified via review articles and reference          Qi et al (2014)                                            0·01 (0·00 to 0·01)     14·31
+lists. 264 full-text articles were assessed for eligibility, of  Qi et al (2014)                                            0·02 (0·02 to 0·02)     14·24
+which 144 were included in the qualitative narrative             Qi et al (2014)                                            0·03 (0·03 to 0·03)     14·22
+synthesis (figure 1). The included studies were                  Burke et al (2018)                                         0·02 (0·02 to 0·02)     14·32
+categorised into three outcome groups: suicide; hospital         Burke et al (2018)                                         0·01 (0·01 to 0·01)     14·32
+attendance or admission for mental illness; and                  Tsai and Cho (2012)                                        0·02 (0·02 to 0·02)     14·26
+community mental health and wellbeing. Given the                 Overall, DL (I2=99·9%, p<0·001)                            0·02 (0·01 to 0·02)    100·00
+broad range of definitions and variables for ambient
+outdoor temperature, the studies were also categorised                                            –0·02  0     0·02
+according to the exposure variable metric: absolute
+temperatures (eg, mean, minimum, or maximum);                    B
+temperature variability, referring to metrics of
+quantified relative temperature (eg, inter-day or intra-                                                                   Eﬀect size (95% CI)     Weight (%)
+day variation, departure from average); and heatwaves
+and extreme temperatures (appendix p 4). These                   Grjibovski et al (2013)                                   0·02 (0·01 to 0·03)      18·14
+categories contain a range of different metrics (eg, mean        Kim et al (2011)                                          0·01 (0·01 to 0·01)      20·53
+and minimum under absolute temperature), which the               Page et al (2007)                                         0·04 (0·04 to 0·04)      20·50
+categorisation is not intended to conflate; they provided        Muller et al (2011)                                       0·01 (0·01 to 0·01)      20·30
+a pragmatic starting point for synthesising a large              Kayipmaz et al (2020)                                     0·00 (0·00 to 0·00)      20·53
+amount of heterogeneous literature. Some papers                  Overall, DL (I2=99·7%, p<0·001)                           0·02 (0·00 to 0·03)     100·00
+contained data pertinent to more than one outcome or
+exposure and were evaluated in more than one category.              –0·05                                0           0·05
+
+  The distribution of articles across geographies, study         C
+variables, and methods is described in the appendix
+(pp 4–19). Due to large heterogeneity in methods,                Qi et al (2014)                                           Risk ratio (95% CI)     Weight (%)
+meta-analysis was possible for only 19 studies. This also        Qi et al (2014)
+meant the number of studies methodologically similar             Qi et al (2014)                                            1·00 (0·98 to 1·02)       4·01
+enough to pool their effects quantitatively was insufficient     Qi et al (2014)                                            1·01 (0·99 to 1·02)       6·99
+for funnel plots or regression-based analyses. The full          Qi et al (2015)                                            1·02 (1·01 to 1·04)       8·15
+risk-of-bias assessment per study is presented in the            Cheng et al (2021)                                         1·03 (1·01 to 1·05)       5·08
+appendix (pp 20–33). Texts excluded after full-text              Overall, IV (I2=60·7%, p=0·026)                            1·00 (0·99 to 1·01)     18·60
+screening, with reasons for exclusion, are shown in                                                                         1·01 (1·00 to 1·01)     57·18
+the appendix (pp 34–37). Collective evidence certainty                                                                      1·01 (1·00 to 1·01)    100·00
+assessments by exposure-outcome categories (ie, for
+each association reported) are also presented in the                0·90                                 1·00        1·11
+appendix (p 38).
+                                                                 Figure 2: Forest plot of meta-analysed associations between temperature and suicide outcomes
+  Associations between suicide and temperature were              (A) Increased suicide incidence per 1°C increase in mean monthly temperature. (B) Increased suicide incidence
+evaluated in three meta-analyses. First, in a meta-analysis      per 1°C increase in mean daily temperature. (C) Increased risk ratio for suicide per 1°C increase in mean monthly
+of suicide incidence and mean monthly temperature                temperature. DL=DerSimonian and Laird approach. IV=inverse variance.
+(figure 2A; seven effects pooled from three studies,27–29
+n=1 563 109), we found an increase in incidence of 1·5%          ations between completed suicides and absolute temper­
+per 1°C increase in temperature (95% CI 0·8–2·2,                 atures (72 studies), assessed using the OHAT approach,
+p<0·001), although heterogeneity was high (I² 99·9%,             was moderate with, in most cases, an increased incidence
+p<0·001). Second, in a meta-analysis of suicide incidence        and risk of suicide at higher mean, maximum, and
+and mean daily temperature (figure 2B; five effects pooled       minimum temperatures. These studies were categorised
+from five studies,30–34 n=113 523), we found an increase in      as absolute temperature because the exposure metrics
+incidence of 1·7% per 1°C increase (0·3–3·0, p=0·014;            applied by authors were absolute values (eg, mean or
+I² 99·7%, p<0·001). In a meta-analysis of suicide risk and       minimum), but these studies often adjusted for season,
+a 1°C increase in mean monthly temperature (figure 2C;           month, or time trend when reporting positive significant
+six effects pooled from three studies,27,35,36 n=111 794), we    results. As such, they might be more sensibly interpreted
+found a risk ratio of 1·01 (95% CI 1·00–1·01, p<0·001;           as suggesting that anomalous (eg, unseasonably high)
+I² 60·7%, p=0·026).                                              temperatures are associated with suicides as opposed to
+                                                                 higher absolute temperatures (eg, at tropical locations or
+  86 studies investigated suicide (completed and attempt­        during the hottest months of the year). Consistent with
+ed) and were included in the narrative synthesis                 this suggestion, the mean temperature for the day of the
+(appendix pp 39–67). The quality of evidence for associ­         year and average tem­perature for each US district were
+
+www.thelancet.com/planetary-health Vol 7 July 2023                                                                                                 e584
+      Articles
+
+A                                             Eﬀect size (95% CI) Weight (%)                                  certainty. These studies also tended towards positive
+                                                                                                              associations between increased temperature and suicide
+Hansen et al (2008)                           0·07 (0·07 to 0·07)    33·50                                    but presented large heterogeneities in methods and
+Nitschke et al (2007)                         0·07 (0·07 to 0·07)    33·50                                    results.
+Trang et al (2016)                            0·15 (0·15 to 0·15)   32·99
+Overall, DL (I2=99·8%, p<0·001)               0·10 (0·08 to 0·12)  100·00                                       Several studies examining the effect of temperature
+                                                                                                              variation and heatwaves on hospital attendance or
+                –0·20             0     0·20                                                                  admission for mental illness contained effects that were
+                                                                                                              suitable for meta-analysis. A meta-analysis of three pooled
+B                                                                                                             effects from three studies39–41 (n=362 086) indicated that
+                                                                                                              a heatwave, defined as daily maximum temperatures of
+                                              Risk ratio (95% CI) Weight (%)                                  at least 35°C for at least 3 days, corresponded to
+                                                                                                              a 9·7% higher incidence of hospital attendance or
+Lee et al (2018)                              1·16 (1·09 to 1·23)     4·72                                    admission for mental illness than non-heatwave periods
+Peng et al (2017)                             1·11 (0·92 to 1·34)     0·46                                    (95% CI 7·6–11·9, p<0·001), with high heterogeneity
+Wang et al (2014)                             1·01 (1·00 to 1·02)   94·82                                     (I² 99·8%, p<0·001; figure 3A). Three studies42–44
+Overall, IV (I2=90·3%, p<0·001)               1·02 (1·01 to 1·03)  100·00                                     (n=532 296) compared the risk of hospital attendance or
+                                                                                                              admission when daily mean temperatures were at or above
+                0·75              1·00  1·33                                                                  the 99th percentile to when the mean temperatures were
+                                                                                                              at the 50th percentile (figure 3B). The pooled risk ratio
+C                                                Eﬀect size (95% CI) Weight (%)                               was 1·02 (95% CI 1·01–1·03, p=0·006), with high
+                                                 0·17 (0·17 to 0·17) 33·34                                    heterogeneity (I² 90·3%, p<0·001). Finally, effects from
+Xu et al (2020)                                  0·03 (0·02 to 0·03) 33·33                                    three studies45–47 (n=4 129 333; figure 3C) were pooled
+Mullins and White (2019)                         0·03 (0·03 to 0·03) 33·34                                    to estimate the change in incidence of admissions
+Basu et al (2018)                                0·08 (−0·03 to 0·19) 100·00                                  per 10°C increase in daily mean temperature, corres­
+Overall, DL (I2=100·0%, p<0·001)                                                                              ponding to a non-significant increase.
+
+                –0·20             0     0·20                                                                    Hospital attendance or admission for mental illness
+                                                                                                              was reported in 43 studies (appendix pp 67–81). Of the
+Figure 3: Forest plot of meta-analysed associations between temperature and hospital attendance or            three mental health outcome categories, the
+admission for mental illness                                                                                  hospitalisation literature was of the highest quality. The
+(A) Incidence of hospital attendance or admission for mental illness during a heatwave (daily maximum         certainty of evidence, assessed by the OHAT approach,
+temperature of ≥35°C for ≥3 days) compared with a non-heatwave period. (B) Pooled risk ratio of admission to  was moderate for temperature variation (nine studies)
+hospital for mental illness when daily mean temperature exceeded the 99th percentile compared with the        and heatwave (ten studies), and low for absolute
+50th percentile. (C) Pooled increased incidence of hospital attendance or admission for mental illness        temperature metrics (39 studies) due to variable effect
+per 10°C increase in daily mean temperature. DL=DerSimonian and Laird approach. IV=inverse variance.          sizes, resulting in wide confidence intervals in meta-
+                                                                                                              analysis (figure 3). Nine (100%) of the temperature
+                                 not consistently associated with completed suicides in                       variation studies, nine (90%) of the heatwave studies,
+                                 one study.37 Even within the same categories of exposure                     and 35 (90%) of the absolute temperature metric
+                                 and outcome, many heterogeneous results were reported.                       studies reported significant positive associations
+                                 For example, Burke and colleagues28 reported a significant                   between higher temperatures and hospital attendance
+                                 increase in monthly suicides per 1°C increase in mean                        or admission for mental disorders. 26 (60%) of
+                                 monthly temperature of 0·68% in the USA and of 2·1%                          43 studies evaluated any psychiatric disorder
+                                 in Mexico, but Kurokouchi and colleagues38 did not find                      and 17 (40%) evaluated specific conditions or
+                                 consistent associations between monthly suicides and                         behaviours. Similar to the suicide literature, many
+                                 mean monthly temperature in the USA and Japan,                               studies using absolute temperature metrics, including
+                                 demonstrat­ing how similar data analysed differently                         those con­tribut­ing to meta-analysis, adjusted for season
+                                 (different covari­ates and statistical analyses) might                       or other temporal variables. Methodological differences
+                                 generate a different result. Methodological heterogeneity                    were apparent; these might have contributed to
+                                 precludes us from an in-depth or quantitative comparison                     heterogeneity in effect sizes, which was the reason why
+                                 of the studies within this narrative synthesis to determine                  evidence certainty was downgraded to low for
+                                 if differences are real world (eg, context-dependent) or                     associations between absolute temperatures and
+                                 methodological in origin. Inconsistencies in study                           hospital attendance or admission. For example,
+                                 findings or imprecision (too few studies) meant                              two studies48,49 evaluated psychiatric admissions in
+                                 that the evidence for temperature variation and com­                         relation to daily mean temperat­ure. Of these,
+                                 pleted suicides (17 studies), heatwaves and completed                        one48 reported a strong and significant linear association
+                                 suicides (seven studies), absolute temper­atures and                         yet the other49 reported no significant association,
+                                 suicidal behaviours (16 studies), temperature variation                      highlighting a potential effect of different statistical
+                                 and suicidal behaviour (one study) and heatw­ aves and                       approaches to modelling and covariates.
+                                 suicidal behaviour (one study) were all assessed as low
+
+e585                                                                                                          www.thelancet.com/planetary-health Vol 7 July 2023
+                                                                                                                                   Articles
+
+  A third group of studies evaluated ambient outdoor                tempera­ture in these cases can be interpreted in part as
+temperature and community mental health and                         the impact of anomalous temperatures (eg, by controlling
+wellbeing outcomes (19 studies, appendix pp 81–94).                 for the contribution of the time of year to temperature
+These studies had the most heterogeneous methodology                effects). Effectively, this means that results should largely
+and outcome metrics, precluding meta-analysis, and                  be interpreted as higher temperatures, relative to the
+were analysed qualitatively. The assessment of cer­                 norm for that location and time of year, worsening mental
+tainty by GRADE was low for absolute temperatures                   health outcomes, although the methodologies used across
+(18 studies) due to indirectness (disparate outcomes                the literature still preclude strong concluding statements.
+measured with a range of metrics) and for temperature               This finding is consistent with the weaker evidence of
+variation (five studies) due to risk of bias concerns.              mental health effects observed within the temperature
+Heatwaves were not studied. Most studies (13, 68%)                  variability category for studies of geographical variation
+measured mental health and wellbeing using surveys,                 in temperature (hotter vs cooler places) compared
+with variables such as mood, positive and negative                  with studies of temperature variation within one place
+affect, wellbeing, psychological distress, and depression           (eg, diurnal range).
+symptoms, and inconsistency in survey instruments
+across studies.47,50–61 16 (84%) studies28,47,50–52,55–65 reported    Overall, the evidence synthesised here indicates an
+a significant associa­tion between at least one temper­             effect of rising, variable, and extremely high temperatures
+ature metric and at least one mental health or wellbeing            on mental health outcomes. Our results are consistent
+metric. 14 (74%) studies28,47,50–52,55,56,59–65 showed that higher  with previous reviews and meta-analyses.11–18 Although
+tempera­tures were typically associated with worse                  trends can be observed, the variability in reported effect
+outcomes. One study found improved wellness scores                  sizes across outcome and exposure categories could be
+with “comfortable weather hours” in summer,58 and                   due to modulation of the impact of temperature on
+one found improved mood for time spent outside in                   mental health by contextual factors that were
+spring (in “pleasant” temperatures), but worsened                   inconsistently accounted for in the literature
+mood for time spent outside in summer.57                            (eg, demographic, temporal, and other weather variables),
+Three studies (17%) did not find a significant asso­                and lag effects, whereby temperature exposure over
+ciation between temperature and mental health or                    different time windows affects mental health outcomes
+wellbeing.53,54,66                                                  to varying degrees. Gender and age often acted as
+                                                                    moderating variables in whether an effect was present or
+Discussion                                                          absent. Furthermore, although the evidence for suicide
+                                                                    and hospital attendance or admission indicated that
+This systematic qualitative narrative review and meta-              relatively hotter temperatures are detrimental, so-called
+analysis found supportive evidence for associations                 comfortable weather and sunshine hours were reported
+between suicide and suicidal behaviours with increasing             to be beneficial for community mental health and
+absolute temperatures, variable temperatures, and heat­             wellbeing. An inverted U-shaped relationship might
+waves; hospital attendance or admission for mental illness          exist between heat and general mental health or
+with absolute temperatures, temperature variability, and            wellbeing, whereby increasing temperature is beneficial
+heatwaves; and between community mental health and                  up to a point before becoming detrimental. Other factors,
+wellbeing with absolute temperatures and temperature                such as humidity, precipitation, and sunshine could also
+variability. However, due to heterogeneities in                     impact psycho­logical state and its association with
+methodology and variable effect sizes, most of this                 temperature. Taken together, the evidence suggests that
+collective evidence was of low certainty.                           the relationships between temperature and mental
+                                                                    health outcomes are context-dependent and non-linear,
+  We imposed umbrella categories of temperature metrics             with the temperature relative to the local average more
+to make sense of the literature, but each category                  important than its absolute. Hence, local data should be
+contained a wide range of metrics and definitions. For              used to inform local policy responses. Associations are
+example, the absolute temperature category included                 also likely to vary by outcome. Across both the narrative
+mean, maximum, and minimum temperatures. The                        synthesis and meta-analyses, a large amount of evidence
+temperature variability category contained relative values          was supportive of these relationships, but more high-
+explicitly calculated to serve as the exposure metric, such         quality research is required to improve confidence in the
+as diurnal temperature, inter-day range, or deviation from          conclusion that ambient outdoor temperature affects
+average for a particular place or time. The heatwaves               suicide risk, and to identify when and where these
+category reflected exposure to extreme temperatures that            associations are present.
+had been defined as a heatwave event by the authors of
+included studies. However, many of the significant studies            This study provides a comprehensive synthesis of
+using absolute temperature metrics also controlled for              current evidence for the effect of temperature on mental
+season, month, or other time-trends; although this                  health. Strengths include our use of a highly systematic,
+approach adjusts for potential time-varying trends in               rigorous, and replicable approach across the entire
+mental health, it also means the effect of absolute                 review (including evidence identification, documentation,
+
+www.thelancet.com/planetary-health Vol 7 July 2023                                                                                           e586
+      Articles
+
+                evaluating risk of bias, assessing evidence certainty, and     literature to date, as a resource for the field to guide
+                the integration of qualitative and quantitative evidence).     metric and method selection and encourage quality and
+                We included a broad range of mental health outcomes            consistency (appendix p 4). The field would benefit and
+                not included in previous reviews, such as wellbeing. We        comparisons and meta-analysis would be easier if
+                mapped the metrics and methods used to date to identify        a smaller range of temperature metrics were used,
+                key gaps in the evidence, exposing large heterogeneities,      although we acknowledge the widespread interest in
+                as well as unevenness in geographical coverage, which          investigating the impact of different variables. We
+                the field must address.                                        suggest to this end that researchers standardise their
+                                                                               approaches with a focus on daily mean, the departure of
+                  However, several limitations should be considered when       the daily mean from average for that time of year and
+                interpreting our findings, some of which are limitations       place, and a consistent definition of heatwaves.
+                of the literature rather than our approach to reviewing it.
+                First, only a small proportion of the literature was             We identified some key gaps in the evidence base that
+                sufficiently comparable to warrant inclusion in meta-          should be considered further. First, the effects of the rate
+                analysis, although these studies were of higher quality        of temperature change and time lags from exposure to
+                than the literature overall. Second, heterogeneity (I²) was    outcome require further analysis, because some of the
+                high for effect estimates in all meta-analyses. Third,         synthesised literature showed significant effects of
+                insufficient data were available to account for the potential  temperature (eg, an anomalously hot day) at certain time
+                impact of other interacting weather and demographic            lags, timescales, or durations. Second, further
+                variables on the effect sizes in our meta-analysis, to         investigation is needed of the mechanisms underlying
+                conduct subgroup analyses, or to provide a synthesis by        temperature effects, including the biological and
+                geographic region. Fourth, this systematic review is           contextual drivers. Although some evidence exists for the
+                inherently limited by the variability of language and          effect of temperature on factors relevant to mental health
+                definitions used by researchers when investigating the         outcomes, such as sleep disruption, increased conflict,
+                effects of ambient outdoor temperature on mental health.       cognitive changes, or the impairment of thermoregulation
+                Our approach to categorisation of temperature metrics          by psychoactive medication, many of the biological and
+                informed the conclusions that could be drawn, but it is        social pathways by which temperature affects mental
+                not the only valid approach. The description of mental         health remain insufficiently clear or merely hypothesised.6
+                health in the literature also varied considerably, including   Third, interventions designed to prevent and respond to
+                definitions of illness, diagnoses, and symptoms. As such,      the effects of rising temperatures on mental health need
+                we kept the search terms deliberately broad, and did not       to be identified and evaluated, because few interventions
+                use specific International Classification of Diseases codes    have been designed, tested, and implemented to date.
+                within the search strategy to minimise the risk of missing     Fourth, more studies of associations between temperature
+                studies due to unreliable indexing. Finally, although our      and mental health need to be done in low-income and
+                review comprehensively summarises the literature to date       middle-income countries. Although many of these
+                for the three mental health outcomes as defined during         countries or contexts are part­icularly affected by increased
+                the review and synthesis process, we did not examine           temperatures, low-resource settings and entire regions,
+                increased susceptibility to physical morbidities and           such as South America, have received almost no attention
+                mortality for those with pre-existing mental illness.          in the literature. Fifth, the effects of demographic and
+                Individuals with mental disorders are known to have            other contextual variables remain unclear, including
+                increased susceptibility to physical illnesses (and vice       socioeconomic conditions and urbanisation. The use of
+                versa) and appear to be a susceptible group to physical        meta-regression to account for covariates, such as
+                effects of heat.67 This association presents a confounding     geographic region, might help to distinguish factors that
+                risk to the mental health outcomes literature because it       affect only certain regions or groups. Little consideration
+                could be that help-seeking for the physical effects of heat    has also been given to the effects of indoor temperatures
+                increase the detection, rather than the actual incidence, of   and adaptations such as insulation and air conditioning
+                mental health emergencies. Future research should              on mental health outcomes. Finally, evidence on the
+                attempt to disentangle the two.                                effects of temperature on general mental health and
+                                                                               wellbeing, in addition to acute outcomes, is scarce.
+                  The literature was limited by numerous heterogeneities
+                in both research metrics and methods, which sometimes            The evidence in this review was stronger for the effects
+                precluded study comparison and estimate pooling. The           of extremely high and variable temperatures over absolute
+                quality of collective evidence for the reviewed                temperatures. As such, an increase in average absolute
+                associations was often downgraded due to inconsistency         temperatures resulting from climate change might not
+                between study findings, made likely by such                    necessarily increase mental health issues, because people
+                heterogeneities. Standardisation across this field is          might adapt over time, meaning that higher temperatures
+                needed to generate more easily comparable results              could become normal and not be experienced as
+                amenable to synthesis. We developed a summary table            anomalous or extreme. However, climate change is also
+                of metrics, methods, and frequency of use across the           likely to lead to an increase in heatwaves, temperature
+
+e587                                                                           www.thelancet.com/planetary-health Vol 7 July 2023
+                                                                                                                                                       Articles
+
+variability, and anomalies (relative to contemporaneous                    4 Cruz J, White PCL, Bell A, Coventry PA. Effect of extreme weather
+averages68–70). Therefore, the findings of this study suggest                    events on mental health: a narrative synthesis and meta-analysis for
+that the effects of climate change on temperature variables                      the UK. Int J Environ Res Public Health 2020; 17: 8581.
+(particularly greater extremes and variability) are still
+likely to have a negative impact on some of the                            5 Cianconi P, Betrò S, Janiri L. The impact of climate change on
+three categories of mental health outcomes explored                              mental health: a systematic descriptive review. Front Psychiatry
+within this review: suicide, hospital attendance or                              2020; 11: 74.
+admission for mental illness, and community mental
+health and wellbeing. Consequently, without action to                      6 Lõhmus M. Possible biological mechanisms linking mental health
+mitigate climate change and build resilience in                                  and heat—a contemplative review. Int J Environ Res Public Health
+infrastructures, health systems, and communities, current                        2018; 15: 1515.
+and future increases in ambient outdoor temperatures are
+likely to further increase the incidence of negative mental                7 Anderson CA, Anderson KB, Dorr N, DeNeve KM, Flanagan M.
+health outcomes. Evidence-based action is needed in                              Temperature and aggression. In: Zanna MP, ed. Advances in
+policy and practice to mitigate and prepare for these                            experimental social psychology, volume 32. Cambridge, MA:
+effects. Such action is the only way to adequately support                       Academic Press, 2000: 63–133
+people and prevent worsening mental health outcomes
+both now and with the ongoing effects of climate change,                   8 Berry HL, Bowen K, Kjellstrom T. Climate change and mental
+especially for those who are already susceptible due to                          health: a causal pathways framework. Int J Public Health 2010;
+their psychological, social, and economic conditions.                            55: 123–32.
+
+Contributors                                                               9 Chong TW, Castle DJ. Layer upon layer: thermoregulation in
+ELL and RT are joint first authors and made equal contributions to this          schizophrenia. Schizophr Res 2004; 69: 149–57.
+report. ELL conceived and project managed the study and ELL, HA, and
+RT designed the study methods. RT and LFR did the systematic review        10 GBD 2019 Mental Disorders Collaborators. Global, regional,
+of the literature. ELL, LFR and RT did the qualitative synthesis and             and national burden of 12 mental disorders in 204 countries
+HA did the meta-analysis. ELL and RT drafted the initial manuscript.             and territories, 1990–2019: a systematic analysis for the Global
+KG revised the manuscript following review. All authors made                     Burden of Disease Study 2019. Lancet Psychiatry 2022;
+manuscript revisions before submission of the approved final version of          9: 137–50.
+the report. RT and HA accessed and verified the data used in the study,
+and all authors had full access to all data included in this study and     11 Gao J, Cheng Q, Duan J, et al. Ambient temperature, sunlight
+accept responsibility for its publication.                                       duration, and suicide: a systematic review and meta-analysis.
+                                                                                 Sci Total Environ 2019; 646: 1021–29.
+Declaration of interests
+We declare no competing interests.                                         12 Thompson R, Hornigold R, Page L, Waite T. Associations between
+                                                                                 high ambient temperatures and heat waves with mental health
+Data sharing                                                                     outcomes: a systematic review. Public Health 2018; 161: 171–91.
+All meta-analyses reported in this study are available on request to the
+corresponding author, including data used for analyses and analytic        13 Oppermann E, Kjellstrom T, Lemke B, Otto M, Lee JKW.
+code. Data extracted from included studies are available in the main             Establishing intensifying chronic exposure to extreme heat as
+report and in the appendix. Further information extracted for                    a slow onset event with implications for health, wellbeing,
+management of the review and meta-analysis is available from the                 productivity, society and economy. Curr Opin Environ Sustain 2021;
+corresponding author on request.                                                 50: 225–35.
+
+Acknowledgments                                                            14 Heo S, Lee W, Bell ML. Suicide and associations with air pollution
+RT received a studentship from the National Institute for Health and             and ambient temperature: a systematic review and meta-analysis.
+Care Research (NIHR) School for Public Health Research                           Int J Environ Res Public Health 2021; 18: 7699.
+(PD-SPH-2015). The views expressed are those of the author(s) and not
+necessarily those of the NIHR or the Department of Health and Social       15 Frangione B, Rodríguez Villamizar LA, Lang JJ, et al. Short-term
+Care. MBT is supported in part by a donation from Marit Mohn to the              changes in meteorological conditions and suicide: a systematic
+Mohn Centre for Children’s Health and Wellbeing. ELL is supported in             review and meta-analysis. Environ Res 2022; 207: 112230.
+part by the Lenore England Innovation Fund at the Institute of Global
+Health Innovation, Imperial College London. The authors are grateful       16 Tham S, Thompson R, Landeg O, Murray KA, Waite T. Indoor
+for the helpful guidance of Gianluca Fontana, the Climate Cares team,            temperature and health: a global systematic review. Public Health
+and Climate Cares Advisory Board members.                                        2020; 179: 9–17.
+
+References                                                                 17 Cornelius SL, Berry T, Goodrich AJ, Shiner B, Riblet NB. The effect
+1 Centers for Disease Control and Prevention. Climate effects on                 of meteorological, pollution, and geographic exposures on death by
+                                                                                 suicide: a scoping review. Int J Environ Res Public Health 2021;
+      health. 2020. https://www.cdc.gov/climateandhealth/effects/default.        18: 7809.
+      htm (accessed April 25, 2023).
+2 Sharpe I, Davison CM. Climate change, climate-related disasters          18 Liu J, Varghese BM, Hansen A, et al. Is there an association
+      and mental disorder in low- and middle-income countries:                   between hot weather and poor mental health outcomes?
+      a scoping review. BMJ Open 2021; 11: e051908.                              A systematic review and meta-analysis. Environ Int 2021;
+3 Lawrance E, Thompson R, Fontana G, Jennings N. The impact of                   153: 106533.
+      climate change on mental health and emotional wellbeing: current
+      evidence and implications for policy and practice. May, 2021.        19 Morgan RL, Whaley P, Thayer KA, Schünemann HJ. Identifying
+      https://www.imperial.ac.uk/grantham/publications/all-                      the PECO: a framework for formulating good questions to explore
+      publications/the-impact-of-climate-change-on-mental-health-and-            the association of environmental and other exposures with health
+      emotional-wellbeing-current-evidence-and-implications-for-policy-          outcomes. Environ Int 2018; 121: 1027–31.
+      and-practice.php (accessed April 25, 2023).
+                                                                           20 WHO. Health and well-being. 2022. https://www.who.int/data/gho/
+                                                                                 data/major-themes/health-and-well-being (accessed April 25, 2023).
+
+                                                                           21 Peterson J, Welch V, Losos M, Tugwell P. The Newcastle-Ottawa
+                                                                                 scale (NOS) for assessing the quality of nonrandomised studies in
+                                                                                 meta-analyses. 2011. https://www.ohri.ca/programs/clinical_
+                                                                                 epidemiology/oxford.asp (accessed April 30, 2020).
+
+                                                                           22 Islam MM, Iqbal U, Walther B, et al. Benzodiazepine use and risk
+                                                                                 of dementia in the elderly population: a systematic review and
+                                                                                 meta-analysis. Neuroepidemiology 2016; 47: 181–91.
+
+                                                                           23 Sharmin S, Kypri K, Khanam M, Wadolowski M, Bruno R,
+                                                                                 Mattick RP. Parental supply of alcohol in childhood and risky
+                                                                                 drinking in adolescence: systematic review and meta-analysis.
+                                                                                 Int J Environ Res Public Health 2017; 14: 287.
+
+                                                                           24 Birnbaum LS, Thayer KA, Bucher JR, Wolfe MS. Implementing
+                                                                                 systematic review at the National Toxicology Program: status and
+                                                                                 next steps. Environ Health Perspect 2013; 121: A108–09.
+
+                                                                           25 Xie CX, Machado GC. Clinimetrics: grading of recommendations,
+                                                                                 assessment, development and evaluation (GRADE). J Physiother
+                                                                                 2021; 67: 66.
+
+www.thelancet.com/planetary-health Vol 7 July 2023                                                                                                               e588
+      Articles
+
+                26 Rooney AA, Boyles AL, Wolfe MS, Bucher JR, Thayer KA.                       47 Mullins JT, White C. Temperature and mental health: evidence
+                      Systematic review and evidence integration for literature-based                from the spectrum of mental health outcomes. J Health Econ 2019;
+                      environmental health science assessments. Environ Health Perspect              68: 102240.
+                      2014; 122: 711–18.
+                                                                                               48 Bundo M, de Schrijver E, Federspiel A, et al. Ambient temperature
+                27 Qi X, Hu W, Mengersen K, Tong S. Socio-environmental drivers                      and mental health hospitalizations in Bern, Switzerland: a 45-year
+                      and suicide in Australia: Bayesian spatial analysis.                           time-series study. PLoS One 2021; 16: e0258302.
+                      BMC Public Health 2014; 14: 681.
+                                                                                               49 Modai I, Kikinzon L, Valevski A. Environmental factors and
+                28 Burke M, González González F, Baylis P, et al. Higher temperatures                admission rates in patients with major psychiatric disorders.
+                      increase suicide rates in the United States and Mexico.                        Chronobiol Int 1994; 11: 196–99.
+                      Nat Clim Chang 2018; 8: 8.
+                                                                                               50 Yang Z, Yang B, Liu P, Zhang Y, Yuan X-C. Impact of temperature on
+                29 Tsai J-F, Cho W. Temperature change dominates the suicidal                        physical and mental health: evidence from China. Weather Clim Soc
+                      seasonality in Taiwan: a time-series analysis. J Affect Disord 2012;           2021; 13: 709–27.
+                      136: 412–18.
+                                                                                               51 Connolly M. Some like it mild and not too wet: the influence of
+                30 Page LA, Hajat S, Kovats RS. Relationship between daily suicide                   weather on subjective well-being. J Happiness Stud 2013; 14: 457–73.
+                      counts and temperature in England and Wales. Br J Psychiatry 2007;
+                      191: 106–12.                                                             52 Li M, Ferreira S, Smith TA. Temperature and self-reported mental
+                                                                                                     health in the United States. PLoS One 2020; 15: e0230316.
+                31 Müller H, Biermann T, Renk S, et al. Higher environmental
+                      temperature and global radiation are correlated with increasing          53 Beecher ME, Eggett D, Erekson D, et al. Sunshine on my shoulders:
+                      suicidality—a localized data analysis. Chronobiol Int 2011; 28: 949–57.        weather, pollution, and emotional distress. J Affect Disord 2016;
+                                                                                                     205: 234–38.
+                32 Kayipmaz S, San I, Usul E, Korkut S. The effect of meteorological
+                      variables on suicide. Int J Biometeorol 2020; 64: 1593–98.               54 Fearnley EJ, Magalhães RJS, Speldewinde P, Weinstein P,
+                                                                                                     Dobson A. Environmental correlates of mental health measures for
+                33 Grjibovski AM, Kozhakhmetova G, Kosbayeva A, Menne B.                             women in Western Australia. EcoHealth 2014; 11: 502–11.
+                      Associations between air temperature and daily suicide counts in
+                      Astana, Kazakhstan. Medicina (Kaunas) 2013; 49: 379–85.                  55 Denissen JJ, Butalid L, Penke L, van Aken MA. The effects of weather
+                                                                                                     on daily mood: a multilevel approach. Emotion 2008; 8: 662–67.
+                34 Kim Y, Kim H, Kim D-S. Association between daily environmental
+                      temperature and suicide mortality in Korea (2001–2005).                  56 Ding N, Berry HL, Bennett CM. The importance of humidity in the
+                      Psychiatry Res 2011; 186: 390–96.                                              relationship between heat and population mental health: evidence
+                                                                                                     from Australia. PLoS One 2016; 11: e0164190.
+                35 Qi X, Hu W, Page A, Tong S. Associations between climate
+                      variability, unemployment and suicide in Australia: a multicity          57 Keller MC, Fredrickson BL, Ybarra O, et al. A warm heart and
+                      study. BMC Psychiatry 2015; 15: 114.                                           a clear head. The contingent effects of weather on mood and
+                                                                                                     cognition. Psychol Sci 2005; 16: 724–31.
+                36 Cheng S, Plouffe R, Nanos SM, Qamar M, Fisman DN, Soucy JR.
+                      The effect of average temperature on suicide rates in five urban         58 Knapp PA, Maxwell JT, Ortegren JT, Soulé PT. Spatiotemporal
+                      California counties, 1999-2019: an ecological time series analysis.            changes in comfortable weather duration in the continental United
+                      BMC Public Health 2021; 21: 974.                                               States and implications for human wellness. Ann Assoc Am Geogr
+                                                                                                     2016; 106: 1–18.
+                37 Williams MN, Hill SR, Spicer J. Will climate change increase or
+                      decrease suicide rates? The differing effects of geographical,           59 Obradovich N, Migliorini R, Paulus MP, Rahwan I. Empirical
+                      seasonal, and irregular variation in temperature on suicide                    evidence of mental health risks posed by climate change.
+                      incidence. Clim Change 2015; 130: 519–28.                                      Proc Natl Acad Sci USA 2018; 115: 10953–58.
+
+                38 Kurokouchi M, Miyatake N, Kinoshita H, Tanaka N, Fukunaga T.                60 Pailler S, Tsaneva M. The effects of climate variability on
+                      Correlation between suicide and meteorological parameters.                     psychological well-being in India. World Dev 2018; 106: 15–26.
+                      Medicina (Kaunas) 2015; 51: 363–67.
+                                                                                               61 Xue T, Zhu T, Zheng YX, Zhang Q. Declines in mental health
+                39 Hansen A, Bi P, Nitschke M, Ryan P, Pisaniello D, Tucker G. The                   associated with air pollution and temperature variability in China.
+                      effect of heat waves on mental health in a temperate Australian city.          Nat Commun 2019; 10: 8.
+                      Environ Health Perspect 2008; 116: 1369–75.
+                                                                                               62 Abbasi H. The effect of climate change on depression in urban
+                40 Nitschke M, Tucker GR, Bi P. Morbidity and mortality during                       areas of western Iran. BMC Res Notes 2021; 14: 155.
+                      heatwaves in metropolitan Adelaide. Med J Aust 2007; 187: 662–65.
+                                                                                               63 Gupta S, Murray RM. The relationship of environmental
+                41 Trang PM, Rocklöv J, Giang KB, Kullgren G, Nilsson M. Heatwaves                   temperature to the incidence and outcome of schizophrenia.
+                      and hospital admissions for mental disorders in Northern Vietnam.              Br J Psychiatry 1992; 160: 788–92.
+                      PLoS One 2016; 11: e0155609.
+                                                                                               64 Noelke C, McGovern M, Corsi DJ, et al. Increasing ambient
+                42 Lee S, Lee H, Myung W, Kim EJ, Kim H. Mental disease-related                      temperature reduces emotional well-being. Environ Res 2016;
+                      emergency admissions attributable to hot temperatures.                         151: 124–29.
+                      Sci Total Environ 2018; 616-617: 688–94.
+                                                                                               65 Sugg MM, Dixon PG, Runkle JD. Crisis support-seeking behavior
+                43 Peng Z, Wang Q, Kan H, Chen R, Wang W. Effects of ambient                         and temperature in the United States: is there an association in
+                      temperature on daily hospital admissions for mental disorders in               young adults and adolescents? Sci Total Environ 2019; 669: 400–11.
+                      Shanghai, China: a time-series analysis. Sci Total Environ 2017;
+                      590–91: 281–86.                                                          66 Phelan PE, Phelan BE. Relationship between ambient temperature
+                                                                                                     and mental health in the USA. Environments (Basel) 2017; 4: 71.
+                44 Wang X, Lavigne E, Ouellette-Kuntz H, Chen BE. Acute impacts of
+                      extreme temperature exposure on emergency room admissions                67 Woodland L, Ratwatte P, Phalkey R, Gillingham EL. Investigating
+                      related to mental and behavior disorders in Toronto, Canada.                   the health impacts of climate change among people with
+                      J Affect Disord 2014; 155: 154–61.                                             pre-existing mental health problems: a scoping review.
+                                                                                                     Int J Environ Res Public Health 2023; 20: 5563.
+                45 Xu R, Zhao Q, Coelho MSZS, et al. Socioeconomic level and
+                      associations between heat exposure and all-cause and cause-specific      68 Perkins-Kirkpatrick SE, Lewis SC. Increasing trends in regional
+                      hospitalization in 1814 Brazilian cities: a nationwide case-crossover          heatwaves. Nat Commun 2020; 11: 3357.
+                      study. PLoS Med 2020; 17: e1003369.
+                                                                                               69 Brown SJ. Future changes in heatwave severity, duration and
+                46 Basu R, Gavin L, Pearson D, Ebisu K, Malig B. Examining the                       frequency due to climate change for the most populous cities.
+                      association between apparent temperature and mental health-                    Weather Clim Extrem 2020; 30: 100278.
+                      related emergency room visits in California. Am J Epidemiol 2018;
+                      187: 726–35.                                                             70 Schär C, Vidale PL, Lüthi D, et al. The role of increasing
+                                                                                                     temperature variability in European summer heatwaves. Nature
+                                                                                                     2004; 427: 332–36.
+
+e589                                                                                           www.thelancet.com/planetary-health Vol 7 July 2023

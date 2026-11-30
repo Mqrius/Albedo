@@ -1,0 +1,818 @@
+SOURCE: Global causes of maternal death: a WHO systematic analysis (Say 2014)
+FETCHED-FROM: https://biblio.ugent.be/publication/5796925/file/5796953.pdf
+MATCHED-AS: Global causes of maternal death: a WHO systematic analysis (2014) https://doi.org/10.1016/s2214-109x(14)70227-x
+
+                                                                                                                                             Articles
+
+
+
+Global causes of maternal death: a WHO systematic analysis
+Lale Say, Doris Chou, Alison Gemmill, Özge Tunçalp, Ann-Beth Moller, Jane Daniels, A Metin Gülmezoglu, Marleen Temmerman, Leontine Alkema
+
+Summary
+Background Data for the causes of maternal deaths are needed to inform policies to improve maternal health.                                 Lancet Glob Health 2014;
+We developed and analysed global, regional, and subregional estimates of the causes of maternal death during                                2: e323–33
+
+2003–09, with a novel method, updating the previous WHO systematic review.                                                                  Published Online
+                                                                                                                                            May 6, 2014
+                                                                                                                                            http://dx.doi.org/10.1016/
+Methods We searched specialised and general bibliographic databases for articles published between between Jan 1,                           S2214-109X(14)70227-X
+2003, and Dec 31, 2012, for research data, with no language restrictions, and the WHO mortality database for vital                          See Comments page e302
+registration data. On the basis of prespeciﬁed inclusion criteria, we analysed causes of maternal death from datasets.                      UNDP/UNFPA/UNICEF/WHO/
+We aggregated country level estimates to report estimates of causes of death by Millennium Development Goal                                 The World Bank Special
+regions and worldwide, for main and subcauses of death categories with a Bayesian hierarchical model.                                       Programme of Research,
+                                                                                                                                            Development and Research
+                                                                                                                                            Training in Human
+Findings We identiﬁed 23 eligible studies (published 2003–12). We included 417 datasets from 115 countries                                  Reproduction (HRP),
+comprising 60 799 deaths in the analysis. About 73% (1 771 000 of 2 443 000) of all maternal deaths between 2003 and                        Department of Reproductive
+2009 were due to direct obstetric causes and deaths due to indirect causes accounted for 27·5% (672 000, 95% UI                             Health and Research, World
+                                                                                                                                            Health Organization, Geneva,
+19·7–37·5) of all deaths. Haemorrhage accounted for 27·1% (661 000, 19·9–36·2), hypertensive disorders 14·0%
+                                                                                                                                            Switzerland (L Say MD,
+(343 000, 11·1–17·4), and sepsis 10·7% (261 000, 5·9–18·6) of maternal deaths. The rest of deaths were due to abortion                      D Chou MD, A Gemmill MPH,
+(7·9% [193 000], 4·7–13·2), embolism (3·2% [78 000], 1·8–5·5), and all other direct causes of death (9·6% [235 000],                        Ö Tunçalp MD, A-B Moller MSc,
+6·5–14·3). Regional estimates varied substantially.                                                                                         A M Gülmezoglu MD,
+                                                                                                                                            M Temmerman MD);
+                                                                                                                                            Department of Demography,
+Interpretation Between 2003 and 2009, haemorrhage, hypertensive disorders, and sepsis were responsible for more                             University of California,
+than half of maternal deaths worldwide. More than a quarter of deaths were attributable to indirect causes. These                           Berkeley, CA, USA (A Gemmill);
+analyses should inform the prioritisation of health policies, programmes, and funding to reduce maternal deaths at                          Clinical Trials Unit, College of
+                                                                                                                                            Medical and Dental Sciences,
+regional and global levels. Further eﬀorts are needed to improve the availability and quality of data related to maternal
+                                                                                                                                            University of Birmingham,
+mortality.                                                                                                                                  Birmingham, UK
+                                                                                                                                            (J Daniels PhD); and
+Funding USAID, the US Fund for UNICEF through a grant from the Bill & Melinda Gates Foundation to CHERG, and                                Department of Statistics and
+                                                                                                                                            Applied Probability and Saw
+The UNDP/UNFPA/UNICEF/WHO/The World Bank Special Programme of Research, Development, and Research                                           Swee Hock School of Public
+Training in Human Reproduction (HRP), Department of Reproductive Health and Research.                                                       Health, National University of
+                                                                                                                                            Singapore, Singapore
+Copyright ©2014 World Health Organization; licensee Elsevier. This is an Open Access article published without any                          (L Alkema PhD)
+
+waiver of WHO’s privileges and immunities under international law, convention, or agreement. This article should                            Correspondence to:
+                                                                                                                                            Dr Lale Say, UNDP/UNFPA/
+not be reproduced for use in association with the promotion of commercial products, services, or any legal entity.
+                                                                                                                                            UNICEF/WHO/The World Bank
+There should be no suggestion that WHO endorses any speciﬁc organisation or products. The use of the WHO logo                               Special Programme of Research,
+is not permitted. This notice should be preserved along with the article’s original URL.                                                    Development and Research
+                                                                                                                                            Training in Human Reproduction
+                                                                                                                                            (HRP), Department of
+Introduction                                                          whilst pregnant or within 42 days of delivery or termination
+                                                                                                                                            Reproductive Health and
+An estimated 287 000 maternal deaths occured worldwide                of pregnancy, from any cause related to, or aggravated by             Research, World Health
+in 2010, most of which were in low-income and middle-                 pregnancy or its management, but excluding deaths from                Organization, Geneva,
+income countries and were avoidable.1 Reduction of                    incidental or accidental causes”7) allows the identiﬁcation           Switzerland
+                                                                                                                                            sayl@who.int
+maternal mortality has long been a global health priority             of maternal deaths on the basis of their causes, as either
+and is a target in the UN Millennium Development Goals                direct or indirect. However, collection of routine and
+(MDG) framework2 and a key concern of the Global                      complete information about causes of maternal death has
+Strategy for Women’s and Children’s Health launched by                not been possible because of inadequacies of data
+the UN Secretary-General in September, 2010.3 To reach the            collection and absence of vital registration systems in
+target of the ﬁfth MDG, a 75% decrease in maternal                    most countries. The ﬁrst systematic analysis of all available
+mortality ratio (the number of maternal deaths per 100 000            published scientiﬁc literature and government reports on
+livebirths) between 1990 and 2015 is needed. Some progress            causes of maternal death was published in 2006, and
+towards this target has been reported, especially in the past         provided an overall picture of the contribution of diﬀerent
+decade,1,4–6 but further improvements are needed.                     causes to the burden of maternal deaths. In 2006, we
+   A key requirement for further advances in reduction of             reported haemorrhage and hypertensive disorders as the
+maternal deaths is to understand the causes of deaths for             leading causes of maternal mortality in developing
+eﬀective policy and health programme decisions. The                   regions.8 More recently, the Global Burden of Disease
+deﬁnition of maternal mortality (“the death of a woman                (GBD) study9 provided estimates of maternal causes of
+
+
+www.thelancet.com/lancetgh Vol 2 June 2014                                                                                                                             e323
+        Articles
+
+
+
+
+                                        death for the main direct causes as part of the analysis of                         We also did a literature search of bibliographic
+                                        all causes of death.                                                              databases by adapting a previously described search
+        See Online for appendix           We analysed global, regional, and subregional estimates                         strategy12 (appendix). Two reviewers (ABM and DC)
+                                        of the causes of maternal death during 2003–09, with a                            initially screened the citations identiﬁed by the searches
+                                        novel method. This period was chosen to avoid overlap                             on the basis of their titles and abstracts. The full text of
+                                        with the previous review that covered 1998–2002.8 The                             the article was obtained if both reviewers judged a
+                                        study period did not include reported deaths from more                            citation as potentially eligible and a third reviewer (JPD)
+                                        recent years to ensure increased comparability across                             adjudicated on discrepant opinions. A second round of
+                                        countries; more recent data were not available for most                           screening of the full reports was done in the same way.
+                                        countries, especially within the WHO mortality database                           Additionally, we identiﬁed government reports including
+                                        that includes vital registration datasets made available by                       cause-of-death information by hand searching WHO
+                                        the countries. We also elaborated for the ﬁrst time further                       regional databases, websites of Ministries of Health and
+                                        breakdown of main cause of death categories, and provided                         National Statistical Oﬃces, and archives of relevant
+                                        cause of death estimates for disorders that are clinically                        reports received by WHO. We considered studies
+                                        important—eg, antepartum and postpartum haemorrhage.                              identiﬁed through the literature search and governmental
+                                                                                                                          reports for inclusion if they reported data for the causes
+                                        Methods                                                                           of maternal mortality between Jan 1, 2003, and Dec 31,
+                                        Search strategy and selection criteria                                            2009. We excluded studies that contained data before
+                                        We used the International Classiﬁcation of Diseases                               2003 that could not be disaggregated from after 2002
+                                        (ICD, 10th edition) deﬁnition of maternal mortality,7 and                         data and with midpoint of the data collection period
+                                        included maternal deaths reported during 2003–09, and                             before 2003. In line with the 2006 review, we also
+                                        generated regional estimates for the ten MDG regions.10                           excluded studies reporting fewer than 25 deaths or fewer
+                                        We searched for data for causes of maternal death from                            than four major categories of death.8 Lastly, we excluded
+                                        two distinct sources. We used vital registration datasets                         studies in which more than 25% of deaths did not have a
+                                        from the WHO mortality database, made available by                                cause assigned. We considered subnational studies for
+                                        countries.11 We deemed vital registration data as good                            inclusion only if investigators explicitly reported
+                                        quality if the completeness of death registration in the                          methods and if the maternal deaths that they reported
+                                        population older than 5 years was more than 85% and                               were deemed to be representative of the population they
+                                        the proportion of ill-deﬁned causes of death (coded as                            pertained to. We included studies from health facilities
+                                        R99) were less than 20%. Details of how we assessed                               or institutions only if the institutional birth rate was
+                                        completeness and coverage of vital registration data by                           greater than or equal to 50% in that setting during
+                                        WHO mortality statistics are described elsewhere.1                                2003–09. The institutional birth rate was based on the
+                                                                                                                          national country reported ﬁgure derived from sources
+                                                                                                                          such as Demographic and Health Surveys, Multiple
+   338 datapoints from 79                    56 datapoints from 32                Bibliographic databases                 Indicator Cluster Surveys, and national health statistical
+       countries (vital registration)           countries (government
+                                                                                                                          reports.
+                                                reports, special surveys,
+                                                and confidential enquiries)                                                 If diﬀerent data sources overlapped for a country
+                                                                                                                          period, we included only one data source, and national
+                                                                                                                          data took precedence over data from subnational levels in
+                                                                                           11 051 citations (2003–08)
+                                                                                                  435 titles for review   the following order: national enquiries, vital registration,
+                                                                                           14 853 citations (2008–10)     and nationally representative surveys of maternal deaths.
+                                                                                                  220 titles for review
+                                                                                           24 275 citations (2010–12)     Thus, although countries might have had only one
+                                                                                                  222 titles for review   source of data for any particular year, more than one
+                                                                                                                          source might have been included in the entire study
+                                                                                                                          period 2003–09.
+                                                                                  23 datapoints from 11 countries
+
+                                                                                                                          Data extraction and classiﬁcation of maternal deaths
+                                                                                                                          Data extraction from studies and reports was done by one
+                             62 378 deaths reported in 417 datapoints from 115 countries                                  reviewer (ABM) and independently checked on the form
+                                                                                                                          by another (JPD or DC). ICD-10 codes were used to classify
+                                                                                                                          causes of maternal death (appendix). Data using ICD-9
+                                                                  1579 deaths excluded because of
+                                                                       unascertained cause of death
+                                                                                                                          codes were converted to ICD-10 codes with the WHO
+                                                                                                                          ICD-10 Translator.13 We excluded vital registration data
+                                                                                                                          from Russia, Kazakhstan, Belarus, and Ukraine reported
+                             60 799 deaths reported in 417 datapoints from 115 countries                                  with ICD 10-1 because accurate assignment of deaths to
+                                                                                                                          the equivalent ICD-10 codes or analytical pregnancy or
+Figure 1: Study proﬁle                                                                                                    obstetric categories was not possible. We assigned
+
+
+e324                                                                                                                                            www.thelancet.com/lancetgh Vol 2 June 2014
+                                                                                                                                                  Articles
+
+
+
+
+research study data equivalent ICD-10 codes by matching
+                                                                         A Global CoDD
+the closest diagnosis. When data presented were
+                                                                      ABO
+ambiguous, contradictory, or could not be disaggregated,              EMB
+                                                                      HEM
+we tried to contact the author for clariﬁcation. If this was          HYP
+                                                                       SEP
+not successful, we used the consensus view of two of the                DIR
+                                                                       IND
+authors (JPD, DC). Maternal deaths assigned to unknown
+as a cause of death were excluded from the analysis.                     B Regional CoDDs
+  For analysis purposes, we grouped maternal causes of                            ABO    HEM       SEP       IND
+death into seven main categories of direct and indirect                           EMB    HYP       DIR
+causes: abortion, embolism, obstetric haemorrhage,
+hypertensive disorders, pregnancy-related sepsis, other
+                                                                       Dev
+direct causes, and indirect causes. The abortion category
+includes induced abortion, miscarriage, and ectopic
+pregnancy. We deﬁned the category of indirect maternal
+deaths in line with the WHO application of ICD-10
+                                                                   N Africa
+(ICD-MM) to deaths during pregnancy, childbirth, and the
+puerperium.14 ICD-MM was published to enable a
+standardised grouping of causes of death and to avoid
+presentation of highly aggregated data in diﬀering                     SSA
+classiﬁcation groups, complicating the task of data
+comparability. The broad ICD-MM categories were further
+subdivided. The category haemorrhage was divided into
+subcategories of antenatal, intrapartum, and postpartum              E Asia
+haemorrhage; other direct causes were subcategorised into
+complications of delivery, obstructed labour, and all other
+direct causes. Indirect causes of death were subcategorised
+into medical disorders, HIV-related maternal deaths, and             S Asia
+all other indirect causes.
+
+Statistical analysis
+For every country, we estimated the causes of death                 SE Asia
+
+distribution on the basis of country-speciﬁc data (if
+available) and the regional causes of death distribution
+with a Bayesian hierarchical model. We estimated all
+                                                                    W Asia
+causes and subcauses hierarchically except for the
+proportion of HIV/AIDS indirect deaths, which we
+modelled separately because of the dependence of the
+proportion on the severity of the HIV/AIDS epidemic in
+                                                                    CC Asia
+the country.
+  To construct country-speciﬁc HIV/AIDS-removed causes
+of death distribution, we divided countries into three
+categories on the basis of data availability and data quality.         LAC
+We divided countries with recorded causes of death
+distribution into categories A and B, and combined
+countries without any data in group C.15 Category A
+included all countries with good quality and complete vital        Oceania
+registration data, where the sample of maternal deaths (for
+which the recorded causes of death distribution was
+                                                                              0     5      10      15     20       25     30      35     40
+obtained) was deemed to be representative of the total
+                                                                                                          %
+number of maternal deaths for the country during the
+period of interest. For countries in category B for which        Figure 2: Estimates for main causes of death worldwide
+vital registration data might have been available but not        Point estimates are shown by bars (and squares) and 95% uncertainty
+considered good quality, we assumed that the estimated           intervals are shown by the horizontal lines. CoDD=cause of death distribution.
+causes of death distribution from the recorded samples           ABO=abortion. EMB=embolism. HEM=haemorrhage. HYP=hypertension.
+                                                                 SEP=sepsis. DIR=direct causes. IND=indirect causes. Dev=developed regions.
+were not necessarily representative of the causes of death       N Africa=northern Africa. SSA=sub-Saharan Africa. E Asia=eastern Asia.
+distribution of all maternal deaths in the period of interest    S Asia=southern Asia. SE Asia=southeastern Asia. W Asia=western Asia.
+(appendix p 7).                                                  CC Asia=Caucasus and central Asia. LAC=Latin America and the Caribbean.
+
+
+
+www.thelancet.com/lancetgh Vol 2 June 2014                                                                                                                   e325
+       Articles
+
+
+
+
+                                      We used the Bayesian hierarchical model for the HIV/                                      for only ﬁve maternal deaths were recorded). For countries
+                                    AIDS-removed cause of death distribution to exchange                                        with substantial uncertainty on the basis of a small
+                                    information about these distributions between countries.                                    number of deaths, the hierarchical model informed the
+                                    With this method, the estimates in countries with scarce                                    country-speciﬁc estimate, whereas for countries with less
+                                    information were informed by the typical experience in                                      uncertainty, estimates were more data-driven and less
+                                    the region, which is the HIV/AIDS-removed causes of                                         informed by the hierarchical model. For countries in
+                                    death distribution that is unweighted by the country-                                       category B (where the recorded cause of death distributions
+                                    speciﬁc total maternal deaths envelopes in the region.                                      were available for a subset of maternal deaths from vital
+                                    Additionally, in the hierarchical model, typical regional                                   registration or survey data), we assumed that the estimated
+                                    patterns in groups with scarce information were informed                                    causes of death distributions from the recorded samples
+                                    by patterns in other regions. For countries in group C, the                                 were not necessarily representative of the causes of death
+                                    cause of death distribution estimates were given by the                                     distributions of all maternal deaths in the period of
+                                    typical regional estimates, and we assessed uncertainty on                                  interest. For these countries, we assessed uncertainty in
+                                    the basis of the estimated variability in, and correlation                                  the cause of death distribution estimates for all maternal
+                                    structure of, country-speciﬁc causes of death distribution                                  deaths without recorded causes on the basis of estimated
+                                    within regions. For countries in group A with good quality                                  variability in, and correlation structure of, country-speciﬁc
+                                    vital registration data, the cause of death distribution was                                cause of death distributions within regions. Therefore, the
+                                    estimated from the recorded causes of death distribution,                                   ﬁnal estimated cause of death distributions for countries
+                                    accounting for stochastic uncertainty—ie, uncertainty that                                  in group B accounted for stochastic uncertainty and
+                                    arises when dealing with small numbers of observed                                          additional uncertainty in the cause of death distributions
+                                    deaths. For example, if only ﬁve deaths were recorded in a                                  for the unrecorded subset of maternal deaths.
+                                    country, the underlying true cause of death distribution is                                   The estimation of the proportion of HIV/AIDS
+                                    uncertain. The extent of uncertainty in cause of death                                      maternal deaths was based on the approach used in the
+                                    distribution for group A countries ranged from being                                        estimation of the total number of maternal deaths.1,16
+                                    negligible for countries where a large number of deaths                                     This approach provides country-speciﬁc estimates for the
+                                    were observed to substantial uncertainty for countries                                      proportion of HIV/AIDS maternal deaths among all
+                                    where causes of death for only a small number of deaths                                     AIDS deaths to women of reproductive ages. These
+                                    were recorded (eg, Belgium, where the causes of deaths                                      country-speciﬁc estimates were combined with estimates
+
+
+                       Abortion                  Embolism                  Haemorrhage                   Hypertension              Sepsis                  Other direct causes      Indirect causes
+                       N            % (95% UI)   N          % (95% UI)     N            % (95% UI)       N          % (95% UI)     N          % (95% UI)   N          % (95% UI)    N            % (95% UI)
+  Worldwide             193 000      7·9%         78 000      3·2%          661 000      27·1%           343 000     14·0%          261 000    10·7%       235 000      9·6%        672 000       27·5%
+                                    (4·7–13·2)              (1·8–5·5)                   (19·9–36·2)                 (11·1–17·4)               (5·9–18·6)              (6·5–14·3)                 (19·7–37·5)
+  Developed regions         1100     7·5%            2000    13·8%              2400     16·3                1900    12·9%             690      4·7%           2900    20·0%             3600     24·7%
+                                    (5·7–11·6)              (10·1–22·0)                 (11·1–24·6)                 (10·0–16·8)               (2·4–11·1)              (16·6–27·5)                (19·5–33·9)
+  Developing regions 192 000         7·9%         76 000      3·1%         659 000       27·1%           341 000     14·0%          260 000    10·7%       232 000      9·6%        668 000       27·5%
+                                    (4·7–13·2)              (1·7–5·4)                   (19·9–36·4)                 (11·1–17·4)               (5·9–18·7)              (6·4–14·3)                 (19·7–37·6)
+  Northern Africa            490 2·2%                 720     3·2%              8300     36·9%               3800    16·9%             1300     5·8%           3800    17·1%             4000     18·0%
+                                 (0·9–4·9)                  (0·9–8·9)                   (24·1–51·6)                 (11·9–22·9)               (2·3–12·9)              (7·7–30·8)                 (9·5–30·2)
+  Sub-Saharan Africa    125 000 9·6%              27 000      2·1%          321 000      24·5%           209 000     16·0%          134 000    10·3%       119 000      9·0%        375 000       28·6%
+                                (5·1–17·2)                  (0·8–4·5)                   (16·9–34·1)                 (11·7–21)                 (5·5–18·5)              (5·1–15·7)                 (19·9–40·3)
+  Eastern Asia               420 0·8%                6500    11·5%             20 000    35·8%               5900    10·4%             1500     2·6%           8000    14·1%            14 000    24·9%
+                                 (0·2–2·0)                  (1·6–40·6)                  (10·9–68·2)                 (3·9–20·2)                (0·4–9·7)               (2·0–51·3)                 (6·4–58·8)
+  Southern Asia          47 000 5·9%              17 000      2·2%          238 000      30·3%            80 000     10·3%          107 000    13·7%        65 000      8·3%        229 000       29·3%
+                                (1·5–17·3)                  (0·5–6·8)                   (14·0–54·8)                 (5·8–16·6)                (3·3–35·9)              (3·3–17·7)                 (12·2–55·1)
+  Southeastern Asia        11 000    7·4%         18 000     12·1%             44 000    29·9%            21 000     14·5%             8100     5·5%        20 000     13·8%            25 000    16·8%
+                                    (2·8–18·4)              (3·2–33·4)                  (15·2–51·3)                 (8·4–22·7)                (1·8–15·0)              (5·6–31·2)                 (7·8–34·2)
+  Western Asia               860 3·0%                2600     9·2%              8900     30·7%               3900    13·4%             1400     4·8%           4500    15·6%             6700     23·4%
+                                 (1·0–7·6)                  (3·3–22·6)                  (17·4–49·1)                 (7·5–21·2)                (1·5–13·1)              (6·6–33·7)                 (11·3–43·1)
+  Caucasus and               250 4·6%                590     10·9%              1200     22·8%                790    14·7%             460      8·5%            910    16·8%             1200     21·8%
+  central Asia                   (2·7–8·2)                  (6·2–18·2)                  (17·2–30·3)                 (11·6–18·3)               (5·7–13·6)              (12·6–23·2)                (16·2–29·9)
+  Latin America             6900 9·9%                2300     3·2%             16 000    23·1%            15 000     22·1%             5800     8·3%        10 000     14·8%            13 000    18·5%
+  and Caribbean                  (8·1–13·0)                 (2·6–4·7)                   (19·7–27·8)                 (19·9–24·6)               (5·6–12·5)              (11·7–19·4)                (15·6–22·6)
+  Oceania                    290     7·1%             610    14·8%              1200     29·5%               560     13·8%              200     5·0%            510    12·4%              710     17·4%
+                                    (1·2–22·9)              (1·9–47·6)                  (8·5–61·7)                  (4·9–25·8)                (0·6–18·5)              (2·3–38·7)                 (4·7–44·3)
+
+ Data shown are the estimated proportion of cause of death (%) with 95% uncertainty interval (95% UI).
+
+ Table 1: Distribution of causes of deaths by Millennium Development Goal regions
+
+
+
+e326                                                                                                                                                       www.thelancet.com/lancetgh Vol 2 June 2014
+                                                                                                                                                                    Articles
+
+
+
+
+of the number of AIDS, maternal, and total deaths to            registration data, 29% from sub-Saharan Africa, and 2%
+women of reproductive ages to obtain an initial mean            from southern Asia. Considering the total estimated
+estimate for the proportion of HIV/AIDS maternal                number of maternal deaths over 7 years, the study data
+deaths. These estimates were updated with country-              represents 2.5% of all maternal deaths in that period.4
+speciﬁc data on the proportion of HIV/AIDS deaths.                Figure 2 shows the regional and global estimates of
+  We used a Markov Chain Monte Carlo algorithm to               distribution of causes of death. Nearly 73% of all maternal
+generate samples of the posterior distributions of all          deaths between 2003 and 2009 were due to direct obstetric
+model parameters, including the country-speciﬁc causes          causes whereas deaths due to indirect causes accounted
+of death distributions. Point estimates for proportions         for 27·5% (95% UI 19·7–37·5) of all deaths from known
+were given by the posterior means of the proportion and         causes (table 1). Haemorrhage was the leading direct
+95% uncertainty intervals were given by the 2·5th and           cause of maternal death worldwide, representing 27·1%
+97·5th percentiles of the posterior distributions. We           (19·9–36·2) of maternal deaths. More than two thirds of
+calculated the resulting distribution for each region from      reported haemorrhage deaths were classiﬁed as
+the regional weighted averages of the estimated country-        postpartum haemorrhage (table 2). Hypertension was the
+speciﬁc cause of death distributions in the region.             second most common direct cause worldwide (14·0%,
+Weights were based on the estimated number of maternal          11·1–17·4). Maternal mortality due to sepsis was 10·7%
+deaths for each country for the year 2005 (which is the         (5·9–18·6), abortion accounted for 7·9% (4·7–13·2), and
+estimation year closest to the midpoint of the study            embolism and other direct causes accounted for the
+period).1 The Markov Chain Monte Carlo sampling                 remaining 12·8% of global deaths.
+algorithm was implemented in R (version 3.0.1) and JAGS           Table 3 shows the other direct causes of maternal
+(version 3.3.0).17,18                                           mortality. Complications of delivery were responsible
+                                                                for 2·8% (1·6–4·9) and obstructed labour for 2·8%
+Role of the funding source                                      (1·4–5·5) of all maternal deaths worldwide, both
+The funder of the study had no role in study design, data       reported within the other direct category, which
+collection, data analysis, data interpretation, or writing of   accounted for 9·6% of all maternal deaths worldwide.
+the report. The corresponding author had full access to         Further breakdown of deaths due to indirect causes
+all the data in the study and had ﬁnal responsibility for       suggests that more than 70% of indirect causes are
+the decision to submit for publication.
+
+Results                                                                            Antepartum               Intrapartum             Postpartum                  Haemorrhage total
+
+Figure 1 summarises the identiﬁcation and selection of                             N          %             N          %            N           %               N          %
+data for incorporation into the model. We included vital                                      (95% UI)                 (95% UI)                 (95% UI)                   (95% UI)
+
+registration data from 79 countries, covering 338 country-        Worldwide        158 000     6·5%         23 000      0·9%        480 000      19·7%          661 000     27·1%
+year datapoints during 2003–09, of which 263 (78%) came                                       (4·3–9·6)                (0·4–2·2)                (12·9–28·9)                (19·9–36·2)
+
+from 58 countries with a good quality registration system.        Developed             700    4·8%              510    3·5%            1200      8·0%              2400    16·3%
+                                                                  regions                     (3·3–7·9)                (1·6–11·1)               (4·7–15·5)                 (11·1–24·6)
+Of the 50 179 citations identiﬁed from bibliographic
+                                                                  Developing       157 000     6·5%         23 000      0·9%        479 000      19·7%          659 000     27·1%
+databases, 23 studies from 11 countries met the inclusion         regions                     (4·3–9·6)                (0·4–2·2)                (12·9–29)                  (19·9–36·4)
+criteria. Government reports, such as specialised statistical     Northern              720    3·2%             380     1·7%            7200     32·0%              8300    36·9%
+tabulations and surveillance documents, were available for        Africa                      (1·5–6·2)                (0·3–6·8)                (18·9–47·3)                (24·1–51·6)
+a further 32 countries. These reports included “conﬁdential       Sub-Saharan      110 000     8·4%         12 000      0·9%        200 000      15·2%          321 000     24·5%
+enquiries”, ”RAMOS”, or specialised “maternal mortality           Africa                      (5·0–13·7)               (0·2–3)                  (8·6–25·1)                 (16·9–34·1)
+surveys”. Four countries (France, UK, South Africa, and           Eastern Asia         3800    6·6%              210    0·4%          16 000     28·7%           20 000     35·8%
+Mexico) produced conﬁdential enquiries or reports of                                          (1·6–17·4)               (0·1–1·7)                (6·1–63·9)                 (10·9–68·2)
+
+enhanced surveillance systems covering 12 country-years,          Southern Asia     30 000     3·8%           3400      0·4%        205 000      26·1%          238 000     30·3%
+                                                                                              (1·5–8·5)                (0·1–1·5)                (10·4–51·4)                (14·0–54·8)
+which were judged better than vital registration data for
+                                                                  Southeastern         7000    4·7%             3100    2·1%          34 000     23·1%           44 000     29·9%
+that country. 26 datasets were informed by verbal autopsy;        Asia                        (2·0–10·7)               (0·3–8·7)                (9·4–46·1)                 (15·2–51·3)
+however, only ten of these datasets speciﬁed the verbal           Western Asia         1700    6·0%              710    2·5%            6400     22·2%              8900    30·7%
+autopsy instrument used. The appendix shows further                                           (2·9–11·7)               (0·4–10·4)               (10·1–41·5)                (17·4–49·1)
+details of source of data by country and the studies              Caucasus and          280    5·2%             230     4·2%             720     13·4%              1200    22·8%
+providing the datasets.                                           central Asia                (3·5–7·9)                (1·6–10·7)               (9·4–19·8)                 (17·2–30·3)
+   All included data sources combined provided                    Latin America        4000    5·8%           2900      4·1%            9200     13·3%           16 000     23·1%
+417 datapoints from 115 countries and reported                    and Caribbean               (4·5–7·8)                (2·1–9·0)                (10·9–16·4)                (19·7–27·8)
+
+62 378 deaths. Of these, we excluded 1579 deaths (2·5%),          Oceania               200    4·8%              76     1·8%             940     22·9%              1200    29·5%
+                                                                                              (1·0–13·8)               (0·1–11·3)               (4·1–57·8)                 (8·5–61·7)
+almost exclusively from studies and governmental
+reports, because no main cause of death could be                 Percentages shown are the subgroup as a proportion of all deaths for that region in the input dataset.
+ascertained (appendix). Of the 60 799 maternal deaths
+                                                                 Table 2: Subgroup analysis of haemorrhage deaths by Millennium Development Goal region
+included in the ﬁnal database, 50% came from vital
+
+
+www.thelancet.com/lancetgh Vol 2 June 2014                                                                                                                                         e327
+       Articles
+
+
+
+
+                                   from pre-existing disorders, including HIV, when                                        The proportion of deaths due to indirect causes was
+                                   exacerbated by pregnancy (table 4). HIV alone accounted                               highest in southern Asia (29·3%, 12·2–55·1), followed by
+                                   for 5·5% (3·8–7·6) of global maternal deaths.                                         sub-Saharan Africa (28·6%, 19·9–40·3). Indirect causes
+                                     The global distribution was aﬀected by the two regions,                             also accounted for nearly a quarter of deaths in the
+                                   sub-Saharan Africa and southern Asia, that accounted for                              developed regions. The overall proportion of HIV
+                                   83·8% of all maternal deaths. Although estimated regional                             maternal deaths is highest in sub-Saharan Africa, 6·4%
+                                   cause of death distributions are quite uncertain for many                             (4·6–8·8%). The appendix shows estimates for country-
+                                   causes, point estimates show substantial diﬀerences                                   speciﬁc cause of death distributions.
+                                   across regions (table 1 and ﬁgure 3). Haemorrhage
+                                   accounted for 36·9% (24·1–51·6) of deaths in northern                                 Discussion
+                                   Africa, but only for 16·3% (11·1–24·6) in developed                                   This systematic analysis suggests that indirect causes and
+                                   regions. Hypertensive disorders were a particularly                                   haemorrhage are the largest causes of maternal death
+                                   important cause of death in Latin American and the                                    worldwide. Of the direct causes of death, haemorrhage
+                                   Caribbean, contributing to 22·1% (19·9–24·6) of all                                   was the leading cause of maternal death, followed by
+                                   maternal deaths in the region. Almost all sepsis deaths                               hypertensive disorders and sepsis. Regional estimates
+                                   were recorded in the developing countries, and the                                    varied substantially.
+                                   proportion of such deaths was highest at 13·7% (3·3–35·9)                                We scanned and included many data sources including
+                                   in southern Asia.                                                                     government reports and peer-reviewed scientiﬁc
+                                     Only a small proportion of deaths are estimated to                                  literature (panel). Because of the paucity of data, all data
+                                   result from abortion in eastern Asia (0·8%, 0·2–2·0),                                 for a country were aggregated during the 7-year period
+                                   where access to abortion is generally less restricted. Latin                          and model-based estimates were constructed for the
+                                   America and the Caribbean, and sub-Saharan Africa                                     large subset of countries without any information about
+                                   have a higher proportion of deaths in this category than                              their causes of death distributions. This approach diﬀers
+                                   the global average; 9·9% (8·1–13·0) and 9·6% (5·1–17·2),                              from the previous WHO systematic review8 in which
+                                   respectively. Another direct cause, embolism, accounted                               recorded country-speciﬁc cause of death distributions
+                                   for more deaths than its global average in southeastern                               were weighted by the number of maternal deaths in the
+                                   Asia (12·1%, 3·2–33·4) and eastern Asia (11·5%, 1·6–40·6).                            country to obtain regional estimates. The new approach
+                                                                                                                         was implemented to overcome the drawback of the
+                   Complications            Obstructed labour        Other                      Other direct             previous study that a recorded cause of death distribution
+                   of delivery                                                                  causes total
+                                                                                                                         based on a small sample size in a country with a large
+                   N         %              N         %              N          %               N          %             number of maternal deaths could unduly aﬀect the
+                             (95% UI)                 (95% UI)                  (95% UI)                   (95% UI)
+                                                                                                                         regional estimates of the cause of death distribution. In
+  Worldwide        68 000 2·8               69 000      2·8          98 000      4              235 000     9·6          the estimation method applied in this study, country-
+                          (1·6–4·9)                   (1·4–5·5)                 (2·2–7·5)                  (6·5–14·3)
+                                                                                                                         speciﬁc estimates of cause of death distribution were
+  Developed            760   5·2                94     0·6               2100   14·1                2900 20              informed by the available data in the country and the
+  regions                    (3·7–9·0)                (0·3–1·7)                 (11·8–20·9)              (16·6–27·5)
+                                                                                                                         regional average cause of death distribution, which can
+  Developing       67 000    2·8            69 000      2·9          96 000       3·9           232 000     9·6
+  regions                    (1·5–4·9)                (1·4–5·5)                 (2·1–7·4)                  (6·4–14·3)    be regarded as a typical pattern for the region (unweighted
+  Northern           1600    7·3                210    0·9             2000      8·8                3800   17·1          by the total maternal death envelopes of the countries in
+  Africa                     (2·9–15·9)               (0·2–3·3)                 (2·6–20·9)                 (7·7–30·8)    the region) through a Bayesian hierarchical model. The
+  Sub-Saharan      43 000    3·3            28 000      2·1          48 000       3·7           119 000     9            accuracy of the regional and global estimates and 95%
+  Africa                     (1·5–6·7)                (0·7–5·2)                 (1·4–8·6)                  (5·1–15·7)    uncertainty intervals were validated through two out-of-
+  Eastern Asia         250   0·4             6900     12·3                770     1·4               8000   14·1          sample validation exercises and suggested satisfactory
+                             (0·1–1·4)                (0·9–50·1)                (0·2–5·8)                  (2–51·3)
+                                                                                                                         model performance (appendix).
+  Southern Asia 14 000        1·8           21 000      2·7          30 000       3·8           65 000      8·3             The diﬀerent analytical approaches of the previous
+                             (0·4–5·2)                (0·5–8·5)                 (0·9–10·3)                 (3·3–17·7)
+                                                                                                                         WHO review published in 2006 and the present analysis
+  Southeastern       3000    2·1             9400      6·4             7800       5·3           20 000     13·8
+  Asia                       (0·5–6·6)                (1·4–20·6)                (1·3–17·3)                 (5·6–31·2)    limit our ability to make comparisons between the
+  Western Asia       2000    7·1                320     1·1            2200       7·5               4500   15·6          ﬁndings of both. Furthermore, the limitations of the
+                             (2·4–17·9)               (0·2–4·2)                 (2–23·2)                   (6·6–33·7)    dataset and the methods used in the previous study did
+  Caucasus and         400   7·3                47     0·9               460     8·6                 910 16·8            not allow for generation of a worldwide cause-of-death
+  central Asia               (5·2–10·9)               (0·4–1·9)                 (5·6–14·4)               (12·6–23·2)     estimate, and only estimates for large world regions were
+  Latin America      2300    3·3              3300     4·8             4700      6·7            10 000     14·8          calculated. However, some of the region-speciﬁc trends
+  and Caribbean              (2·6–4·9)                (3·2–8·3)                 (4·8–10·3)                 (11·7–19·4)
+                                                                                                                         reported in the previous analysis also seem to be found
+  Oceania               95   2·3                210    5·1                210    5·1                 510   12·4          in the present study. These include, for example, the
+                             (0·3–8·9)                (0·3–25·5)                (0·4–23·5)                 (2·3–38·7)
+                                                                                                                         highest share of haemorrhage deaths in Asian regions,
+ Percentages shown are the subgroup as a proportion of all deaths for that region in the input dataset.                  the particular importance of hypertensive disorders of
+                                                                                                                         pregnancy in Latin America and the Caribbean, and the
+ Table 3: Subgroup analysis of other direct causes of death by Millennium Development Goal region
+                                                                                                                         importance of indirect causes in sub-Saharan Africa.
+
+
+e328                                                                                                                                           www.thelancet.com/lancetgh Vol 2 June 2014
+                                                                                                                                                                  Articles
+
+
+
+
+  Ultimately, the results of this analysis are constrained     southern Asia where the second highest number of
+by the accuracy of the data included. Cause of death data      maternal deaths were recorded. This means that cause
+are especially diﬃcult to analyse because of inadvertent       of death distribution in a region is aﬀected by the
+errors such as misclassiﬁcation and misinterpretation of       countries that have data within that region. Although
+cause of death coding rules, or omissions or incorrect         the distribution is expected to be similar across
+entries because of the nature of some of the disorders         countries within a region, for some conditions where
+leading to maternal deaths such as abortion. We                availability of interventions signiﬁcantly vary because
+recognise the limitations due to the particular issue of       of structural factors that are also highly contextual,
+misclassiﬁcation within maternal death certiﬁcation.           such as the legal status of abortion, diﬀerences are
+  Although algorithms have been developed to adjust for        expected.
+misclassiﬁcation of deaths in so-called garbage codes,32         Second, where data are available, they are often
+such algorithms are not able to improve on misclassiﬁcation    incomplete. For example, we noted that indirect deaths
+within maternal cause categories or the under-reporting of     accounted for 27·5% (19·7–37·5) of deaths, although
+deaths of speciﬁc maternal causes. In view of the range of     the actual indirect causes were not well delineated in
+classiﬁcation and under-reporting issues, and the limited      more than a ﬁfth of the reported indirect maternal
+information available to accurately adjust data, we opted to   deaths. Although it might be diﬃcult to establish with
+report aggregated cause of death fractions as reported in      certainty whether a woman’s pregnancy aggravated a
+good vital registration or as predicted by the model based     pre-existing medical disorder, or if their interaction
+on unadjusted data. Therefore, resulting estimates should      resulted in her death, improved documentation on the
+be interpreted as the estimates for the reported cause of      sequence of events is paramount. For instance,
+death distribution.                                            diﬀerentiation between indirect maternal deaths due to
+  An alternative estimation method was used more               HIV and direct maternal deaths in HIV-positive women
+recently in the GBD Study 2010 to obtain estimates for         is important; this diﬀerence would have implications at
+the all-cause cause of death distribution, whereby a subset    both clinical and programmatic levels. Accelerated
+of misclassiﬁcation issues were accounted for.9,33 The         action is needed to improve data acquisition and quality,
+GBD broad categorisation of causes of maternal death           especially relating to correct attribution of cause of
+diﬀered from our approach, with important diﬀerences           death information.
+for some categories. For example, the GBD did not use a
+category of indirect causes. Likewise, we included                                HIV-related              Pre-existing medical      Other indirect           Indirect causes
+obstructed labour as a subcategory of other direct causes,                                                 conditions                causes                   total
+
+in line with the ICD-MM, whereas the GBD study                                    N          %             N          %              N          %             N          %
+regarded it as a main category.9 Inclusion of various                                        (95% UI)                 (95% UI)                  (95% UI)                 (95% UI)
+
+disorders within identiﬁed categories also diﬀered. For          Worldwide        134 000 5·5%             361 000 14·8              177 000 7·2%             672 000    27·5%
+example, long labour is included in the obstructed labour                                 (3·8–7·6)                (9·2–23·4)                (3·5–14·6)                  (19·7–37·5)
+
+category in our analysis, but not in the GBD study.              Developed             400 2·7%                3000 20·3                  250   1·7%              3600   24·7%
+                                                                 regions                   (1·0–5·1)                (16·1–29·1)                 (0·9–4·4)                (19·5–33·9)
+Nevertheless, broad agreement exists between our global
+                                                                 Developing       133 000 5·5%             358 000 14·8              177 000 7·3%             668 000 27·5%
+estimates and the GBD estimates (appendix).                      regions                  (3·8–7·7)                (9·1–23·5)                (3·5–14·7)               (19·7–37·6)
+  However, estimates on maternal causes of death should          Northern              760 3·4%                2800 12·4                 500    2·2%              4000   18·0%
+be viewed with caution. Although future research on              Africa                    (1·1–6·4)                (5·3–24·1)                  (0·6–7·2)                (9·5–30·2)
+improved modelling approaches to deal with mis-                  Sub-Saharan      84 000 6·4%              168 000 12·8              122 000 9·3%              375 000   28·6%
+classiﬁcation errors might lead to improved estimates,           Africa                  (4·6–8·8)                 (7·0–22·3)                (4·6–18·4)                  (19·9–40·3)
+the absence of reliable data is a more pressing issue that       Eastern              2200 3·9%             12 000 20·7                   130   0·2%            14 000   24·9%
+demands increased prioritisation.                                Asia                      (0·3–10·6)              (3·5–54·4)                   (0·0–1·1)                (6·4–58·8)
+                                                                 Southern Asia     37 000 4·8%             143 000 18·2              49 000     6·3%          229 000    29·3%
+                                                                                          (1·2–10·2)               (6·1–41·9)                   (0·5–25·3)               (12·2–55·1)
+Recommendations for policy and practice
+                                                                 Southeastern         5900 4·0%             17 000 11·8                  1400   1·0%            25 000   16·8%
+Our results show two main concerns for policy and                Asia                      (1·4–8·3)               (4·1–28·7)                   (0·2–3·5)                (7·8–34·2)
+practice related to data availability and quality in the         Western Asia         1200 4·2%                4900 16·9                 650    2·2%              6700   23·4%
+countries. First, where data are most needed, data are                                     (1·5–8·4)                (6·5–36·5)                  (0·5–8·1)                (11·3–43·1)
+often not available, which is unfortunately the case in          Caucasus and          130 2·3%                 920 16·9                  140   2·5%              1200   21·8%
+some countries with high mortality where estimates               Central Asia              (1·0–4·1)                (11·9–24·7)                 (1·4–5·1)                (16·2–29·9)
+were obtained on the basis of modelling. In this                 Latin America        1300 1·8%                9800 14·0                 1800   2·6%            13 000   18·5%
+analysis, India and Nigeria together accounted for a             and Caribbean             (0·9–3·0)                (11·7–17·6)                 (1·9–4·5)                (15·6–22·6)
+
+third of global maternal deaths, but only one dataset            Oceania               170 4·2%                 500 12·3%                 36    0·9%               710   17·4%
+                                                                                           (0·5–11·1)               (1·9–38·2)                  (0·1–4·4)                (4·7–44·3)
+met criteria for inclusion (India). Of the ten countries
+with the highest maternal mortality ratio in 2010, data         Percentages shown are the subgroup as a proportion of all deaths for that region in the input dataset.
+were available only for one, Cameroon. Moreover, only
+                                                                Table 4: Subgroup analysis of indirect causes of death by Millennium Development Goal region
+5% of all deaths included in the analysis were from
+
+
+www.thelancet.com/lancetgh Vol 2 June 2014                                                                                                                                       e329
+       Articles
+
+
+
+
+                                                                                                    We included several sources of cause of death data, the
+                           Comparison of causes across regions                                    quality of which depends on who completed the death
+                                                                                       Dev        certiﬁcate or verbal autopsy, who interpreted the
+                                                                                       N Africa
+                                                                                       SSA
+                                                                                                  information from the death certiﬁcate or verbal autopsy,
+                                                                                       E Asia     and whether medical records were available for review to
+                    ABO                                                                S Asia     conﬁrm or revise the ascertained cause of death.
+                                                                                       SE Asia
+                                                                                       W Asia     Conﬁdential enquires and special maternal death reviews
+                                                                                       CC Asia    can provide such information, but the feasibility of doing
+                                                                                       LAC
+                                                                                       Oceania    such detailed reviews is very restricted.
+                                                                                                    To support data acquisition and quality needs, revisions
+                                                                                                  are being made to the standard verbal autopsy instrument
+                    EMB                                                                           to increase the feasibility of its implementation where
+                                                                                                  cause of death attribution is possible only by those
+                                                                                                  means. Furthermore, the ICD-MM will standardise
+                                                                                                  documentation and analysis related to maternal causes
+                                                                                                  of death and their attribution to direct and indirect
+                                                                                                  causes.14 Discrepancies exist in how some deaths are
+                                                                                                  categorised. For example, suicide in some contexts is
+                   HEM                                                                            regarded as coincidental whereas in other settings it
+                                                                                                  might be reported within direct or indirect maternal
+                                                                                                  deaths. Maternal suicides are known to happen in the
+                                                                                                  context of undesired pregnancy, inability to access
+                                                                                                  abortion, and postpartum depression or psychosis. ICD-
+                                                                                                  MM suggests that maternal suicides will be included
+                    HYP                                                                           within the direct category of maternal death. With the
+                                                                                                  process for the 11th revision of the ICD well underway,34
+                                                                                                  one can anticipate the possibility for improved granularity
+                                                                                                  of data. But one must also recognise the responsibility of
+                                                                                                  the certifying professional to provide accurate and useful
+                                                                                                  information for improved epidemiological monitoring
+                                                                                                  and assessment to inform policies with the best available
+                    SEP                                                                           evidence. Calls for inclusion of training on cause of death
+                                                                                                  certiﬁcation and the use of ICD use within medical
+                                                                                                  curricula are well founded and should be supported.
+                                                                                                  Still, these calls for better data need to acknowledge the
+                                                                                                  realities in establishing, with accuracy, what the cause of
+                                                                                                  death was at time of certiﬁcation. This need for accuracy
+                     DIR                                                                          is especially important in relation to identiﬁcation of
+                                                                                                  indirect maternal deaths that aim to establish the
+                                                                                                  aggravating eﬀect between the physiological eﬀects of
+                                                                                                  pregnancy and another disease.
+                                                                                                    With regard to clinical implications, we ﬁnd that, despite
+                                                                                                  established interventions to prevent and treat postpartum
+                                                                                                  haemorrhage (eg, active management of the third stage of
+                    IND
+                                                                                                  labour35), haemorrhage remains the leading individual
+                                                                                                  cause of death. With available data, it is not possible to
+                                                                                                  establish whether the persistence of haemorrhage as the
+                                                                                                  leading cause of death despite eﬀective interventions is
+                           0       5      10       15      20     25      30      35       40
+                                                           %
+                                                                                                  the result of a failure to implement such interventions,
+                                                                                                  whether there is a shift towards antepartum haemorrhage
+                  Figure 3: Estimates for main causes of death by region
+                                                                                                  or a shift in delivery practice such as increasing rates of
+                  Point estimates are shown by bars (and squares) and 95% uncertainty intervals   caesarean sections, or whether misclassiﬁcations with
+                  are shown by the horizontal lines. ABO=abortion. EMB=embolism.                  regard to abortion and obstructed labour are erroneously
+                  HEM=haemorrhage. HYP=hypertension. SEP=sepsis. DIR=direct causes.               increasing the haemorrhage category.
+                  IND=indirect causes. Dev=developed regions. N Africa=northern Africa.
+                  SSA=sub-Saharan Africa. E Asia=eastern Asia. S Asia=southern Asia.
+                                                                                                    Further analysis to elucidate the separate contribution of
+                  SE Asia=southeastern Asia. W Asia=western Asia. CC Asia=Caucasus and central    antepartum and postpartum causes will have important
+                  Asia. LAC=Latin America and the Caribbean.                                      implications for the planning and implementation of policy
+
+
+e330                                                                                                                    www.thelancet.com/lancetgh Vol 2 June 2014
+                                                                                                                                                      Articles
+
+
+
+
+  Panel: Misclassiﬁcation and underreporting issues by cause of death
+  Abortion                                                                             The ICD-10 aims to capture the initiating step most relevant to public health in
+  We estimated that 7·9% (95% UI 4·7–13·2) of all maternal deaths were due to          the sequence leading to death, because preventing this disorder would prevent
+  abortion. This ﬁnding is lower than the previous assessments, which estimated        not just the death, but all of the illness, complications, and disability that
+  mortality due to unsafe abortion at 13%.19,20 Classiﬁcation of maternal deaths       preceded it. In these cases of obstructed labour, death might be prevented by
+  due to abortion, and more speciﬁcally unsafe abortion, is associated with a risk     access to operative delivery. However, when the only available information
+  of misclassiﬁcation, which might lead to underreporting. Even where induced          from a lay reporter suggests that the woman seemed to be in labour, or in
+  abortion is legal, religious and cultural perceptions in many countries mean that    pain, for a long time before death, little is actually known about the sequence
+  women do not disclose abortion attempts and relatives or health-care                 of events that leads to death, or about the progress of labour. These deaths
+  professionals do not report deaths as such. Under-registration of deaths might       might be misattributed to obstructed labour, leading to overestimation of the
+  be the result of stigmatisation of abortion aﬀecting what information is             proportion that could be prevented through operative delivery and
+  reported by relatives and informants or intentional misclassiﬁcation by              underestimation of the need for other services. In most settings, the
+  providers when abortion is restricted.21                                             implementation of ICD-10 coding does not allow dual coding for cause of
+  In these circumstances, the overall number of maternal mortality might not be        death—eg, obstructed labour and sepsis, or obstructed labour with uterine
+  aﬀected, whereas abortion-related deaths might be particularly underestimated        rupture and haemorrhage. Proposals for the ICD-11 revision link the disorders,
+  because of this under-reporting. Although these abortion-related deaths might be     thereby satisfying the need for clinicians to document obstructed labour while
+  classiﬁed mainly into sepsis and haemorrhage, this might over-simplify the           ascertaining the cause of death.
+  complexity of death reporting. An analysis22 comparing International                 Indirect causes of death (excluding HIV/AIDS)
+  Classiﬁcation of Diseases 10 (ICD-10) codes for underlying cause of death with the   The phenomenon of misattribution of indirect maternal causes of death,
+  remainder of information about the death certiﬁcate and verbal autopsy in rural      resulting in underestimation of 20−90% of maternal deaths, has been
+  Mexico found that deaths due to second trimester abortion were misclassiﬁed          described in a number of settings.25–30 In Austria, misclassiﬁcation was
+  into both maternal and non-maternal deaths. Examples of misclassiﬁcation             signiﬁcantly higher for indirect deaths (81%, 95% CI 64−91) than direct
+  included assigning underlying cause of death from amniotic ﬂuid embolism to          deaths (28%, 21−36),31 whereas in the UK, indirect deaths accounted for up to
+  cerebral anoxia, rather than abortion, either induced or spontaneous. Validation     74% of under-reported maternal deaths during 2003–05.30
+  studies like this provide needed insight into the quality and accuracy of maternal
+  mortality data. However, short of reviewing every death certiﬁcate and medical       HIV/AIDS
+  record after the death of a woman aged 15–49 years, the study further highlights     Under-reporting and misclassiﬁcation of indirect maternal deaths due to HIV/
+  the diﬃculty associated with considering adjustments to account for this type of     AIDS are especially problematic. Although verbal autopsy might be able to
+  misclassiﬁcation, or indeed any misclassiﬁcation. Validation studies can identify    measure AIDS mortality,43 hospital data-based validation studies might not be
+  patterns of systematic or unbalanced misclassiﬁcation, but the validity of           useful in adjusting for the eﬀect of misclassiﬁcation error in the estimates of
+  application of adjustment parameters derived by verbal autopsy data from one         cause-speciﬁc mortality fractions at the population level.23
+  location to another, and application of factors from hospital-based studies to       When deaths happen in a facility, death certiﬁcate reporting might show
+  population-based data, can be problematic.23                                         only HIV as a cause of death and not an obstetric complication such as sepsis.
+                                                                                       This situation highlights the need for speciﬁc review of deaths of women
+  Obstructed labour
+                                                                                       infected with HIV temporal to pregnancy. The woman might die from HIV or
+  Deaths that happen after obstructed labour and its consequences are hard to
+                                                                                       with HIV while pregnant. Since 2010, this distinction is now possible from
+  measure because they can be coded as uterine rupture, haemorrhage, or sepsis.
+                                                                                       the standpoint of statistical tabulation as per ICD-10 coding. Our analyses
+  This is especially problematic in settings where verbal autopsies are used to
+                                                                                       precede the changes in ICD-10 coding and so a decision was made to
+  establish cause of death. Verbal autopsy methods do not have consistent case
+                                                                                       consider cases where HIV was listed as a cause of maternal death, whether by
+  deﬁnitions, which creates confusion regarding hierarchical assignment of
+                                                                                       description or use of a B code, as an indirect maternal death. As these data
+  causes and subsequently aﬀects the validity of the study data.24 A speciﬁc
+                                                                                       are scarce, the proportion of indirect maternal deaths due to HIV is probably
+  mention is warranted to clarify the classiﬁcation of obstructed labour in this
+                                                                                       underestimated in this study. It is anticipated that as methods for global
+  study, which is subsumed into direct causes of death, following guidance from
+                                                                                       maternal death estimation evolve, evidence of the parameters needed to
+  ICD-MM.14 Although from a clinical perspective, obstructed labour is commonly
+                                                                                       estimate indirect maternal HIV deaths and further clariﬁcation on the use of
+  understood as a phenomenon by which a woman might die in labour, from an
+                                                                                       ICD-10 codes will standardise and improve our understanding of maternal
+  epidemiological and classiﬁcation standpoint, it is inappropriate to identify
+                                                                                       and HIV death tallies.14
+  obstructed labour as a cause of death.
+
+
+and programmes, because interventions to address them                    about 24·0% of all haemorrhage deaths happened during
+are very diﬀerent. Although the international community                  pregnancy, and the remainder in the intrapartum or
+has rightly focused on postpartum haemorrhage, and                       postpartum period. Thus we provide for the ﬁrst time an
+speciﬁcally atonic postpartum haemorrhage, it is now the                 evidence-based estimation of the proportion of maternal
+appropriate time to unpack the obstetric haemorrhage                     deaths due to antepartum haemorrhage.
+category. The improved method used in this analysis                        Also alarming is the proportion of deaths attributed to
+allowed delineation of haemorrhage deaths, reporting that                hypertensive disorders, which are the second highest
+
+
+www.thelancet.com/lancetgh Vol 2 June 2014                                                                                                                          e331
+       Articles
+
+
+
+
+                  worldwide among all direct causes and the most                                   Declaration of interests
+                  prominent cause in the Latin America and Caribbean                               Five WHO staﬀ members (LS, DC, ÖT, AMG, and MT) are part of the
+                                                                                                   team that did the study. The ﬁndings in this paper represent the
+                  region. This ﬁnding is despite the well established                              conclusions of the authors. We declare that we have no further
+                  evidence that magnesium sulphate more than halves the                            competing interests.
+                  risk of death from pre-eclampsia.36–39 Although magnesium                        Acknowledgments
+                  sulphate is deemed an essential drug by WHO,40 the                               We thank Andrew Howman and Rita Champaneria for their assistance
+                  problem is the extent to which it is available and                               with the literature searching and data management; the Child Health
+                  appropriately used in most countries. A systematic review                        Epidemiology Reference Group (CHERG) for their technical review;
+                                                                                                   Cristina Cuesta, Gilda Piaggio, Zoe Matthews, and Colin Mathers for their
+                  on the prevalence of pre-eclampsia and eclampsia                                 advice on the statistical methods; and Alexandra Furmston, Lixia Dou,
+                  described the barriers to the use of magnesium sulphate                          Naomi Lee, Celia Liu, João Paulo Dias De Souza, Roderik F Viergever,
+                  as drug licensing and availability, inadequate and poorly                        Karmela Krleža-Jerić Irena Zakarija-Grkovic, and the Croatian Branch of
+                  implemented clinical guidelines, and insuﬃcient political                        the Italian Cochrane Centre for their assistance with translating reports
+                                                                                                   for this study.
+                  support for policy change.41 More recently, a WHO survey 42
+                  of delivery care in more than 300 health facilities in                           References
+                                                                                                   1    WHO, UNICEF, UNFPA, The World Bank. Trends in maternal
+                  29 countries highlighted that, even if coverage of                                    mortality: 1990 to 2010. WHO, UNICEF, UNFPA, and The World
+                  magnesium sulphate is high in cases where coverage is                                 Bank Estimates, 2012.
+                  needed, the overall mortality due to eclampsia was not                           2    United Nations. United Nations Millennium Development Goals.
+                                                                                                        2013. http://www.un.org/millenniumgoals/maternal.shtml
+                  reduced, highlighting the fact that more attention to other                           (accessed Feb 28, 2014).
+                  elements of quality of care is also needed.                                      3    United Nations’ Secretary General. Global Strategy for Women’s
+                    The large proportion of deaths attributed to indirect                               and Children’s Health. New York: United Nations, 2010.
+                                                                                                   4    WHO, UNICEF, UNFPA, The World Bank. Trends in maternal
+                  causes cannot be ignored. As direct maternal deaths                                   mortality: 1990 to 2008. WHO, UNICEF, UNFPA, and The World
+                  decrease because of targeted interventions, eﬀorts to                                 Bank Estimates, 2010.
+                  reduce maternal mortality will have to be refocused on                           5    Hogan MC, Foreman KJ, Naghavi M, et al. Maternal mortality for
+                                                                                                        181 countries, 1980–2008: a systematic analysis of progress towards
+                  reduction of indirect causes. Although emphasis has been                              Millennium Development Goal 5. Lancet 2010; 375: 1609–23.
+                  placed on linking maternal and HIV care, addressing the                          6    Wilmoth J, Mathers C, Say L, Mills S. Maternal deaths drop by
+                  needs of women with pre-existing comorbid disorders                                   one-third from 1990 to 2008: a United Nations analysis.
+                  such as cardiac and endocrine disease in pregnancy will                               Bull World Health Organ 2010; 88: 718.
+                                                                                                   7    WHO. International Classiﬁcation of Diseases and Related Health
+                  need additional links between obstetric and other medical                             Problems. Geneva: World Health Organization, 1992.
+                  specialties. This situation is further complicated as the                        8    Khan KS, Wojdyla D, Say L, Gulmezoglu AM, Van Look PF.
+                  burden of non-communicable diseases is high in                                        WHO analysis of causes of maternal death: a systematic review.
+                                                                                                        Lancet 2006; 367: 1066–74.
+                  developing countries where health systems are poorly
+                                                                                                   9    Lozano R, Naghavi M, Foreman K, et al. Global and regional
+                  equipped to coordinate specialised care. The four main                                mortality from 235 causes of death for 20 age groups in 1990 and
+                  non-communicable diseases are cardiovascular diseases,                                2010: a systematic analysis for the Global Burden of Disease Study
+                                                                                                        2010. Lancet 2012; 380: 2095–128.
+                  cancers, diabetes, and chronic respiratory diseases.43
+                                                                                                   10 United Nations. Millenium Development Indicators: world and
+                  Among these diseases, diabetes, cardiovascular,                                       regional groupings. http://mdgs.un.org/unsd/mdg/Host.
+                  respiratory disorders, and cancers are of particular concern                          aspx?Content=Data/RegionalGroupings.htm (accessed Feb 28, 2014).
+                  among reproductive aged women for their potential                                11 WHO. WHO mortality database: tables. 2010. http://www.who.int/
+                                                                                                        healthinfo/morttables.
+                  contribution as indirect causes for both morbidity and                           12 Gulmezoglu AM, Say L, Betran AP, Villar J, Piaggio G.
+                  mortality. Further focus on understanding the true                                    WHO systematic review of maternal mortality and morbidity:
+                  burden of these disorders in pregnancy, and on the                                    methodological issues and challenges. BMC Med Res Method 2004; 4: 16.
+                  changing demographics of disease patterns, is warranted.                         13 WHO. ICD-10 translator. http://www.icd10data.com/Convert
+                                                                                                        (accessed April 30, 2014).
+                    The gaps in coverage of eﬀective interventions, for both                       14 WHO. The WHO Application of ICD-10 to deaths during pregnancy,
+                  direct and indirect causes of deaths, according to their                              childbirth and the puerperium: ICD-MM, 2012.
+                  distribution in various settings have large implications in                      15 WHO, UNICEF, UNFPA, The World Bank. Trends in maternal
+                                                                                                        mortality: 1990 to 2010. World Health Organization, UNICEF,
+                  view of the urgent need to accelerate the rate of decrease                            UNFPA, and The World Bank, 2012.
+                  in maternal mortality to reach the MDG5 target and                               16 Wilmoth JR, Mizoguchi N, Oestergaard MZ, et al. A new method
+                  further to end all preventable maternal deaths.44 Therefore,                          for deriving global estimates of maternal mortality.
+                                                                                                        Stat Politics Policy 2012; 3: 1038.
+                  accurate and routine information about causes of maternal
+                                                                                                   17 R Development Core Team. R: A Language and Environment for
+                  deaths is crucial in both implementation of interventions                             Statistical Computing. Vienna, Austria: R Foundation for Statistical
+                  and tracking and interpretation of the gaps in coverage.                              Computing, 2011.
+                                                                                                   18 Plummer M. JAGS: A Program for Analysis of Bayesian Graphical
+                  Contributors
+                                                                                                        Models Using Gibbs Sampling. Proceedings of the 3rd International
+                  LS and AMG conceived the review. All authors developed the methods.                   Workshop on Distributed Statistical Computing (DSC 2003); 2003;
+                  A-BM did the literature search and prepared the vital registration data.              Vienna, Austria; 2003.
+                  AB-M, DC, and JPD considered studies for inclusion and extracted the             19 Abouzahr C, Royston E. Maternal mortality: a global factbook.
+                  data. LA developed the statistical model and did the statistical analysis. All        Geneva: World Health Organization, 1991.
+                  authors provided input to the interpretation of the results. LS, OT, DC, and     20 Ahman E, Shah IH. New estimates and trends regarding unsafe
+                  LA prepared the manuscript and supplementary material. All authors                    abortion mortality. Int J Gynaecol Obstet 2011; 115: 121–26.
+                  provided input to the manuscript and approved the ﬁnal version.
+
+
+
+e332                                                                                                                          www.thelancet.com/lancetgh Vol 2 June 2014
+                                                                                                                                                            Articles
+
+
+
+
+21   Gerdts C, Vohra D, Ahern J. Measuring unsafe abortion-related            33   Vos T, Flaxman AD, Naghavi M, et al. Years lived with disability
+     mortality: a systematic review of the existing methods. PloS one              (YLDs) for 1160 sequelae of 289 diseases and injuries 1990–2010:
+     2013; 8: e53346.                                                              a systematic analysis for the Global Burden of Disease Study 2010.
+22   Walker D, Campero L, Espinoza H, et al. Deaths from                           Lancet 2012; 380: 2163–96.
+     complications of unsafe abortion: misclassiﬁed second trimester          34   WHO. The International Classiﬁcation of Diseases 11th Revision is
+     deaths. Reprod Health Matters 2004; 12: 27–38.                                due by 2017. http://www.who.int/classiﬁcations/icd/revision/en/
+23   Chandramohan D, Setel P, Quigley M. Eﬀect of misclassiﬁcation of              (accessed Feb 28, 2014).
+     causes of death in verbal autopsy: can it be adjusted? Int J Epidemiol   35   WHO. WHO recommendations for the prevention and treatment of
+     2001; 30: 509–14.                                                             postpartum haemorrhage. Geneva: World Health Organization, 2012.
+24   Leitao J, Chandramohan D, Byass P, et al. Revising the WHO verbal        36   Duley L, Gulmezoglu AM, Chou D. Magnesium sulphate versus lytic
+     autopsy instrument to facilitate routine cause-of-death monitoring.           cocktail for eclampsia. Cochrane Database Syst Rev 2010; 9: CD002960.
+     Glob Health Action 2013; 6: 21518.                                       37   Duley L, Gulmezoglu AM, Henderson-Smart DJ, Chou D.
+25   Bouvier-Colle MH, Varnoux N, Costes P, Hatton F. Reasons for the              Magnesium sulphate and other anticonvulsants for women with
+     underreporting of maternal mortality in France, as indicated by a             pre-eclampsia. Cochrane Database Syst Rev 2010; 11: CD000025.
+     survey of all deaths among women of childbearing age.                    38   Duley L, Henderson-Smart DJ, Chou D. Magnesium sulphate
+     Int J Epidemiol 1991; 20: 717–21.                                             versus phenytoin for eclampsia. Cochrane Database Syst Rev 2010;
+26   Deneux-Tharaux C, Berg C, Bouvier-Colle MH, et al.                            10: CD000128.
+     Underreporting of pregnancy-related mortality in the United States       39   Duley L, Henderson-Smart DJ, Walker GJ, Chou D. Magnesium
+     and Europe. Obstet Gynecol 2005; 106: 684–92.                                 sulphate versus diazepam for eclampsia. Cochrane Database Syst Rev
+27   Kao S, Chen LM, Shi L, Weinrich MC. Underreporting and                        2010; 12: CD000127.
+     misclassiﬁcation of maternal mortality in Taiwan.                        40   WHO. WHO Model List of Essential Medicines, 2013. http://www.
+     Acta Obstet Gynecol Scand 1997; 76: 629–36.                                   who.int/medicines/publications/essentialmedicines/en/ (accessed
+28   Karimian-Teherani D, Haidinger G, Waldhoer T, Beck A, Vutuc C.                April 29, 2014).
+     Under-reporting of direct and indirect obstetrical deaths in Austria,    41   Aaserud M, Lewin S, Innvaer S, et al. Translating research into policy
+     1980-98. Acta Obstet Gynecol Scand 2002; 81: 323–27.                          and practice in developing countries: a case study of magnesium
+29   Schuitemaker N, Van Roosmalen J, Dekker G, Van Dongen P,                      sulphate for pre-eclampsia. BMC Health Serv Res 2005; 1: 68.
+     Van Geijn H, Gravenhorst JB. Underreporting of maternal                  42   Souza JP, Gulmezoglu AM, Vogel J, et al. Moving beyond essential
+     mortality in The Netherlands. Obstet Gynecol 1997; 90: 78–82.                 interventions for reduction of maternal mortality (the WHO
+30   Centre for Maternal and Child Enquiries. Conﬁdential enquiry into             Multicountry Survey on Maternal and Newborn Health):
+     maternal and child health. Saving mothers’ lives: reviewing                   a cross-sectional study. Lancet 2013; 381: 1747–55.
+     maternal deaths to make motherhood safer 2003–2005. The                  43   WHO. Global status report on noncommunicable diseases 2010,
+     Seventh Report of the Conﬁdential Enquiries into Maternal Deaths              2011. http://www.who.int/nmh/publications/ncd_report2010/en/
+     in the United Kingdom. Dec, 2007. http://www.publichealth.hscni.              (accessed April 30, 2014).
+     net/sites/default/ﬁles/Saving%20Mothers’%20Lives%202003-                 44   Bustreo F, Say L, Koblinsky M, Pullum TW, Temmerman M,
+     05%20.pdf (accessed April 15, 2014).                                          Pablos-Mendez A. Ending preventable maternal deaths: the time is
+31   Lopman B, Cook A, Smith J, et al. Verbal autopsy can consistently             now. Lancet Glob Health 2013; 1: 176–77.
+     measure AIDS mortality: a validation study in Tanzania and
+     Zimbabwe. J Epidemiol Community Health 2010; 64: 330–34.
+32   Naghavi M, Makela S, Foreman K, O’Brien J, Pourmalek F,
+     Lozano R. Algorithms for enhancing public health utility of
+     national causes-of-death data. Popul Health Met 2010; 8: 9.
+
+
+
+
+www.thelancet.com/lancetgh Vol 2 June 2014                                                                                                                             e333
+

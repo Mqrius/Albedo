@@ -1,0 +1,10 @@
+# Footer: 004-drew-refugee-1856-p1
+
+**Read and skimmed.** I read the whole chunk (2515 lines): title and publisher's pages, the advertisement, the author's preface, the introduction, and the narratives from St. Catharines through Mrs. Nancy Howard, which the chunk cuts off mid-story.
+**Could not tell well.** Several names are blank or redacted ("Mr. ——", "Mrs. ——"), so some speakers have no name. OCR damage: "don 't", "I '11", "d — d", stray marks such as "?11" and "%", and hyphenated line breaks ("vic- tory"). I avoided quotes that crossed these. The "Mrs." heading recurs, so refs to that narrative are ambiguous; the quote, not the ref, identifies it.
+
+**Editor and translator.** Drew's voice shapes the frame in three places. (1) The introduction quotes pro-slavery writers at length and turns their sentences against them, so some quoted "happiness" sits inside an argument, and I recorded it as the frame's words. (2) Bracketed notes by Drew describe the speakers (the withheld name, the "turban" and the scar, the dropsy) and recast them as cases. (3) The advertisement says the statements "speak for themselves", which the selection and editing contradict. Dialect is light, as Drew's preface implies.
+
+**Schema.** The `agency` rule (first non-householder group) is unclear when the narrator is the only person concerned. The single-line `ref` rule forced me to use headings. I had to write `" a rebellious"` with the space the OCR shows, which the checker needs. I used `_voice` on the narrators who speak in the first person.
+
+**Surprising.** The chunk has no child or teenager speaking in their own words at the time. The only child's voice is Jane, reported by her father in one line: "Daddy, I 'm looking for you." The most surprising passages come from adults. Dan Josiah Lockhart, enslaved and then made overseer, admits he was harder on the other servants than his master wanted. Nancy Howard, who bears a scar from a carving knife, asks that slaveholders be prayed for. Neither fits the victim summary this book is usually given.

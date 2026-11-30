@@ -1,0 +1,1005 @@
+SOURCE: ?Haberl et al. 2020 review (835 studies) of absolute decoupling (Haberl 2020)
+FETCHED-FROM: https://iopscience.iop.org/article/10.1088/1748-9326/ab8429/pdf
+MATCHED-AS: A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part I: bibliometric and conceptual mapping (2020) https://doi.org/10.1088/1748-9326/ab8429
+
+TOPICAL REVIEW • OPEN ACCESS
+
+
+A systematic review of the evidence on decoupling of GDP, resource
+use and GHG emissions, part I: bibliometric and conceptual mapping
+To cite this article: Dominik Wiedenhofer et al 2020 Environ. Res. Lett. 15 063002
+
+
+
+
+View the article online for updates and enhancements.
+
+
+
+
+                              This content was downloaded from IP address 160.79.106.21 on 25/11/2026 at 13:50
+                           Environ. Res. Lett. 15 (2020) 063002                                                       https://doi.org/10.1088/1748-9326/ab8429
+
+
+
+                           Environmental Research Letters
+
+                           TOPICAL REVIEW
+
+                           A systematic review of the evidence on decoupling of GDP,
+OPEN ACCESS
+                           resource use and GHG emissions, part I: bibliometric and
+RECEIVED
+7 February 2019            conceptual mapping
+REVISED
+16 March 2020              Dominik Wiedenhofer1, Doris Virág1, Gerald Kalt1, Barbara Plank1, Jan Streeck1,
+ACCEPTED FOR PUBLICATION   Melanie Pichler1, Andreas Mayer1, Fridolin Krausmann1, Paul Brockway2, Anke Schaffartzik1,7,
+16 March 2020
+                           Tomer Fishman3, Daniel Hausknost6, Bartholomäus Leon-Gruchalski4, Tânia Sousa8,
+PUBLISHED
+11 June 2020               Felix Creutzig5,9 and Helmut Haberl1
+                           1
+                              Institute of Social Ecology, University of Natural Resources and Life Sciences, Vienna, Austria
+                           2
+Original content from         School of Earth and Environment, University of Leeds, Leeds, United Kingdom
+                            3
+this work may be used         School of Sustainability, Interdisciplinary Center Herzliya, Herzliya, Israel
+under the terms of the      4
+                              Institute of Safety and Risk Sciences, University of Natural Resources and Life Sciences, Vienna, Austria
+Creative Commons            5
+Attribution 3.0 licence.
+                              Mercator Institute for the Global Commons (MCC), Berlin, Germany
+                            6
+                              Institute of Social Change and Sustainability, Vienna University of Economics and Business, Vienna, Austria
+Any further distribution    7
+of this work must             Institut de Ciència i Tecnologia Ambientals, Universitat Autònoma de Barcelona (ICTA-UAB), Barcelona, Spain
+                            8
+maintain attribution to       Instituto Superior Técnico, Universidade de Lisboa, Lisbon, Portugal
+the author(s) and the title 9 Technical University Berlin, Berlin, Germany
+of the work, journal
+citation and DOI.          E-mail: dominik.wiedenhofer@boku.ac.at
+
+                           Keywords: decoupling, green growth, degrowth, Environmental Kuznets Curve, dematerialization, decarbonization, socio-economic
+                           metabolism
+                           Supplementary material for this article is available online
+
+
+
+                           Abstract
+                           As long as economic growth is a major political goal, decoupling growth from resource use and
+                           emissions is a prerequisite for a sustainable net-zero emissions future. However, empirical evidence
+                           for absolute decoupling, i.e. decreasing resource use and emissions at the required scale despite
+                           continued economic growth, is scarce and scattered across different research streams. In this
+                           two-part systematic review, we assess how and to what extent decoupling has been observed and
+                           what can be learnt for addressing the sustainability and climate crisis. Based on a transparent
+                           approach, we systematically identify and screen more than 11 500 scientific papers, eventually
+                           analyzing full texts of 835 empirical studies on the relationship between economic growth (GDP),
+                           resource use (materials and energy) and greenhouse gas emissions. Part I of the review examines
+                           how decoupling has been investigated across three research streams: energy, materials and energy,
+                           and emissions. Part II synthesizes the empirical evidence and policy implications (Haberl et al 2020
+                           Environ. Res. Lett. 15 065003). In part I, we examine the topical, temporal and geographical scopes,
+                           methods of analysis, institutional networks and prevalent conceptual angles. We find that in this
+                           rapidly growing literature, the vast majority of studies—decomposition, ‘causality’ and
+                           Environmental Kuznets Curve analysis—approach the topic from a statistical-econometric point of
+                           view, while hardly acknowledging thermodynamic principles on the role of energy and materials
+                           for socio-economic activities. A potentially fundamental incompatibility between economic growth
+                           and systemic societal changes to address the climate crisis is rarely considered. We conclude that
+                           the existing wealth of empirical evidence merits braver conceptual advances than we have seen thus
+                           far. Future work should focus on comprehensive multi-indicator long-term analyses, conceptually
+                           grounded on the fundamental biophysical basis of socio-economic activities, incorporating the role
+                           of global supply chains as well as the wider societal role and preconditions of economic growth.
+
+
+
+
+                           © 2020 The Author(s). Published by IOP Publishing Ltd
+Environ. Res. Lett. 15 (2020) 063002                                                             D Wiedenhofer et al
+
+
+
+1. Introduction                                           emissions, as embedded in a broader socioeconomic
+                                                          and political perspective (Pauliuk and Hertwich 2015,
+Global resource use and greenhouse gas emissions          Haberl et al 2019). To understand the potentials for
+are steadily increasing, driving the transgression of     absolute decoupling at scale, a systemic analysis across
+Planetary Boundaries and accelerating the anthropo-       indicators becomes necessary. We therefore focus on
+genic climate crisis (Steffen et al 2015, IPCC 2018,      resource decoupling for energy and materials, with
+Krausmann et al 2018, OECD/IEA 2018, UNEP-IRP             the aim of understanding potentials for emissions
+2019). These developments occur in lockstep with          reductions (a form of impact decoupling). This is
+global economic growth and the rise of mass pro-          supported by the IPCC demonstrating that energy
+duction and consumption (Krausmann et al 2018,            efficiency and demand-side measures entail less risks
+OECD/IEA 2018, UNEP-IRP 2019). Making eco-                and offer a range of co-benefits to societies com-
+nomic growth more ‘inclusive and sustainable’ is          pared to technological fixes (Edenhofer et al 2014,
+its own Sustainable Development Goal (SDG Nr.             Anderson and Peters 2016). We thereby contribute
+8). However, perspectives on feasibility and required     to a much needed renewed focus on demand-side
+political strategies differ widely, depending on one’s    solutions to climate change mitigation (Creutzig et al
+underlying conceptual angle on the relationship           2016, 2018).
+between economic growth and the environment.
+These range from the idea of an Environmental             1.1. Existing reviews on resource use, emissions
+Kuznets Curve (Carson 2010) to greening growth            and economic growth
+through efficiency and decoupling (OECD 2011,             A number of reviews touched on aspects of the
+UNEP 2011, World Bank 2012). Alternatively, calls         decoupling issue. Some focus on specific methodo-
+for degrowth and post-growth approaches are voiced        logical approaches or conceptual angles, e.g. theoriz-
+(van den Bergh and Kallis 2012). As long as economic      ing the energy-growth relation (Stern 2011), econo-
+growth persists as a dominant political goal, decoup-     metric ‘causality’ testing between energy and growth
+ling economic growth from resource use and emis-          (Ozturk 2010, Kalimeris et al 2014, Tiba and Omri
+sions is a prerequisite for a sustainable net-zero car-   2017), emissions and growth (Mardani et al 2019),
+bon emissions future.                                     the problematic and inconclusive evidence on the
+     On political and research agendas, improv-           Environmental Kuznets Curve (Dinda 2004, Stern
+ing resource and energy efficiency appear as main         2004, Carson 2010, Tiba and Omri 2017, Sarkodie
+strategy for decoupling economic growth from envir-       and Strezov 2019), or the role of efficiency versus
+onmental pressures and impacts (UNEP 2016, OECD           consumption growth for increasing energy use and
+2019, UNEP-IRP 2019). In the conceptualization            emissions (Lenzen 2016). These reviews all support
+of decoupling, resource decoupling and (environ-          a fundamental relationship between resource use and
+mental) impact decoupling are distinguished (UNEP         emissions with economic growth, however they usu-
+2011). Resource decoupling refers to the relationship     ally find either no convincing evidence for abso-
+between GDP and biophysical resource use (mater-          lute decoupling at the required scale, or remain
+ials, energy, etc), whereas impact decoupling refers      inconclusive.
+to the reduction of environmental impacts per unit            Two recent efforts are much closer to the heart
+of GDP (e.g. emissions from energy use and land-          of the decoupling question, but both do not attempt
+use changes). This difference brings quite different      to systematically review the literature but are focused
+mitigation strategies into view, for example reducing     on either global studies or recent works only. Hickel
+fossil fuel use versus carbon capture and sequestra-      and Kallis (2019) summarize recent global findings
+tion (CCS) or solar geo-engineering (IPCC 2018).          on energy, materials and energy as well as emis-
+Also, what is neatly summarized into resource use         sions decoupling, finding no signs for an absolute
+versus impacts is much more complex, as different         decoupling at nearly the scale required at the global
+resources have a multitude of environmental impacts,      level. Their assessment of the feasibility of reconciling
+making aggregate proxy indicators indispensable           green growth and efficiency with the need for absolute
+(UNEP-IRP 2019).                                          reductions of reducing resource use and emissions
+     To understand if decoupling occurs at the scale      is pessimistic. Along these lines, a recent report by
+required to address the sustainability and climate        the European Environmental Bureau (Parrique et al
+crisis, a broad systemic viewpoint on the interdepend-    2019) comprehensively summarizes the conceptual
+encies between energy, materials and emissions there-     issues around decoupling and its limitations, and dis-
+fore becomes necessary, which is sometimes called the     cusses recent empirical findings across a wide range of
+‘resource nexus’ (Bleischwitz et al 2018). We opera-      indicators. They also perceive a fundamental tension
+tionalize the issue through the concept of the socio-     between economic growth and the need for absolute
+economic metabolism, which posits that to under-          reductions of resource use and emissions required
+stand the biophysical basis of society, one needs to      to mitigate the climate crisis and work towards sus-
+investigate the systemic relations between economic       tainability. While these previous reviews provided
+growth, resource use (energy and materials) and           important insights on the decoupling question, we
+
+                                             2
+Environ. Res. Lett. 15 (2020) 063002                                                               D Wiedenhofer et al
+
+
+
+think that our broader perspective based on a com-          decoupling literature and makes some suggestions for
+prehensive and systematic bibliometric mapping of           the way forward.
+how decoupling has been investigated so far, can add
+important further insights on the robustness of this        2. Definitions, scope and methods used in
+evidence base and the next steps.                           the systematic review
+
+1.2. Research scope and questions for this                  In the following, we provide a concise summary of
+systematic review                                           all definitions and methodological steps taken. We
+This pair of review articles goes beyond previ-             start by defining three research streams. The first
+ous reviews by using a systematic review proced-            research stream focuses on energy flows and energy
+ure and comprehensively taking stock of the empir-          conversion chains in socio-economic systems, utiliz-
+ical approaches and evidence. We focus on ana-              ing energy statistics to quantify energy uses in terms
+lyzing the observed relationships between (1) eco-          of energy units (Joule, tons of oil equivalent, …);
+nomic growth, here approximated as GDP growth,              this includes studies investigating exergy flows. The
+and (2) resource use decoupling (materials, energy)         second research stream adds a more comprehens-
+as well as (3) impact decoupling for GHG emis-              ive perspective by asserting that materials and energy
+sions on the national to global scale. The two articles     are necessarily interlinked and should be investigated
+are based on state-of-the-art methods for systemat-         jointly to understand the relationship between eco-
+ically reviewing the peer-reviewed literature, ensur-       nomic growth, resource efficiency and the resulting
+ing the greatest possible extent of comprehensive-          environmental pressures and impacts. Literature in
+ness and objectiveness. The present part I provides         this stream is mostly based on data obtained from
+a bibliometric analysis of the empirical literature on      material and energy flow analysis (MEFA), which
+decoupling to systematically understand the devel-          harmonizes resource use data derived from vari-
+opment of the relevant research streams, their con-         ous (inter)national databases (Fischer-Kowalski et al
+ceptual and methodological approaches and limit-            2011, Krausmann et al 2017). Material and energy
+ations. Part II presents a qualitative and quantitat-       flows are measured in metric tons respectively Joules
+ive evidence synthesis to draw out insights regard-         along 50–60 categories and are usually grouped into
+ing observed decoupling, the conditions thereof, and        biomass, fossil energy carriers, non-metallic miner-
+the strategic implications for policy. For the work         als and ores and metals. The third research stream
+presented in Part I, we specifically pose the following     specifically investigates the interdependence between
+research questions:                                         GHG emissions and economic growth. We distin-
+                                                            guish between studies limited to CO2 emissions from
+                                                            fossil fuel combustion and industrial processes such
+  a. How are the empirical interdependencies                as cement manufacture, and more comprehensive
+     between economic growth and resource use               studies taking ‘all’ GHG emissions (CO2 , CH4 , N2 O
+     and/or emissions investigated? How did the             and other GHGs) into account. The latter also cover
+     literature develop over time and what are the          emissions from agriculture and land use, land-use
+     prevalent empirical, methodological and con-           change and forestry (LULUCF).
+     ceptual angles?                                             Furthermore, to understand decoupling, a
+  b. Which methodological and empirical insights            differentiation between “production-based” and
+     on the robustness and insightfulness of the dif-       ‘consumption-based’ approaches is indispensable, as
+     ferent approaches can be gained?                       it takes the increasing role of global trade into account
+  c. What are important next steps for the investig-        (Peters 2008, Peters et al 2012, Steininger et al 2015,
+     ation of decoupling?                                   Wiedmann and Lenzen 2018, Haberl et al 2019).
+                                                            Lately also a third perspective, income-based respons-
+     Part I of this review proceeds as follows: section 2   ibility, has been proposed, although there is little lit-
+clarifies the scope and definitions used in the sys-        erature available so far (Marques et al 2012, 2013,
+tematic review and summarizes all review proced-            Steininger et al 2015). A production-based or territ-
+ures. Section 3 provides a bibliometric and concep-         orial system boundary is the most common approach
+tual mapping of the decoupling literature to shed light     to investigating resource use and emissions occurring
+on the development of this literature and its under-        ‘within’ a national economy; UNFCCC specifically
+lying themes over time. Section 4 then critically dis-      uses ‘territorial’ emissions accounting. The difference
+cusses the research streams to uncover their poten-         between territorial and production-based perspect-
+tial contributions and limitations for the investigation    ive is mainly how international bunkers, aviation
+of decoupling. These insights are then used in part II      and shipping are allocated. Due to increasing con-
+(Haberl et al 2020) to partition the literature in them-    cerns about the role of international trade and the
+atic groups for analysis in terms of their substant-        fragmentation of supply chains in shifting environ-
+ive insights as well as their linkages to policies and      mental burdens across countries, a consumption-
+strategies. Section 5 concludes on the status quo of the    based or ‘footprint’ approach has been developed
+
+                                               3
+Environ. Res. Lett. 15 (2020) 063002                                                                                    D Wiedenhofer et al
+
+
+
+Table 1. Criteria applied for mapping the body of literature. All criteria except 1b, 2a,b allowed yes/no distinctions; positives were
+marked. For 1b the respective country was noted, for 2a,b the respective years.
+
+  1. Geographic scope of the study (1a, 1c and 1d were mutually exclusive)
+
+       National (one country)                                                                                                            1a
+       If national, which country                                                                                                        1b
+       International (more than 1 country, but less than global)                                                                         1c
+       Global (sufficiently large sample to draw global conclusions, or global totals)                                                   1d
+  2. Temporal scope of the analysis
+
+       Starting year                                                                                                                     2a
+       End year                                                                                                                          2b
+  3. Type of resource or emission indicator(s)
+
+      Production-based territorial indicator (e.g. GHG emissions in UNFCCC reports)                                                      3a
+      Consumption-based footprint indicator (e.g. material footprint, carbon footprint)                                                  3b
+      Material and energy flows (Domestic Material Consumption, Raw Material                                                             3c
+      Consumption aka material footprint)
+      Primary energy use (Total Primary Energy Supply (TPES) & TPES footprint)                                                           3d
+      Final energy use (and final energy footprint)                                                                                      3e
+      Exergy (useful exergy, useful energy, and the respective footprints)                                                               3f
+      Fossil-fuel related and industrial (e.g. cement) CO2 emissions                                                                     3g
+      All/most GHG emissions (including N2 O, CH4 and CO2 from LULUCF)                                                                   3h
+  4. Method of analysis
+
+       Cross-sectional analysis (correlations across countries within the same year)                                                     4a
+       Descriptive trend analysis (verbal interpretation of trends in energy intensity or related indicators)                            4b
+       Regression and decomposition analysis (simple regression and decomposition analyses)                                              4c
+       Econometric time-series analysis (e.g. temporal correlations or panel analyses)                                                   4d
+       Econometric causality tests (e.g. Granger causality tests)                                                                        4e
+  5. Conceptual angle (only if explicitly mentioned in title, abstract or keywords)
+
+         Decoupling                                                                                                                      5a
+         Green growth                                                                                                                    5b
+         Degrowth                                                                                                                        5c
+         Environmental Kuznets Curve                                                                                                     5d
+
+
+(Peters et al 2012, Wiedmann and Lenzen 2018).                          for characterizing methods and conceptual angles are
+This consumption-based perspective considers the                        summarized in table 1.
+materials, energy or emission directly and indirectly                       Based on these considerations, we systematically
+associated with the final demand of a population in a                   reviewed the scientific literature in six steps (figure 1),
+country, no matter where extraction or emissions                        five of which are discussed in this article, whereas
+occur internationally. For our systematic review,                       the last is presented in part II of this review (Haberl
+we specifically probe for the uptake of production-                     et al 2020). Step 1, selection of relevant literature: we
+and      consumption-based        perspectives      and                 applied a search query to the Web of Knowledge and
+insights.                                                               SCOPUS literature databases and pursued an expert
+     In summary, we operationalize our system-                          solicitation for relevant articles, resulting in 11 511
+atic review in the following manner: this review                        studies. Steps 2–4: through duplicate removal and
+focuses on quantitative, empirical studies on eco-                      manual selection of relevant references in a screen-
+nomic growth and resource use decoupling (material                      ing and full-text coding phase, we reduced the num-
+and energy), as well as impact decoupling for GHG                       ber of articles to 835. Step 5, bibliometric literat-
+emissions; studies presenting scenarios, modelling                      ure mapping: we analyzed all selected references to
+exercises and theoretical/conceptual discussions were                   identify temporal development of the literature, dif-
+excluded. We limit our review to studies at national                    fering scopes and coverage as well as key conceptual
+to global level; sub-national, regional or urban stud-                  angles (see table 2 and section 3). Step 6: the evidence
+ies are excluded. Only studies using comprehensive                      synthesis and implications for policy and strategy are
+indicators are included, covering primary energy,                       presented in part II (Haberl et al 2020).
+final energy, useful energy and exergy, materials and                       Step 1 consisted of an iterative discussion pro-
+energy, as well as emissions; studies on sectors, e.g.                  cess among the co-authors, supported by anonym-
+housing or manufacturing, or on particular mater-                       ous reviews of an early outline of this paper, to
+ials or energy carriers, e.g. metals or electricity, are                develop a search query (figure 1). Through the choice
+excluded. These criteria as well as the categories used                 of English-language keywords, this query was only
+
+                                                         4
+Environ. Res. Lett. 15 (2020) 063002                                                                                  D Wiedenhofer et al
+
+
+
+
+   Figure 1. Overview of the systematic review process along five main steps. For the evidence synthesis please see (Haberl et al
+   2020). The full list of articles including their coding can be found in the supplementary data file, together with more detailed
+   documentation, tables and figures in the supplementary information. (Available at
+   https://stacks.iop.org/ERL/15/063002/mmedia).
+
+
+for publications that—at minimum—have English-                         on the full-text screening, because they did not meet
+language titles, keywords, and/or abstracts. This                      the criteria for relevance (see above), leaving 835 rel-
+query was applied to SCOPUS and the ISI Web of                         evant references in the final set of studies. The full
+Knowledge and all 11 511 literature hits, starting with                list of studies, including the applied coding shown in
+the first study found in 1972 until June 7, 2019 were                  table 1, can be found in the supplementary data file, as
+downloaded. Additionally, an expert solicitation was                   well as additional figures, tables and documentation
+conducted, to make sure that all relevant studies are                  in the supplementary information.
+covered. All authors named experts, 24 were contac-                         For the bibliometric mapping (figure 1), we ana-
+ted, resulting in 5 responses (see table_SI 3). All co-                lyzed the remaining 835 studies along the coding cri-
+authors were also allowed to add references deemed                     teria shown in table 1 and gathered keywords, author
+relevant; experts and co-authors together added 98                     and institutional networks. To determine the num-
+references. The systematic review platform CADIMA                      ber of publications for and the connections between
+(Kohl et al 2018) was used for duplicate removal and                   authors, organizations, and keywords, we used a self-
+the first screening phase.                                             developed VBA-script. The GPS coordinates of the
+     In the first screening phase, 8455 references were                organization locations had been gathered through the
+checked for relevance (figure 1), using the criteria                   OpenCage Geocoder. To generate the network illus-
+for inclusion/exclusion discussed in section 3. All co-                trations, we used the visualization software Gephi
+authors (except B.L-G. who joined later) particip-                     after filtering the data on the basis of a minimum pub-
+ated in the screening process. Title and abstract of                   lication count of four.
+each reference were independently assessed by two co-                       For the evidence synthesis, we refer to part II of
+authors per reference to determine the relevance of                    this review (Haberl et al 2020). There, we analyze
+the paper (allowed responses: yes/no/unclear). Differ-                 the literature to identify key empirical and theor-
+ences in responses were resolved in a second round. If                 etical findings, summarize the implications of the
+in doubt, a study remained in the sample (i.e. refer-                  literature in terms of the evidence on decoupling,
+ences classified as ‘unclear’ were retained).                          and aim to understand the implications for policy
+     In the full-text screening and coding stage 1169                  and strategy based on a content analysis applied to
+full texts were again assessed for relevance (figure 1,                a sub-sample of 125 studies (15% of the reviewed
+see previous paragraph) and coded according to pre-                    literature).
+developed criteria (table 1). Each article was coded by
+one co-author. 128 full texts, many of them published                  3. Bibliometric and conceptual mapping
+in unidentified or unknown journals, could not be                      of the literature
+accessed and had to be excluded. In addition, we iden-
+tified 8 relevant reviews, which we used to inform our                 We here provide a quantitative overview of the
+review. Another 327 references were excluded based                     decoupling literature to uncover the development of
+
+                                                        5
+Environ. Res. Lett. 15 (2020) 063002                                                                                    D Wiedenhofer et al
+
+
+
+
+   Figure 2. The development and main scope of the 835 studies published between 1976 and June 7, 2019. Please note that the 6
+   studies published before 1985 are not plotted in (a), (b), (d), but are included in (c). (a) Thematic focus of analysis (codes 3c–3i in
+   table 1). (b) Geographic scope of the analysis (1a–d). (c) Countries analyzed more than 10 times in national-level studies, as well
+   as continental aggregates for countries studies less than 10 times, covering all studies from 1976 to 2019. (d) Production- vs
+   consumption-based scope of the analysis. Because a number of studies have multiple thematic foci (e.g. energy and emissions),
+   and/or scopes (e.g. comparing country results to global trends) there is no clear total sum, rather it depends on the categories
+   shown in (a)–(d) See method section for abbreviations and supplementary data file for the full list of the 835 coded studies.
+
+
+
+
+the research streams, methods, coverage and concep-                     combustion and industrial processes dominate the
+tual angles. We find that 92% of the reviewed stud-                     literature sample and make up 42% respectively 34%
+ies were published between 2005 and the cut-off for                     of analyses (figure 2(a)). Other indicators are ana-
+this review on 06/2019. More than half of the studies                   lyzed much less, where materials and energy make up
+(52%) were published between 2014-06/2019, while                        8%, final energy 7%, full GHG emissions (i.e. includ-
+only six studies, containing 0.05% of analyses, are                     ing CH4 , N2 O and other gases as well as CO2 from
+from <1985 (not shown in figure 2(a)). Between 2005                     LULUCF) another 7% and exergy analyses only 1% of
+and 2018, the total number of studies grew on average                   all reviewed analyses. The first studies of each them-
+by +20% per annum.                                                      atic focus are (Smil and Kuz 1976) on primary energy
+                                                                        decoupling for 133 countries, followed by (Kelly et al
+3.1. Bibliometric analysis of study scopes and                          1989) investigating material and energy consumption
+indicators used                                                         in the USA, Nakićenović (1996) on global decarbon-
+Because 252 of the 835 studies jointly analyze several                  ization (CO2 ) and Tharakan et al (2001) investigating
+indicators, for example energy and emissions in rela-                   GHG decoupling for 5 Asian countries.
+tion to GDP, and often apply several methods of ana-                         Overall, we find that the total number of analyses
+lysis, we refer to the respective counts of ‘analyses’ for              being published every year increases by +20% p.a.
+each indicator/method in the following. This means                      since 2005, with different dynamics for each research
+that every resource/emission indicator analyzed in the                  stream. The total number of published analyses grows
+literature was counted as one analysis, and that we                     fastest for full GHG emissions (+38% p.a.), industrial
+identified a total of 1157 analyses included in the                     CO2 emissions (+28% p.a.) and exergy (+24% p.a.).
+sample of 835 studies.                                                  Analyses of primary energy (+18% p.a.), materials
+     We find that analyses of total primary energy                      and energy analyses (+17% p.a.) and final energy
+supply (TPES) and CO2 emissions from fossil fuel                        (+14% p.a.) are published relatively less.
+
+                                                         6
+Environ. Res. Lett. 15 (2020) 063002                                                                      D Wiedenhofer et al
+
+
+
+                                                                    Lenzen 2018). In total, 8% of analyses (in 70 studies)
+                                                                    utilize a consumption-based perspective, while only
+                                                                    4% of the analyses (in 33 studies) utilize both per-
+                                                                    spectives within the same study.
+
+
+                                                                    3.2. Methods of analysis applied
+                                                                    In a next step, we mapped the analytical approaches
+                                                                    taken across the 835 studies and grouping them
+                                                                    into five broad ‘families’ (figure 3): cross-sectional
+                                                                    analysis, descriptive trend analysis, decomposition
+                                                                    and regression analysis, econometric time series ana-
+                                                                    lysis, and econometric causality tests. If a publication
+                                                                    contained more than one method, for example, a
+                                                                    descriptive trend analysis and a cross-sectional ana-
+                                                                    lysis, we counted that as two methods applied.
+                                                                         We find that of 1542 methods applied across
+                                                                    835 studies, decomposition and regression analyses
+                                                                    (28%) and econometric time-series analyses (24%)
+                                                                    are most prevalent, followed by econometric causal-
+                                                                    ity tests (18%), descriptive trend (18%) and cross-
+                                                                    sectional analyses (12%). Interestingly, there is a
+                                                                    clear difference in preferred methods for the different
+                                                                    research streams (figure 3). For material and energy
+   Figure 3. Number of methods applied for the different            flows, only 9% of the methods applied are economet-
+   thematic foci. Methods are grouped into broad ‘families’ of      ric time-series and 1% causality tests, while descript-
+   methods and thematic focus. Please note that two methods
+   applied to the same indicator count twice (see text).            ive (44%) and decomposition and regression analysis
+   Cross-sectional analysis contains for example correlations       (29%) dominate this research stream. For primary
+   of GDP and energy across countries within the same year,
+   while descriptive trend analysis covers comparison of GDP
+                                                                    energy decomposition and regression analyses (25%)
+   and resource trends or average growth rates over time. The       and econometric time-series methods (25%) are most
+   next ‘family’ contains decomposition and regression              important. Final energy and exergy have been mainly
+   analyses over time, while econometric time-series analysis
+   covers (multivariate time-dependent) statistical analysis or     analyzed using decomposition and regression ana-
+   panel analyses. Econometric causality tests include Granger      lyses (30% and 23%), as well as descriptive meth-
+   causality tests, etc. See supplementary data file for the full   ods (25% and 41%). Fossil fuel and full GHG emis-
+   list of 835 coded studies.
+                                                                    sions have been investigated mainly via decomposi-
+                                                                    tion and regression methods (29% and 36%), as well
+                                                                    as econometric time-series analyses (29% and 21%).
+                                                                    Overall, decomposition and regression analysis are
+    In terms of geographic scope, we find that almost
+                                                                    most equally distributed over all research streams,
+half (46%) of the analyses are single-country ana-
+                                                                    with shares between 23% and 34% of analyses, while
+lyses (figure 2(b)). International cross-country ana-
+                                                                    econometric causality tests are most prevalent with
+lyses make up another 46%, while 8% focused on
+                                                                    primary energy and fossil fuel emissions (23% and
+aggregate global developments. Of the single-country
+                                                                    20% respectively).
+analyses, China leads with 157 analyses, followed by
+31 USA-specific analyses, then Australia and India
+(both 11) and Malaysia (10). Another 56 countries                   3.3. Temporal coverage of decoupling studies by
+have been analyzed less than 10 times each, most                    research stream
+of them in (rest of) Asia and Europe (figure 2(c)).                 To understand the temporal perspective of the
+Stated differently, of the country-specific analyses,               reviewed analyses and their potential insights on
+28% investigated OECD economies, 40% China and                      long-term decoupling, we mapped the temporal cov-
+32% focused on other countries.                                     erage of each empirical analysis, given proper doc-
+    Finally, we find that the vast majority, 92% of                 umentation was provided. Around three-quarters of
+the analyses (in 794 studies) apply a production-                   published analyses focus on the decades from 1971
+based/territorial system boundary (figure 2(d)). Ana-               onwards, with 77% of energy analyses, 85% of fossil
+lyses applying a consumption-based perspective, i.e.                fuels and industrial process emission analyses, 68% of
+taking into account all direct and indirect resource                material and energy analyses and 78% of GHG emis-
+use along international supply chains, only start to                sion analyses utilizing data starting no earlier than
+appear after ~2012, when the first multi-regional                   1971 (figure 4). 50% of analyses extend over more
+input-output models became widely available (Wied-                  than two decades, while 12% investigate datasets cov-
+mann et al 2011, Malik et al 2018, Wiedmann and                     ering less than 10 years.
+
+                                                         7
+Environ. Res. Lett. 15 (2020) 063002                                                                                 D Wiedenhofer et al
+
+
+
+
+   Figure 4. Temporal scope of the analyzed studies per thematic group (a) energy (3d–g), (b) Fossil fuels and industrial process
+   emissions (3h), (c) materials and energy (3c) and (d) Green House Gas (GHG) emissions (3i). All primary sources where clear
+   coverage could be identified have been included. For improved legibility, we cut-off the figures at 1850, despite a small number of
+   studies covering earlier years. See supplementary data file for the full list of 835 coded studies.
+
+
+
+
+   Figure 5. Global mapping of institutional networks (indicated by co-authorship) derived from the literature. A list of all the
+   mapped institutions can be found in the supplementary information.
+
+
+
+
+  Studies considering decades earlier than 1971                        for energy (84 analyses), CO2 (44 analyses), material
+make up 21% of all analyses and are primarily found                    and energy analysis (17 analyses), followed by GHGs
+
+
+                                                        8
+Environ. Res. Lett. 15 (2020) 063002                                                              D Wiedenhofer et al
+
+
+
+(11 analyses). The earliest empirical starting year is    (table SI_2). The five most frequently used keywords
+found in (Gales et al 2007) who investigated primary      to describe the conceptual angle of the studies are
+energy decoupling for Sweden, the Netherlands, Italy,     Environmental Kuznets Curve (70), energy intens-
+and Spain from 1800 to 2000, and in (Apak et al 2011)     ity and energy efficiency (62 and 59), decoupling
+who report on economic growth and CO2 from fossil         (43), sustainable development (28) and societal meta-
+fuels and process emissions for the USA from 1800         bolism (27). The five most mentioned methods are
+to 2006. (Kovanda and Hak 2011) investigate mater-        material and energy flow analysis (45), Granger caus-
+ial and energy use from 1855 to 2007 for Czechoslov-      ality (43), data envelopment analysis (33), cointeg-
+akia, while (Cialani 2007) analyzed GHG decoupling        ration (28) and input-output analysis (23). Interest-
+in Italy from 1861 to 2002. Regarding coverage of         ingly, we note a clustering of the keywords growth,
+the most recent decade, we find a reversal: 75% of        energy, financial development, GDP, cointegration,
+GHG analyses use data including (parts of) 2009–          Granger causality and energy consumption, as well as
+2019, followed by CO2 (69%), energy (58%) and             another clustering of material and energy flow ana-
+materials (40%).                                          lysis, societal metabolism, dematerialization, indus-
+                                                          trial ecology and decoupling, indicating different
+3.4. Institutional networks in global decoupling          theoretical and methodological approaches. These
+research                                                  clusters and differing conceptual angles are also sup-
+We mapped the institutional networks of authors col-      ported by a multi-layer network analysis of keywords,
+laborating in the studies reviewed (figure 5). Research   authors and author-keywords shown in (figure SI_2).
+institutions investigating decoupling are largely based        To get a final insight to what extent the reviewed
+in Europe, China, Japan and the USA. Members of           literature situates itself explicitly within specific con-
+these institutions also collaborate with one another,     ceptual angles on economic growth, we coded all 835
+as determined by co-authorship, a practice espe-          studies for the occurrences of the terms Environ-
+cially common between the USA and China. Some             mental Kuznets Curve, green growth, degrowth and
+work has also been done by researchers from insti-        decoupling in their respective title/abstract/keywords
+tutions in Australia, Japan, India, Pakistan, Indone-     over the entire time period (figure 6(b)). We find
+sia and Brazil, but—except for Australia and Japan—       that most studies (524 of 835 studies) do not
+they are not strongly integrated into the decoupling      mention any of these terms, while decoupling is
+research networks. Russia is hardly represented in        mentioned most often (174 occurrences), followed
+these research networks and the same is true of the       by the Environmental Kuznets Curve (138 times).
+continents of Africa and South America, at least for      Green growth (24) and degrowth (5) are hardly used
+English-language peer-reviewed literature in Scopus       in title/abstract/keywords. Interestingly we find that
+and Web of Science.                                       since around 2011 more and more studies explicitly
+     A mapping of institutional networks separately       relate to these concepts and in 2018/19 45% of stud-
+for the three main research streams (energy, materi-      ies explicitly mention decoupling or the EKC. For fur-
+als and energy, emissions) indicates that while energy    ther in-depth qualitative interpretations of these con-
+and emissions research follows a similar pattern as       ceptual issues we also refer to part II of this review
+shown in (figure 5), the joint analysis of materials      (Haberl et al 2020).
+and energy is mainly driven by a few institutions in
+Europe, Japan and Australia, with some links to China     4. Discussion: how do the research streams
+and the USA (figure SI_1).                                approach decoupling?
+3.5. Conceptual angles on the decoupling issue            In this section, we discuss how the literature in the
+As a final step, we aim to understand the major con-      three research streams approaches the decoupling
+ceptual angles across the 835 reviewed studies. For       issue, reflect on the major conceptual contributions
+this purpose, we firstly map the frequency of terms       to the topic and draw some conclusions on potential
+(co-)occurring in the abstract, title and keywords        next steps.
+of the 835 papers and secondly code occurrences of
+the major conceptual angles on the decoupling issue       4.1. Research on energy decoupling
+(figure 6). We start from a network of a harmon-          The energy research stream uses several indicators for
+ized list of semantically identical keywords used in      energy use, which differ regarding the point of refer-
+the literature in a network weighted by frequency and     ence within the energy conversion chain and thereby
+(co-)occurrence and exclude all keywords mentioned        provide differentiated insights into the interdepend-
+less than 15 times (figure 6(a), table SI_1).             encies with economic growth. This complexity is
+    We find a major cluster of the keywords economic      often under-appreciated in the majority of the energy
+growth (occurring in 198 studies), carbon emissions       decoupling literature and also in most of the energy-
+(180) and energy consumption (153), which also tend       growth econometric ‘causality’ reviews (Ozturk 2010,
+to appear in conjunction with one another and are         Tiba and Omri 2017). The most commonly used
+used as keywords in the top cited papers in our sample    indicator is total primary energy supply (TPES),
+
+                                             9
+Environ. Res. Lett. 15 (2020) 063002                                                                            D Wiedenhofer et al
+
+
+
+
+   Figure 6. Mapping the major themes running through the 835 studies reviewed. (a) Network of keywords (co-)occurring in the
+   literature. The size of keyword represents the frequency of occurrence and links represent co-occurrence. Only keywords
+   mentioned at least 15 times are shown. Green nodes & lines: keywords (mentioned at least 15 times) and keyword network. (b)
+   Frequency of explicit mention of key conceptual angles in title/abstract/keyword. Note that six analyses before 1985 are not
+   shown. See supplementary data file for the full list of 835 coded studies.
+
+
+
+
+referring to the energy content of all energy carri-               of the existing reviews ether do not even examine their
+ers prior to subsequent conversion steps (e.g. coal,               literature for these issues, while (Kalimeris et al 2014)
+oil, biomass). Further indicators are final energy                 note that the inconclusive and inconsistent outcomes
+consumption (i.e. the energy provided to end users                 might be due to what they call ‘measurement prob-
+after conversion processes, e.g. electricity or district           lem’. We find, that additionally to the conceptual and
+heat) and useful energy consumption (i.e. the energy               methodological issues around econometric causality
+after conversion in end-use devices, such as low-                  tests (Stern 2011, Kalimeris et al 2014), more useful
+temperature heat provided by residential heating sys-              conclusions could be drawn from a sound theoret-
+tems, or kinetic energy provided by car engines).                  ical understanding of energy conversion chains, their
+    Clearly, efficiency and decoupling potentials dif-             relation to economic activity and the role of efficiency
+fer strongly depending on these different aspects of               gains and rebound effects (Stern 2011, Hickel and
+energy for socio-economic activities. It is also argued            Kallis 2019, Parrique et al 2019).
+that exergy, which measures the share of energy cap-                    In contrast, the ‘exergy’ literature (including
+able of performing mechanical, chemical, or thermal                that concerned with final or useful energy) is con-
+work provides a more precise measure to study the                  scious of the thermodynamic underpinnings of these
+significance of energy for society and economic devel-             energy indicators; a substantial fraction of this lit-
+opment (Ayres and Warr 2005). Despite the fact that                erature is not using econometric methods to ana-
+‘exergy studies’ have clearly enriched the debate about            lyze interdependencies but incorporates energy indic-
+the relationship between energy and GDP, studies                   ators in macro-economic production functions, i.e.
+applying an exergy perspective are still the exception             uses a theory-based approach. For this literature, the
+(figure 2). The longstanding history and differenti-               relationship between economic growth and energy
+ations of energy decoupling research are also reflected            use is based on the hypothesis that energy is an
+in the relatively loose network of collaborators pub-              important production factor in the economy (Ayres
+lishing on the subject (figure SI_3).                              and Warr 2005, Kümmel 2011, Stern 2011, Brock-
+    About one-third of the energy analyses focuses                 way et al 2017). Thus, according to this strand of
+on the causal interrelations between energy and GDP                research, economic growth cannot be fully explained
+(figure 3). Most of these studies are more or less                 without considering the amount of exergy available
+exclusively interested whether energy use drives GDP,              and the efficiency with which it is converted in useful
+or conversely GDP drives energy use, often relying                 work.
+on Granger causality tests or similar methods. While                    Overall, the research concerned with energy
+often quite elaborate in terms of statistical methods,             provides a rich picture on the interdependence
+most of these studies show scant if any interest in the            between energy at its various conversion steps and
+precise meaning of the energy indicators analyzed.                 economic growth, often using econometric time-
+Many do not even explicitly state whether the energy               series or causality testing methods. However, ana-
+indicator used refers to primary or final energy;                  lyses covering several of these indicators are rare
+indeed, for a large number of studies we had to go                 (40 studies), as are analyses systematically integrating
+back to the cited data sources to find that almost all             production- and consumption-based perspectives
+these studies had analyzed primary energy. Also, most              (10 studies).
+
+                                                    10
+Environ. Res. Lett. 15 (2020) 063002                                                            D Wiedenhofer et al
+
+
+
+4.2. Research on resource use (materials and              in this research stream and are usually limited to
+energy) decoupling                                        descriptive trend analysis or cross-sectional efforts.
+Material and energy flow analysis (MEFA) is occupied      Only recently, partially due to international datasets
+with generating a comprehensive account of the phys-      from Eurostat and UNEP becoming available, decom-
+ical exchanges of materials and energy between socio-     position and regression analyses methods increas-
+economic and ecological systems (Fischer-Kowalski         ingly enter the scene (30%), as do econometric time-
+et al 2011, Krausmann et al 2017, Zhang et al 2018).      series (9%) and econometric causality tests (1% of all
+MEFA provides aggregate and harmonized indic-             MEFA analyses reviewed) (figure 3).
+ators, measured in metric tons respectively joules,
+in line with the system of economic-environmental
+accounts. MEFA studies add dimensions that are not        4.3. Research on emissions decoupling
+considered in energy studies: biomass used as food        Investigations of territorial CO2 emissions from
+and feed (Haberl 2001), timber and other biomass-         fossil fuel combustion and industrial processes such
+based products, non-metallic minerals and metals          as cement manufacture require less own empirical
+used to expand and maintain material stocks of infra-     quantification efforts than MEFA-studies because
+structure, buildings and machinery, as well as short-     these emissions can be directly calculated stoi-
+lived products (e.g. road salt or fertilizer) (Kraus-     chiometrically from fuel use respectively cement pro-
+mann et al 2017). In this manner, comprehensive           duction data. Many of the issues from the energy
+accounts of the so-called societal metabolism of          research stream therefore also apply here. Long term
+metals, non-metallic minerals, fossil fuels and bio-      national time series data on these emissions have
+mass have been developed.                                 been readily available for quite some time from
+     Conceptually, this research stream starts out from   sources such as the Carbon Dioxide Information
+a complex socio-ecological systems perspective on the     Centre (Marland et al 2016), the International Energy
+socio-metabolic interdependencies between materi-         Agency or the World Bank Development Indicators,
+als, energy, waste and emissions (Pauliuk and Her-        although with slightly varying information and inclu-
+twich 2015, Haberl et al 2019). This includes the         sion/exclusion of industrial processes. Hence, there
+necessity for a differentiated perspective on resource    is a large literature on the (mostly relative) impact
+efficiency along material and energy conversion           decoupling of GDP from territorial CO2 emissions,
+chains (Zhang et al 2018), and the importance of          also see reviews by Mardani et al (2019) and Parrique
+international trade, i.e. the relevance of production-    et al (2019).
+based and consumption-based approaches (Kraus-                 By contrast, full territorial/production-based
+mann et al 2017, Zhang et al 2018, Haberl et al           GHG accounts also need to quantify emissions from
+2019). Datasets are increasingly becoming avail-          land-use and land-cover changes (LULUCF) as well
+able that go beyond aggregate indicators and trace        as highly uncertain and strongly context-dependent
+materials and energy carriers from extraction to          emissions such as those of CH4 and N2 O. Compre-
+final uses, their accumulation in stocks of manu-         hensive assessments of GHG emissions over many
+factured capital and the resulting wastes and emis-       decades (in particular with relation to the LULUCF
+sions, strictly following thermodynamic principles        component for long-term changes in carbon stocks
+and mass-balances (Kovanda 2017, Krausmann et al          in soils and above-ground biomass) are only recently
+2018, Martinico-Perez et al 2018, Schandl and Miatto      becoming available and will add important new
+2018, Vilaysouk et al 2019). These efforts, especially    aspects to the decoupling issue (Gingrich et al 2019).
+when taking into account the available complexity of      The literature analyzing GHG-GDP impact decoup-
+energy indicators along the entire conversion chains,     ling is therefore quite driven by the improvement in
+could provide innovative systems-based insights into      data availability over time.
+resource decoupling.                                           The quantification of carbon or GHG footprints
+     Empirically, most studies so far are limited to      started a bit over a decade ago and has advanced rap-
+aggregate indicators of resource extraction, trade and    idly (Peters and Hertwich 2008, Hertwich and Peters
+domestic material and energy consumption meas-            2009, Peters et al 2011, 2012, Lenzen et al 2013, Wied-
+ured in metric tons, increasingly also for the mater-     mann and Lenzen 2018). Most studies include fossil-
+ial footprint. Data availability and the need for har-    fuel and industrial-process related GHG emissions,
+monizing methods over the last 20–30 years favoured       whereas LULUCF related GHG emissions are not sys-
+studies on the EU’s member states, Japan and China,       tematically accounted for due to data constraints and
+which is also reflected in the institutional collabor-    challenges in attributing LULUCF emissions to spe-
+ation networks (figure SI_1). Material and energy         cific sectors and over time.
+flow studies are performed by a relatively close net-          We find that CO2 emissions from fossil fuels have
+work of collaborators, which were also involved in        been analyzed 389 times (34% of all analyses in 835
+method development (figure SI_3). The analysis of         papers), 7% of which apply a consumption-based
+resource decoupling between aggregate material and        indicator. For GHG emissions we find 74 analyses
+energy flows and GDP are often only an ‘add-on’           (6% of all analyses in 835 papers), and a rather large
+
+                                             11
+Environ. Res. Lett. 15 (2020) 063002                                                               D Wiedenhofer et al
+
+
+
+share of 16% or 12 papers applying a consumption-           As our mapping of research institutions involved in
+based approach. While decomposition and regres-             English language peer-reviewed literature indicates,
+sion analysis are similarly prevalent for this research     build-up of know-how seems to mainly occur in the
+stream as in the others, we find that interestingly, for    industrialized countries of the northern hemisphere
+CO2 emissions econometric time-series (30%) and             and China. Investigating publications in other lan-
+causality tests (20%) are used quite often.                 guages might shed additional light on this question
+                                                            but was out of scope of this review. Still, better know-
+4.4. The empirical basis and development of the             ledge for the Global South is urgently required, as
+three research streams                                      these countries are in the midst of industrialization
+We note large imbalances in the number of ana-              processes and could still avoid resource and emission
+lyses done on energy, materials and energy, as well         intensive lock-ins.
+as emissions (figure 2). To some extent these imbal-
+ances are related to differences in the availability of
+standardized data in easily accessible databases, such      5. Conclusions: status quo for decoupling
+as from the IEA or the World Bank, also reflect-            studies and the way forward
+ing how mature and widely accepted certain indicat-
+ors are. For example, large-scale gathering of stand-       The idea of economic growth was termed the most
+ardized and comparable global data for primary              important conceptual innovation of the 20th cen-
+energy research originates in the 1970s; CO2 emis-          tury (McNeill 2000) and it has become synonymous
+sions from fossil fuels, which are high on the eco-         with limitless societal progress and improved well-
+nomic, political, and scientific agendas, can dir-          being for many politicians and large parts of the gen-
+ectly be derived from data on energy consumption.           eral public (Schmelzer 2015, 2016). While criticism of
+However, publicly accessible useful energy/exergy           GDP as the central policy indicator and its growth as
+data has only recently become available for analysis        a political achievement is mounting (Costanza et al
+(Sousa et al 2017). Material and energy flow analysis       2014, Hickel and Kallis 2019, Hoekstra 2019, Jack-
+has been adopted into standardized statistical report-      son and Victor 2019, Parrique et al 2019), the growth
+ing only in the last ~15 years (Fischer-Kowalski et al      imperatives for firms and corporations and, by exten-
+2011, Schandl et al 2017) and recently UNEP started         sion, for their political champions, give it staying
+hosting a global database (UNEP-IRP 2019).                  power in the actions of business managers and policy-
+     The development of harmonized international            makers. Hence, it remains a highly relevant question
+datasets on full GHG emissions that include CO2 ,           whether the continued focus on economic growth
+CH4 , N2 O, other GHGs as well as land use became           fuels the rapidly accelerating sustainability and cli-
+an issue only in the last 10–20 years. Given con-           mate crisis and to what extent research addresses
+straints on the temporal coverage for all indicat-          these issues.
+ors, only a small number of analyses cover the full             From our systematic review, we find that the lit-
+process of industrialization over the last 100+ years       erature dealing with decoupling of economic growth,
+(figure 4). However, such long-term perspectives            resource use and emissions has been growing rapidly
+on economic growth, resource use and emissions              since ~2005, with a compound annual growth rate of
+are highly relevant as the majority of countries are        20% p.a. in the total number of published studies. We
+still in the midst of the transition into fossil fueled     systematically identified a total of 835 studies present-
+industrialization.                                          ing empirical analyses of 1156 indicators on the rela-
+     These data issues may also explain why in younger      tion of economic growth with material and/or energy
+fields with less standardized databases often more          and emissions. The majority of indicators analyzed
+effort is directed at the generation of a robust dataset    for potential decoupling are primary energy (42%)
+and descriptive analyses of patterns and trends pre-        and industrial fossil fuel emissions (34%). Analyses
+vail (figure 3). We also find that the statistical com-     of final energy and exergy (7% and 1%), material
+plexity of the method of analysis does not automatic-       and energy flows (8%), as well as full GHG emis-
+ally translate into more robust insights, since in many     sions (7%) are still relatively rare. However, these
+studies a transparent documentation and an in-depth         topics are also highly dynamic, where we find high
+understanding of the applied resource use or emis-          compound growth for analyses of GHG emissions,
+sions indicators is often lacking, substantially limiting   industrial carbon emissions and exergy (38%, 28%
+the conclusions that can be drawn.                          and 24% p.a. respectively), while analyses of indic-
+     We also find a dominance of studies on indus-          ators on final energy, materials and energy, as well
+trial/OECD economies and China in terms of geo-             as primary energy show relatively lower but still high
+graphical coverage, while the global South is not           growth (14%, 17% and 18% p.a.).
+covered well. On the one hand this is related to issues         We identify three points specifically important for
+of data availability, on the other hand it reflects the     future research on this topic. Firstly, consumption-
+significance of achieving decoupling, which is more         based perspectives are crucial innovations in the
+urgent for industrialized and emerging economies.           decoupling discussion, because they enable capturing
+
+                                              12
+Environ. Res. Lett. 15 (2020) 063002                                                           D Wiedenhofer et al
+
+
+
+the effects of growing international trade and poten-      or related Environmental Kuznets Curve analysis,
+tial burden shifting along supply chains. Since the        which approach the topic from a simplistic statist-
+early 2010’s the required global multi-regional input-     ical econometric point of view. We find that they
+output modelling capabilities have become widely           hardly incorporate a thermodynamic understand-
+available and studies are starting to take up on these     ing of resource use and especially energy, and eco-
+datasets, although still making up only 8% of all          nomic growth and rarely take the large-scale con-
+analysis reviewed herein. Lately also income-based         sequences of growth dynamics for the climate sys-
+responsibility has been put forward as another per-        tem into account. In contrast, the socially relevant
+spective, which focuses on the enabling of down-           discourses on modifying the growth narrative into
+stream resource use and emissions by upstream              ‘green growth’, or more substantially, ‘degrowth and
+extractive economies and industries (Marques et al         post-growth’, are only sparsely treated in the quant-
+2012, 2013, Steininger et al 2015). However, that          itative literature reviewed herein. This points to a
+perspective has so far rarely been taken up in the         huge gap between social scientists interested in the
+reviewed literature. For income- and consumption-          meaning and social significance of the growth dis-
+based approaches, which both rely on input-output          course, and the analytical epistemic community con-
+modelling, two key challenges await (Malik et al 2018,     cerned with the statistical relationship in its vari-
+Tukker et al 2018, Wiedmann and Lenzen 2018): (a)          ous facets between economic growth and environ-
+methodological refinements in multi-layer repres-          mental pressures and impacts. A theoretically groun-
+entations of physical and monetary aspects of sup-         ded and critical approach to the roles of and causal-
+ply chains as well as nesting cities, countries and        ities between economic growth in society and for the
+the world economy, and (b) accelerated data gath-          environment could greatly benefit from such an inter-
+ering and model updates, which is constrained by           disciplinary endeavor and bring new and potentially
+the need for statistical offices to report the under-      socially highly relevant insights to the decoupling
+lying information. The combination of production-          issue.
+with (income-) and consumption-based account-
+ing is highly valuable for informing environmental
+policies, evaluating responsibility for resource use and   Acknowledgments
+emissions (Jakob and Marschinski 2013, Schaffartzik
+et al 2015, Steininger et al 2015) and assessing the       This research has received funding from the European
+prospects for relative and absolute decoupling. How-       Research Council (ERC) under the European Union’s
+ever, only 4% of the 835 reviewed studies used a com-      Horizon 2020 research and innovation programme
+bined analyses of production- vs consumption-based         (MAT_STOCKS, Grant Agreement No 741950) and
+indicators.                                                the Austrian Science Funds (FWF, Grant MISO
+     Secondly, we propose that substantial advances        P27590). Paul Brockway was funded by the UK
+in theoretical and empirical understanding of              Research Council under EPSRC Fellowship award.
+resource and impact decoupling can be achieved             Anke Schaffartzik acknowledges financial support
+by utilizing a systems-based and thermodynamic-            from the Spanish Ministry of Economy and Compet-
+ally grounded perspective as put forward through           itiveness, through the ‘María de Maeztu’ program for
+the socio-economic metabolism, to conceptualize the        Units of Excellence (MDM-2015-0552) and from the
+interdependencies between energy and materials con-        Austrian Science Fund (FWF) through project T 949-
+version chains (resources), and the resulting wastes       G27. We thank our research assistants Anna Unter-
+and emissions (impacts). Socio-economic activities         steiner, Andrea Gutsohn, Lisa Laßnig and Vivianne
+(such as increasing production and consumption as          Rau for their tremendous help at various steps of the
+well as complexity of distribution) directly or indir-     review.
+ectly inevitably require materials and energy in vari-
+ous forms. They are utilized to provide functions          ORCID iDs
+and services to society by utilizing stocks of infra-
+structure, buildings and machinery, ultimately and         Dominik Wiedenhofer  https://orcid.org/0000-
+necessarily resulting in waste and emissions (Pauliuk      0001-7418-3477
+and Müller 2014, Weisz et al 2015, Haberl et al 2017).     Doris Virág  https://orcid.org/0000-0001-8300-
+These interdependences between the socio-economic          8590
+system and its biophysical basis are fundamental to        Gerald Kalt  https://orcid.org/0000-0003-4087-
+understanding the role of economic growth and pro-         8902
+spects for absolute resource and impact decoupling at      Barbara Plank  https://orcid.org/0000-0002-0306-
+the required scale and speed (Pauliuk and Hertwich         3715
+2015, Haberl et al 2019).                                  Jan Streeck  https://orcid.org/0000-0003-4083-
+     Thirdly and finally, a major conclusion of this       0044
+systematic review is that the vast majority of stud-       Melanie Pichler  https://orcid.org/0000-0001-
+ies originates in decompositions, causality tests,         6224-1609
+
+                                              13
+Environ. Res. Lett. 15 (2020) 063002                                                                              D Wiedenhofer et al
+
+
+
+Andreas Mayer  https://orcid.org/0000-0002-6975-                    Gales B, Kander A, Malanima P and Rubio M 2007 North versus
+7082                                                                       south: energy transition and energy intensity in Europe over
+                                                                           200 years Eur. Rev. Econ. Hist. 11 219–53
+Fridolin Krausmann  https://orcid.org/0000-0002-
+                                                                     Gingrich S, Lauk C, Niedertscheider M, Pichler M, Schaffartzik A,
+9995-2372                                                                  Schmid M, Magerl A, Le Noë J, Bhan M and Erb K 2019
+Paul Brockway  https://orcid.org/0000-0001-6925-                          Hidden emissions of forest transitions: a socio-ecological
+8040                                                                       reading of forest change Curr. Opin. Environ. Sustain.
+                                                                           38 14–21
+Anke Schaffartzik  https://orcid.org/0000-0002-
+                                                                     Haberl H 2001 The energetic metabolism of societies part I:
+0284-6099                                                                  accounting concepts J. Ind. Ecol. 5 11–33
+Tomer Fishman  https://orcid.org/0000-0003-                         Haberl H, Wiedenhofer D, Erb K-H, Görg C and Krausmann F
+4405-2382                                                                  2017 The material stock–flow–service nexus: a new
+                                                                           approach for tackling the decoupling conundrum
+Daniel Hausknost  https://orcid.org/0000-0002-
+                                                                           Sustainability 9 1049
+0496-5526                                                            Haberl H, Wiedenhofer D, Pauliuk S, Krausmann F, Müller D B
+Bartholomäus Leon-Gruchalski                                             and Fischer-Kowalski M 2019 Contributions of
+https://orcid.org/0000-0001-6289-9961                                      sociometabolic research to sustainability science Nat.
+                                                                           Sustain. 2 173–84
+Felix Creutzig  https://orcid.org/0000-0002-5710-
+                                                                     Haberl H et al 2020 A systematic review of the evidence on
+3348                                                                       decoupling of GDP, resource use and GHG emissions, part
+Helmut Haberl  https://orcid.org/0000-0003-2104-                          II: synthesizing the insights Environ. Res. Lett. 15 065003
+5446                                                                 Hertwich E G and Peters G P 2009 Carbon footprint of nations: a
+                                                                           global, trade-linked analysis Environ. Sci. Technol. 43
+                                                                           6414–20
+References                                                           Hickel J and Kallis G 2019 Is green growth possible? New Polit.
+                                                                           Econ. 25 469–86
+                                                                     Hoekstra R 2019 Replacing GDP by 2030: Towards a Common
+Anderson K and Peters G 2016 The trouble with negative
+                                                                           Language for the Well-Being and Sustainability Community
+      emissions Science 354 182–3
+                                                                           (Cambridge: Cambridge University Press)
+Apak S, Kasman A, Bal P and Torun E 2011 Estimating
+                                                                           (https://doi.org/10.1017/9781108608558)
+      time-varying conditional correlations between economic
+                                                                     IPCC 2018 Global warming of 1.5 ◦ C (available at: www.ipcc.
+      growth and carbon dioxide emissions volume J. Environ.
+                                                                           ch/report/sr15/)
+      Prot. Ecol. 12 1601–7
+                                                                     Jackson T and Victor P A 2019 Unraveling the claims for (and
+Ayres R U and Warr B 2005 Accounting for growth: the role of
+                                                                           against) green growth Science 366 950–1
+      physical work Struct. Change Econ. Dyn. 16 181–209
+                                                                     Jakob M and Marschinski R 2013 Interpreting trade-related CO2
+Bleischwitz R, Spataru C, VanDeveer S D, Obersteiner M, van der
+                                                                           emission transfers Nat. Clim. Change 3 19–23
+      Voet E, Johnson C, Andrews-Speed P, Boersma T, Hoff H
+                                                                     Kalimeris P, Richardson C and Bithas K 2014 A meta-analysis
+      and van Vuuren D P 2018 Resource nexus perspectives
+                                                                           investigation of the direction of the energy-GDP causal
+      towards the United Nations sustainable development goals
+                                                                           relationship: implications for the growth-degrowth dialogue
+      Nat. Sustain. 1 737–43
+                                                                           J. Clean. Prod. 67 1–13
+Brockway P E, Heun M K, Santos J and Barrett J R 2017
+                                                                     Kelly H C, Blair P D and Gibbons J H 1989 Energy use and
+      Energy-extended ces aggregate production: current aspects
+                                                                           productivity: current trends and policy implications Annu.
+      of their specification and econometric estimation
+                                                                           Rev. Energy 14 321–52
+      Energies 10 202
+                                                                     Kohl C, McIntosh E J, Unger S, Haddaway N R, Kecke S,
+Carson R T 2010 The environmental Kuznets curve: seeking
+                                                                           Schiemann J and Wilhelm R 2018 Online tools supporting
+      empirical regularity and theoretical structure Rev. Environ.
+                                                                           the conduct and reporting of systematic reviews and
+      Econ. Policy 4 3–23
+                                                                           systematic maps: a case study on CADIMA and review of
+Cialani C 2007 Economic growth and environmental quality: an
+                                                                           existing tools Environ. Evid. 7 8
+      econometric and a decomposition analysis Manage. Environ.
+                                                                     Kovanda J 2017 Total residual output flows of the economy:
+      Qual. Int. J. 18 568–77
+                                                                           methodology and application in the case of the Czech
+Costanza R, Kubiszewski I, Giovannini E, Lovins H, McGlade J,
+                                                                           Republic Resour. Conserv. Recycl. 116 61–69
+      Pickett K E, Ragnarsdóttir K V, Roberts D, De Vogli R and
+                                                                     Kovanda J and Hak T 2011 Historical perspectives of material use
+      Wilkinson R 2014 Development: time to leave GDP behind
+                                                                           in Czechoslovakia in 1855-2007 Ecol. Indic 11 1375–84
+      Nature 505 283–5
+                                                                     Krausmann F, Lauk C, Haas W and Wiedenhofer D 2018 From
+Creutzig F, Fernandez B, Haberl H, Khosla R, Mulugetta Y and
+                                                                           resource extraction to outflows of wastes and emissions: the
+      Seto K C 2016 Beyond technology: demand-side solutions
+                                                                           socioeconomic metabolism of the global economy,
+      for climate change mitigation Annu. Rev. Environ. Resour.
+                                                                           1900–2015 Glob. Environ. Change 52 131–40
+      41 173–98
+                                                                     Krausmann F, Schandl H, Eisenmenger N, Giljum S and Jackson T
+Creutzig F et al 2018 Towards demand-side solutions for
+                                                                           2017 Material flow accounting: measuring global material
+      mitigating climate change Nat. Clim. Change
+                                                                           use for sustainable development Annu. Rev. Environ. Resour.
+      8 260–3
+                                                                           42 647–75
+Dinda S 2004 Environmental Kuznets curve hypothesis: a survey
+                                                                     Kümmel R 2011 The Second Law of Economics, Energy, Entropy
+      Ecol. Econ. 49 431–55
+                                                                           and the Origins of Wealth (New York: Springer)
+Edenhofer O et al (ed) 2014 Summary for policy makers Climate
+                                                                     Lenzen M 2016 Structural analyses of energy use and carbon
+      Change 2014: Mitigation of Climate Change. Contribution of
+                                                                           emissions—an overview Econ. Syst. Res.
+      Working Group III to the 5th Assessment Report of the
+                                                                           28 119–32
+      Intergovernmental Panel on Climate Change (Cambridge:
+                                                                     Lenzen M, Moran D, Kanemoto K and Geschke A 2013 Building
+      Cambridge University Press) pp 1–30 (available at:
+                                                                           Eora: a global multi-region input–output database at high
+      www.ipcc.ch/report/ar5/wg1/ )
+                                                                           country and sector resolution Econ. Syst. Res.
+Fischer-Kowalski M, Krausmann F, Giljum S, Lutter S, Mayer A,
+                                                                           25 20–49
+      Bringezu S, Moriguchi Y, Schütz H, Schandl H and Weisz H
+                                                                     Malik A, McBain D, Wiedmann T O, Lenzen M and Murray J
+      2011 Methodology and indicators of economy-wide
+                                                                           2018 Advancements in input-output models and indicators
+      material flow accounting: state of the art and reliability
+                                                                           for consumption-based accounting: MRIO models for
+      across sources J. Ind. Ecol. 15 855–76
+                                                                           consumption-based accounting J. Ind. Ecol. 23 300–12
+
+                                                      14
+Environ. Res. Lett. 15 (2020) 063002                                                                                 D Wiedenhofer et al
+
+
+
+Mardani A, Streimikiene D, Cavallaro F, Loganathan N and              Schmelzer M 2016 The Hegemony of Growth: The OECD and the
+      Khoshnoudi M 2019 Carbon dioxide (CO2 ) emissions and                 Making of the Economic Growth Paradigm (Cambridge:
+      economic growth: a systematic review of two decades of                Cambridge University Press)
+      research from 1995 to 2017 Sci. Total Environ. 649 31–49              (https://doi.org/10.1017/CBO9781316452035)
+Marland G, Boden T A and Andres R J 2016 Global, Regional, and        Smil V and Kuz T 1976 Energy and the economy—a global and
+      National Fossil-Fuel CO2 Emissions (Oak Ridge, TN: Carbon             national analysis Long Range Plann. 9 65–74
+      Dioxide Information Analysis Center, Environmental              Sousa T, Brockway P E, Cullen J M, Henriques S T, Miller J,
+      Sciences Division, Oak Ridge National Laboratory)                     Serrenho A C and Domingos T 2017 The need for robust,
+      (available at: http://cdiac.ess-dive.lbl.gov/trends/                  consistent methods in societal exergy accounting Ecol. Econ.
+      emis/overview)                                                        141 11–21
+Marques A, Rodrigues J and Domingos T 2013 International trade        Steffen W et al 2015 Planetary boundaries: guiding human
+      and the geographical separation between income and                    development on a changing planet Science 347
+      enabled carbon emissions Ecol. Econ. 89 162–9                         1259855–1259855
+Marques A, Rodrigues J, Lenzen M and Domingos T 2012                  Steininger K W, Lininger C, Meyer L H, Muñoz P and Schinko T
+      Income-based environmental responsibility Ecol. Econ.                 2015 Multiple carbon accounting to support just and
+      84 57–65                                                              effective climate policies Nat. Clim. Change
+Martinico-Perez M F G, Schandl H and Tanikawa H 2018                        6 35–41
+      Sustainability indicators from resource flow trends in the      Stern D I 2004 The rise and fall of the environmental Kuznets
+      Philippines Resour. Conserv. Recycl. 138 74–86                        curve World Dev. 32 1419–39
+McNeill J R 2000 Something New Under the Sun: An                      Stern D I 2011 The role of energy in economic growth Ann. New
+      Environmental History of the Twentieth-Century World (New             York Acad. Sci. 1219 26–51
+      York: W W Norton & Company)                                     Tharakan P J, Kroeger T and Hall C A S 2001 Twenty five years of
+Nakićenović N 1996 Decarbonization: doing more with less                  industrial development: a study of resource use rates and
+      Technol. Forecast. Soc. Change 51 1–17                                macro-efficiency indicators for five Asian countries Environ.
+OECD 2019 Global material resources outlook to 2060: economic               Sci. Policy 4 319–32
+      drivers and environmental consequences (OECD)                   Tiba S and Omri A 2017 Literature survey on the relationships
+      (https://doi.org/10.1787/9789264307452-en)                            between energy, environment and economic growth Renew.
+OECD 2011 Towards green growth. A summary for policy makers                 Sustain. Energy Rev. 69 1129–46
+OECD/IEA 2018 World energy outlook 2018 (available at:                Tukker A, de Koning A, Owen A, Lutter S, Bruckner M, Giljum S,
+      www.iea.org/weo2018/)                                                 Stadler K, Wood R and Hoekstra R 2018 Towards robust,
+Ozturk I 2010 A literature survey on energy–growth nexus Energy             authoritative assessments of environmental impacts
+      Policy 38 340–9                                                       embodied in trade: current state and recommendations:
+Parrique T, Barth J, Briens F, Spangenberg J and Kraus-Polk A               robust assessments of impacts embodied in trade J. Ind. Ecol.
+      2019 Decoupling Debunked. Evidence and Arguments against              22 585–98
+      Green Growth as a Sole Strategy for Sustainability. A Study     UNEP 2011 Decoupling Natural Resource Use and Environmental
+      Edited by the European Environment Bureau EEB                         Impacts from Economic Growth (Nairobi: United Nations
+Pauliuk S and Hertwich E G 2015 Socioeconomic metabolism as                 Environment Programme) (available at: www.unep.org/
+      paradigm for studying the biophysical basis of human                  resourceefficiency/)
+      societies Ecol. Econ. 119 83–93                                 UNEP 2016 Global Material Flows and Resource Productivity
+Pauliuk S and Müller D B 2014 The role of in-use stocks in the              Assessment Report of the UNEP International Resource
+      social metabolism and in climate change mitigation Glob.              Panel, United Nations Environment Programme (Paris:
+      Environ. Change 24 132–42                                             UNEP)
+Peters G P 2008 From production-based to consumption-based            UNEP-IRP 2019 Global Resources Outlook 2019. Natural Resources
+      national emission inventories Ecol. Econ. 65 13–23                    for the Future We Want (Nairobi: United Nations
+Peters G P, Davis S J and Andrew R M 2012 A synthesis of carbon             Environment Programme) (available at: www.resourcepanel.
+      in international trade Biogeosciences 9 3949–4023                     org/reports/global-resources-outlook)
+Peters G P and Hertwich E G 2008 CO2 Embodied in                      van den Bergh J C J M and Kallis G 2012 Growth, a-growth or
+      international trade with implications for global climate              degrowth to stay within planetary boundaries? J. Econ. Issues
+      policy Environ. Sci. Technol. 42 1401–7                               46 909–20
+Peters G P, Minx J C, Weber C L and Edenhofer O 2011 Growth in        Vilaysouk X, Schandl H and Murakami S 2019 A comprehensive
+      emission transfers via international trade from 1990 to 2008          material flow account for Lao PDR to inform environmental
+      Proc. Natl Acad. Sci. 108 8903–8                                      and sustainability policy J. Ind. Ecol.
+Sarkodie S A and Strezov V 2019 A review on environmental                   23 649–62
+      Kuznets curve hypothesis using bibliometric and                 Weisz H, Suh S and Graedel T E 2015 Industrial ecology: the role
+      meta-analysis Sci. Total Environ. 649 128–45                          of manufactured capital in sustainability Proc. Natl Acad.
+Schaffartzik A, Haberl H, Kastner T, Wiedenhofer D, Eisenmenger             Sci. 112 6260–4
+      N and Erb K-H 2015 Trading land: a review of approaches to      Wiedmann T and Lenzen M 2018 Environmental and social
+      accounting for upstream land requirements of traded                   footprints of international trade Nat. Geosci. 11 314–21
+      products: a review of upstream land accounts J. Ind. Ecol.      Wiedmann T, Wilting H C, Lenzen M, Lutter S and Palm V 2011
+      19 703–14                                                             Quo Vadis MRIO? Methodological, data and institutional
+Schandl H et al 2017 Global material flows and resource                     requirements for multi-region input–output analysis Ecol.
+      productivity: forty years of evidence J. Ind. Ecol. 22 827–38         Econ. 70 1937–45
+Schandl H and Miatto A 2018 On the importance of linking              World Bank 2012 Inclusive Green Growth: The Pathway to
+      inputs and outputs in material flow accounts. The weight of           Sustainable Development (Washington, DC: World Bank)
+      nations report revisited J. Clean. Prod. 204 334–43             Zhang C, Chen W-Q and Ruth M 2018 Measuring material
+Schmelzer M 2015 The growth paradigm: history, hegemony, and                efficiency: a review of the historical evolution of indicators,
+      the contested making of economic growthmanship Ecol.                  methodologies and findings Resour. Conserv. Recycl.
+      Econ. 118 262–71                                                      132 79–92
+
+
+
+
+                                                       15
+

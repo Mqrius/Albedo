@@ -1,0 +1,10 @@
+# Notes: 003 court ladies diaries, p3 (Murasaki Shikibu, second half, then Izumi Shikibu, appendix)
+
+Read in full: the Murasaki portraits, home passage, Michinaga episodes and 1010 palace scenes; the whole Izumi Shikibu tale; the appendix calendar and chronology. Skimmed: the long runs of poems exchanged in the Izumi tale (I picked prose that carries the situation, not the verse as verse), and the dress catalogues.
+
+Mediation: the 1920 translators add bracketed glosses and footnotes in the same typeface as the text, and several of the footnote glosses are clearly their own readings (the Katuragi goddess "unveiled", the "New Woman of the day" for Sei Shonagon). The OCR is bad in places (garbled lines near the home passage, missing words in "Some one came knocking"), so a few quotes start mid-word. Refs are mostly the first words of a paragraph because this chunk has few headings.
+
+Frame problem: the Izumi section is third person ("she thought", "the Prince thought"), so the lady's and the Prince's inner states are narrator's reports, and the editor's last sentence says the Princess's words and letters were "written roughly, from supposition". Speaker and agency fields cannot show an invented voice; I marked these `account` or `speech` with the narrator named and said so in `consent`. Records for Murasaki's own voice come from a real diary; Izumi's own words are only the poems and letters inside the tale.
+
+Schema: `agency` has no value for "spoken for by a narrator". `servant_unstated_voice` stretches a tag meant for background servants. 
+Most surprising: Murasaki gives up Chinese out of fear of gossip and pretends not to read the screen, yet teaches the Queen the poems in secret. Second, in the Izumi tale the narrator herself writes that the woman went "without her own volition", while the court story still treats her as a lover; and the wife's objection ("I cannot bear to be treated like a woman of no importance") is the clearest protest in the chunk, possibly invented.
