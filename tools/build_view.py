@@ -3,8 +3,12 @@
 Build an interactive, zero-dependency network graph view (views/index.html)
 directly from core/, visits/, and cited FLAT.md findings.
 
-Scales cleanly to many core shapes via mass-weighted force physics,
-quiet orbiting satellites, zoom/focus label LOD, and node-type toggles.
+Layout is a d3-force-style simulation (cooling alpha, damped velocities,
+degree-normalised soft springs, distance-capped repulsion), so it eases into
+place and stays loose when dragged. Labels sit in a screen-space layer and are
+placed greedily by priority without overlapping, so zooming in reveals more
+of them and hovering lifts a node's neighbourhood. Tests, Sparks and Visits
+start hidden.
 
 Run: python tools/build_view.py
 """
@@ -524,42 +528,32 @@ HTML = r"""<!doctype html>
   .node.selected .dot { stroke: var(--ink); stroke-width: 2.5; }
   .node.hit .dot { stroke: var(--hit); stroke-width: 2.6; }
 
-  .node .lbl {
-    font: 500 10.5px var(--mono);
-    fill: var(--ink);
+  /* Labels live in their own screen-space layer above every node */
+  .lblg {
+    opacity: 0;
     pointer-events: none;
+    transition: opacity 0.22s ease;
+  }
+  .lblg.on { opacity: 0.82; pointer-events: auto; cursor: pointer; }
+  .lblg .lbl {
+    font-family: var(--body);
+    font-weight: 450;
+    fill: var(--ink);
     paint-order: stroke;
     stroke: var(--bg);
-    stroke-width: 3.6px;
+    stroke-width: 3.2px;
     stroke-linejoin: round;
-    opacity: 0;
-    transition: opacity 0.14s;
+    letter-spacing: 0.005em;
   }
-  .node.show-lbl .lbl { opacity: 0.88; }
-  .node.kind-shape .lbl {
-    font: 400 16.5px var(--display);
-    opacity: 1;
-  }
-  .node.kind-edge .lbl {
-    font: 500 10.5px var(--mono);
-    fill: var(--edge);
-    opacity: 0.92;
-  }
-  .node.kind-branch.show-lbl .lbl {
-    font: 400 10px var(--mono);
-    fill: var(--mute);
-    opacity: 0.9;
-  }
-  .node.kind-branch.neighbor .lbl, .node.kind-branch:hover .lbl, .node.kind-branch.selected .lbl {
-    fill: var(--ink);
-    opacity: 1;
-  }
-  .node.kind-finding.show-lbl .lbl {
-    font: 400 9.5px var(--mono);
-    fill: var(--mute);
-    opacity: 0.85;
-  }
-  .node.hit .lbl { fill: var(--hit); font-weight: 700; opacity: 1; }
+  .lblg.kind-shape.on { opacity: 1; }
+  .lblg.kind-shape .lbl { font-weight: 600; letter-spacing: 0; }
+  .lblg.kind-edge .lbl { fill: var(--edge); font-weight: 500; }
+  .lblg.kind-branch .lbl, .lblg.kind-finding .lbl { fill: var(--mute); }
+  .lblg.on.neighbor, .lblg.on.selected { opacity: 1; }
+  .lblg.kind-branch.neighbor .lbl, .lblg.kind-branch.selected .lbl,
+  .lblg.kind-finding.neighbor .lbl, .lblg.kind-finding.selected .lbl { fill: var(--ink); }
+  .lblg.on.faint { opacity: 0.3; }
+  .lblg.hit .lbl { fill: var(--hit); font-weight: 700; }
 
   /* Slide-over drawer */
   .drawer {
@@ -958,16 +952,16 @@ function mulberry32(seed) {
 }
 const rand = mulberry32(20261130);
 
-// Place core shapes cleanly spread on a wide ring so many core nodes never start tangled
+// Seed positions: core shapes on a ring, everything else near the core shape it hangs off.
+// Only a starting guess; the simulation below does the real layout.
 const shapeList = GRAPH.nodes.filter(n => n.kind === "shape");
 const shapePos = new Map();
 shapeList.forEach((s, i) => {
-  const rad = shapeList.length <= 1 ? 0 : Math.max(135, shapeList.length * 65);
+  const rad = shapeList.length <= 1 ? 0 : Math.max(120, shapeList.length * 55);
   const ang = (i / shapeList.length) * Math.PI * 2 - Math.PI / 6;
   shapePos.set(s.id, { x: Math.cos(ang) * rad, y: Math.sin(ang) * rad });
 });
 
-// Pre-index links to seed satellites near their parent core shape
 const parentShapeOf = new Map();
 for (const e of GRAPH.links) {
   if (shapePos.has(e.source) && !shapePos.has(e.target) && !parentShapeOf.has(e.target)) {
@@ -978,21 +972,21 @@ for (const e of GRAPH.links) {
 }
 
 const nodes = GRAPH.nodes.map((n, i) => {
-  const angle = (i / Math.max(1, GRAPH.nodes.length)) * Math.PI * 2;
+  const angle = rand() * Math.PI * 2;
   let x, y;
   if (shapePos.has(n.id)) {
     ({ x, y } = shapePos.get(n.id));
   } else if (parentShapeOf.has(n.id)) {
     const p = shapePos.get(parentShapeOf.get(n.id));
-    const orbit = n.kind === "edge" ? 175 : (n.kind === "branch" ? 95 : 145);
-    x = p.x + Math.cos(angle) * orbit + (rand() - 0.5) * 24;
-    y = p.y + Math.sin(angle) * orbit + (rand() - 0.5) * 24;
+    const orbit = 60 + rand() * 60;
+    x = p.x + Math.cos(angle) * orbit;
+    y = p.y + Math.sin(angle) * orbit;
   } else {
-    const dist = n.kind === "visit" ? 290 : (n.kind === "finding" ? 340 : 210);
-    x = Math.cos(angle) * dist + (rand() - 0.5) * 30;
-    y = Math.sin(angle) * dist + (rand() - 0.5) * 30;
+    const dist = 160 + rand() * 120;
+    x = Math.cos(angle) * dist;
+    y = Math.sin(angle) * dist;
   }
-  return { ...n, x, y, vx: 0, vy: 0, fx: null, fy: null };
+  return { ...n, x, y, vx: 0, vy: 0, fx: null, fy: null, seen: false };
 });
 
 const nodeById = Object.fromEntries(nodes.map(n => [n.id, n]));
@@ -1005,14 +999,16 @@ const links = GRAPH.links
 // State
 const showKind = {
   shape: true, edge: true, branch: true,
-  stress_test: true, collision: true, visit: true, finding: false,
+  stress_test: false, collision: false, visit: false, finding: false,
 };
 let selectedId = null;
 let hoveredId = null;
 let showAllLabels = false;
 let searchQuery = "";
 let cam = { x: 0, y: 0, k: 1 };
-let alpha = 1.0;
+let camGoal = null;          // smooth camera target, cleared by any manual pan/zoom
+let drawerOff = 0;           // animated width taken by the drawer
+let pendingFit = false;      // fit the camera once a reheated layout has calmed down
 
 const stage = document.getElementById("stage");
 const svg = document.getElementById("graph");
@@ -1050,10 +1046,7 @@ function renderToggles() {
     btn.onclick = () => {
       const k = btn.dataset.kind;
       showKind[k] = !showKind[k];
-      renderToggles();
-      settle(120);
-      renderGraph();
-      fitView();
+      visibilityChanged();
     };
   });
 
@@ -1062,15 +1055,42 @@ function renderToggles() {
     showKind.shape = true;
     showKind.edge = true;
     showKind.branch = !nextCoreOnly;
-    showKind.stress_test = !nextCoreOnly;
-    showKind.collision = !nextCoreOnly;
-    showKind.visit = !nextCoreOnly;
+    showKind.stress_test = false;
+    showKind.collision = false;
+    showKind.visit = false;
     showKind.finding = false;
-    renderToggles();
-    settle(120);
-    renderGraph();
-    fitView();
+    visibilityChanged();
   };
+}
+
+// Nodes that just became visible start beside what they connect to, so they drift
+// out of their neighbourhood instead of flying in from wherever they were last.
+function placeNewcomers() {
+  for (const n of nodes) {
+    if (!showKind[n.kind] || n.seen) continue;
+    const anchors = [];
+    for (const e of links) {
+      const o = e.source === n ? e.target : e.target === n ? e.source : null;
+      if (o && o.seen && showKind[o.kind]) anchors.push(o);
+    }
+    if (anchors.length) {
+      const ax = anchors.reduce((s, o) => s + o.x, 0) / anchors.length;
+      const ay = anchors.reduce((s, o) => s + o.y, 0) / anchors.length;
+      const ang = rand() * Math.PI * 2;
+      n.x = ax + Math.cos(ang) * 18;
+      n.y = ay + Math.sin(ang) * 18;
+    }
+    n.vx = n.vy = 0;
+  }
+  for (const n of nodes) n.seen = showKind[n.kind];
+}
+
+function visibilityChanged() {
+  renderToggles();
+  placeNewcomers();
+  renderGraph();
+  reheat(0.6);
+  pendingFit = true;
 }
 
 function visibleNodes() {
@@ -1102,100 +1122,128 @@ function searchMatches() {
   return hits;
 }
 
-// Mass-weighted force physics:
-// - Core shapes strongly repel each other so each gets its own clean territory
-// - Grey branches are light satellites with weak pairwise repulsion and gentle springs
-//   so they orbit quietly without dragging core shapes or clumping into a knot
-function tickSim(stepAlpha) {
-  const vis = visibleNodes();
-  const vlinks = visibleLinks();
-  const n = vis.length;
+// ---------------------------------------------------------------------------
+// Physics, in the manner of d3-force (the engine behind the old front door):
+// - every force is scaled by a cooling "alpha", and velocities are damped, so
+//   motion eases in and glides to rest instead of snapping;
+// - springs are soft and each one's strength is divided by the smaller degree of
+//   its two ends, and the pull is shared out by degree: a hub with twenty
+//   satellites barely feels any one of them, while a leaf follows its hub;
+// - repulsion fades beyond a distance, so far clusters stop shoving each other;
+// - dragging holds the simulation warm (alphaTarget) so neighbours follow
+//   loosely, then it cools back down on release.
+// ---------------------------------------------------------------------------
+const SIM = {
+  alpha: 1,
+  alphaTarget: 0,
+  alphaMin: 0.002,
+  alphaDecay: 1 - Math.pow(0.002, 1 / 340),
+  velocityDecay: 0.42,
+};
 
+// Repulsion each kind exerts (negative pushes away) and its personal space.
+const CHARGE = { shape: -520, edge: -260, visit: -170, stress_test: -150, collision: -150, branch: -95, finding: -45 };
+const ROOM   = { shape: 34, edge: 20, visit: 14, stress_test: 13, collision: 13, branch: 9, finding: 6 };
+const CHARGE_MAX_D2 = 520 * 520;
+
+// Rest length and relative stiffness per relation.
+function linkSpec(e) {
+  switch (e.rel) {
+    case "core link":       return [210, 0.55];
+    case "open edge":       return [150, 0.45];
+    case "points to":       return [190, 0.12];
+    case "beside":          return [78, 0.8];
+    case "cites":           return [42, 0.7];
+    case "stress-tests":
+    case "sparks":          return [95, 0.5];
+    case "companion visit": return [95, 0.45];
+    default:
+      if (e.source.kind === "branch" && e.target.kind === "branch") return [70, 0.2];
+      return [105, 0.4];
+  }
+}
+
+let simNodes = [];
+let simLinks = [];
+function prepareSim() {
+  simNodes = visibleNodes();
+  const deg = new Map();
+  const vl = visibleLinks();
+  for (const e of vl) {
+    deg.set(e.source, (deg.get(e.source) || 0) + 1);
+    deg.set(e.target, (deg.get(e.target) || 0) + 1);
+  }
+  simLinks = vl.map(e => {
+    const [dist, stiff] = linkSpec(e);
+    const ds = deg.get(e.source), dt = deg.get(e.target);
+    return {
+      s: e.source, t: e.target, dist,
+      strength: stiff / Math.min(ds, dt),
+      bias: ds / (ds + dt),   // share of the correction the target takes
+    };
+  });
+}
+
+function tickSim() {
+  const a = SIM.alpha;
+
+  // Springs
+  for (const l of simLinks) {
+    const s = l.s, t = l.t;
+    let dx = t.x + t.vx - s.x - s.vx;
+    let dy = t.y + t.vy - s.y - s.vy;
+    let d = Math.sqrt(dx * dx + dy * dy) || 1e-3;
+    const k = ((d - l.dist) / d) * a * l.strength;
+    dx *= k; dy *= k;
+    t.vx -= dx * l.bias;       t.vy -= dy * l.bias;
+    s.vx += dx * (1 - l.bias); s.vy += dy * (1 - l.bias);
+  }
+
+  // Repulsion (inverse distance, fading out past CHARGE_MAX_D2) and soft collision
+  const n = simNodes.length;
   for (let i = 0; i < n; i++) {
-    const a = vis[i];
-    const ma = KIND_META[a.kind];
+    const p = simNodes[i];
     for (let j = i + 1; j < n; j++) {
-      const b = vis[j];
-      const mb = KIND_META[b.kind];
-      let dx = b.x - a.x;
-      let dy = b.y - a.y;
+      const q = simNodes[j];
+      let dx = q.x - p.x, dy = q.y - p.y;
       let d2 = dx * dx + dy * dy;
-      if (d2 < 1) { dx = (rand() - 0.5) * 2; dy = (rand() - 0.5) * 2; d2 = dx * dx + dy * dy; }
-      const d = Math.sqrt(d2);
-
-      const bothCore = a.kind === "shape" && b.kind === "shape";
-      const bothSmall = (a.kind === "branch" || a.kind === "finding") && (b.kind === "branch" || b.kind === "finding");
-      const anySmall = a.kind === "branch" || b.kind === "branch" || a.kind === "finding" || b.kind === "finding";
-
-      const charge = bothCore ? 34000 : bothSmall ? 2600 : anySmall ? 5800 : 14000;
-      const force = (charge / d2) * stepAlpha;
-      const fx = (dx / d) * force;
-      const fy = (dy / d) * force;
-      a.vx -= fx / ma.mass; a.vy -= fy / ma.mass;
-      b.vx += fx / mb.mass; b.vy += fy / mb.mass;
-
-      // Soft collision radius tailored by prominence
-      const minGap = bothCore ? 210 : bothSmall ? 44 : anySmall ? 58 : 108;
-      if (d < minGap) {
-        const push = ((minGap - d) / d) * 0.36;
-        const px = dx * push;
-        const py = dy * push;
-        a.vx -= px / ma.mass; a.vy -= py / ma.mass;
-        b.vx += px / mb.mass; b.vy += py / mb.mass;
+      if (d2 < 1e-6) { dx = (rand() - 0.5) * 1e-2; dy = (rand() - 0.5) * 1e-2; d2 = dx * dx + dy * dy; }
+      if (d2 < CHARGE_MAX_D2) {
+        const w = a / Math.max(d2, 100);
+        p.vx += dx * CHARGE[q.kind] * w; p.vy += dy * CHARGE[q.kind] * w;
+        q.vx -= dx * CHARGE[p.kind] * w; q.vy -= dy * CHARGE[p.kind] * w;
+      }
+      const room = ROOM[p.kind] + ROOM[q.kind];
+      if (d2 < room * room) {
+        const d = Math.sqrt(d2);
+        const push = ((room - d) / d) * 0.5;
+        const rp = ROOM[p.kind] ** 2, rq = ROOM[q.kind] ** 2;
+        const share = rq / (rp + rq);
+        p.vx -= dx * push * share;       p.vy -= dy * push * share;
+        q.vx += dx * push * (1 - share); q.vy += dy * push * (1 - share);
       }
     }
   }
 
-  for (const e of vlinks) {
-    const a = e.source, b = e.target;
-    const ma = KIND_META[a.kind].mass, mb = KIND_META[b.kind].mass;
-    const dx = b.x - a.x, dy = b.y - a.y;
-    const d = Math.sqrt(dx * dx + dy * dy) || 1;
-
-    let ideal = 155, k = 0.045;
-    if (e.rel === "core link") {
-      ideal = 270; k = 0.055;
-    } else if (e.rel === "open edge") {
-      ideal = 195; k = 0.05;
-    } else if (e.rel === "beside") {
-      ideal = 102; k = 0.032; // light gentle orbit around core shapes
-    } else if (e.rel === "cites") {
-      ideal = 85; k = 0.03;
-    } else if (e.rel === "points to") {
-      ideal = 170; k = 0.018; // very soft secondary pull so open edges anchor to core, not satellites
-    } else if (a.kind === "branch" && b.kind === "branch") {
-      ideal = 80; k = 0.012;  // very weak branch-to-branch pull
-    } else if (e.rel === "companion visit") {
-      ideal = 115; k = 0.05;
-    }
-
-    const pull = (d - ideal) * k * stepAlpha;
-    const fx = (dx / d) * pull;
-    const fy = (dy / d) * pull;
-    a.vx += fx / ma; a.vy += fy / ma;
-    b.vx -= fx / mb; b.vy -= fy / mb;
+  // Gentle gravity toward the middle so loose pieces don't wander off
+  for (const p of simNodes) {
+    const g = p.kind === "shape" ? 0.03 : 0.018;
+    p.vx -= p.x * g * a;
+    p.vy -= p.y * g * a;
   }
 
-  for (const a of vis) {
-    const g = a.kind === "shape" ? 0.022 : (a.kind === "finding" ? 0.006 : 0.011);
-    a.vx -= a.x * g * stepAlpha;
-    a.vy -= a.y * g * stepAlpha;
+  // Integrate with damping
+  const keep = 1 - SIM.velocityDecay;
+  for (const p of simNodes) {
+    if (p.fx != null) { p.x = p.fx; p.vx = 0; } else { p.vx *= keep; p.x += p.vx; }
+    if (p.fy != null) { p.y = p.fy; p.vy = 0; } else { p.vy *= keep; p.y += p.vy; }
   }
 
-  for (const a of vis) {
-    if (a.fx != null) { a.x = a.fx; a.vx = 0; }
-    else { a.vx *= 0.80; a.x += a.vx; }
-    if (a.fy != null) { a.y = a.fy; a.vy = 0; }
-    else { a.vy *= 0.80; a.y += a.vy; }
-  }
+  SIM.alpha += (SIM.alphaTarget - SIM.alpha) * SIM.alphaDecay;
 }
 
-function settle(steps = 240) {
-  let a = 1.0;
-  for (let i = 0; i < steps; i++) {
-    tickSim(a);
-    a *= 0.985;
-  }
+function simActive() {
+  return SIM.alpha >= SIM.alphaMin || SIM.alphaTarget > 0;
 }
 
 // Build persistent SVG layers
@@ -1209,17 +1257,35 @@ function svgEl(tag, attrs = {}) {
 const gRoot = svgEl("g");
 const gLinks = svgEl("g");
 const gNodes = svgEl("g");
+const gLabels = svgEl("g", { class: "labels" });   // screen space: constant size, drawn above every node
 gRoot.appendChild(gLinks);
 gRoot.appendChild(gNodes);
 svg.appendChild(gRoot);
+svg.appendChild(gLabels);
 
 let linkEls = [];
 let nodeEls = new Map();
 
-function shortLabel(n) {
-  if (n.kind === "finding") return n.title;
-  const max = n.kind === "shape" ? 34 : 26;
-  return n.title.length > max ? n.title.slice(0, max - 1) + "…" : n.title;
+// Labels: full titles, wrapped onto a few short lines rather than cut off.
+const LABEL_FONT = { shape: 14, edge: 11.5, visit: 11.5, stress_test: 11, collision: 11, branch: 11, finding: 10 };
+const LABEL_PRIORITY = { shape: 100, edge: 80, visit: 60, collision: 55, stress_test: 50, branch: 30, finding: 10 };
+
+function wrapTitle(title, kind) {
+  const width = kind === "shape" ? 24 : 22;
+  const words = String(title).split(/\s+/).filter(Boolean);
+  const lines = [];
+  let cur = "";
+  for (const w of words) {
+    if (cur && (cur + " " + w).length > width) { lines.push(cur); cur = w; }
+    else cur = cur ? cur + " " + w : w;
+  }
+  if (cur) lines.push(cur);
+  if (lines.length > 3) {
+    const rest = lines.slice(2).join(" ");
+    lines.length = 2;
+    lines.push(rest.length > width + 8 ? rest.slice(0, width + 7) + "…" : rest);
+  }
+  return lines;
 }
 
 function linkClass(e) {
@@ -1234,6 +1300,7 @@ function linkClass(e) {
 function rebuildDom() {
   gLinks.innerHTML = "";
   gNodes.innerHTML = "";
+  gLabels.innerHTML = "";
   linkEls = [];
   nodeEls = new Map();
 
@@ -1243,7 +1310,7 @@ function rebuildDom() {
     linkEls.push({ el: line, data: e });
   }
 
-  // Draw small nodes first, core shapes on top so labels & hubs stay crisp
+  // Draw small nodes first, core shapes on top so hubs stay crisp
   const zOrder = { finding: 0, branch: 1, stress_test: 2, collision: 2, visit: 3, edge: 4, shape: 5 };
   const sortedVis = [...visibleNodes()].sort((a, b) => (zOrder[a.kind] || 0) - (zOrder[b.kind] || 0));
 
@@ -1263,26 +1330,44 @@ function rebuildDom() {
       "stroke-width": m.ring ? 2.4 : 0,
       "stroke-dasharray": m.ring ? "4 3" : "",
     });
-    const lbl = svgEl("text", {
-      class: "lbl",
-      "text-anchor": "middle",
-      y: m.r + (n.kind === "shape" ? 19 : 13.5),
-    });
-    lbl.textContent = shortLabel(n);
-
     g.appendChild(halo);
     g.appendChild(dot);
-    g.appendChild(lbl);
 
-    g.addEventListener("pointerenter", () => { hoveredId = n.id; updateHighlight(); });
-    g.addEventListener("pointerleave", () => { if (hoveredId === n.id) { hoveredId = null; updateHighlight(); } });
-    g.addEventListener("pointerdown", (ev) => startDragNode(ev, n));
+    const lg = svgEl("g", { class: `lblg kind-${n.kind}` });
+    const fs = LABEL_FONT[n.kind];
+    const text = svgEl("text", { class: "lbl", "text-anchor": "middle", "font-size": fs });
+    const lines = wrapTitle(n.title, n.kind);
+    lines.forEach((ln, i) => {
+      const ts = svgEl("tspan", { x: 0, dy: i === 0 ? fs : fs * 1.18 });
+      ts.textContent = ln;
+      text.appendChild(ts);
+    });
+    lg.appendChild(text);
+    gLabels.appendChild(lg);
+
+    for (const el of [g, lg]) {
+      el.addEventListener("pointerenter", () => { hoveredId = n.id; updateHighlight(); });
+      el.addEventListener("pointerleave", () => { if (hoveredId === n.id) { hoveredId = null; updateHighlight(); } });
+      el.addEventListener("pointerdown", (ev) => startDragNode(ev, n));
+    }
 
     gNodes.appendChild(g);
-    nodeEls.set(n.id, { g, data: n });
+    nodeEls.set(n.id, { g, lg, data: n, lines, fs, w: 0, h: lines.length * fs * 1.18, shown: false, want: false });
   }
-  updatePositions();
+
+  // Measure each label once (the font size never changes with zoom)
+  for (const rec of nodeEls.values()) {
+    let w = 0;
+    rec.lg.querySelectorAll("tspan").forEach(ts => { w = Math.max(w, ts.getComputedTextLength()); });
+    rec.w = w || rec.lines.reduce((m, l) => Math.max(m, l.length), 0) * rec.fs * 0.55;
+  }
   updateHighlight();
+}
+
+function viewOrigin() {
+  const W = svg.clientWidth || window.innerWidth || 960;
+  const H = svg.clientHeight || window.innerHeight || 640;
+  return { W, H, cx: (W - drawerOff) / 2 + cam.x, cy: H / 2 + cam.y };
 }
 
 function updatePositions() {
@@ -1295,32 +1380,90 @@ function updatePositions() {
   for (const { g, data } of nodeEls.values()) {
     g.setAttribute("transform", `translate(${data.x.toFixed(1)},${data.y.toFixed(1)})`);
   }
+  placeLabels();
 }
 
-function shouldShowLabel(n, isNeighbor, isHit) {
-  if (showAllLabels || isNeighbor || isHit) return true;
-  if (n.kind === "shape" || n.kind === "edge") return true;
-  if (n.kind === "visit" || n.kind === "stress_test" || n.kind === "collision") return cam.k >= 0.95;
-  if (n.kind === "branch") return cam.k >= 1.35;
-  if (n.kind === "finding") return cam.k >= 1.6;
-  return false;
+// Decide which labels show: candidates by priority, then greedily skip any that
+// would overlap a label already placed or a core dot. Zooming in opens space, so
+// more labels appear; hovering a node lifts its neighbourhood to the front.
+let labelState = { focus: null, hood: null, hits: null };
+
+function labelCandidate(n, rec) {
+  const { focus, hood, hits } = labelState;
+  if (focus) {
+    if (n.id === focus) return 10000;
+    if (hood.has(n.id)) return 3000 + LABEL_PRIORITY[n.kind];
+    if (n.kind !== "shape") return -1;           // quiet everything outside the focus
+  }
+  if (hits) {
+    if (hits.has(n.id)) return 2000 + LABEL_PRIORITY[n.kind];
+    if (n.kind !== "shape") return -1;
+  }
+  if (showAllLabels) return LABEL_PRIORITY[n.kind];
+  const k = cam.k;
+  const minZoom = { shape: 0, edge: 0, visit: 0.8, stress_test: 0.8, collision: 0.8, branch: 1.3, finding: 1.9 }[n.kind] ?? 1;
+  if (k < minZoom) return -1;
+  return LABEL_PRIORITY[n.kind] + (rec.shown ? 5 : 0);   // a little stickiness stops flicker
+}
+
+function placeLabels() {
+  const { W, H, cx, cy } = viewOrigin();
+  const k = cam.k;
+  const cands = [];
+  const blockers = [];
+  for (const rec of nodeEls.values()) {
+    const n = rec.data;
+    const sx = cx + n.x * k, sy = cy + n.y * k;
+    rec.sx = sx; rec.sy = sy;
+    const r = KIND_META[n.kind].r * k;
+    if (n.kind === "shape" || n.kind === "edge") blockers.push({ x0: sx - r, x1: sx + r, y0: sy - r, y1: sy + r, id: n.id });
+    const p = labelCandidate(n, rec);
+    rec.want = false;
+    if (p < 0) continue;
+    const top = sy + r + 3;
+    const box = { x0: sx - rec.w / 2 - 3, x1: sx + rec.w / 2 + 3, y0: top, y1: top + rec.h + 2 };
+    if (box.x1 < 0 || box.x0 > W || box.y1 < 0 || box.y0 > H) continue;
+    cands.push({ rec, p, box, top });
+  }
+  cands.sort((a, b) => b.p - a.p);
+  const placed = [];
+  const overlaps = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
+  for (const c of cands) {
+    const forced = c.p >= 2000 || (showAllLabels && !labelState.focus);
+    if (!forced) {
+      if (placed.some(b => overlaps(b, c.box))) continue;
+      if (blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
+    }
+    placed.push(c.box);
+    c.rec.want = true;
+    c.rec.top = c.top;
+  }
+  for (const rec of nodeEls.values()) {
+    if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.sx.toFixed(1)},${rec.top.toFixed(1)})`);
+    if (rec.want !== rec.shown) {
+      rec.shown = rec.want;
+      rec.lg.classList.toggle("on", rec.want);
+    }
+  }
 }
 
 function updateHighlight() {
   const focusId = hoveredId || selectedId;
   const hood = focusId ? neighborsOf(focusId) : null;
   const hits = searchMatches();
+  labelState = { focus: focusId, hood, hits };
 
-  for (const { g, data } of nodeEls.values()) {
+  for (const { g, lg, data } of nodeEls.values()) {
     const isSel = data.id === selectedId;
     const isHit = hits ? hits.has(data.id) : false;
     const isNeighbor = Boolean(hood && hood.has(data.id));
     const faint = (hits && !isHit) || (!hits && hood && !isNeighbor);
-    g.classList.toggle("selected", isSel);
-    g.classList.toggle("hit", isHit);
-    g.classList.toggle("neighbor", isNeighbor);
-    g.classList.toggle("faint", Boolean(faint));
-    g.classList.toggle("show-lbl", shouldShowLabel(data, isNeighbor, isHit));
+    for (const el of [g, lg]) {
+      el.classList.toggle("selected", isSel);
+      el.classList.toggle("hit", isHit);
+      el.classList.toggle("neighbor", isNeighbor);
+      el.classList.toggle("faint", Boolean(faint));
+    }
   }
 
   for (const { el, data } of linkEls) {
@@ -1330,31 +1473,37 @@ function updateHighlight() {
     el.classList.toggle("lit", Boolean(lit));
     el.classList.toggle("faint", Boolean(faint));
   }
+  placeLabels();
 }
 
-function applyCamera() {
+function drawerTarget() {
   const W = svg.clientWidth || window.innerWidth || 960;
-  const H = svg.clientHeight || window.innerHeight || 640;
-  const drawerW = (stage.classList.contains("dopen") && W > 780) ? Math.min(448, W) : 0;
-  const cx = (W - drawerW) / 2 + cam.x;
-  const cy = H / 2 + cam.y;
+  return (stage.classList.contains("dopen") && W > 780) ? Math.min(448, W) : 0;
+}
+
+function writeCamera() {
+  const { cx, cy } = viewOrigin();
   gRoot.setAttribute("transform", `translate(${cx.toFixed(1)},${cy.toFixed(1)}) scale(${cam.k.toFixed(4)})`);
-  updateHighlight();
 }
 
-function fitView() {
+// Called whenever the view may need to move (drawer, resize, highlight).
+function applyCamera() {
+  kick();
+}
+
+function fitGoal() {
   const vis = visibleNodes();
-  if (!vis.length) return;
+  if (!vis.length) return null;
   const W = svg.clientWidth || window.innerWidth || 960;
   const H = svg.clientHeight || window.innerHeight || 640;
-  const drawerW = (stage.classList.contains("dopen") && W > 780) ? Math.min(448, W) : 0;
-  const availW = Math.max(240, W - drawerW - 110);
-  const availH = Math.max(220, H - 175);
+  const dW = drawerTarget();
+  const availW = Math.max(240, W - dW - 110);
+  const availH = Math.max(220, H - 190);
 
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
   for (const n of vis) {
-    const padX = (n.kind === "shape" || n.kind === "edge") ? 95 : 42;
-    const padY = (n.kind === "shape" || n.kind === "edge") ? 45 : 28;
+    const padX = (n.kind === "shape" || n.kind === "edge") ? 70 : 30;
+    const padY = (n.kind === "shape" || n.kind === "edge") ? 50 : 26;
     minX = Math.min(minX, n.x - padX);
     maxX = Math.max(maxX, n.x + padX);
     minY = Math.min(minY, n.y - padY);
@@ -1362,30 +1511,69 @@ function fitView() {
   }
   const spanX = Math.max(200, maxX - minX);
   const spanY = Math.max(200, maxY - minY);
-  const k = Math.min(1.2, Math.max(0.28, Math.min(availW / spanX, availH / spanY)));
+  const k = Math.min(1.6, Math.max(0.25, Math.min(availW / spanX, availH / spanY)));
   const midX = (minX + maxX) / 2;
   const midY = (minY + maxY) / 2;
-  cam = { x: -midX * k, y: -midY * k + 6, k };
-  applyCamera();
+  return { x: -midX * k, y: -midY * k + 10, k };
+}
+
+function fitView(immediate = false) {
+  const g = fitGoal();
+  if (!g) return;
+  if (immediate) { cam = g; camGoal = null; writeCamera(); updatePositions(); return; }
+  camGoal = g;
+  kick();
 }
 
 function renderGraph() {
+  prepareSim();
   rebuildDom();
-  applyCamera();
+  kick();
 }
 
-let rafId = null;
-function reheat(a = 0.4) {
-  alpha = Math.max(alpha, a);
-  if (!rafId) rafId = requestAnimationFrame(loop);
+function reheat(a = 0.3) {
+  SIM.alpha = Math.max(SIM.alpha, a);
+  kick();
 }
-function loop() {
+
+// One animation loop drives the simulation, the camera glide and the drawer slide.
+let rafId = null;
+function kick() {
+  if (!rafId) rafId = requestAnimationFrame(frame);
+}
+function frame() {
   rafId = null;
-  if (alpha < 0.004) return;
-  tickSim(alpha);
-  alpha *= 0.93;
+  let busy = false;
+
+  if (simActive()) {
+    tickSim();
+    busy = true;
+  }
+  if (pendingFit && SIM.alpha < 0.12 && !dragNode) {
+    pendingFit = false;
+    fitView();
+  }
+
+  const dT = drawerTarget();
+  if (Math.abs(dT - drawerOff) > 0.5) {
+    drawerOff += (dT - drawerOff) * 0.18;
+    busy = true;
+  } else drawerOff = dT;
+
+  if (camGoal) {
+    const f = 0.12;
+    cam.x += (camGoal.x - cam.x) * f;
+    cam.y += (camGoal.y - cam.y) * f;
+    cam.k *= Math.pow(camGoal.k / cam.k, f);
+    if (Math.abs(camGoal.x - cam.x) < 0.5 && Math.abs(camGoal.y - cam.y) < 0.5 && Math.abs(camGoal.k / cam.k - 1) < 0.002) {
+      cam = { ...camGoal };
+      camGoal = null;
+    } else busy = true;
+  }
+
+  writeCamera();
   updatePositions();
-  rafId = requestAnimationFrame(loop);
+  if (busy) kick();
 }
 
 // Dragging vs clicking & panning
@@ -1397,9 +1585,7 @@ let panStart = null;
 
 function screenToWorld(clientX, clientY) {
   const rect = svg.getBoundingClientRect();
-  const drawerW = (stage.classList.contains("dopen") && rect.width > 780) ? Math.min(448, rect.width) : 0;
-  const cx = (rect.width - drawerW) / 2 + cam.x;
-  const cy = rect.height / 2 + cam.y;
+  const { cx, cy } = viewOrigin();
   return {
     x: (clientX - rect.left - cx) / cam.k,
     y: (clientY - rect.top - cy) / cam.k,
@@ -1421,6 +1607,7 @@ svg.addEventListener("pointerdown", (ev) => {
   if (ev.button !== 0 || dragNode) return;
   panning = true;
   dragMoved = false;
+  camGoal = null;
   panStart = { x: ev.clientX - cam.x, y: ev.clientY - cam.y, sx: ev.clientX, sy: ev.clientY };
   svg.classList.add("panning");
   svg.setPointerCapture(ev.pointerId);
@@ -1428,19 +1615,23 @@ svg.addEventListener("pointerdown", (ev) => {
 
 svg.addEventListener("pointermove", (ev) => {
   if (dragNode) {
-    if (Math.hypot(ev.clientX - dragStart.x, ev.clientY - dragStart.y) > 4) dragMoved = true;
-    const pt = screenToWorld(ev.clientX, ev.clientY);
-    dragNode.fx = pt.x;
-    dragNode.fy = pt.y;
-    dragNode.x = pt.x;
-    dragNode.y = pt.y;
-    reheat(0.3);
-    updatePositions();
+    if (!dragMoved && Math.hypot(ev.clientX - dragStart.x, ev.clientY - dragStart.y) > 4) {
+      dragMoved = true;
+      SIM.alphaTarget = 0.25;   // keep the neighbourhood warm while held
+      pendingFit = false;
+      camGoal = null;
+    }
+    if (dragMoved) {
+      const pt = screenToWorld(ev.clientX, ev.clientY);
+      dragNode.fx = pt.x;
+      dragNode.fy = pt.y;
+      kick();
+    }
   } else if (panning) {
     if (Math.hypot(ev.clientX - panStart.sx, ev.clientY - panStart.sy) > 4) dragMoved = true;
     cam.x = ev.clientX - panStart.x;
     cam.y = ev.clientY - panStart.y;
-    applyCamera();
+    kick();
   }
 });
 
@@ -1450,6 +1641,8 @@ function endPointer() {
     dragNode.fx = null;
     dragNode.fy = null;
     dragNode = null;
+    SIM.alphaTarget = 0;        // let it cool and glide to rest
+    kick();
     if (!dragMoved) openNode(clicked.id);
   } else if (panning) {
     panning = false;
@@ -1462,22 +1655,36 @@ svg.addEventListener("pointercancel", endPointer);
 
 svg.addEventListener("wheel", (ev) => {
   ev.preventDefault();
-  zoomBy(ev.deltaY < 0 ? 1.12 : 0.89, ev.clientX, ev.clientY);
+  const step = Math.max(-0.5, Math.min(0.5, -ev.deltaY * (ev.deltaMode === 1 ? 0.05 : 0.0018)));
+  zoomBy(Math.exp(step), ev.clientX, ev.clientY);
 }, { passive: false });
 
 function zoomBy(factor, clientX, clientY) {
+  camGoal = null;
   const rect = svg.getBoundingClientRect();
-  const drawerW = (stage.classList.contains("dopen") && rect.width > 780) ? Math.min(448, rect.width) : 0;
-  const cx0 = (rect.width - drawerW) / 2;
+  const cx0 = (rect.width - drawerOff) / 2;
   const cy0 = rect.height / 2;
   const mx = (clientX ?? (rect.left + cx0)) - rect.left - cx0;
   const my = (clientY ?? (rect.top + cy0)) - rect.top - cy0;
-  const nextK = Math.min(4.0, Math.max(0.22, cam.k * factor));
+  const nextK = Math.min(4.0, Math.max(0.2, cam.k * factor));
   const ratio = nextK / cam.k;
   cam.x = mx - (mx - cam.x) * ratio;
   cam.y = my - (my - cam.y) * ratio;
   cam.k = nextK;
-  applyCamera();
+  kick();
+}
+
+function boot() {
+  renderToggles();
+  for (const n of nodes) n.seen = showKind[n.kind];
+  prepareSim();
+  // Settle most of the way off-screen, then let the last stretch play out live
+  for (let i = 0; i < 160; i++) tickSim();
+  rebuildDom();
+  drawerOff = drawerTarget();
+  fitView(true);
+  pendingFit = true;
+  kick();
 }
 
 // Markdown renderer
@@ -1537,8 +1744,7 @@ function openNode(id) {
   if (!n) return;
   if (!showKind[n.kind]) {
     showKind[n.kind] = true;
-    renderToggles();
-    renderGraph();
+    visibilityChanged();
   }
   selectedId = id;
   stage.classList.add("dopen");
@@ -1691,7 +1897,7 @@ function closeDrawer() {
 // Controls
 document.getElementById("zin").onclick = () => zoomBy(1.25);
 document.getElementById("zout").onclick = () => zoomBy(0.8);
-document.getElementById("zfit").onclick = fitView;
+document.getElementById("zfit").onclick = () => fitView();
 
 const lblBtn = document.getElementById("lbl-btn");
 lblBtn.onclick = () => {
@@ -1730,12 +1936,9 @@ window.addEventListener("keydown", (ev) => {
     searchEl.focus();
   }
 });
-window.addEventListener("resize", applyCamera);
+window.addEventListener("resize", () => { writeCamera(); updatePositions(); });
 
-renderToggles();
-settle(260);
-renderGraph();
-fitView();
+boot();
 </script>
 </body>
 </html>
