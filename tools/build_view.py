@@ -670,6 +670,7 @@ HTML = r"""<!doctype html>
   }
   .lblg.kind-shape .lbl { font-weight: 600; }
   .lblg.kind-framework .lbl { font-weight: 600; fill: var(--framework); }
+  .core-occluder { fill: var(--bg); fill-opacity: 0.72; pointer-events: none; transition: opacity 0.25s; }
   .core-body { fill: var(--shape); fill-opacity: 0.07; stroke: var(--shape); stroke-opacity: 0.35; stroke-width: 1.2; pointer-events: none; }
   .axis-lbl { font: 500 10.5px var(--body); letter-spacing: 0.14em; text-transform: uppercase; fill: var(--mute); pointer-events: none; }
   .lblg.kind-edge .lbl { fill: var(--edge); }
@@ -1570,10 +1571,19 @@ const gPlanes = svgEl("g", { class: "planes" });
 const gLinks = svgEl("g");
 const gNodes = svgEl("g");
 const gLabels = svgEl("g", { class: "labels" });
+// Draw order follows the layers: everything under the core plane, then the core
+// outline (which partly covers what lies beneath it), then the core and above.
+const gLinksBelow = svgEl("g");
+const gNodesBelow = svgEl("g");
+const gBody = svgEl("g", { class: "body-layer" });
 svg.appendChild(gPlanes);
+svg.appendChild(gLinksBelow);
+svg.appendChild(gNodesBelow);
+svg.appendChild(gBody);
 svg.appendChild(gLinks);
 svg.appendChild(gNodes);
 svg.appendChild(gLabels);
+const isBelowCore = n => n.stratum === "framework" || n.stratum === "ground";
 
 // Translucent 3D stratum plane guides (visible when tilted)
 function makePlaneGuide(z, fillVar, strokeVar, label) {
@@ -1604,8 +1614,10 @@ for (const a of axisLabels) {
 }
 
 // The core body: one soft outline around all core shapes, so the thesis reads as a single figure
+const coreOccluder = svgEl("path", { class: "core-occluder" });
 const coreBody = svgEl("path", { class: "core-body" });
-gPlanes.appendChild(coreBody);
+gBody.appendChild(coreOccluder);
+gBody.appendChild(coreBody);
 
 function convexHull(pts) {
   const p = [...pts].sort((a, b) => a.x - b.x || a.y - b.y);
@@ -1639,7 +1651,7 @@ function boxTouchesCore(box) {
 function updateCoreBody(o) {
   coreHullScreen = [];
   const cores = [...nodeEls.values()].map(r => r.data).filter(n => n.kind === "shape" && n.stratum === "core");
-  if (!cores.length) { coreBody.setAttribute("d", ""); return; }
+  if (!cores.length) { coreBody.setAttribute("d", ""); coreOccluder.setAttribute("d", ""); return; }
   const pts = [];
   const pad = 78;
   for (const n of cores) {
@@ -1654,7 +1666,10 @@ function updateCoreBody(o) {
   // so a plain polyline through dense points gives a smooth outline without spline kinks
   const d = "M" + hull.map(q => `${q.sx.toFixed(1)},${q.sy.toFixed(1)}`).join("L");
   coreBody.setAttribute("d", d + "Z");
+  coreOccluder.setAttribute("d", d + "Z");
   coreBody.style.opacity = (focusLayer === "frameworks" ? 0.35 : 1).toFixed(2);
+  // When the Frameworks layer is brought forward it should not be covered by the core
+  coreOccluder.style.opacity = focusLayer === "frameworks" ? "0" : "";
 }
 
 let linkEls = [];
@@ -1695,6 +1710,8 @@ function linkClass(e) {
 function rebuildDom() {
   gLinks.innerHTML = "";
   gNodes.innerHTML = "";
+  gLinksBelow.innerHTML = "";
+  gNodesBelow.innerHTML = "";
   gLabels.innerHTML = "";
   linkEls = [];
   nodeEls = new Map();
@@ -1723,7 +1740,7 @@ function rebuildDom() {
       grp.appendChild(hit);
       grp.appendChild(mid);
     }
-    gLinks.appendChild(grp);
+    (isBelowCore(e.source) || isBelowCore(e.target) ? gLinksBelow : gLinks).appendChild(grp);
     linkEls.push({ grp, vis, hit: grp.querySelector(".link-hit"), mid, data: e });
   }
 
@@ -1772,7 +1789,7 @@ function rebuildDom() {
       el.addEventListener("pointerdown", (ev) => startDragNode(ev, n));
     }
 
-    gNodes.appendChild(g);
+    (isBelowCore(n) ? gNodesBelow : gNodes).appendChild(g);
     nodeEls.set(n.id, { g, lg, data: n, lines, fs, w: 0, h: lines.length * fs * 1.18, shown: false, want: false });
   }
 
@@ -1843,7 +1860,7 @@ function updatePositions() {
   const fwForward = focusLayer === "frameworks" && cam.pitch < 0.45;
   const sortKey = (rec) => rec.data.depth + (fwForward && rec.data.stratum === "framework" ? 400 : 0);
   const sortedNodes = [...nodeEls.values()].sort((a, b) => sortKey(a) - sortKey(b));
-  for (const rec of sortedNodes) gNodes.appendChild(rec.g);
+  for (const rec of sortedNodes) (isBelowCore(rec.data) ? gNodesBelow : gNodes).appendChild(rec.g);
 
   for (const item of linkEls) {
     const s = item.data.source, t = item.data.target;
