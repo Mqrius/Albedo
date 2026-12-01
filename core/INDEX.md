@@ -15,6 +15,8 @@
 - **[Cognitive Behavioural Therapy (CBT)](frameworks/cbt.md)** — samples `open-seeing` & `problem-and-flow`; adds planned prediction tests & behavioral activation.
 - **[Buddhism: Dependent Arising](frameworks/buddhism-dependent-arising.md)** — samples `open-seeing` & `problem-and-flow`; adds neutral-feeling blindness & pleasant-feeling craving.
 - **[Gendlin's Focusing](frameworks/gendlin-focusing.md)** — samples `open-seeing` & `problem-and-flow`; adds bodily felt-sense handles & "carrying forward."
+- **[Memory Reconsolidation](frameworks/memory-reconsolidation.md)** — samples `open-seeing`; adds specific prediction-error reactivation vs. competing extinction learning.
+- **[Existentialism](frameworks/existentialism.md)** — samples `problem-and-flow`; adds unconscious & socially praised defenses against finitude, and links outward to commitment without certainty.
 - **[Market Liberalism & Capitalism](frameworks/market-liberalism-capitalism.md)** — samples `lens-is-a-question` via Hayek's price system; links outward to property & bargaining power.
 
 ## Neighboring branches
