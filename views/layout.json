@@ -6,10 +6,11 @@
     "show_labels": false
   },
   "shapes": {
-    "lens-is-a-question": { "layer": "foundation", "x": 0, "y": 0 },
-    "open-seeing":        { "x": -0.55, "y": -0.6 },
-    "problem-and-flow":   { "x": -0.75, "y": 0.1 },
-    "shaping-the-world":  { "x": -0.1,  "y": 0.65 }
+    "lens-is-a-question":       { "layer": "foundation", "x": 0, "y": 0 },
+    "open-seeing":              { "x": -0.55, "y": -0.6 },
+    "problem-and-flow":         { "x": -0.75, "y": 0.1 },
+    "shaping-the-world":        { "x": -0.1,  "y": 0.65 },
+    "culture-operating-system": { "x":  0.55, "y": -0.35 }
   },
   "weights": {
     "open-seeing|problem-and-flow": 3,
@@ -17,6 +18,9 @@
     "lens-is-a-question|open-seeing": 2,
     "lens-is-a-question|problem-and-flow": 1,
     "lens-is-a-question|shaping-the-world": 1,
+    "culture-operating-system|lens-is-a-question": 2,
+    "culture-operating-system|open-seeing": 2,
+    "culture-operating-system|shaping-the-world": 2,
 
     "act|problem-and-flow": 3,
     "act|open-seeing": 2,

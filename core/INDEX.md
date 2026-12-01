@@ -8,6 +8,7 @@
 2. **[How mental models update](shapes/open-seeing.md)** — How learned mental models feel like reality, how urgent reactions crowd them out, and how ordinary learning resumes when a felt belief stays live without reactions taking the wheel.
 3. **[How resistance adds suffering](shapes/problem-and-flow.md)** — How feelings and sensations normally pass through people on their own, and how treating an experience as an intolerable "Problem" (or parts pulling against each other) adds an amplifying layer of struggle on top of primary hurt, danger, or exhaustion.
 4. **[Why shaping the world feels alive](shapes/shaping-the-world.md)** — How calm alone still goes flat when nothing a person does alters or sustains what happens next, why actions that genuinely shape something real invigorate and ground people, and why empty hours, pointless busywork, and rounding-error scale drain vitality.
+5. **[Culture is a group's operating system](shapes/culture-operating-system.md)** *(group layer)* — How shared, mostly unspoken norms, cues, humor, and expectations make coordination and familiarity cheap inside a group without negotiating every move from scratch.
 
 ## Frameworks & worldviews (layer below the core)
 
@@ -49,8 +50,14 @@
 - [When being needed becomes a trap](branches/burden-of-mattering.md) — the burden of mattering: high-stakes care without rest, backup, or exit drains instead of invigorating.
 - [Destructive agency and power rushes](branches/destructive-agency.md) — trolling, vandalism, and domination as raw impact hijacked by anger and righteousness.
 
+**Beside `culture-operating-system`:**
+- [When unspoken norms turn into a cage](branches/norms-as-cage-or-coverup.md) — amoral coordination: kitchen silence, corrupt cover-ups, hazing, and high-cost conformity for misfits.
+- [When explicit checklists beat familiarity](branches/checklists-beat-familiarity.md) — aviation and surgical timeouts: high-stakes settings where explicit protocols catch the silent overconfidence of familiarity.
+- [Code-switching and who pays the decoding cost](branches/code-switching-and-decoding-cost.md) — running multiple operating systems across rooms, and hidden decoding overhead shifted onto newcomers.
+
 ## Stress-tests & surviving collisions
 
+- [Stress-test: Culture is a group's operating system](stress-tests/culture-operating-system-2026-12-02.md) — stripped smuggled "safety" claim (culture is amoral coordination), replaced reputation-conflated credit example, and split checklists, harmful norms, and code-switching into branches.
 - [Stress-test: Why shaping the world feels alive](stress-tests/shaping-the-world-2026-12-01.md) — dropped "seeing" to cover preventive, slow, and tree-planting impact; added "over time" for unhurried rest; split trapped care and destructive agency into branches.
 - [Stress-test: A lens is a question](stress-tests/lens-is-a-question-2026-12-01.md) — dropped the overclaiming accuracy clause, separated reactive measurement (Goodhart/looping), and clarified single readings and mechanical reflexes.
 - [Stress-test: How models update](stress-tests/open-seeing-2026-11-30.md) — surfaced one unifying seam (*accurate updating requires accurate seeing*), pointing to a future accuracy shape.
@@ -64,4 +71,7 @@
 3. **Habits, skill, and practice:** Why some shifts stick overnight while primal patterns or missing social/motor skills need reps, and how clear seeing gets compiled into cheap default behavior.
 4. **Play, exploration, and unhurried presence:** Aliveness through *meeting* reality without needing to shape it—play, curiosity, open exploration, attention vs. open awareness, and the quiet enjoyment of simply existing (unhurried vibing at a lake or beach).
 5. **Expanding the self-boundary:** Tight-loop reciprocity (something coming back to touch you) vs. wide-loop contribution (planting a tree whose shade someone else will sit under, Kastrup's apple blossom), Robert Kegan's subject–object development, Buddhist vehicle differences (quietism vs. Bodhisattva participation), and *open love* given freely without demanding a specific reciprocated configuration.
-6. **Body, environment, and society:** Sleep debt, primary agony, soothing containers vs. fear-confirming institutions, real material stakes, and interpersonal/group structure.
+6. **Personal boundaries:** Boundaries as a signal to *yourself* (to defend or disengage) rather than magic control over others—starting from noticing and taking your own preferences seriously.
+7. **How groups hold boundaries and handle disruption:** Orange paint + blue streaks (TV static when incompatible norms hit the center), rule-exploiting outsiders forcing legalism, blind immune *"us vs. them"* vs. living semi-permeable boundaries and antifragile edge contact, and making the operating system inspectable (Talmudic debate, *uchi/soto*, Kegan at group scale).
+8. **How scale replaces direct sensing with proxies:** Moving from small direct-sensing groups (~150) to large scale (150,000+): markets, blind memetics, flattening leadership, zombie/shareholder-driven corporations, tight cohesive blocs out-leveraging diffuse majorities (Mancur Olson), and where semantic matching / context-preserving translation collapses brokerage middlemen while capital-intensive economies of scale remain.
+9. **Body, environment, and society:** Sleep debt, primary agony, soothing containers vs. fear-confirming institutions, real material stakes, and interpersonal/group structure.
