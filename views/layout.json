@@ -1,0 +1,36 @@
+{
+  "_about": "Starting positions and link weights for views/index.html. Vibes, not truth claims: reshuffle freely. Coordinates run from -1 to 1 on the axes below; nodes are pulled gently toward them and can be dragged away in the view. Link weights: 1 touches, 2 informs, 3 load-bearing. Unlisted links get a default weight by relation (see DEFAULT_WEIGHTS in tools/build_view.py). Pairs are matched in either order, by file stem.",
+  "axes": {
+    "x": ["individual", "societal"],
+    "y": ["seeing", "doing"]
+  },
+  "shapes": {
+    "lens-is-a-question": { "layer": "foundation", "x": 0, "y": 0 },
+    "open-seeing":        { "x": -0.55, "y": -0.6 },
+    "problem-and-flow":   { "x": -0.75, "y": 0.1 },
+    "shaping-the-world":  { "x": -0.1,  "y": 0.65 }
+  },
+  "weights": {
+    "open-seeing|problem-and-flow": 3,
+    "shaping-the-world|problem-and-flow": 2,
+    "lens-is-a-question|open-seeing": 2,
+    "lens-is-a-question|problem-and-flow": 1,
+    "lens-is-a-question|shaping-the-world": 1,
+
+    "act|problem-and-flow": 3,
+    "act|open-seeing": 2,
+    "act|shaping-the-world": 3,
+    "buddhism-dependent-arising|problem-and-flow": 3,
+    "buddhism-dependent-arising|open-seeing": 2,
+    "cbt|open-seeing": 3,
+    "cbt|problem-and-flow": 2,
+    "existentialism|problem-and-flow": 1,
+    "existentialism|shaping-the-world": 3,
+    "gendlin-focusing|open-seeing": 2,
+    "gendlin-focusing|problem-and-flow": 2,
+    "ifs-parts|problem-and-flow": 3,
+    "ifs-parts|open-seeing": 2,
+    "market-liberalism-capitalism|lens-is-a-question": 1,
+    "memory-reconsolidation|open-seeing": 3
+  }
+}
