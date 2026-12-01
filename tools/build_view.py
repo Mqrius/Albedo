@@ -6,6 +6,10 @@ and cited FLAT.md findings.
 
 - Stratified 3D z-planes: Core plane (z=+110), Frameworks plane (z=-110), Ground plane (z=-200).
 - Focus presets: Core | 3D | Frameworks (dimming the background plane so cores never get crowded).
+- views/layout.json gives the core shapes soft home positions on named axes (vibes, draggable),
+  can put a shape on its own foundation layer, and weights links 1-3 (touches / informs / load-bearing).
+- Frameworks sit on a ring around the core body at the angle of the cores they inform most;
+  open edges sit just outside the core body, pointing outward. A soft outline draws the core as one figure.
 - First-class clickable annotated links (e.g. Framework <-> Core overlap, additions, and lens bends).
 - Smooth d3-force physics, greedy non-overlapping screen-space labels, and mobile pinch-zoom.
 
@@ -20,6 +24,13 @@ CORE = REPO / "core"
 VISITS = REPO / "visits"
 FLAT = REPO / "library" / "synthesis" / "FLAT.md"
 OUT = REPO / "views" / "index.html"
+LAYOUT = REPO / "views" / "layout.json"
+
+# Link weight when views/layout.json doesn't name the pair: 1 touches, 2 informs, 3 load-bearing
+DEFAULT_WEIGHTS = {
+    "core link": 2, "samples": 2, "open edge": 2, "points to": 2, "open wedge": 1,
+    "beside": 2, "stress-tests": 2, "sparks": 2, "cites": 1, "companion visit": 2,
+}
 
 CLAIM_ID_RE = re.compile(r"\{#([RTK]\d{4})\}")
 MD_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)#]+?\.md)\)")
@@ -311,6 +322,25 @@ def build_graph() -> dict:
     clean_nodes = [{k: v for k, v in n.items() if k != "raw"} for n in primary_nodes]
     clean_nodes.extend(flat_nodes_by_id.values())
 
+    # 5. Starting positions, layers and link weights from views/layout.json
+    layout = json.loads(LAYOUT.read_text(encoding="utf-8")) if LAYOUT.exists() else {}
+    shape_layout = layout.get("shapes", {})
+    for n in clean_nodes:
+        spec = shape_layout.get(n.get("stem")) if n["kind"] == "shape" else None
+        if spec:
+            if "x" in spec and "y" in spec:
+                n["anchor"] = [float(spec["x"]), float(spec["y"])]
+            if spec.get("layer"):
+                n["layer"] = spec["layer"]
+    stem_of = {n["id"]: n.get("stem", n["id"]) for n in clean_nodes}
+    weights = {}
+    for key, w in layout.get("weights", {}).items():
+        a, _, b = key.partition("|")
+        weights[frozenset((a.strip(), b.strip()))] = int(w)
+    for e in edges:
+        pair = frozenset((stem_of.get(e["source"]), stem_of.get(e["target"])))
+        e["w"] = weights.get(pair, DEFAULT_WEIGHTS.get(e["rel"], 2))
+
     return {
         "counts": {
             "shapes": len(shapes),
@@ -323,6 +353,7 @@ def build_graph() -> dict:
         },
         "nodes": clean_nodes,
         "links": edges,
+        "axes": layout.get("axes", {}),
     }
 
 
@@ -627,8 +658,9 @@ HTML = r"""<!doctype html>
   /* Screen-space labels */
   .lblg { pointer-events: none; opacity: 0; transition: opacity 0.14s; }
   .lblg.on { pointer-events: auto; cursor: pointer; opacity: 0.92; }
+  .lblg.on.quiet { opacity: 0.14; }
   .lblg .lbl {
-    font-family: var(--mono);
+    font-family: var(--body);
     font-weight: 500;
     fill: var(--ink);
     paint-order: stroke;
@@ -636,8 +668,11 @@ HTML = r"""<!doctype html>
     stroke-width: 3.6px;
     stroke-linejoin: round;
   }
-  .lblg.kind-shape .lbl { font-family: var(--display); font-weight: 400; }
-  .lblg.kind-framework .lbl { font-family: var(--display); font-weight: 400; fill: var(--framework); }
+  .lblg.kind-shape .lbl { font-weight: 600; }
+  .lblg.kind-framework .lbl { font-weight: 600; fill: var(--framework); }
+  .core-occluder { fill: var(--bg); fill-opacity: 0.72; pointer-events: none; transition: opacity 0.25s; }
+  .core-body { fill: var(--shape); fill-opacity: 0.07; stroke: var(--shape); stroke-opacity: 0.35; stroke-width: 1.2; pointer-events: none; }
+  .axis-lbl { font: 500 10.5px var(--body); letter-spacing: 0.14em; text-transform: uppercase; fill: var(--mute); pointer-events: none; }
   .lblg.kind-edge .lbl { fill: var(--edge); }
   .lblg.kind-branch .lbl { font-weight: 400; fill: var(--mute); }
   .lblg.kind-branch.neighbor .lbl, .lblg.kind-branch:hover .lbl, .lblg.kind-branch.selected .lbl { fill: var(--ink); }
@@ -1021,6 +1056,7 @@ const LAYER_Z = {
   shape: 110, edge: 110, branch: 110, stress_test: 110, collision: 110,
   framework: -110,
   visit: -205, finding: -205,
+  foundation: 300,
 };
 
 const STRATUM = {
@@ -1028,6 +1064,10 @@ const STRATUM = {
   framework: "framework",
   visit: "ground", finding: "ground",
 };
+
+// Positions come from views/layout.json: axes from -1..1, scaled to world units.
+const AXIS_SCALE = 300;
+const AXES = GRAPH.axes || {};
 
 const KIND_META = {
   shape:       { label: "Core",       full: "Core shape",    css: "var(--shape)",       r: 16.5, shape: "circle"  },
@@ -1056,7 +1096,9 @@ const shapePos = new Map();
 shapeList.forEach((s, i) => {
   const rad = shapeList.length <= 1 ? 0 : Math.max(135, shapeList.length * 58);
   const ang = (i / shapeList.length) * Math.PI * 2 - Math.PI / 6;
-  shapePos.set(s.id, { x: Math.cos(ang) * rad, y: Math.sin(ang) * rad });
+  shapePos.set(s.id, s.anchor
+    ? { x: s.anchor[0] * AXIS_SCALE, y: s.anchor[1] * AXIS_SCALE }
+    : { x: Math.cos(ang) * rad, y: Math.sin(ang) * rad });
 });
 
 const parentShapesOf = new Map();
@@ -1087,9 +1129,13 @@ const nodes = GRAPH.nodes.map((n) => {
     x = Math.cos(ang) * dist;
     y = Math.sin(ang) * dist;
   }
+  const home = n.anchor ? { x: n.anchor[0] * AXIS_SCALE, y: n.anchor[1] * AXIS_SCALE } : null;
+  if (home) { x = home.x; y = home.y; }
+  const stratum = n.layer === "foundation" ? "foundation" : (STRATUM[n.kind] || "core");
   return {
     ...n,
-    x, y, z: LAYER_Z[n.kind] ?? 0,
+    home, userHome: false, stratum,
+    x, y, z: (n.layer === "foundation" ? LAYER_Z.foundation : LAYER_Z[n.kind]) ?? 0,
     vx: 0, vy: 0, fx: null, fy: null,
     seen: false,
     sx: 0, sy: 0, depth: 0, persp: 1,
@@ -1100,7 +1146,7 @@ const nodeById = Object.fromEntries(nodes.map(n => [n.id, n]));
 const nodeByPath = Object.fromEntries(nodes.filter(n => n.kind !== "edge").map(n => [n.path, n]));
 
 const links = GRAPH.links
-  .map(e => ({ id: e.id, source: nodeById[e.source], target: nodeById[e.target], rel: e.rel, note: e.note || "" }))
+  .map(e => ({ id: e.id, source: nodeById[e.source], target: nodeById[e.target], rel: e.rel, note: e.note || "", w: e.w || 2 }))
   .filter(e => e.source && e.target);
 const linkById = Object.fromEntries(links.map(l => [l.id, l]));
 
@@ -1294,10 +1340,10 @@ const CHARGE_MAX_D2 = 540 * 540;
 function linkSpec(e) {
   switch (e.rel) {
     case "core link":       return [225, 0.55];
-    case "samples":         return [55,  0.34]; // pulls framework gently beneath its core shapes in xy
-    case "open edge":       return [155, 0.45];
-    case "open wedge":      return [140, 0.14];
-    case "points to":       return [190, 0.12];
+    case "samples":         return [55,  0.03]; // frameworks sit on their ring; this only nudges
+    case "open edge":       return [155, 0.06];
+    case "open wedge":      return [140, 0.02];
+    case "points to":       return [190, 0.04];
     case "beside":          return [80,  0.80];
     case "cites":           return [44,  0.65];
     case "stress-tests":
@@ -1309,9 +1355,75 @@ function linkSpec(e) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Homes: soft anchors each node is pulled toward, never pinned to.
+// - Core shapes: their layout.json coordinates.
+// - Frameworks: a ring around the core body on their own layer, each at the
+//   angle of the cores it informs most (lenses looking in at the core).
+// - Open edges: just outside the core body, in the direction of their cores.
+// Dragging a node and letting go makes the drop point its new home.
+// ---------------------------------------------------------------------------
+const W_SPRING = { 1: 0.4, 2: 1, 3: 1.3 };
+let coreCentre = { x: 0, y: 0 };
+let coreRadius = 120;
+
+function spreadAngles(items, minGap) {
+  // items: [{ang}], keep order, push apart until every neighbour is >= minGap
+  if (items.length < 2) return;
+  items.sort((a, b) => a.ang - b.ang);
+  for (let iter = 0; iter < 60; iter++) {
+    let moved = false;
+    for (let i = 0; i < items.length; i++) {
+      const a = items[i], b = items[(i + 1) % items.length];
+      let gap = b.ang - a.ang;
+      if (i === items.length - 1) gap += Math.PI * 2;
+      if (gap < minGap) {
+        const push = (minGap - gap) / 2;
+        a.ang -= push; b.ang += push;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+}
+
+function computeHomes() {
+  const cores = nodes.filter(n => n.kind === "shape" && n.stratum === "core" && showKind.shape);
+  const pos = n => (n.userHome || !n.home) ? { x: n.x, y: n.y } : n.home;
+  if (cores.length) {
+    coreCentre = {
+      x: cores.reduce((s, n) => s + pos(n).x, 0) / cores.length,
+      y: cores.reduce((s, n) => s + pos(n).y, 0) / cores.length,
+    };
+    coreRadius = Math.max(90, ...cores.map(n => Math.hypot(pos(n).x - coreCentre.x, pos(n).y - coreCentre.y)));
+  }
+  const ringFor = (kind, radius, gap) => {
+    const items = [];
+    for (const n of nodes) {
+      if (n.kind !== kind || n.userHome) continue;
+      let sx = 0, sy = 0, sw = 0;
+      for (const e of links) {
+        const o = e.source === n ? e.target : (e.target === n ? e.source : null);
+        if (!o || o.kind !== "shape") continue;
+        const p = pos(o);
+        sx += (p.x - coreCentre.x) * e.w; sy += (p.y - coreCentre.y) * e.w; sw += e.w;
+      }
+      const has = sw > 0 && Math.hypot(sx, sy) > 1e-3;
+      items.push({ n, ang: has ? Math.atan2(sy, sx) : rand() * Math.PI * 2 });
+    }
+    spreadAngles(items, Math.min(gap, (Math.PI * 2) / Math.max(1, items.length) * 0.9));
+    for (const it of items) {
+      it.n.home = { x: coreCentre.x + Math.cos(it.ang) * radius, y: coreCentre.y + Math.sin(it.ang) * radius };
+    }
+  };
+  ringFor("framework", coreRadius + 130, 0.55);
+  ringFor("edge", coreRadius + 150, 0.42);
+}
+
 let simNodes = [];
 let simLinks = [];
 function prepareSim() {
+  computeHomes();
   simNodes = visibleNodes();
   const deg = new Map();
   const vl = visibleLinks();
@@ -1328,7 +1440,7 @@ function prepareSim() {
     else if (e.source.kind === "shape" && e.target.kind === "framework") bias = 0.88;
     return {
       s: e.source, t: e.target, dist,
-      strength: stiff / Math.min(ds, dt),
+      strength: (stiff * (W_SPRING[e.w] || 1)) / Math.min(ds, dt),
       bias,
     };
   });
@@ -1350,10 +1462,10 @@ function tickSim() {
   const n = simNodes.length;
   for (let i = 0; i < n; i++) {
     const p = simNodes[i];
-    const sp = STRATUM[p.kind];
+    const sp = p.stratum;
     for (let j = i + 1; j < n; j++) {
       const q = simNodes[j];
-      const samePlane = sp === STRATUM[q.kind];
+      const samePlane = sp === q.stratum;
       let dx = q.x - p.x, dy = q.y - p.y;
       let d2 = dx * dx + dy * dy;
       if (d2 < 1e-6) { dx = (rand() - 0.5) * 1e-2; dy = (rand() - 0.5) * 1e-2; d2 = dx * dx + dy * dy; }
@@ -1378,9 +1490,15 @@ function tickSim() {
   }
 
   for (const p of simNodes) {
+    if (p.home) {
+      const h = p.kind === "shape" ? 0.09 : 0.06;
+      p.vx += (p.home.x - p.x) * h * a;
+      p.vy += (p.home.y - p.y) * h * a;
+      continue;
+    }
     const g = p.kind === "shape" ? 0.028 : (p.kind === "framework" ? 0.024 : 0.016);
-    p.vx -= p.x * g * a;
-    p.vy -= p.y * g * a;
+    p.vx += (coreCentre.x - p.x) * g * a;
+    p.vy += (coreCentre.y - p.y) * g * a;
   }
 
   const keep = 1 - SIM.velocityDecay;
@@ -1453,10 +1571,19 @@ const gPlanes = svgEl("g", { class: "planes" });
 const gLinks = svgEl("g");
 const gNodes = svgEl("g");
 const gLabels = svgEl("g", { class: "labels" });
+// Draw order follows the layers: everything under the core plane, then the core
+// outline (which partly covers what lies beneath it), then the core and above.
+const gLinksBelow = svgEl("g");
+const gNodesBelow = svgEl("g");
+const gBody = svgEl("g", { class: "body-layer" });
 svg.appendChild(gPlanes);
+svg.appendChild(gLinksBelow);
+svg.appendChild(gNodesBelow);
+svg.appendChild(gBody);
 svg.appendChild(gLinks);
 svg.appendChild(gNodes);
 svg.appendChild(gLabels);
+const isBelowCore = n => n.stratum === "framework" || n.stratum === "ground";
 
 // Translucent 3D stratum plane guides (visible when tilted)
 function makePlaneGuide(z, fillVar, strokeVar, label) {
@@ -1469,6 +1596,81 @@ function makePlaneGuide(z, fillVar, strokeVar, label) {
 }
 const planeCore = makePlaneGuide(110, "var(--plane-core)", "var(--shape)", "CORE LAYER");
 const planeFw = makePlaneGuide(-110, "var(--plane-fw)", "var(--framework)", "FRAMEWORKS LAYER");
+const hasFoundation = nodes.some(n => n.stratum === "foundation");
+const planeFound = hasFoundation ? makePlaneGuide(LAYER_Z.foundation, "var(--plane-core)", "var(--shape)", "FOUNDATION") : null;
+
+// Axis names written along the edges of the core layer
+const axisLabels = [];
+if (AXES.show_labels && AXES.x) {
+  axisLabels.push({ text: AXES.x[0], x: -1.12, y: 0 }, { text: AXES.x[1], x: 1.12, y: 0 });
+}
+if (AXES.show_labels && AXES.y) {
+  axisLabels.push({ text: AXES.y[0], x: 0, y: -1.12 }, { text: AXES.y[1], x: 0, y: 1.12 });
+}
+for (const a of axisLabels) {
+  a.el = svgEl("text", { class: "axis-lbl", "text-anchor": "middle" });
+  a.el.textContent = a.text;
+  gPlanes.appendChild(a.el);
+}
+
+// The core body: one soft outline around all core shapes, so the thesis reads as a single figure
+const coreOccluder = svgEl("path", { class: "core-occluder" });
+const coreBody = svgEl("path", { class: "core-body" });
+gBody.appendChild(coreOccluder);
+gBody.appendChild(coreBody);
+
+function convexHull(pts) {
+  const p = [...pts].sort((a, b) => a.x - b.x || a.y - b.y);
+  if (p.length < 3) return p;
+  const cross = (o, a, b) => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
+  const lower = [], upper = [];
+  for (const q of p) { while (lower.length >= 2 && cross(lower[lower.length - 2], lower[lower.length - 1], q) <= 0) lower.pop(); lower.push(q); }
+  for (const q of [...p].reverse()) { while (upper.length >= 2 && cross(upper[upper.length - 2], upper[upper.length - 1], q) <= 0) upper.pop(); upper.push(q); }
+  return lower.slice(0, -1).concat(upper.slice(0, -1));
+}
+
+let coreHullScreen = [];   // projected core outline, used to keep framework labels off it
+
+function pointInPoly(x, y, poly) {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const a = poly[i], b = poly[j];
+    if ((a.sy > y) !== (b.sy > y) && x < ((b.sx - a.sx) * (y - a.sy)) / (b.sy - a.sy) + a.sx) inside = !inside;
+  }
+  return inside;
+}
+
+function boxTouchesCore(box) {
+  const P = coreHullScreen;
+  if (P.length < 3) return false;
+  const xs = [box.x0, (box.x0 + box.x1) / 2, box.x1], ys = [box.y0, (box.y0 + box.y1) / 2, box.y1];
+  for (const x of xs) for (const y of ys) if (pointInPoly(x, y, P)) return true;
+  return P.some(q => q.sx > box.x0 && q.sx < box.x1 && q.sy > box.y0 && q.sy < box.y1);
+}
+
+function updateCoreBody(o) {
+  coreHullScreen = [];
+  const cores = [...nodeEls.values()].map(r => r.data).filter(n => n.kind === "shape" && n.stratum === "core");
+  if (!cores.length) { coreBody.setAttribute("d", ""); coreOccluder.setAttribute("d", ""); return; }
+  const pts = [];
+  const pad = 78;
+  for (const n of cores) {
+    for (let i = 0; i < 64; i++) {
+      const a = (i / 64) * Math.PI * 2;
+      pts.push({ x: n.x + Math.cos(a) * pad, y: n.y + Math.sin(a) * pad });
+    }
+  }
+  const hull = convexHull(pts).map(q => projectPoint(q.x, q.y, LAYER_Z.shape, cam.yaw, cam.pitch, cam.k, o));
+  coreHullScreen = hull;
+  // The hull of padded circles is already round at the corners and straight between them,
+  // so a plain polyline through dense points gives a smooth outline without spline kinks
+  const d = "M" + hull.map(q => `${q.sx.toFixed(1)},${q.sy.toFixed(1)}`).join("L");
+  coreBody.setAttribute("d", d + "Z");
+  coreOccluder.setAttribute("d", d + "Z");
+  coreBody.style.opacity = (focusLayer === "frameworks" ? 0.35 : 1).toFixed(2);
+  // When the Frameworks layer is brought forward it should not be covered by the core
+  coreOccluder.style.opacity = focusLayer === "frameworks" ? "0" : "";
+}
 
 let linkEls = [];
 let nodeEls = new Map();
@@ -1508,6 +1710,8 @@ function linkClass(e) {
 function rebuildDom() {
   gLinks.innerHTML = "";
   gNodes.innerHTML = "";
+  gLinksBelow.innerHTML = "";
+  gNodesBelow.innerHTML = "";
   gLabels.innerHTML = "";
   linkEls = [];
   nodeEls = new Map();
@@ -1515,6 +1719,7 @@ function rebuildDom() {
   for (const e of visibleLinks()) {
     const grp = svgEl("g", { "data-link-id": e.id });
     const vis = svgEl("line", { class: linkClass(e) });
+    vis.style.strokeWidth = ((BASE_WIDTH[e.rel] || 1.15) * (W_WIDTH[e.w] || 1)).toFixed(2);
     grp.appendChild(vis);
     let mid = null;
     if (e.note) {
@@ -1535,7 +1740,7 @@ function rebuildDom() {
       grp.appendChild(hit);
       grp.appendChild(mid);
     }
-    gLinks.appendChild(grp);
+    (isBelowCore(e.source) || isBelowCore(e.target) ? gLinksBelow : gLinks).appendChild(grp);
     linkEls.push({ grp, vis, hit: grp.querySelector(".link-hit"), mid, data: e });
   }
 
@@ -1584,7 +1789,7 @@ function rebuildDom() {
       el.addEventListener("pointerdown", (ev) => startDragNode(ev, n));
     }
 
-    gNodes.appendChild(g);
+    (isBelowCore(n) ? gNodesBelow : gNodes).appendChild(g);
     nodeEls.set(n.id, { g, lg, data: n, lines, fs, w: 0, h: lines.length * fs * 1.18, shown: false, want: false });
   }
 
@@ -1597,28 +1802,44 @@ function rebuildDom() {
 }
 
 function updatePlanes(o) {
-  const showPlanes = showKind.framework && cam.pitch > 0.34;
-  const visOpacity = showPlanes ? Math.min(1, (cam.pitch - 0.34) / 0.35) : 0;
-  gPlanes.style.opacity = visOpacity.toFixed(3);
-  if (!showPlanes) return;
+  updateCoreBody(o);
+  const tilt = cam.pitch > 0.34 ? Math.min(1, (cam.pitch - 0.34) / 0.35) : 0;
 
-  const span = 290;
-  for (const pl of [planeCore, planeFw]) {
+  const span = AXIS_SCALE * 1.05;
+  for (const pl of [planeCore, planeFw, planeFound]) {
+    if (!pl) continue;
+    if (pl !== planeFw) {   // the core body outline already marks the core; no second teal zone
+      pl.poly.style.opacity = "0";
+      pl.text.style.opacity = "0";
+      continue;
+    }
+    let cx = 0, cy = 0, s = span;
+    if (pl === planeFw) { cx = coreCentre.x; cy = coreCentre.y; s = coreRadius + 190; }
+    if (pl === planeFound) {
+      const f = nodes.find(n => n.stratum === "foundation");
+      cx = f ? f.x : 0; cy = f ? f.y : 0; s = 120;
+    }
     const corners = [
-      projectPoint(-span, -span, pl.z, cam.yaw, cam.pitch, cam.k, o),
-      projectPoint( span, -span, pl.z, cam.yaw, cam.pitch, cam.k, o),
-      projectPoint( span,  span, pl.z, cam.yaw, cam.pitch, cam.k, o),
-      projectPoint(-span,  span, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint(cx - s, cy - s, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint(cx + s, cy - s, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint(cx + s, cy + s, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint(cx - s, cy + s, pl.z, cam.yaw, cam.pitch, cam.k, o),
     ];
     pl.poly.setAttribute("points", corners.map(c => `${c.sx.toFixed(1)},${c.sy.toFixed(1)}`).join(" "));
     const lblPt = corners[3];
     pl.text.setAttribute("x", (lblPt.sx + 8).toFixed(1));
     pl.text.setAttribute("y", (lblPt.sy - 6).toFixed(1));
-    const dim = pl === planeCore
-      ? (focusLayer === "frameworks" ? 0.35 : 0.85)
-      : (focusLayer === "core" ? 0.35 : 0.85);
-    pl.poly.style.opacity = dim;
-    pl.text.style.opacity = dim;
+    let dim = 0.85;
+    if (pl === planeCore && focusLayer === "frameworks") dim = 0.35;
+    if (pl === planeFw && (focusLayer === "core" || !showKind.framework)) dim = showKind.framework ? 0.35 : 0;
+    pl.poly.style.opacity = (dim * tilt).toFixed(3);
+    pl.text.style.opacity = (dim * tilt).toFixed(3);
+  }
+  for (const a of axisLabels) {
+    const p = projectPoint(a.x * AXIS_SCALE, a.y * AXIS_SCALE, LAYER_Z.shape, cam.yaw, cam.pitch, cam.k, o);
+    a.el.setAttribute("x", p.sx.toFixed(1));
+    a.el.setAttribute("y", p.sy.toFixed(1));
+    a.el.style.opacity = focusLayer === "frameworks" ? "0.3" : "1";
   }
 }
 
@@ -1637,9 +1858,9 @@ function updatePositions() {
   // Painter's algorithm z-sort so front strata draw over back strata cleanly
   // (when focused top-down on Frameworks, bring the Frameworks stratum forward like focal-plane focus)
   const fwForward = focusLayer === "frameworks" && cam.pitch < 0.45;
-  const sortKey = (rec) => rec.data.depth + (fwForward && STRATUM[rec.data.kind] === "framework" ? 400 : 0);
+  const sortKey = (rec) => rec.data.depth + (fwForward && rec.data.stratum === "framework" ? 400 : 0);
   const sortedNodes = [...nodeEls.values()].sort((a, b) => sortKey(a) - sortKey(b));
-  for (const rec of sortedNodes) gNodes.appendChild(rec.g);
+  for (const rec of sortedNodes) (isBelowCore(rec.data) ? gNodesBelow : gNodes).appendChild(rec.g);
 
   for (const item of linkEls) {
     const s = item.data.source, t = item.data.target;
@@ -1700,28 +1921,49 @@ function placeLabels(o) {
     const n = rec.data;
     const r = KIND_META[n.kind].r * k * n.persp;
     if ((n.kind === "shape" || n.kind === "framework" || n.kind === "edge") && layerDimFactor(n.kind) > 0.5) {
-      blockers.push({ x0: n.sx - r, x1: n.sx + r, y0: n.sy - r, y1: n.sy + r, id: n.id });
+      const rb = r + 4;
+      blockers.push({ x0: n.sx - rb, x1: n.sx + rb, y0: n.sy - rb, y1: n.sy + rb, id: n.id, kind: n.kind });
     }
     const p = labelCandidate(n, rec);
     rec.want = false;
     if (p < 0) continue;
-    const top = n.sy + r + 3;
-    const box = { x0: n.sx - rec.w * ls / 2 - 3, x1: n.sx + rec.w * ls / 2 + 3, y0: top, y1: top + rec.h * ls + 2 };
-    if (box.x1 < 0 || box.x0 > W || box.y1 < 0 || box.y0 > H) continue;
-    cands.push({ rec, p, box, top });
+    // Two spots to try: below the node, then above it
+    const lh = rec.h * ls + 2;
+    const spots = [n.sy + r + 3, n.sy - r - 3 - lh].map(top => ({
+      top, box: { x0: n.sx - rec.w * ls / 2 - 3, x1: n.sx + rec.w * ls / 2 + 3, y0: top, y1: top + lh },
+    }));
+    const b0 = spots[0].box;
+    if (b0.x1 < 0 || b0.x0 > W || spots[1].box.y0 > H || b0.y1 < 0) continue;
+    cands.push({ rec, p, spots });
   }
   cands.sort((a, b) => b.p - a.p);
   const placed = [];
   const overlaps = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
   for (const c of cands) {
-    const forced = c.p >= 2000 || (showAllLabels && !labelState.focus && !labelState.activeLink);
-    if (!forced) {
-      if (placed.some(b => overlaps(b, c.box))) continue;
-      if (c.rec.data.kind !== "shape" && c.rec.data.kind !== "framework" && blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
+    // Only the focused node (and search hits) always get a label; its neighbours still must not overlap
+    const forced = c.p >= 10000 || (labelState.hits && c.p >= 2000 && c.p < 3000) || (showAllLabels && !labelState.focus && !labelState.activeLink);
+    const kind = c.rec.data.kind;
+    // Which dots a label must keep clear of: core captions only yield to labels;
+    // framework captions keep off core dots (outside the Frameworks view); the rest avoid all hub dots.
+    const blocks = b => {
+      if (b.id === c.rec.data.id) return false;
+      if (kind === "shape") return false;
+      if (kind === "framework") return b.kind === "shape" && focusLayer !== "frameworks";
+      return true;
+    };
+    let spot = null;
+    for (const s of c.spots) {
+      if (forced) { spot = s; break; }
+      if (placed.some(b => overlaps(b, s.box))) continue;
+      if (blockers.some(b => blocks(b) && overlaps(b, s.box))) continue;
+      // Keep the layers visually apart: no framework caption over the core outline
+      if (kind === "framework" && focusLayer !== "frameworks" && boxTouchesCore(s.box)) continue;
+      spot = s; break;
     }
-    placed.push(c.box);
+    if (!spot) continue;
+    placed.push(spot.box);
     c.rec.want = true;
-    c.rec.top = c.top;
+    c.rec.top = spot.top;
   }
   for (const rec of nodeEls.values()) {
     if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.data.sx.toFixed(1)},${rec.top.toFixed(1)}) scale(${ls.toFixed(3)})`);
@@ -1731,6 +1973,11 @@ function placeLabels(o) {
     }
   }
 }
+
+// Link weight (1 touches, 2 informs, 3 load-bearing) sets how loud a link is at rest
+const W_OPACITY = { 1: 0.4, 2: 1, 3: 1.9 };
+const W_WIDTH = { 1: 0.7, 2: 1, 3: 1.75 };
+const BASE_WIDTH = { "core link": 2.1, samples: 1.05, "open edge": 1.4, "open wedge": 1.0, beside: 0.95 };
 
 function updateHighlight() {
   const activeLink = (hoveredLinkId && linkById[hoveredLinkId]) || (selectedLinkId && linkById[selectedLinkId]) || null;
@@ -1753,10 +2000,8 @@ function updateHighlight() {
     else if (hood) op = isNeighbor ? 1 : 0.13;
 
     g.style.opacity = op.toFixed(3);
-    lg.style.opacity = ""; // controlled by .on class + override below
-    if (activeLink || hits || hood) {
-      if (!isNeighbor && !isHit) lg.style.opacity = "0.14";
-    }
+    // Quiet labels outside the focus; a class (not inline opacity) so hidden labels stay hidden
+    lg.classList.toggle("quiet", Boolean((activeLink || hits || hood) && !isNeighbor && !isHit));
     for (const el of [g, lg]) {
       el.classList.toggle("selected", isSel || inLink);
       el.classList.toggle("hit", isHit);
@@ -1774,24 +2019,32 @@ function updateHighlight() {
     const lsA = layerDimFactor(e.source.kind);
     const lsB = layerDimFactor(e.target.kind);
     let baseOp = e.rel === "core link" ? 0.72
-      : (e.rel === "samples" ? 0.16
+      : (e.rel === "samples" ? 0.2
       : (e.rel === "open wedge" ? 0.18
       : (e.rel === "beside" ? 0.28 : 0.45)));
     // Inter-layer threads stay whisper-quiet at rest and light up when a connected node or thread is active
     const layerMul = (e.rel === "samples" || e.rel === "open wedge")
       ? Math.max(0.5, Math.min(lsA, lsB))
       : Math.min(lsA, lsB);
-    let op = baseOp * layerMul;
+    let op = Math.min(0.9, baseOp * layerMul * (W_OPACITY[e.w] || 1));
 
     if (activeLink) op = (isSelLink || isHovLink) ? 0.96 : 0.05;
     else if (hits) op = bothHit ? 0.85 : 0.05;
     else if (focusId) op = lit ? 0.92 : 0.05;
 
+    // Framework threads and the foundation's links stay hidden (and unhoverable)
+    // until a node at one of their ends is hovered or selected, or the link itself is opened.
+    const quiet = e.rel === "samples" || e.rel === "open wedge" ||
+      e.source.stratum === "foundation" || e.target.stratum === "foundation";
+    const shown = !quiet || isSelLink || isHovLink || (lit && !activeLink) || (hits && bothHit);
+    if (!shown) op = 0;
+    if (item.hit) item.hit.style.pointerEvents = shown ? "" : "none";
+
     item.vis.style.opacity = op.toFixed(3);
     item.vis.classList.toggle("lit", Boolean(lit && !isSelLink));
     item.vis.classList.toggle("selected", Boolean(isSelLink));
     if (item.mid) {
-      const midOp = (isSelLink || isHovLink) ? 1 : (lit ? 0.92 : (e.rel === "core link" ? 0.35 : 0.14));
+      const midOp = !shown ? 0 : (isSelLink || isHovLink) ? 1 : (lit ? 0.92 : (e.rel === "core link" ? 0.35 : 0.14));
       item.mid.style.opacity = midOp.toFixed(3);
       item.mid.setAttribute("r", (isSelLink || isHovLink) ? "5.2" : (lit ? "3.8" : "2.6"));
     }
@@ -2008,6 +2261,11 @@ function endPointer(ev) {
   if (pointers.size > 0) return;
   if (dragNode) {
     const clicked = dragNode;
+    if (dragMoved && (clicked.home || clicked.kind === "framework" || clicked.kind === "edge")) {
+      clicked.home = { x: clicked.x, y: clicked.y };
+      clicked.userHome = true;
+      if (clicked.kind === "shape") computeHomes();   // the rings follow the core body
+    }
     dragNode.fx = null; dragNode.fy = null; dragNode = null;
     SIM.alphaTarget = 0;
     kick();
@@ -2049,6 +2307,10 @@ function zoomBy(factor, clientX, clientY) {
 function boot() {
   renderToggles();
   for (const n of nodes) n.seen = showKind[n.kind];
+  computeHomes();
+  for (const n of nodes) {
+    if (n.home && n.kind !== "shape") { n.x = n.home.x + (rand() - 0.5) * 10; n.y = n.home.y + (rand() - 0.5) * 10; }
+  }
   prepareSim();
   for (let i = 0; i < 180; i++) tickSim();
   rebuildDom();
