@@ -56,7 +56,7 @@ def parse_md(path: Path, kind: str) -> dict:
         body = body.split("\n---\n", 1)[0].strip()
     core_lines = [
         ln.strip() for ln in body.splitlines()
-        if ln.strip() and not ln.strip().startswith("#")
+        if ln.strip() and not ln.strip().startswith("#") and not ln.strip().startswith("**Everyday example:")
     ]
     return {
         "id": f"{kind}:{path.stem}",
@@ -884,7 +884,7 @@ HTML = r"""<!doctype html>
 
   <header class="ov brand">
     <h1>Albedo</h1>
-    <p>Core shapes &amp; open edges form the spine; tap any node to read or reveal its orbit.</p>
+    <p>Different therapies, traditions, and sciences each see part of how minds work. This map looks for the shared patterns underneath them—tap any node to read.</p>
   </header>
 
   <div class="ov ctl">
