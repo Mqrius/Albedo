@@ -1055,7 +1055,7 @@ const LAYER_Z = {
   shape: 110, edge: 110, branch: 110, stress_test: 110, collision: 110,
   framework: -110,
   visit: -205, finding: -205,
-  foundation: -330,
+  foundation: 300,
 };
 
 const STRATUM = {
@@ -1623,21 +1623,15 @@ function updateCoreBody(o) {
   const pts = [];
   const pad = 78;
   for (const n of cores) {
-    for (let i = 0; i < 16; i++) {
-      const a = (i / 16) * Math.PI * 2;
+    for (let i = 0; i < 64; i++) {
+      const a = (i / 64) * Math.PI * 2;
       pts.push({ x: n.x + Math.cos(a) * pad, y: n.y + Math.sin(a) * pad });
     }
   }
   const hull = convexHull(pts).map(q => projectPoint(q.x, q.y, LAYER_Z.shape, cam.yaw, cam.pitch, cam.k, o));
-  // Smooth closed curve through the hull (Catmull-Rom as cubic Béziers)
-  const n = hull.length;
-  let d = `M${hull[0].sx.toFixed(1)},${hull[0].sy.toFixed(1)}`;
-  for (let i = 0; i < n; i++) {
-    const p0 = hull[(i - 1 + n) % n], p1 = hull[i], p2 = hull[(i + 1) % n], p3 = hull[(i + 2) % n];
-    const c1x = p1.sx + (p2.sx - p0.sx) / 6, c1y = p1.sy + (p2.sy - p0.sy) / 6;
-    const c2x = p2.sx - (p3.sx - p1.sx) / 6, c2y = p2.sy - (p3.sy - p1.sy) / 6;
-    d += `C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${p2.sx.toFixed(1)},${p2.sy.toFixed(1)}`;
-  }
+  // The hull of padded circles is already round at the corners and straight between them,
+  // so a plain polyline through dense points gives a smooth outline without spline kinks
+  const d = "M" + hull.map(q => `${q.sx.toFixed(1)},${q.sy.toFixed(1)}`).join("L");
   coreBody.setAttribute("d", d + "Z");
   coreBody.style.opacity = (focusLayer === "frameworks" ? 0.35 : 1).toFixed(2);
 }
@@ -1889,15 +1883,20 @@ function placeLabels(o) {
     const n = rec.data;
     const r = KIND_META[n.kind].r * k * n.persp;
     if ((n.kind === "shape" || n.kind === "framework" || n.kind === "edge") && layerDimFactor(n.kind) > 0.5) {
-      blockers.push({ x0: n.sx - r, x1: n.sx + r, y0: n.sy - r, y1: n.sy + r, id: n.id });
+      const rb = r + 4;
+      blockers.push({ x0: n.sx - rb, x1: n.sx + rb, y0: n.sy - rb, y1: n.sy + rb, id: n.id, kind: n.kind });
     }
     const p = labelCandidate(n, rec);
     rec.want = false;
     if (p < 0) continue;
-    const top = n.sy + r + 3;
-    const box = { x0: n.sx - rec.w * ls / 2 - 3, x1: n.sx + rec.w * ls / 2 + 3, y0: top, y1: top + rec.h * ls + 2 };
-    if (box.x1 < 0 || box.x0 > W || box.y1 < 0 || box.y0 > H) continue;
-    cands.push({ rec, p, box, top });
+    // Two spots to try: below the node, then above it
+    const lh = rec.h * ls + 2;
+    const spots = [n.sy + r + 3, n.sy - r - 3 - lh].map(top => ({
+      top, box: { x0: n.sx - rec.w * ls / 2 - 3, x1: n.sx + rec.w * ls / 2 + 3, y0: top, y1: top + lh },
+    }));
+    const b0 = spots[0].box;
+    if (b0.x1 < 0 || b0.x0 > W || spots[1].box.y0 > H || b0.y1 < 0) continue;
+    cands.push({ rec, p, spots });
   }
   cands.sort((a, b) => b.p - a.p);
   const placed = [];
@@ -1905,13 +1904,26 @@ function placeLabels(o) {
   for (const c of cands) {
     // Only the focused node (and search hits) always get a label; its neighbours still must not overlap
     const forced = c.p >= 10000 || (labelState.hits && c.p >= 2000 && c.p < 3000) || (showAllLabels && !labelState.focus && !labelState.activeLink);
-    if (!forced) {
-      if (placed.some(b => overlaps(b, c.box))) continue;
-      if (c.rec.data.kind !== "shape" && c.rec.data.kind !== "framework" && blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
+    const kind = c.rec.data.kind;
+    // Which dots a label must keep clear of: core captions only yield to labels;
+    // framework captions keep off core dots (outside the Frameworks view); the rest avoid all hub dots.
+    const blocks = b => {
+      if (b.id === c.rec.data.id) return false;
+      if (kind === "shape") return false;
+      if (kind === "framework") return b.kind === "shape" && focusLayer !== "frameworks";
+      return true;
+    };
+    let spot = null;
+    for (const s of c.spots) {
+      if (forced) { spot = s; break; }
+      if (placed.some(b => overlaps(b, s.box))) continue;
+      if (blockers.some(b => blocks(b) && overlaps(b, s.box))) continue;
+      spot = s; break;
     }
-    placed.push(c.box);
+    if (!spot) continue;
+    placed.push(spot.box);
     c.rec.want = true;
-    c.rec.top = c.top;
+    c.rec.top = spot.top;
   }
   for (const rec of nodeEls.values()) {
     if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.data.sx.toFixed(1)},${rec.top.toFixed(1)}) scale(${ls.toFixed(3)})`);
