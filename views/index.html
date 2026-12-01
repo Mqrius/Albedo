@@ -1372,8 +1372,7 @@ function rebuildDom() {
         stroke: "var(--bg)",
         "stroke-width": 1.2,
       });
-      hit.addEventListener("pointerenter", () => { hoveredLinkId = e.id; updateHighlight(); });
-      hit.addEventListener("pointerleave", () => { if (hoveredLinkId === e.id) { hoveredLinkId = null; updateHighlight(); } });
+
       hit.addEventListener("pointerdown", (ev) => {
         if (ev.button !== 0) return;
         pendingLinkId = e.id;
@@ -1412,7 +1411,7 @@ function rebuildDom() {
     g.appendChild(halo);
     g.appendChild(dot);
 
-    const lg = svgEl("g", { class: `lblg kind-${n.kind}` });
+    const lg = svgEl("g", { class: `lblg kind-${n.kind}`, "data-id": n.id });
     const fs = LABEL_FONT[n.kind];
     const text = svgEl("text", { class: "lbl", "text-anchor": "middle", "font-size": fs });
     const lines = wrapTitle(n.title, n.kind);
@@ -1425,8 +1424,7 @@ function rebuildDom() {
     gLabels.appendChild(lg);
 
     for (const el of [g, lg]) {
-      el.addEventListener("pointerenter", () => { hoveredId = n.id; updateHighlight(); });
-      el.addEventListener("pointerleave", () => { if (hoveredId === n.id) { hoveredId = null; updateHighlight(); } });
+
       el.addEventListener("pointerdown", (ev) => startDragNode(ev, n));
     }
 
@@ -2223,9 +2221,32 @@ document.getElementById("thought-copy").onclick = async () => {
   }
 };
 
+// Hover is worked out from what is under the pointer on every move, instead of
+// enter/leave events: nodes are re-ordered in the DOM as the view turns, and
+// browsers drop leave events for moved elements, which left highlights stuck.
+function hoverFromEvent(ev) {
+  if (dragNode || bgMode || pinch) return;
+  const t = ev.target && ev.target.closest ? ev.target : null;
+  const nodeEl = t && t.closest("[data-id]");
+  const linkEl = !nodeEl && t && t.closest(".link-hit") ? t.closest("[data-link-id]") : null;
+  const nextNode = nodeEl ? nodeEl.getAttribute("data-id") : null;
+  const nextLink = linkEl ? linkEl.getAttribute("data-link-id") : null;
+  if (nextNode !== hoveredId || nextLink !== hoveredLinkId) {
+    hoveredId = nextNode;
+    hoveredLinkId = nextLink;
+    updateHighlight();
+  }
+}
+svg.addEventListener("pointermove", hoverFromEvent);
+svg.addEventListener("pointerleave", () => {
+  if (hoveredId || hoveredLinkId) { hoveredId = null; hoveredLinkId = null; updateHighlight(); }
+});
+
 function closeDrawer() {
   selectedId = null;
   selectedLinkId = null;
+  hoveredId = null;
+  hoveredLinkId = null;
   stage.classList.remove("dopen");
   drawer.classList.remove("open");
   updateHighlight();
