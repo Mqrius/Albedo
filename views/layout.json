@@ -2,7 +2,8 @@
   "_about": "Starting positions and link weights for views/index.html. Vibes, not truth claims: reshuffle freely. Coordinates run from -1 to 1 on the axes below; nodes are pulled gently toward them and can be dragged away in the view. Link weights: 1 touches, 2 informs, 3 load-bearing. Unlisted links get a default weight by relation (see DEFAULT_WEIGHTS in tools/build_view.py). Pairs are matched in either order, by file stem.",
   "axes": {
     "x": ["individual", "societal"],
-    "y": ["seeing", "doing"]
+    "y": ["seeing", "doing"],
+    "show_labels": false
   },
   "shapes": {
     "lens-is-a-question": { "layer": "foundation", "x": 0, "y": 0 },

@@ -658,6 +658,7 @@ HTML = r"""<!doctype html>
   /* Screen-space labels */
   .lblg { pointer-events: none; opacity: 0; transition: opacity 0.14s; }
   .lblg.on { pointer-events: auto; cursor: pointer; opacity: 0.92; }
+  .lblg.on.quiet { opacity: 0.14; }
   .lblg .lbl {
     font-family: var(--body);
     font-weight: 500;
@@ -1590,10 +1591,10 @@ const planeFound = hasFoundation ? makePlaneGuide(LAYER_Z.foundation, "var(--pla
 
 // Axis names written along the edges of the core layer
 const axisLabels = [];
-if (AXES.x) {
+if (AXES.show_labels && AXES.x) {
   axisLabels.push({ text: AXES.x[0], x: -1.12, y: 0 }, { text: AXES.x[1], x: 1.12, y: 0 });
 }
-if (AXES.y) {
+if (AXES.show_labels && AXES.y) {
   axisLabels.push({ text: AXES.y[0], x: 0, y: -1.12 }, { text: AXES.y[1], x: 0, y: 1.12 });
 }
 for (const a of axisLabels) {
@@ -1775,6 +1776,11 @@ function updatePlanes(o) {
   const span = AXIS_SCALE * 1.05;
   for (const pl of [planeCore, planeFw, planeFound]) {
     if (!pl) continue;
+    if (pl !== planeFw) {   // the core body outline already marks the core; no second teal zone
+      pl.poly.style.opacity = "0";
+      pl.text.style.opacity = "0";
+      continue;
+    }
     let cx = 0, cy = 0, s = span;
     if (pl === planeFw) { cx = coreCentre.x; cy = coreCentre.y; s = coreRadius + 190; }
     if (pl === planeFound) {
@@ -1897,7 +1903,8 @@ function placeLabels(o) {
   const placed = [];
   const overlaps = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
   for (const c of cands) {
-    const forced = c.p >= 2000 || (showAllLabels && !labelState.focus && !labelState.activeLink);
+    // Only the focused node (and search hits) always get a label; its neighbours still must not overlap
+    const forced = c.p >= 10000 || (labelState.hits && c.p >= 2000 && c.p < 3000) || (showAllLabels && !labelState.focus && !labelState.activeLink);
     if (!forced) {
       if (placed.some(b => overlaps(b, c.box))) continue;
       if (c.rec.data.kind !== "shape" && c.rec.data.kind !== "framework" && blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
@@ -1941,10 +1948,8 @@ function updateHighlight() {
     else if (hood) op = isNeighbor ? 1 : 0.13;
 
     g.style.opacity = op.toFixed(3);
-    lg.style.opacity = ""; // controlled by .on class + override below
-    if (activeLink || hits || hood) {
-      if (!isNeighbor && !isHit) lg.style.opacity = "0.14";
-    }
+    // Quiet labels outside the focus; a class (not inline opacity) so hidden labels stay hidden
+    lg.classList.toggle("quiet", Boolean((activeLink || hits || hood) && !isNeighbor && !isHit));
     for (const el of [g, lg]) {
       el.classList.toggle("selected", isSel || inLink);
       el.classList.toggle("hit", isHit);
@@ -1975,11 +1980,19 @@ function updateHighlight() {
     else if (hits) op = bothHit ? 0.85 : 0.05;
     else if (focusId) op = lit ? 0.92 : 0.05;
 
+    // Framework threads and the foundation's links stay hidden (and unhoverable)
+    // until a node at one of their ends is hovered or selected, or the link itself is opened.
+    const quiet = e.rel === "samples" || e.rel === "open wedge" ||
+      e.source.stratum === "foundation" || e.target.stratum === "foundation";
+    const shown = !quiet || isSelLink || isHovLink || (lit && !activeLink) || (hits && bothHit);
+    if (!shown) op = 0;
+    if (item.hit) item.hit.style.pointerEvents = shown ? "" : "none";
+
     item.vis.style.opacity = op.toFixed(3);
     item.vis.classList.toggle("lit", Boolean(lit && !isSelLink));
     item.vis.classList.toggle("selected", Boolean(isSelLink));
     if (item.mid) {
-      const midOp = (isSelLink || isHovLink) ? 1 : (lit ? 0.92 : (e.rel === "core link" ? 0.35 : 0.14));
+      const midOp = !shown ? 0 : (isSelLink || isHovLink) ? 1 : (lit ? 0.92 : (e.rel === "core link" ? 0.35 : 0.14));
       item.mid.style.opacity = midOp.toFixed(3);
       item.mid.setAttribute("r", (isSelLink || isHovLink) ? "5.2" : (lit ? "3.8" : "2.6"));
     }
