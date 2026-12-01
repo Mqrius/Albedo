@@ -1,6 +1,6 @@
 idea-source: Blind 4-family fit-tests v1 & v2 (`GPT-6.2 Sol`, `Kimi K3.1 Pro`, `GLM-5.3`, `DeepSeek V4 Pro` via OpenRouter, 30 Nov 2026, ~$0.025 combined). Models saw ONLY the 3 core sentences with zero repo context.
 
-# Fit-test: `problem-and-flow` (30 Nov 2026)
+# Stress-test: Resistance
 
 ## Mars's synthesis (30 Nov 2026)
 
@@ -30,4 +30,4 @@ In v1 (titled *"Suffering"* and ending *"...is what we experience as suffering"*
 4. **Real external stakes & neurological edge cases** (`GPT-6.2 Sol`, `DeepSeek V4 Pro`, *outside-domain*)
    - *Case:* A home aide lying awake over a rent deadline (`GPT-6.2 Sol`); phantom limb neural misfire and anosognosia for paralysis (`DeepSeek V4 Pro`—informative for spawning ideas, though brain-injury cases shouldn't carry too much evidential weight).
 
-Links to: Context (bodily limits, rooms, and outward material reality) attachment point.
+Links to: Body, environment, and society attachment point.

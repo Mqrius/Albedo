@@ -1,6 +1,6 @@
 idea-source: Mars (30 Nov 2026). Branch beside `core/shapes/problem-and-flow.md` and `core/shapes/open-seeing.md`.
 
-# Unifying parts vs. externalizing them
+# Unifying vs. managing parts
 
 - **Many parts thinking they're one:** The mind is a collection of distinct sub-policies/parts that usually assume they are a single unified "I," creating confusion whenever competing parts pull the same body in opposite directions.
 - **Critique of "passengers on the bus" & "inner child":** ACT's bus metaphor and popular "inner child" self-help can be useful training wheels for breaking total fusion, but both smuggle in a permanent split—an adult driver up front tolerating or managing separated emotions/children in the back.

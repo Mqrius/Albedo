@@ -1,6 +1,6 @@
 idea-source: Mars (30 Nov 2026). Branch beside `core/shapes/open-seeing.md`.
 
-# Looking around while frightened (and container design)
+# Looking around while scared
 
 - **Running vs. open:** When a pattern is running, escape reactions take over (`fear → avoidance / suppression / fixing / resistance`, with bodily tension holding the fear at bay). An open pattern is feeling the fear with enough steadiness (`samādhi`) that those reactions don't need to fire—often after reflexive panic has space to crest and soften—so the part can **look around while frightened**.
 - **Broken wall vs. softening:** Forcing through resistance until the wall breaks isn't merely disempowering—it often triggers the actual overwhelm and obliteration of self/safety the part feared, confirming the prior in real time.

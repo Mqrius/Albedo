@@ -1,6 +1,6 @@
 idea-source: Blind 4-family fit-test (`GPT-6.2 Sol`, `Kimi K3.1 Pro`, `GLM-5.3`, `DeepSeek V4 Pro` via OpenRouter, 1 Dec 2026, $0.0121 total). Models saw ONLY the 2 paragraphs + example of `lens-is-a-question` with zero repo context.
 
-# Fit-test: `lens-is-a-question` (1 Dec 2026)
+# Stress-test: A lens is a question
 
 ## Mars's synthesis (1 Dec 2026)
 

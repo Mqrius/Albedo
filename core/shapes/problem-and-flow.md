@@ -1,6 +1,6 @@
 idea-source: Mars (live conversation with Gemini 4 Neon, 30 Nov 2026; rewritten in plain third-person field-observation flow, 1 Dec 2026). Naked core shape—explanations, qualifiers, and edge cases live in branches/ and stress-tests/, not here.
 
-# Clean passage and the Problem-engine
+# How resistance adds suffering
 
 Most feelings and physical sensations pass through people on their own. Even sharp pain can pass cleanly when a person does not read it as a threat—like spicy food, a deep massage, or a heat pen on a bug bite.
 

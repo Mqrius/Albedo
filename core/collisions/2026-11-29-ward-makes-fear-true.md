@@ -7,4 +7,4 @@ A ward can treat what someone does in panic as a reason to take away their choic
 - **Everyday case:** A patient pulls away as staff remove their belongings; staff take the pulling away as a reason to hold the patient down.
 - **Lived voice seed:** Clifford Beers, asylum, c. 1901 (`library/readings/voices/`): *"clad in nothing but underclothes, I was thrust into a cell."*
 - **What still pushes back:** Safety can register one piece at a time—a patient who has stopped answering staff tells a peer worker what they need, then asks again whether they're allowed to leave.
-- **Links to:** Outward attachment point (*rooms that confirm fear vs. soothe it*).
+- **Links to:** Body, environment, and society attachment point (*rooms that confirm fear vs. soothe it*).

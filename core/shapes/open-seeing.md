@@ -1,6 +1,6 @@
 idea-source: Mars (live conversation with Gemini 4 Neon, 30 Nov 2026; rewritten in plain third-person field-observation flow, 1 Dec 2026). Naked core shape—explanations, qualifiers, and edge cases live in branches/ and stress-tests/, not here.
 
-# Open seeing and mental models
+# How mental models update
 
 A mind makes sense of the world through learned mental models—including models of how it will react. Those models do not feel like guesses; they feel like reality itself.
 

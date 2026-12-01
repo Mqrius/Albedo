@@ -1,6 +1,6 @@
 idea-source: Mars (30 Nov 2026), with conflict-monitoring notes (`[recalled]` / `[inference]`). Branch beside `core/shapes/problem-and-flow.md`.
 
-# Somatic bracing and the loop of *dukkha*
+# How bracing amplifies distress
 
 - **Why conflict hurts (`[recalled]` / `[inference]`):** Ordinary low-stakes choices (tea vs. coffee) don't hurt. When high-stakes drives collide—or a sensation registers as an unacceptable "Problem"—the same dACC/insula network that signals affective pain fires aversive tension, narrowing attention onto the offending signal and making it louder and more central.
 - **Muscle contraction as pushing:** Emotions are motor and autonomic action tendencies. Clenching, breath-holding, and bracing are literal opposing contractions trying to shove an internal feeling or unchangeable fact (train noise, cold water, grief) out of the way—feeding interoceptive proof of "still under threat" right back into the loop.

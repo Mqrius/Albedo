@@ -1,6 +1,6 @@
 idea-source: Blind 4-family fit-test (`GPT-6.2 Sol`, `Kimi K3.1 Pro`, `GLM-5.3`, `DeepSeek V4 Pro` via OpenRouter, 30 Nov 2026, ~$0.03 total). Models saw ONLY the 5 lines of `core/shapes/open-seeing.md` with zero repo context and were forbidden from rewriting it.
 
-# Fit-test: `open-seeing` (30 Nov 2026)
+# Stress-test: How models update
 
 ## Mars's synthesis (30 Nov 2026)
 
