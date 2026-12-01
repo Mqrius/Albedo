@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """
-Build an interactive, zero-dependency network graph view (views/index.html)
-directly from core/, visits/, and cited FLAT.md findings.
+Build an interactive, zero-dependency 3D stratified network graph view (views/index.html)
+directly from core/ (shapes, frameworks, branches, stress-tests, collisions), visits/,
+and cited FLAT.md findings.
 
-Layout is a d3-force-style simulation (cooling alpha, damped velocities,
-degree-normalised soft springs, distance-capped repulsion), so it eases into
-place and stays loose when dragged. Labels sit in a screen-space layer and are
-placed greedily by priority without overlapping, so zooming in reveals more
-of them and hovering lifts a node's neighbourhood. Tests, Sparks and Visits
-start hidden.
+- Stratified 3D z-planes: Core plane (z=+110), Frameworks plane (z=-110), Ground plane (z=-200).
+- Focus presets: Core | 3D | Frameworks (dimming the background plane so cores never get crowded).
+- First-class clickable annotated links (e.g. Framework <-> Core overlap, additions, and lens bends).
+- Smooth d3-force physics, greedy non-overlapping screen-space labels, and mobile pinch-zoom.
 
 Run: python tools/build_view.py
 """
@@ -25,6 +24,8 @@ OUT = REPO / "views" / "index.html"
 CLAIM_ID_RE = re.compile(r"\{#([RTK]\d{4})\}")
 MD_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)#]+?\.md)\)")
 CODE_PATH_RE = re.compile(r"`([A-Za-z0-9_./-]+\.md)`")
+ANNOTATED_BULLET_RE = re.compile(r"^-\s+\[[^\]]+\]\(([^)#]+?\.md)\)\s+\*\((.+?)\)\*\s*$", re.M)
+FRAMEWORK_CONN_RE = re.compile(r"^###\s+\[([^\]]+)\]\(([^)#]+?\.md)\)\s*\n(.*?)(?=^###\s+|^##\s+|\Z)", re.M | re.S)
 
 
 def clean_title(text: str) -> str:
@@ -52,11 +53,11 @@ def parse_md(path: Path, kind: str) -> dict:
     title_m = re.search(r"^#\s+(.+)$", rest, re.M)
     title = clean_title(title_m.group(1)) if title_m else prettify_stem(path.stem)
     body = re.sub(r"^#\s+.+\n+", "", rest, count=1).strip()
-    if kind == "shape":
+    if kind in ("shape", "framework"):
         body = body.split("\n---\n", 1)[0].strip()
     core_lines = [
         ln.strip() for ln in body.splitlines()
-        if ln.strip() and not ln.strip().startswith("#") and not ln.strip().startswith("**Everyday example:")
+        if ln.strip() and not ln.strip().startswith("#") and not ln.strip().startswith("**Everyday example")
     ]
     return {
         "id": f"{kind}:{path.stem}",
@@ -156,6 +157,10 @@ def infer_rel(src_kind: str, dst_kind: str) -> str:
     pair = (src_kind, dst_kind)
     if pair == ("shape", "shape"):
         return "core link"
+    if "framework" in pair and "shape" in pair:
+        return "samples"
+    if "framework" in pair and "edge" in pair:
+        return "open wedge"
     if pair == ("shape", "branch") or pair == ("branch", "shape"):
         return "beside"
     if "stress_test" in pair:
@@ -173,13 +178,14 @@ def infer_rel(src_kind: str, dst_kind: str) -> str:
 
 def build_graph() -> dict:
     shapes = load_dir(CORE / "shapes", "shape")
+    frameworks = load_dir(CORE / "frameworks", "framework")
     branches = load_dir(CORE / "branches", "branch")
     stress_tests = load_dir(CORE / "stress-tests", "stress_test")
     collisions = load_dir(CORE / "collisions", "collision")
     visits = load_dir(VISITS, "visit")
     open_edges = extract_open_edges()
 
-    primary_nodes = shapes + branches + stress_tests + collisions + open_edges + visits
+    primary_nodes = shapes + frameworks + branches + stress_tests + collisions + open_edges + visits
     by_path = {n["path"]: n for n in primary_nodes if n["kind"] != "edge"}
     stem_counts: dict[str, int] = {}
     for n in primary_nodes:
@@ -191,21 +197,39 @@ def build_graph() -> dict:
     }
 
     edges: list[dict] = []
-    seen_pairs: set[tuple[str, str]] = set()
+    edge_by_pair: dict[tuple[str, str], dict] = {}
 
-    def add_edge(src_id: str, dst_id: str, rel: str):
+    def add_edge(src_id: str, dst_id: str, rel: str, note: str = ""):
         if src_id == dst_id:
             return
         key = tuple(sorted((src_id, dst_id)))
-        if key in seen_pairs:
+        if key in edge_by_pair:
+            existing = edge_by_pair[key]
+            if note and len(note) > len(existing.get("note") or ""):
+                existing["note"] = note
             return
-        seen_pairs.add(key)
-        edges.append({"source": src_id, "target": dst_id, "rel": rel})
+        rec = {"id": f"link:{len(edges)}", "source": src_id, "target": dst_id, "rel": rel}
+        if note:
+            rec["note"] = note
+        edge_by_pair[key] = rec
+        edges.append(rec)
 
-    # 1. Explicit markdown links and backticked .md references
+    # 0. Structured framework <-> core annotated connection sections (rich link notes!)
+    for fw in frameworks:
+        for m in FRAMEWORK_CONN_RE.finditer(fw["raw"]):
+            ref, note_md = m.group(2), m.group(3).strip()
+            target = resolve_ref(fw["path"], ref, by_path, by_stem)
+            if target:
+                add_edge(fw["id"], target["id"], infer_rel("framework", target["kind"]), note_md)
+
+    # 1. Annotated bullets (e.g. core <-> core descriptions) and general markdown links
     for n in primary_nodes:
         if n["kind"] == "edge":
             continue
+        for m in ANNOTATED_BULLET_RE.finditer(n["raw"]):
+            target = resolve_ref(n["path"], m.group(1), by_path, by_stem)
+            if target:
+                add_edge(n["id"], target["id"], infer_rel(n["kind"], target["kind"]), m.group(2).strip())
         refs = MD_LINK_RE.findall(n["raw"]) + CODE_PATH_RE.findall(n["raw"])
         for ref in refs:
             target = resolve_ref(n["path"], ref, by_path, by_stem)
@@ -221,7 +245,7 @@ def build_graph() -> dict:
         elif e["target"] in shape_ids and e["source"] not in shape_ids:
             node_shapes[e["source"]].add(e["target"])
 
-    # 2. Match open attachment points from explicit pointer lines & promote directly to parent core shapes
+    # 2. Match open attachment points from explicit pointer lines & promote to parent core shapes
     edge_tokens = []
     for e in open_edges:
         head = re.sub(r"\*+", "", e["title"]).lower()
@@ -234,14 +258,16 @@ def build_graph() -> dict:
         for ln in n["raw"].splitlines():
             low_ln = ln.lower()
             if any(k in low_ln for k in ("links to:", "second core shape", "future shape", "attachment point")):
+                paren_m = re.search(r"\*\((.+?)\)\*", ln)
+                note = paren_m.group(1).strip() if paren_m else ""
                 for e, words in edge_tokens:
                     if any(w in low_ln for w in words[:2]):
-                        add_edge(n["id"], e["id"], "points to")
-                        # Also connect the open edge directly to the parent core shape(s)
-                        for sid in sorted(node_shapes.get(n["id"], ())):
-                            add_edge(sid, e["id"], "open edge")
+                        rel = "open wedge" if n["kind"] == "framework" else "points to"
+                        add_edge(n["id"], e["id"], rel, note)
+                        if n["kind"] != "framework":
+                            for sid in sorted(node_shapes.get(n["id"], ())):
+                                add_edge(sid, e["id"], "open edge")
 
-    # Also inspect each open edge's own description for references to core shapes/concepts
     for e in open_edges:
         desc_low = (e["title"] + " " + e["body"]).lower()
         for s in shapes:
@@ -288,6 +314,7 @@ def build_graph() -> dict:
     return {
         "counts": {
             "shapes": len(shapes),
+            "frameworks": len(frameworks),
             "branches": len(branches),
             "tests": len(stress_tests) + len(collisions),
             "edges": len(open_edges),
@@ -304,16 +331,17 @@ HTML = r"""<!doctype html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Albedo — Living Core Map</title>
+<title>Albedo — Multi-Layer Core Map</title>
 <style>
   :root {
     --bg: #f3f4f8;
     --panel: #ffffff;
     --ink: #18212f;
     --mute: #5a6679;
-    --line: #d6dbe5;
+    --line: #d4dae4;
     --glass: rgba(255, 255, 255, 0.88);
     --shape: #0f8c7d;
+    --framework: #c26d18;
     --branch: #7b8798;
     --stress_test: #b45309;
     --collision: #c2493b;
@@ -321,6 +349,8 @@ HTML = r"""<!doctype html>
     --visit: #2563eb;
     --finding: #94a3b8;
     --hit: #c2493b;
+    --plane-core: rgba(15, 140, 125, 0.08);
+    --plane-fw: rgba(194, 109, 24, 0.08);
     --display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
     --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
@@ -333,13 +363,16 @@ HTML = r"""<!doctype html>
     --line: #20304c;
     --glass: rgba(10, 18, 34, 0.84);
     --shape: #5fd3c4;
+    --framework: #f5b95b;
     --branch: #6e7f98;
-    --stress_test: #f2c46b;
+    --stress_test: #e5a94c;
     --collision: #f08a7e;
     --edge: #a497f5;
     --visit: #60a5fa;
     --finding: #4e607c;
     --hit: #f08a7e;
+    --plane-core: rgba(95, 211, 196, 0.055);
+    --plane-fw: rgba(245, 185, 91, 0.055);
     color-scheme: dark;
   }
   * { box-sizing: border-box; }
@@ -373,7 +406,7 @@ HTML = r"""<!doctype html>
   .brand {
     left: 20px;
     top: 16px;
-    max-width: min(24rem, calc(100% - 40px));
+    max-width: min(23rem, calc(100% - 40px));
     pointer-events: none;
   }
   .brand h1 {
@@ -384,17 +417,43 @@ HTML = r"""<!doctype html>
   .brand p {
     margin: 0.35rem 0 0;
     color: var(--mute);
-    font-size: 0.82rem;
+    font-size: 0.81rem;
     line-height: 1.38;
   }
 
-  /* Prominent node-type toggle bar */
+  /* Stratum focus switcher (Core | 3D | Frameworks) */
+  .strata {
+    display: inline-flex;
+    padding: 2px;
+    border-radius: 99px;
+    border: 1px solid var(--line);
+    background: var(--glass);
+    backdrop-filter: blur(8px);
+    gap: 2px;
+  }
+  .strata button {
+    border: 0;
+    background: transparent;
+    color: var(--mute);
+    padding: 0.28rem 0.68rem;
+    border-radius: 99px;
+    font: 500 0.74rem var(--mono);
+    cursor: pointer;
+    transition: background 0.16s, color 0.16s;
+  }
+  .strata button:hover { color: var(--ink); }
+  .strata button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--bg);
+  }
+
+  /* Bottom node-type toggles */
   .toggles {
     left: 20px;
     bottom: 18px;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.38rem;
+    gap: 0.36rem;
     max-width: calc(100% - 40px);
     transition: max-width 0.24s ease;
   }
@@ -404,28 +463,25 @@ HTML = r"""<!doctype html>
   .toggles button {
     display: inline-flex;
     align-items: center;
-    gap: 0.38rem;
-    padding: 0.34rem 0.72rem;
+    gap: 0.36rem;
+    padding: 0.32rem 0.68rem;
     border-radius: 99px;
     border: 1px solid var(--line);
     background: var(--glass);
     backdrop-filter: blur(8px);
     color: var(--ink);
-    font: 500 0.74rem var(--mono);
+    font: 500 0.73rem var(--mono);
     cursor: pointer;
     white-space: nowrap;
     transition: opacity 0.15s, border-color 0.15s, background 0.15s;
   }
   .toggles button:hover { border-color: var(--mute); }
   .toggles button[aria-pressed="false"] {
-    opacity: 0.42;
+    opacity: 0.4;
     color: var(--mute);
     background: transparent;
   }
-  .toggles button .cnt {
-    color: var(--mute);
-    font-size: 0.68rem;
-  }
+  .toggles button .cnt { color: var(--mute); font-size: 0.67rem; }
   .toggles i {
     width: 0.56rem;
     height: 0.56rem;
@@ -437,10 +493,14 @@ HTML = r"""<!doctype html>
     background: transparent !important;
     border: 1.8px dashed var(--edge);
   }
+  .toggles i.diamond {
+    border-radius: 2px;
+    transform: rotate(45deg) scale(0.84);
+  }
   .toggles .sep {
     width: 1px;
     background: var(--line);
-    margin: 0.2rem 0.1rem;
+    margin: 0.2rem 0.08rem;
   }
 
   .ctl {
@@ -448,16 +508,16 @@ HTML = r"""<!doctype html>
     top: 16px;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.38rem;
+    gap: 0.36rem;
     justify-content: flex-end;
     align-items: center;
-    max-width: min(26rem, calc(100% - 40px));
+    max-width: min(34rem, calc(100% - 40px));
     transition: right 0.24s ease;
   }
   @media (min-width: 781px) {
     #stage.dopen .ctl { right: calc(min(28rem, 100%) + 20px); }
   }
-  .ctl button, .ctl input[type="search"] {
+  .ctl > button, .ctl input[type="search"], .zoomgrp button {
     backdrop-filter: blur(8px);
     background: var(--glass);
     border: 1px solid var(--line);
@@ -465,95 +525,123 @@ HTML = r"""<!doctype html>
     border-radius: 99px;
     font: 500 0.78rem var(--body);
   }
-  .ctl button {
-    padding: 0.34rem 0.68rem;
+  .ctl > button, .zoomgrp button {
+    padding: 0.32rem 0.66rem;
     cursor: pointer;
   }
-  .ctl button:hover { border-color: var(--mute); }
-  .ctl button[aria-pressed="true"] {
+  .ctl > button:hover, .zoomgrp button:hover { border-color: var(--mute); }
+  .ctl > button[aria-pressed="true"] {
     background: var(--ink);
     color: var(--bg);
     border-color: var(--ink);
   }
+  .ctl > button.accent {
+    border-color: var(--shape);
+    color: var(--shape);
+  }
+  .ctl > button.accent:hover {
+    background: var(--shape);
+    color: var(--bg);
+  }
   .ctl input[type="search"] {
-    width: min(13.5rem, 48vw);
-    padding: 0.34rem 0.75rem;
+    width: min(11.5rem, 42vw);
+    padding: 0.32rem 0.72rem;
     font-weight: 400;
   }
   .ctl input[type="search"]:focus {
     outline: 2px solid var(--hit);
     outline-offset: 1px;
   }
-  .zoomgrp { display: inline-flex; gap: 0.22rem; }
-  .zoomgrp button { width: 1.95rem; height: 1.95rem; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
-  .zoomgrp button svg { display: block; }
+  .zoomgrp { display: inline-flex; gap: 0.2rem; }
+  .zoomgrp button {
+    width: 1.9rem;
+    height: 1.9rem;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
 
-  /* Graph elements */
-  .link {
-    stroke: var(--line);
-    stroke-width: 1.1;
-    opacity: 0.45;
-    transition: opacity 0.15s, stroke 0.15s;
+  .mode-hint {
+    right: 20px;
+    bottom: 20px;
+    font: 400 0.7rem var(--mono);
+    color: var(--mute);
+    pointer-events: none;
+    transition: right 0.24s ease;
   }
-  .link.spine {
-    stroke: var(--shape);
-    stroke-width: 2.2;
-    opacity: 0.72;
+  @media (min-width: 781px) {
+    #stage.dopen .mode-hint { right: calc(min(28rem, 100%) + 20px); }
   }
-  .link.open-edge {
-    stroke: var(--edge);
-    stroke-width: 1.5;
-    stroke-dasharray: 4 4;
-    opacity: 0.65;
-  }
-  .link.branch-link {
-    stroke: var(--branch);
+
+  /* 3D Plane guides */
+  .plane-poly {
     stroke-width: 1;
-    opacity: 0.28;
+    stroke-dasharray: 4 6;
+    transition: opacity 0.25s;
   }
-  .link.dashed { stroke-dasharray: 5 4; opacity: 0.48; }
-  .link.dotted { stroke-dasharray: 2.5 4; opacity: 0.38; }
-  .link.faint { opacity: 0.08; }
-  .link.lit { stroke: var(--ink); stroke-width: 1.9; opacity: 0.92; }
+  .plane-lbl {
+    font: 600 9.5px var(--mono);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    pointer-events: none;
+    transition: opacity 0.25s;
+  }
 
-  .node { cursor: pointer; transition: opacity 0.15s; }
-  .node.faint { opacity: 0.14; }
-  .node.kind-branch { opacity: 0.66; }
-  .node.kind-branch:hover, .node.kind-branch.neighbor, .node.kind-branch.selected, .node.kind-branch.hit { opacity: 1; }
-  .node.kind-finding { opacity: 0.55; }
-  .node.kind-finding:hover, .node.kind-finding.neighbor, .node.kind-finding.selected, .node.kind-finding.hit { opacity: 1; }
+  /* Links */
+  .link-vis {
+    stroke: var(--line);
+    stroke-width: 1.15;
+    pointer-events: none;
+    transition: stroke 0.16s, stroke-width 0.16s, opacity 0.2s;
+  }
+  .link-vis.spine { stroke: var(--shape); stroke-width: 2.1; }
+  .link-vis.samples { stroke: var(--framework); stroke-width: 1.45; }
+  .link-vis.open-edge { stroke: var(--edge); stroke-width: 1.4; stroke-dasharray: 4 4; }
+  .link-vis.open-wedge { stroke: var(--edge); stroke-width: 1.15; stroke-dasharray: 2.5 4.5; }
+  .link-vis.branch-link { stroke: var(--branch); stroke-width: 0.95; }
+  .link-vis.dashed { stroke-dasharray: 5 4; }
+  .link-vis.dotted { stroke-dasharray: 2.5 4; }
+  .link-vis.lit { stroke: var(--ink) !important; stroke-width: 2.2 !important; }
+  .link-vis.selected { stroke: var(--shape) !important; stroke-width: 2.8 !important; }
 
+  .link-hit {
+    stroke: transparent;
+    stroke-width: 14;
+    fill: none;
+    cursor: pointer;
+  }
+  .link-mid {
+    pointer-events: none;
+    transition: opacity 0.16s, r 0.16s;
+  }
+
+  /* Nodes */
+  .node { cursor: pointer; }
   .node .halo { opacity: 0.16; transition: opacity 0.15s; }
   .node.kind-branch .halo, .node.kind-finding .halo { opacity: 0; }
-  .node:hover .halo, .node.selected .halo { opacity: 0.36; }
-  .node.selected .dot { stroke: var(--ink); stroke-width: 2.5; }
-  .node.hit .dot { stroke: var(--hit); stroke-width: 2.6; }
+  .node:hover .halo, .node.selected .halo { opacity: 0.38; }
+  .node.selected .dot { stroke: var(--ink) !important; stroke-width: 2.4 !important; }
+  .node.hit .dot { stroke: var(--hit) !important; stroke-width: 2.6 !important; }
 
-  /* Labels live in their own screen-space layer above every node */
-  .lblg {
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.22s ease;
-  }
-  .lblg.on { opacity: 0.82; pointer-events: auto; cursor: pointer; }
+  /* Screen-space labels */
+  .lblg { pointer-events: none; opacity: 0; transition: opacity 0.14s; }
+  .lblg.on { pointer-events: auto; cursor: pointer; opacity: 0.92; }
   .lblg .lbl {
-    font-family: var(--body);
-    font-weight: 450;
+    font-family: var(--mono);
+    font-weight: 500;
     fill: var(--ink);
     paint-order: stroke;
     stroke: var(--bg);
-    stroke-width: 3.2px;
+    stroke-width: 3.6px;
     stroke-linejoin: round;
-    letter-spacing: 0.005em;
   }
-  .lblg.kind-shape.on { opacity: 1; }
-  .lblg.kind-shape .lbl { font-weight: 600; letter-spacing: 0; }
-  .lblg.kind-edge .lbl { fill: var(--edge); font-weight: 500; }
-  .lblg.kind-branch .lbl, .lblg.kind-finding .lbl { fill: var(--mute); }
-  .lblg.on.neighbor, .lblg.on.selected { opacity: 1; }
-  .lblg.kind-branch.neighbor .lbl, .lblg.kind-branch.selected .lbl,
-  .lblg.kind-finding.neighbor .lbl, .lblg.kind-finding.selected .lbl { fill: var(--ink); }
-  .lblg.on.faint { opacity: 0.3; }
+  .lblg.kind-shape .lbl { font-family: var(--display); font-weight: 400; }
+  .lblg.kind-framework .lbl { font-family: var(--display); font-weight: 400; fill: var(--framework); }
+  .lblg.kind-edge .lbl { fill: var(--edge); }
+  .lblg.kind-branch .lbl { font-weight: 400; fill: var(--mute); }
+  .lblg.kind-branch.neighbor .lbl, .lblg.kind-branch:hover .lbl, .lblg.kind-branch.selected .lbl { fill: var(--ink); }
+  .lblg.kind-finding .lbl { font-weight: 400; fill: var(--mute); }
   .lblg.hit .lbl { fill: var(--hit); font-weight: 700; }
 
   /* Slide-over drawer */
@@ -588,7 +676,7 @@ HTML = r"""<!doctype html>
     margin-bottom: 0.8rem;
   }
   .dhead h2 {
-    font: 400 1.55rem/1.15 var(--display);
+    font: 400 1.5rem/1.15 var(--display);
     margin: 0.15rem 0 0;
     overflow-wrap: anywhere;
   }
@@ -607,7 +695,7 @@ HTML = r"""<!doctype html>
   .closebtn:hover { border-color: var(--mute); }
   .tag {
     display: inline-block;
-    font: 600 0.66rem var(--mono);
+    font: 600 0.65rem var(--mono);
     letter-spacing: 0.07em;
     text-transform: uppercase;
     padding: 0.14rem 0.5rem;
@@ -617,11 +705,11 @@ HTML = r"""<!doctype html>
   .path {
     font: 400 0.74rem/1.4 var(--mono);
     color: var(--mute);
-    margin-bottom: 0.9rem;
+    margin-bottom: 0.85rem;
     overflow-wrap: anywhere;
   }
   .md {
-    font-size: 0.95rem;
+    font-size: 0.94rem;
     line-height: 1.62;
     overflow-wrap: anywhere;
   }
@@ -630,11 +718,11 @@ HTML = r"""<!doctype html>
     text-transform: uppercase;
     letter-spacing: 0.06em;
     color: var(--mute);
-    margin: 1.15rem 0 0.4rem;
+    margin: 1.1rem 0 0.4rem;
   }
-  .md p { margin: 0 0 0.75rem; }
+  .md p { margin: 0 0 0.72rem; }
   .md ul, .md ol { margin: 0 0 0.75rem; padding-left: 1.2rem; }
-  .md li { margin-bottom: 0.42rem; }
+  .md li { margin-bottom: 0.45rem; }
   .md blockquote {
     margin: 0.65rem 0;
     padding: 0.2rem 0 0.2rem 0.85rem;
@@ -652,8 +740,16 @@ HTML = r"""<!doctype html>
     text-decoration: underline;
     cursor: pointer;
   }
+  .link-endpoints {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.9rem;
+  }
+  .link-endpoints .arrow { color: var(--mute); font: 500 0.85rem var(--mono); }
   .conn-section {
-    margin-top: 1.2rem;
+    margin-top: 1.15rem;
     padding-top: 0.85rem;
     border-top: 1px solid var(--line);
   }
@@ -662,38 +758,44 @@ HTML = r"""<!doctype html>
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--mute);
-    margin: 0 0 0.45rem;
+    margin: 0 0 0.48rem;
   }
-  .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
+  .chips { display: flex; flex-wrap: wrap; gap: 0.36rem; }
+  .chip-wrap {
+    display: inline-flex;
+    align-items: stretch;
+    border-radius: 99px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    max-width: 100%;
   }
+  .chip-wrap:hover { border-color: var(--mute); }
   .chip {
     display: inline-flex;
     align-items: center;
-    gap: 0.38rem;
+    gap: 0.36rem;
     font: 400 0.78rem var(--body);
-    padding: 0.24rem 0.6rem;
-    border-radius: 99px;
-    border: 1px solid var(--line);
+    padding: 0.24rem 0.58rem;
+    border: 0;
     background: transparent;
     color: var(--ink);
     cursor: pointer;
-    max-width: 100%;
     text-align: left;
   }
-  .chip:hover { border-color: var(--ink); }
-  .chip i {
-    flex: none;
-    width: 0.52rem;
-    height: 0.52rem;
-    border-radius: 50%;
+  .chip i { flex: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; }
+  .chip i.diamond { border-radius: 1.5px; transform: rotate(45deg) scale(0.84); }
+  .chip .crel { font: 400 0.67rem var(--mono); color: var(--mute); }
+  .chip-note-btn {
+    border: 0;
+    border-left: 1px solid var(--line);
+    background: rgba(148, 163, 184, 0.08);
+    color: var(--shape);
+    font: 500 0.68rem var(--mono);
+    padding: 0 0.52rem;
+    cursor: pointer;
+    white-space: nowrap;
   }
-  .chip .crel {
-    font: 400 0.68rem var(--mono);
-    color: var(--mute);
-  }
+  .chip-note-btn:hover { background: var(--shape); color: var(--bg); }
   .meta-foot {
     margin-top: 1.1rem;
     padding-top: 0.7rem;
@@ -702,7 +804,7 @@ HTML = r"""<!doctype html>
     color: var(--mute);
   }
   .node-note-btn {
-    margin-top: 1rem;
+    margin-top: 0.95rem;
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
@@ -715,18 +817,7 @@ HTML = r"""<!doctype html>
     cursor: pointer;
     transition: background 0.15s, color 0.15s;
   }
-  .node-note-btn:hover {
-    background: var(--shape);
-    color: var(--bg);
-  }
-  .ctl button.accent {
-    border-color: var(--shape);
-    color: var(--shape);
-  }
-  .ctl button.accent:hover {
-    background: var(--shape);
-    color: var(--bg);
-  }
+  .node-note-btn:hover { background: var(--shape); color: var(--bg); }
 
   /* Leave-a-thought modal */
   .modal-bg {
@@ -758,10 +849,7 @@ HTML = r"""<!doctype html>
     gap: 0.75rem;
     margin-bottom: 0.65rem;
   }
-  .modal-head h2 {
-    font: 400 1.55rem/1.1 var(--display);
-    margin: 0;
-  }
+  .modal-head h2 { font: 400 1.55rem/1.1 var(--display); margin: 0; }
   .modal-target {
     display: flex;
     flex-wrap: wrap;
@@ -781,12 +869,7 @@ HTML = r"""<!doctype html>
     cursor: pointer;
     padding: 0;
   }
-  .kind-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-    margin-bottom: 0.8rem;
-  }
+  .kind-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.8rem; }
   .kind-row button {
     font: 500 0.74rem var(--mono);
     padding: 0.28rem 0.65rem;
@@ -821,12 +904,7 @@ HTML = r"""<!doctype html>
     color: var(--mute);
     margin: 0.6rem 0 0.9rem;
   }
-  .modal-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    align-items: center;
-  }
+  .modal-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
   .modal-actions button {
     padding: 0.48rem 0.95rem;
     border-radius: 99px;
@@ -842,17 +920,13 @@ HTML = r"""<!doctype html>
     color: var(--bg);
     font-weight: 600;
   }
-  .modal-actions button:hover { filter: brightness(1.08); }
-  .copy-status {
-    font: 400 0.74rem var(--mono);
-    color: var(--shape);
-  }
+  .copy-status { font: 400 0.74rem var(--mono); color: var(--shape); }
 
   @media (max-width: 780px) {
     .brand { left: 14px; top: 12px; }
-    .brand p { display: none; }
-    .ctl { right: 12px; top: 12px; max-width: calc(100% - 130px); }
-    .ctl input[type="search"] { width: 8.5rem; }
+    .brand p, .mode-hint { display: none; }
+    .ctl { right: 12px; top: 12px; max-width: calc(100% - 110px); }
+    .ctl input[type="search"] { width: 7.5rem; }
     .toggles {
       left: 12px;
       right: 12px;
@@ -867,7 +941,7 @@ HTML = r"""<!doctype html>
     .drawer {
       top: auto;
       bottom: 0;
-      height: 70%;
+      height: 72%;
       width: 100%;
       border-left: 0;
       border-top: 1px solid var(--line);
@@ -880,14 +954,19 @@ HTML = r"""<!doctype html>
 </head>
 <body>
 <div id="stage">
-  <svg id="graph" role="img" aria-label="Interactive network map of Albedo's living core, branches, stress-tests, collisions, open attachment points, and human visits."></svg>
+  <svg id="graph" role="img" aria-label="Interactive 3D multi-layer map of Albedo's core shapes, frameworks, branches, stress-tests, and visits."></svg>
 
   <header class="ov brand">
     <h1>Albedo</h1>
-    <p>Different therapies, traditions, and sciences each see part of how minds work. This map looks for the shared patterns underneath them—tap any node to read.</p>
+    <p>Different therapies, traditions, and sciences each see part of how minds work. Switch layers or click any node or glowing thread to inspect how they meet.</p>
   </header>
 
   <div class="ov ctl">
+    <div class="strata" id="strata" role="group" aria-label="Layer focus">
+      <button type="button" data-focus="core" aria-pressed="true" title="Focus on core shapes (frameworks ghosted below)">Core</button>
+      <button type="button" data-focus="strata" aria-pressed="false" title="Tilted 3D view showing both layers (drag to orbit)">3D</button>
+      <button type="button" data-focus="frameworks" aria-pressed="false" title="Focus on frameworks & worldviews (core shapes ghosted behind)">Frameworks</button>
+    </div>
     <input type="search" id="search" placeholder="Search…" aria-label="Search nodes" autocomplete="off" />
     <button type="button" id="leave-btn" class="accent" title="Leave a thought, visit, or pushback">+ Thought</button>
     <button type="button" id="lbl-btn" aria-pressed="false" title="Show all labels">Labels</button>
@@ -900,6 +979,7 @@ HTML = r"""<!doctype html>
   </div>
 
   <nav class="ov toggles" id="toggles" aria-label="Filter node types"></nav>
+  <div class="ov mode-hint" id="mode-hint">Drag to pan · Shift-drag to orbit 3D · Click a link to inspect</div>
 
   <aside class="drawer" id="drawer" aria-live="polite"></aside>
 
@@ -933,14 +1013,31 @@ HTML = r"""<!doctype html>
 <script>
 const GRAPH = __DATA_JSON__;
 
+// Three vertical 3D strata:
+//   core plane (z = +110): core shapes, open edges, branches, tests, sparks
+//   framework plane (z = -110): worldviews & frameworks
+//   ground plane (z = -205): human visits & FLAT library citations
+const LAYER_Z = {
+  shape: 110, edge: 110, branch: 110, stress_test: 110, collision: 110,
+  framework: -110,
+  visit: -205, finding: -205,
+};
+
+const STRATUM = {
+  shape: "core", edge: "core", branch: "core", stress_test: "core", collision: "core",
+  framework: "framework",
+  visit: "ground", finding: "ground",
+};
+
 const KIND_META = {
-  shape:       { label: "Core",       full: "Core shape",    css: "var(--shape)",       r: 17,   mass: 4.5, ring: false },
-  edge:        { label: "Open edges", full: "Open edge",     css: "var(--edge)",        r: 11,   mass: 2.2, ring: true  },
-  branch:      { label: "Branches",   full: "Branch",        css: "var(--branch)",      r: 5.8,  mass: 0.7, ring: false },
-  stress_test: { label: "Tests",      full: "Stress-test",   css: "var(--stress_test)", r: 8.5,  mass: 1.2, ring: false },
-  collision:   { label: "Sparks",     full: "Collision",     css: "var(--collision)",   r: 8.5,  mass: 1.2, ring: false },
-  visit:       { label: "Visits",     full: "Human visit",   css: "var(--visit)",       r: 9,    mass: 1.4, ring: false },
-  finding:     { label: "FLAT",       full: "FLAT citation", css: "var(--finding)",     r: 4.2,  mass: 0.5, ring: false },
+  shape:       { label: "Core",       full: "Core shape",    css: "var(--shape)",       r: 16.5, shape: "circle"  },
+  framework:   { label: "Frameworks", full: "Framework",     css: "var(--framework)",   r: 13.5, shape: "diamond" },
+  edge:        { label: "Open edges", full: "Open edge",     css: "var(--edge)",        r: 10.5, shape: "ring"    },
+  branch:      { label: "Branches",   full: "Branch",        css: "var(--branch)",      r: 5.6,  shape: "circle"  },
+  stress_test: { label: "Tests",      full: "Stress-test",   css: "var(--stress_test)", r: 8.2,  shape: "circle"  },
+  collision:   { label: "Sparks",     full: "Collision",     css: "var(--collision)",   r: 8.2,  shape: "circle"  },
+  visit:       { label: "Visits",     full: "Human visit",   css: "var(--visit)",       r: 9,    shape: "circle"  },
+  finding:     { label: "FLAT",       full: "FLAT citation", css: "var(--finding)",     r: 4.2,  shape: "circle"  },
 };
 
 function mulberry32(seed) {
@@ -951,69 +1048,90 @@ function mulberry32(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-const rand = mulberry32(20261130);
+const rand = mulberry32(20261201);
 
-// Seed positions: core shapes on a ring, everything else near the core shape it hangs off.
-// Only a starting guess; the simulation below does the real layout.
+// Seed core shapes cleanly on a wide ring; frameworks underneath their connected shapes
 const shapeList = GRAPH.nodes.filter(n => n.kind === "shape");
 const shapePos = new Map();
 shapeList.forEach((s, i) => {
-  const rad = shapeList.length <= 1 ? 0 : Math.max(120, shapeList.length * 55);
+  const rad = shapeList.length <= 1 ? 0 : Math.max(135, shapeList.length * 58);
   const ang = (i / shapeList.length) * Math.PI * 2 - Math.PI / 6;
   shapePos.set(s.id, { x: Math.cos(ang) * rad, y: Math.sin(ang) * rad });
 });
 
-const parentShapeOf = new Map();
+const parentShapesOf = new Map();
 for (const e of GRAPH.links) {
-  if (shapePos.has(e.source) && !shapePos.has(e.target) && !parentShapeOf.has(e.target)) {
-    parentShapeOf.set(e.target, e.source);
-  } else if (shapePos.has(e.target) && !shapePos.has(e.source) && !parentShapeOf.has(e.source)) {
-    parentShapeOf.set(e.source, e.target);
+  if (shapePos.has(e.source) && !shapePos.has(e.target)) {
+    if (!parentShapesOf.has(e.target)) parentShapesOf.set(e.target, []);
+    parentShapesOf.get(e.target).push(e.source);
+  } else if (shapePos.has(e.target) && !shapePos.has(e.source)) {
+    if (!parentShapesOf.has(e.source)) parentShapesOf.set(e.source, []);
+    parentShapesOf.get(e.source).push(e.target);
   }
 }
 
-const nodes = GRAPH.nodes.map((n, i) => {
-  const angle = rand() * Math.PI * 2;
+const nodes = GRAPH.nodes.map((n) => {
+  const ang = rand() * Math.PI * 2;
   let x, y;
   if (shapePos.has(n.id)) {
     ({ x, y } = shapePos.get(n.id));
-  } else if (parentShapeOf.has(n.id)) {
-    const p = shapePos.get(parentShapeOf.get(n.id));
-    const orbit = 60 + rand() * 60;
-    x = p.x + Math.cos(angle) * orbit;
-    y = p.y + Math.sin(angle) * orbit;
+  } else if (parentShapesOf.has(n.id)) {
+    const ps = parentShapesOf.get(n.id).map(id => shapePos.get(id));
+    const ax = ps.reduce((s, p) => s + p.x, 0) / ps.length;
+    const ay = ps.reduce((s, p) => s + p.y, 0) / ps.length;
+    const orbit = n.kind === "framework" ? (70 + rand() * 75) : (55 + rand() * 65);
+    x = ax + Math.cos(ang) * orbit;
+    y = ay + Math.sin(ang) * orbit;
   } else {
-    const dist = 160 + rand() * 120;
-    x = Math.cos(angle) * dist;
-    y = Math.sin(angle) * dist;
+    const dist = 160 + rand() * 110;
+    x = Math.cos(ang) * dist;
+    y = Math.sin(ang) * dist;
   }
-  return { ...n, x, y, vx: 0, vy: 0, fx: null, fy: null, seen: false };
+  return {
+    ...n,
+    x, y, z: LAYER_Z[n.kind] ?? 0,
+    vx: 0, vy: 0, fx: null, fy: null,
+    seen: false,
+    sx: 0, sy: 0, depth: 0, persp: 1,
+  };
 });
 
 const nodeById = Object.fromEntries(nodes.map(n => [n.id, n]));
 const nodeByPath = Object.fromEntries(nodes.filter(n => n.kind !== "edge").map(n => [n.path, n]));
 
 const links = GRAPH.links
-  .map(e => ({ source: nodeById[e.source], target: nodeById[e.target], rel: e.rel }))
+  .map(e => ({ id: e.id, source: nodeById[e.source], target: nodeById[e.target], rel: e.rel, note: e.note || "" }))
   .filter(e => e.source && e.target);
+const linkById = Object.fromEntries(links.map(l => [l.id, l]));
 
 // State
 const showKind = {
-  shape: true, edge: true, branch: true,
+  shape: true, framework: true, edge: true, branch: true,
   stress_test: false, collision: false, visit: false, finding: false,
 };
-let selectedId = null;
+let focusLayer = "core";     // "core" | "strata" | "frameworks"
+let selectedId = null;       // node id
+let selectedLinkId = null;   // link id
 let hoveredId = null;
+let hoveredLinkId = null;
 let showAllLabels = false;
 let searchQuery = "";
-let cam = { x: 0, y: 0, k: 1 };
-let camGoal = null;          // smooth camera target, cleared by any manual pan/zoom
-let drawerOff = 0;           // animated width taken by the drawer
-let pendingFit = false;      // fit the camera once a reheated layout has calmed down
+
+const FOCUS_ANGLES = {
+  core:       { yaw: -0.09, pitch: 0.22 },
+  strata:     { yaw: -0.46, pitch: 0.98 },
+  frameworks: { yaw:  0.09, pitch: 0.22 },
+};
+
+let cam = { x: 0, y: 0, k: 1, yaw: FOCUS_ANGLES.core.yaw, pitch: FOCUS_ANGLES.core.pitch };
+let camGoal = null;
+let drawerOff = 0;
+let pendingFit = false;
 
 const stage = document.getElementById("stage");
 const svg = document.getElementById("graph");
 const drawer = document.getElementById("drawer");
+const modeHint = document.getElementById("mode-hint");
 
 function esc(s) {
   return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -1026,22 +1144,54 @@ function plural(n, one, many) {
 const kindCounts = {};
 for (const n of nodes) kindCounts[n.kind] = (kindCounts[n.kind] || 0) + 1;
 
+function layerDimFactor(kind) {
+  const s = STRATUM[kind] || "core";
+  if (focusLayer === "core") return s === "core" ? 1 : (s === "framework" ? 0.27 : 0.45);
+  if (focusLayer === "frameworks") return s === "framework" ? 1 : (s === "core" ? 0.28 : 0.5);
+  return 1; // "strata" 3D view: all layers vibrant
+}
+
+function setFocusLayer(mode) {
+  focusLayer = mode;
+  if (mode === "frameworks" && !showKind.framework) {
+    showKind.framework = true;
+    visibilityChanged();
+  }
+  document.querySelectorAll("#strata button").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.focus === mode))
+  );
+  modeHint.textContent = mode === "strata"
+    ? "Drag to orbit 3D · Shift-drag to pan · Click any glowing thread to inspect"
+    : "Drag to pan · Shift-drag to orbit 3D · Click a link to inspect";
+  const ang = FOCUS_ANGLES[mode];
+  const fg = fitGoal(ang.yaw, ang.pitch);
+  if (fg) camGoal = { ...fg, yaw: ang.yaw, pitch: ang.pitch };
+  else camGoal = { ...cam, yaw: ang.yaw, pitch: ang.pitch };
+  updateHighlight();
+  kick();
+}
+
+document.querySelectorAll("#strata button").forEach(btn => {
+  btn.onclick = () => setFocusLayer(btn.dataset.focus);
+});
+
 function renderToggles() {
-  const order = ["shape", "edge", "branch", "stress_test", "collision", "visit", "finding"];
+  const order = ["shape", "framework", "edge", "branch", "stress_test", "collision", "visit", "finding"];
   const bar = document.getElementById("toggles");
-  const coreOnlyActive = showKind.shape && showKind.edge && !showKind.branch && !showKind.stress_test && !showKind.collision && !showKind.visit && !showKind.finding;
+  const spineOnly = showKind.shape && showKind.edge && !showKind.branch && !showKind.stress_test && !showKind.collision && !showKind.visit && !showKind.finding;
 
   const pills = order
     .filter(k => (kindCounts[k] || 0) > 0)
     .map(k => {
       const m = KIND_META[k];
-      const dot = m.ring ? `<i class="ring"></i>` : `<i style="background:${m.css}"></i>`;
-      return `<button type="button" data-kind="${k}" aria-pressed="${showKind[k]}">${dot}${m.label} <span class="cnt">${kindCounts[k]}</span></button>`;
+      const cls = m.shape === "ring" ? "ring" : (m.shape === "diamond" ? "diamond" : "");
+      const style = m.shape === "ring" ? "" : `style="background:${m.css}"`;
+      return `<button type="button" data-kind="${k}" aria-pressed="${showKind[k]}"><i class="${cls}" ${style}></i>${m.label} <span class="cnt">${kindCounts[k]}</span></button>`;
     });
 
   bar.innerHTML = pills.join("") +
     `<span class="sep"></span>` +
-    `<button type="button" id="preset-core" aria-pressed="${coreOnlyActive}" title="Show only Core shapes and Open edges">Spine only</button>`;
+    `<button type="button" id="preset-core" aria-pressed="${spineOnly}" title="Show only Core shapes, Frameworks, and Open edges">Spine only</button>`;
 
   bar.querySelectorAll("button[data-kind]").forEach(btn => {
     btn.onclick = () => {
@@ -1052,10 +1202,11 @@ function renderToggles() {
   });
 
   bar.querySelector("#preset-core").onclick = () => {
-    const nextCoreOnly = !coreOnlyActive;
+    const nextSpine = !spineOnly;
     showKind.shape = true;
+    showKind.framework = true;
     showKind.edge = true;
-    showKind.branch = !nextCoreOnly;
+    showKind.branch = !nextSpine;
     showKind.stress_test = false;
     showKind.collision = false;
     showKind.visit = false;
@@ -1064,8 +1215,6 @@ function renderToggles() {
   };
 }
 
-// Nodes that just became visible start beside what they connect to, so they drift
-// out of their neighbourhood instead of flying in from wherever they were last.
 function placeNewcomers() {
   for (const n of nodes) {
     if (!showKind[n.kind] || n.seen) continue;
@@ -1078,8 +1227,8 @@ function placeNewcomers() {
       const ax = anchors.reduce((s, o) => s + o.x, 0) / anchors.length;
       const ay = anchors.reduce((s, o) => s + o.y, 0) / anchors.length;
       const ang = rand() * Math.PI * 2;
-      n.x = ax + Math.cos(ang) * 18;
-      n.y = ay + Math.sin(ang) * 18;
+      n.x = ax + Math.cos(ang) * 24;
+      n.y = ay + Math.sin(ang) * 24;
     }
     n.vx = n.vy = 0;
   }
@@ -1090,17 +1239,12 @@ function visibilityChanged() {
   renderToggles();
   placeNewcomers();
   renderGraph();
-  reheat(0.6);
+  reheat(0.55);
   pendingFit = true;
 }
 
-function visibleNodes() {
-  return nodes.filter(n => showKind[n.kind]);
-}
-
-function visibleLinks() {
-  return links.filter(e => showKind[e.source.kind] && showKind[e.target.kind]);
-}
+function visibleNodes() { return nodes.filter(n => showKind[n.kind]); }
+function visibleLinks() { return links.filter(e => showKind[e.source.kind] && showKind[e.target.kind]); }
 
 function neighborsOf(id) {
   const set = new Set([id]);
@@ -1124,15 +1268,10 @@ function searchMatches() {
 }
 
 // ---------------------------------------------------------------------------
-// Physics, in the manner of d3-force (the engine behind the old front door):
-// - every force is scaled by a cooling "alpha", and velocities are damped, so
-//   motion eases in and glides to rest instead of snapping;
-// - springs are soft and each one's strength is divided by the smaller degree of
-//   its two ends, and the pull is shared out by degree: a hub with twenty
-//   satellites barely feels any one of them, while a leaf follows its hub;
-// - repulsion fades beyond a distance, so far clusters stop shoving each other;
-// - dragging holds the simulation warm (alphaTarget) so neighbours follow
-//   loosely, then it cools back down on release.
+// Stratified d3-force layout:
+// - Nodes on the SAME z-plane repel strongly so each layer stays spacious.
+// - Nodes on DIFFERENT z-planes barely repel (0.14x), so frameworks sit cleanly
+//   underneath the core shapes they sample without shoving the core plane around.
 // ---------------------------------------------------------------------------
 const SIM = {
   alpha: 1,
@@ -1142,22 +1281,28 @@ const SIM = {
   velocityDecay: 0.42,
 };
 
-// Repulsion each kind exerts (negative pushes away) and its personal space.
-const CHARGE = { shape: -520, edge: -260, visit: -170, stress_test: -150, collision: -150, branch: -95, finding: -45 };
-const ROOM   = { shape: 34, edge: 20, visit: 14, stress_test: 13, collision: 13, branch: 9, finding: 6 };
-const CHARGE_MAX_D2 = 520 * 520;
+const CHARGE = {
+  shape: -540, framework: -420, edge: -260,
+  visit: -170, stress_test: -150, collision: -150, branch: -92, finding: -45,
+};
+const ROOM = {
+  shape: 36, framework: 34, edge: 20,
+  visit: 14, stress_test: 13, collision: 13, branch: 9, finding: 6,
+};
+const CHARGE_MAX_D2 = 540 * 540;
 
-// Rest length and relative stiffness per relation.
 function linkSpec(e) {
   switch (e.rel) {
-    case "core link":       return [210, 0.55];
-    case "open edge":       return [150, 0.45];
+    case "core link":       return [225, 0.55];
+    case "samples":         return [55,  0.34]; // pulls framework gently beneath its core shapes in xy
+    case "open edge":       return [155, 0.45];
+    case "open wedge":      return [140, 0.14];
     case "points to":       return [190, 0.12];
-    case "beside":          return [78, 0.8];
-    case "cites":           return [42, 0.7];
+    case "beside":          return [80,  0.80];
+    case "cites":           return [44,  0.65];
     case "stress-tests":
-    case "sparks":          return [95, 0.5];
-    case "companion visit": return [95, 0.45];
+    case "sparks":          return [95,  0.50];
+    case "companion visit": return [95,  0.45];
     default:
       if (e.source.kind === "branch" && e.target.kind === "branch") return [70, 0.2];
       return [105, 0.4];
@@ -1177,74 +1322,123 @@ function prepareSim() {
   simLinks = vl.map(e => {
     const [dist, stiff] = linkSpec(e);
     const ds = deg.get(e.source), dt = deg.get(e.target);
+    // Cross-plane framework->shape spring moves the framework much more than the core shape
+    let bias = ds / (ds + dt);
+    if (e.source.kind === "framework" && e.target.kind === "shape") bias = 0.12;
+    else if (e.source.kind === "shape" && e.target.kind === "framework") bias = 0.88;
     return {
       s: e.source, t: e.target, dist,
       strength: stiff / Math.min(ds, dt),
-      bias: ds / (ds + dt),   // share of the correction the target takes
+      bias,
     };
   });
 }
 
 function tickSim() {
   const a = SIM.alpha;
-
-  // Springs
   for (const l of simLinks) {
     const s = l.s, t = l.t;
     let dx = t.x + t.vx - s.x - s.vx;
     let dy = t.y + t.vy - s.y - s.vy;
-    let d = Math.sqrt(dx * dx + dy * dy) || 1e-3;
+    const d = Math.sqrt(dx * dx + dy * dy) || 1e-3;
     const k = ((d - l.dist) / d) * a * l.strength;
     dx *= k; dy *= k;
     t.vx -= dx * l.bias;       t.vy -= dy * l.bias;
     s.vx += dx * (1 - l.bias); s.vy += dy * (1 - l.bias);
   }
 
-  // Repulsion (inverse distance, fading out past CHARGE_MAX_D2) and soft collision
   const n = simNodes.length;
   for (let i = 0; i < n; i++) {
     const p = simNodes[i];
+    const sp = STRATUM[p.kind];
     for (let j = i + 1; j < n; j++) {
       const q = simNodes[j];
+      const samePlane = sp === STRATUM[q.kind];
       let dx = q.x - p.x, dy = q.y - p.y;
       let d2 = dx * dx + dy * dy;
       if (d2 < 1e-6) { dx = (rand() - 0.5) * 1e-2; dy = (rand() - 0.5) * 1e-2; d2 = dx * dx + dy * dy; }
       if (d2 < CHARGE_MAX_D2) {
-        const w = a / Math.max(d2, 100);
+        const planeScale = samePlane ? 1 : 0.14;
+        const w = (a * planeScale) / Math.max(d2, 100);
         p.vx += dx * CHARGE[q.kind] * w; p.vy += dy * CHARGE[q.kind] * w;
         q.vx -= dx * CHARGE[p.kind] * w; q.vy -= dy * CHARGE[p.kind] * w;
       }
-      const room = ROOM[p.kind] + ROOM[q.kind];
-      if (d2 < room * room) {
-        const d = Math.sqrt(d2);
-        const push = ((room - d) / d) * 0.5;
-        const rp = ROOM[p.kind] ** 2, rq = ROOM[q.kind] ** 2;
-        const share = rq / (rp + rq);
-        p.vx -= dx * push * share;       p.vy -= dy * push * share;
-        q.vx += dx * push * (1 - share); q.vy += dy * push * (1 - share);
+      if (samePlane) {
+        const room = ROOM[p.kind] + ROOM[q.kind];
+        if (d2 < room * room) {
+          const d = Math.sqrt(d2);
+          const push = ((room - d) / d) * 0.52;
+          const rp = ROOM[p.kind] ** 2, rq = ROOM[q.kind] ** 2;
+          const share = rq / (rp + rq);
+          p.vx -= dx * push * share;       p.vy -= dy * push * share;
+          q.vx += dx * push * (1 - share); q.vy += dy * push * (1 - share);
+        }
       }
     }
   }
 
-  // Gentle gravity toward the middle so loose pieces don't wander off
   for (const p of simNodes) {
-    const g = p.kind === "shape" ? 0.03 : 0.018;
+    const g = p.kind === "shape" ? 0.028 : (p.kind === "framework" ? 0.024 : 0.016);
     p.vx -= p.x * g * a;
     p.vy -= p.y * g * a;
   }
 
-  // Integrate with damping
   const keep = 1 - SIM.velocityDecay;
   for (const p of simNodes) {
     if (p.fx != null) { p.x = p.fx; p.vx = 0; } else { p.vx *= keep; p.x += p.vx; }
     if (p.fy != null) { p.y = p.fy; p.vy = 0; } else { p.vy *= keep; p.y += p.vy; }
   }
-
   SIM.alpha += (SIM.alphaTarget - SIM.alpha) * SIM.alphaDecay;
 }
 
-function simActive() {
-  return SIM.alpha >= SIM.alphaMin || SIM.alphaTarget > 0;
+function simActive() { return SIM.alpha >= SIM.alphaMin || SIM.alphaTarget > 0; }
+
+// ---------------------------------------------------------------------------
+// True 3D perspective projection (horizontal strata at z = +110, -110, -205)
+// ---------------------------------------------------------------------------
+const FOCAL = 1150;
+
+function viewOrigin() {
+  const W = svg.clientWidth || window.innerWidth || 960;
+  const H = svg.clientHeight || window.innerHeight || 640;
+  return { W, H, cx: (W - drawerOff) / 2 + cam.x, cy: H / 2 + cam.y };
+}
+
+function projectPoint(px, py, pz, yaw = cam.yaw, pitch = cam.pitch, k = cam.k, origin = null) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw);
+  const rx = px * cy - py * sy;
+  const ry = px * sy + py * cy;
+  const cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const py2 = ry * cp - pz * sp;
+  const depth = ry * sp + pz * cp;
+  const persp = FOCAL / Math.max(300, FOCAL - depth);
+  const o = origin || viewOrigin();
+  return {
+    sx: o.cx + rx * k * persp,
+    sy: o.cy + py2 * k * persp,
+    depth,
+    persp,
+  };
+}
+
+// Inverse-project screen coords onto horizontal plane z = planeZ (for smooth 3D node dragging)
+function screenToPlane(clientX, clientY, planeZ) {
+  const rect = svg.getBoundingClientRect();
+  const o = viewOrigin();
+  const u = (clientX - rect.left - o.cx) / cam.k;
+  const v = (clientY - rect.top - o.cy) / cam.k;
+  const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch);
+  // Solve: v = (ry*cp - planeZ*sp) * FOCAL / (FOCAL - (ry*sp + planeZ*cp))
+  const denom = FOCAL * cp + v * sp;
+  const ry = Math.abs(denom) < 1e-4 ? 0 : (v * (FOCAL - planeZ * cp) + FOCAL * planeZ * sp) / denom;
+  const depth = ry * sp + planeZ * cp;
+  const persp = FOCAL / Math.max(300, FOCAL - depth);
+  const rx = u / persp;
+  const cy = Math.cos(cam.yaw), sy = Math.sin(cam.yaw);
+  return {
+    x: rx * cy + ry * sy,
+    y: -rx * sy + ry * cy,
+  };
 }
 
 // Build persistent SVG layers
@@ -1255,24 +1449,35 @@ function svgEl(tag, attrs = {}) {
   return el;
 }
 
-const gRoot = svgEl("g");
+const gPlanes = svgEl("g", { class: "planes" });
 const gLinks = svgEl("g");
 const gNodes = svgEl("g");
-const gLabels = svgEl("g", { class: "labels" });   // screen space: constant size, drawn above every node
-gRoot.appendChild(gLinks);
-gRoot.appendChild(gNodes);
-svg.appendChild(gRoot);
+const gLabels = svgEl("g", { class: "labels" });
+svg.appendChild(gPlanes);
+svg.appendChild(gLinks);
+svg.appendChild(gNodes);
 svg.appendChild(gLabels);
+
+// Translucent 3D stratum plane guides (visible when tilted)
+function makePlaneGuide(z, fillVar, strokeVar, label) {
+  const poly = svgEl("polygon", { class: "plane-poly", fill: fillVar, stroke: strokeVar });
+  const text = svgEl("text", { class: "plane-lbl", fill: strokeVar });
+  text.textContent = label;
+  gPlanes.appendChild(poly);
+  gPlanes.appendChild(text);
+  return { z, poly, text };
+}
+const planeCore = makePlaneGuide(110, "var(--plane-core)", "var(--shape)", "CORE LAYER");
+const planeFw = makePlaneGuide(-110, "var(--plane-fw)", "var(--framework)", "FRAMEWORKS LAYER");
 
 let linkEls = [];
 let nodeEls = new Map();
 
-// Labels: full titles, wrapped onto a few short lines rather than cut off.
-const LABEL_FONT = { shape: 14, edge: 11.5, visit: 11.5, stress_test: 11, collision: 11, branch: 11, finding: 10 };
-const LABEL_PRIORITY = { shape: 100, edge: 80, visit: 60, collision: 55, stress_test: 50, branch: 30, finding: 10 };
+const LABEL_FONT = { shape: 14.5, framework: 14, edge: 11.5, visit: 11.5, stress_test: 11, collision: 11, branch: 10.5, finding: 10 };
+const LABEL_PRIORITY = { shape: 100, framework: 95, edge: 78, visit: 58, collision: 54, stress_test: 50, branch: 28, finding: 10 };
 
 function wrapTitle(title, kind) {
-  const width = kind === "shape" ? 24 : 22;
+  const width = (kind === "shape" || kind === "framework") ? 24 : 22;
   const words = String(title).split(/\s+/).filter(Boolean);
   const lines = [];
   let cur = "";
@@ -1290,12 +1495,14 @@ function wrapTitle(title, kind) {
 }
 
 function linkClass(e) {
-  if (e.rel === "core link") return "link spine";
-  if (e.rel === "open edge") return "link open-edge";
-  if (e.rel === "beside" || (e.source.kind === "branch" && e.target.kind === "branch")) return "link branch-link";
-  if (e.rel === "points to") return "link dotted";
-  if (e.rel === "stress-tests" || e.rel === "sparks") return "link dashed";
-  return "link";
+  if (e.rel === "core link") return "link-vis spine";
+  if (e.rel === "samples") return "link-vis samples";
+  if (e.rel === "open edge") return "link-vis open-edge";
+  if (e.rel === "open wedge") return "link-vis open-wedge";
+  if (e.rel === "beside" || (e.source.kind === "branch" && e.target.kind === "branch")) return "link-vis branch-link";
+  if (e.rel === "points to") return "link-vis dotted";
+  if (e.rel === "stress-tests" || e.rel === "sparks") return "link-vis dashed";
+  return "link-vis";
 }
 
 function rebuildDom() {
@@ -1306,31 +1513,56 @@ function rebuildDom() {
   nodeEls = new Map();
 
   for (const e of visibleLinks()) {
-    const line = svgEl("line", { class: linkClass(e) });
-    gLinks.appendChild(line);
-    linkEls.push({ el: line, data: e });
+    const grp = svgEl("g", { "data-link-id": e.id });
+    const vis = svgEl("line", { class: linkClass(e) });
+    grp.appendChild(vis);
+    let mid = null;
+    if (e.note) {
+      const hit = svgEl("line", { class: "link-hit" });
+      mid = svgEl("circle", {
+        class: "link-mid",
+        r: 3.4,
+        fill: e.rel === "samples" ? "var(--framework)" : "var(--shape)",
+        stroke: "var(--bg)",
+        "stroke-width": 1.2,
+      });
+      hit.addEventListener("pointerenter", () => { hoveredLinkId = e.id; updateHighlight(); });
+      hit.addEventListener("pointerleave", () => { if (hoveredLinkId === e.id) { hoveredLinkId = null; updateHighlight(); } });
+      hit.addEventListener("pointerdown", (ev) => {
+        if (ev.button !== 0) return;
+        pendingLinkId = e.id;
+      });
+      grp.appendChild(hit);
+      grp.appendChild(mid);
+    }
+    gLinks.appendChild(grp);
+    linkEls.push({ grp, vis, hit: grp.querySelector(".link-hit"), mid, data: e });
   }
 
-  // Draw small nodes first, core shapes on top so hubs stay crisp
-  const zOrder = { finding: 0, branch: 1, stress_test: 2, collision: 2, visit: 3, edge: 4, shape: 5 };
-  const sortedVis = [...visibleNodes()].sort((a, b) => (zOrder[a.kind] || 0) - (zOrder[b.kind] || 0));
-
-  for (const n of sortedVis) {
+  for (const n of visibleNodes()) {
     const m = KIND_META[n.kind];
     const g = svgEl("g", { class: `node kind-${n.kind}`, "data-id": n.id });
-    const halo = svgEl("circle", {
-      class: "halo",
-      r: m.r + (n.kind === "shape" ? 12 : 6),
-      fill: m.css,
-    });
-    const dot = svgEl("circle", {
-      class: "dot",
-      r: m.r,
-      fill: m.ring ? "var(--bg)" : m.css,
-      stroke: m.ring ? m.css : "none",
-      "stroke-width": m.ring ? 2.4 : 0,
-      "stroke-dasharray": m.ring ? "4 3" : "",
-    });
+    let halo, dot;
+    if (m.shape === "diamond") {
+      const hr = m.r + 7;
+      halo = svgEl("rect", {
+        class: "halo", x: -hr, y: -hr, width: hr * 2, height: hr * 2, rx: 4,
+        fill: m.css, transform: "rotate(45)",
+      });
+      dot = svgEl("rect", {
+        class: "dot", x: -m.r * 0.85, y: -m.r * 0.85, width: m.r * 1.7, height: m.r * 1.7, rx: 3,
+        fill: m.css, transform: "rotate(45)",
+      });
+    } else {
+      halo = svgEl("circle", { class: "halo", r: m.r + (n.kind === "shape" ? 11 : 6), fill: m.css });
+      dot = svgEl("circle", {
+        class: "dot", r: m.r,
+        fill: m.shape === "ring" ? "var(--bg)" : m.css,
+        stroke: m.shape === "ring" ? m.css : "none",
+        "stroke-width": m.shape === "ring" ? 2.4 : 0,
+        "stroke-dasharray": m.shape === "ring" ? "4 3" : "",
+      });
+    }
     g.appendChild(halo);
     g.appendChild(dot);
 
@@ -1356,7 +1588,6 @@ function rebuildDom() {
     nodeEls.set(n.id, { g, lg, data: n, lines, fs, w: 0, h: lines.length * fs * 1.18, shown: false, want: false });
   }
 
-  // Measure each label once (the font size never changes with zoom)
   for (const rec of nodeEls.values()) {
     let w = 0;
     rec.lg.querySelectorAll("tspan").forEach(ts => { w = Math.max(w, ts.getComputedTextLength()); });
@@ -1365,66 +1596,117 @@ function rebuildDom() {
   updateHighlight();
 }
 
-function viewOrigin() {
-  const W = svg.clientWidth || window.innerWidth || 960;
-  const H = svg.clientHeight || window.innerHeight || 640;
-  return { W, H, cx: (W - drawerOff) / 2 + cam.x, cy: H / 2 + cam.y };
+function updatePlanes(o) {
+  const showPlanes = showKind.framework && cam.pitch > 0.34;
+  const visOpacity = showPlanes ? Math.min(1, (cam.pitch - 0.34) / 0.35) : 0;
+  gPlanes.style.opacity = visOpacity.toFixed(3);
+  if (!showPlanes) return;
+
+  const span = 290;
+  for (const pl of [planeCore, planeFw]) {
+    const corners = [
+      projectPoint(-span, -span, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint( span, -span, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint( span,  span, pl.z, cam.yaw, cam.pitch, cam.k, o),
+      projectPoint(-span,  span, pl.z, cam.yaw, cam.pitch, cam.k, o),
+    ];
+    pl.poly.setAttribute("points", corners.map(c => `${c.sx.toFixed(1)},${c.sy.toFixed(1)}`).join(" "));
+    const lblPt = corners[3];
+    pl.text.setAttribute("x", (lblPt.sx + 8).toFixed(1));
+    pl.text.setAttribute("y", (lblPt.sy - 6).toFixed(1));
+    const dim = pl === planeCore
+      ? (focusLayer === "frameworks" ? 0.35 : 0.85)
+      : (focusLayer === "core" ? 0.35 : 0.85);
+    pl.poly.style.opacity = dim;
+    pl.text.style.opacity = dim;
+  }
 }
 
 function updatePositions() {
-  for (const { el, data } of linkEls) {
-    el.setAttribute("x1", data.source.x.toFixed(1));
-    el.setAttribute("y1", data.source.y.toFixed(1));
-    el.setAttribute("x2", data.target.x.toFixed(1));
-    el.setAttribute("y2", data.target.y.toFixed(1));
+  const o = viewOrigin();
+  updatePlanes(o);
+
+  for (const rec of nodeEls.values()) {
+    const n = rec.data;
+    const p = projectPoint(n.x, n.y, n.z, cam.yaw, cam.pitch, cam.k, o);
+    n.sx = p.sx; n.sy = p.sy; n.depth = p.depth; n.persp = p.persp;
+    const sc = cam.k * p.persp;
+    rec.g.setAttribute("transform", `translate(${p.sx.toFixed(1)},${p.sy.toFixed(1)}) scale(${sc.toFixed(4)})`);
   }
-  for (const { g, data } of nodeEls.values()) {
-    g.setAttribute("transform", `translate(${data.x.toFixed(1)},${data.y.toFixed(1)})`);
+
+  // Painter's algorithm z-sort so front strata draw over back strata cleanly
+  // (when focused top-down on Frameworks, bring the Frameworks stratum forward like focal-plane focus)
+  const fwForward = focusLayer === "frameworks" && cam.pitch < 0.45;
+  const sortKey = (rec) => rec.data.depth + (fwForward && STRATUM[rec.data.kind] === "framework" ? 400 : 0);
+  const sortedNodes = [...nodeEls.values()].sort((a, b) => sortKey(a) - sortKey(b));
+  for (const rec of sortedNodes) gNodes.appendChild(rec.g);
+
+  for (const item of linkEls) {
+    const s = item.data.source, t = item.data.target;
+    item.vis.setAttribute("x1", s.sx.toFixed(1));
+    item.vis.setAttribute("y1", s.sy.toFixed(1));
+    item.vis.setAttribute("x2", t.sx.toFixed(1));
+    item.vis.setAttribute("y2", t.sy.toFixed(1));
+    if (item.hit) {
+      item.hit.setAttribute("x1", s.sx.toFixed(1));
+      item.hit.setAttribute("y1", s.sy.toFixed(1));
+      item.hit.setAttribute("x2", t.sx.toFixed(1));
+      item.hit.setAttribute("y2", t.sy.toFixed(1));
+    }
+    if (item.mid) {
+      item.mid.setAttribute("cx", ((s.sx + t.sx) / 2).toFixed(1));
+      item.mid.setAttribute("cy", ((s.sy + t.sy) / 2).toFixed(1));
+    }
   }
-  placeLabels();
+  placeLabels(o);
 }
 
-// Decide which labels show: candidates by priority, then greedily skip any that
-// would overlap a label already placed or a core dot. Zooming in opens space, so
-// more labels appear; hovering a node lifts its neighbourhood to the front.
-let labelState = { focus: null, hood: null, hits: null };
+// Non-overlapping screen-space labels
+let labelState = { focus: null, hood: null, hits: null, activeLink: null };
 
 function labelCandidate(n, rec) {
-  const { focus, hood, hits } = labelState;
+  const { focus, hood, hits, activeLink } = labelState;
+  if (activeLink) {
+    if (n.id === activeLink.source.id || n.id === activeLink.target.id) return 10000;
+    return -1;
+  }
   if (focus) {
     if (n.id === focus) return 10000;
     if (hood.has(n.id)) return 3000 + LABEL_PRIORITY[n.kind];
-    if (n.kind !== "shape") return -1;           // quiet everything outside the focus
+    if (n.kind !== "shape" && n.kind !== "framework") return -1;
   }
   if (hits) {
     if (hits.has(n.id)) return 2000 + LABEL_PRIORITY[n.kind];
-    if (n.kind !== "shape") return -1;
+    return -1;
   }
-  if (showAllLabels) return LABEL_PRIORITY[n.kind];
+  // Respect stratum focus: when focused on Core, hide background framework labels unless zoomed/hovered
+  const dim = layerDimFactor(n.kind);
+  if (!showAllLabels && dim < 0.5 && cam.k < 1.25) return -1;
+  if (showAllLabels) return LABEL_PRIORITY[n.kind] * dim;
+
   const k = cam.k;
-  const minZoom = { shape: 0, edge: 0.55, visit: 0.8, stress_test: 0.8, collision: 0.8, branch: 1.3, finding: 1.9 }[n.kind] ?? 1;
+  const minZoom = { shape: 0, framework: 0, edge: 0.52, visit: 0.8, stress_test: 0.85, collision: 0.85, branch: 1.3, finding: 1.9 }[n.kind] ?? 1;
   if (k < minZoom) return -1;
-  return LABEL_PRIORITY[n.kind] + (rec.shown ? 5 : 0);   // a little stickiness stops flicker
+  return LABEL_PRIORITY[n.kind] * dim + (rec.shown ? 5 : 0);
 }
 
-function placeLabels() {
-  const { W, H, cx, cy } = viewOrigin();
+function placeLabels(o) {
+  const { W, H } = o || viewOrigin();
   const k = cam.k;
-  // Captions shrink a little when zoomed far out, so more of them fit
-  const ls = Math.max(0.78, Math.min(1, 0.62 + 0.4 * k));
+  const ls = Math.max(0.76, Math.min(1, 0.62 + 0.4 * k));
   const cands = [];
   const blockers = [];
   for (const rec of nodeEls.values()) {
     const n = rec.data;
-    const sx = cx + n.x * k, sy = cy + n.y * k;
-    rec.sx = sx; rec.sy = sy;
-    const r = KIND_META[n.kind].r * k;
-    if (n.kind === "shape" || n.kind === "edge") blockers.push({ x0: sx - r, x1: sx + r, y0: sy - r, y1: sy + r, id: n.id });
+    const r = KIND_META[n.kind].r * k * n.persp;
+    if ((n.kind === "shape" || n.kind === "framework" || n.kind === "edge") && layerDimFactor(n.kind) > 0.5) {
+      blockers.push({ x0: n.sx - r, x1: n.sx + r, y0: n.sy - r, y1: n.sy + r, id: n.id });
+    }
     const p = labelCandidate(n, rec);
     rec.want = false;
     if (p < 0) continue;
-    const top = sy + r + 3;
-    const box = { x0: sx - rec.w * ls / 2 - 3, x1: sx + rec.w * ls / 2 + 3, y0: top, y1: top + rec.h * ls + 2 };
+    const top = n.sy + r + 3;
+    const box = { x0: n.sx - rec.w * ls / 2 - 3, x1: n.sx + rec.w * ls / 2 + 3, y0: top, y1: top + rec.h * ls + 2 };
     if (box.x1 < 0 || box.x0 > W || box.y1 < 0 || box.y0 > H) continue;
     cands.push({ rec, p, box, top });
   }
@@ -1432,18 +1714,17 @@ function placeLabels() {
   const placed = [];
   const overlaps = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
   for (const c of cands) {
-    const forced = c.p >= 2000 || (showAllLabels && !labelState.focus);
+    const forced = c.p >= 2000 || (showAllLabels && !labelState.focus && !labelState.activeLink);
     if (!forced) {
       if (placed.some(b => overlaps(b, c.box))) continue;
-      // Core captions only yield to each other; everything else also keeps clear of core and edge dots
-      if (c.rec.data.kind !== "shape" && blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
+      if (c.rec.data.kind !== "shape" && c.rec.data.kind !== "framework" && blockers.some(b => b.id !== c.rec.data.id && overlaps(b, c.box))) continue;
     }
     placed.push(c.box);
     c.rec.want = true;
     c.rec.top = c.top;
   }
   for (const rec of nodeEls.values()) {
-    if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.sx.toFixed(1)},${rec.top.toFixed(1)}) scale(${ls.toFixed(3)})`);
+    if (rec.want) rec.lg.setAttribute("transform", `translate(${rec.data.sx.toFixed(1)},${rec.top.toFixed(1)}) scale(${ls.toFixed(3)})`);
     if (rec.want !== rec.shown) {
       rec.shown = rec.want;
       rec.lg.classList.toggle("on", rec.want);
@@ -1452,30 +1733,63 @@ function placeLabels() {
 }
 
 function updateHighlight() {
-  const focusId = hoveredId || selectedId;
+  const activeLink = (hoveredLinkId && linkById[hoveredLinkId]) || (selectedLinkId && linkById[selectedLinkId]) || null;
+  const focusId = activeLink ? null : (hoveredId || selectedId);
   const hood = focusId ? neighborsOf(focusId) : null;
   const hits = searchMatches();
-  labelState = { focus: focusId, hood, hits };
+  labelState = { focus: focusId, hood, hits, activeLink };
 
   for (const { g, lg, data } of nodeEls.values()) {
     const isSel = data.id === selectedId;
     const isHit = hits ? hits.has(data.id) : false;
-    const isNeighbor = Boolean(hood && hood.has(data.id));
-    const faint = (hits && !isHit) || (!hits && hood && !isNeighbor);
+    const inLink = Boolean(activeLink && (data.id === activeLink.source.id || data.id === activeLink.target.id));
+    const isNeighbor = inLink || Boolean(hood && hood.has(data.id));
+    const baseOp = data.kind === "branch" ? 0.68 : (data.kind === "finding" ? 0.55 : 1);
+    const layerOp = layerDimFactor(data.kind);
+
+    let op = baseOp * layerOp;
+    if (activeLink) op = inLink ? 1 : 0.12;
+    else if (hits) op = isHit ? 1 : 0.12;
+    else if (hood) op = isNeighbor ? 1 : 0.13;
+
+    g.style.opacity = op.toFixed(3);
+    lg.style.opacity = ""; // controlled by .on class + override below
+    if (activeLink || hits || hood) {
+      if (!isNeighbor && !isHit) lg.style.opacity = "0.14";
+    }
     for (const el of [g, lg]) {
-      el.classList.toggle("selected", isSel);
+      el.classList.toggle("selected", isSel || inLink);
       el.classList.toggle("hit", isHit);
       el.classList.toggle("neighbor", isNeighbor);
-      el.classList.toggle("faint", Boolean(faint));
     }
   }
 
-  for (const { el, data } of linkEls) {
-    const lit = focusId && (data.source.id === focusId || data.target.id === focusId);
-    const faint = (hits && !(hits.has(data.source.id) && hits.has(data.target.id)))
-      || (!hits && focusId && !lit);
-    el.classList.toggle("lit", Boolean(lit));
-    el.classList.toggle("faint", Boolean(faint));
+  for (const item of linkEls) {
+    const e = item.data;
+    const isSelLink = e.id === selectedLinkId;
+    const isHovLink = e.id === hoveredLinkId;
+    const lit = isSelLink || isHovLink || (focusId && (e.source.id === focusId || e.target.id === focusId));
+    const bothHit = hits && hits.has(e.source.id) && hits.has(e.target.id);
+
+    const lsA = layerDimFactor(e.source.kind);
+    const lsB = layerDimFactor(e.target.kind);
+    let baseOp = e.rel === "core link" ? 0.72 : (e.rel === "samples" ? 0.56 : (e.rel === "beside" ? 0.28 : 0.48));
+    // Inter-layer threads stay gently visible as subtle filaments when one plane is dimmed
+    const layerMul = e.rel === "samples" ? Math.max(0.28, Math.min(lsA, lsB) * 1.4) : Math.min(lsA, lsB);
+    let op = baseOp * layerMul;
+
+    if (activeLink) op = (isSelLink || isHovLink) ? 0.96 : 0.06;
+    else if (hits) op = bothHit ? 0.85 : 0.06;
+    else if (focusId) op = lit ? 0.92 : 0.07;
+
+    item.vis.style.opacity = op.toFixed(3);
+    item.vis.classList.toggle("lit", Boolean(lit && !isSelLink));
+    item.vis.classList.toggle("selected", Boolean(isSelLink));
+    if (item.mid) {
+      const midOp = (isSelLink || isHovLink) ? 1 : (lit ? 0.9 : (focusLayer === "strata" && e.rel === "samples" ? 0.7 : 0.22));
+      item.mid.style.opacity = midOp.toFixed(3);
+      item.mid.setAttribute("r", (isSelLink || isHovLink) ? "5.2" : "3.2");
+    }
   }
   placeLabels();
 }
@@ -1485,46 +1799,44 @@ function drawerTarget() {
   return (stage.classList.contains("dopen") && W > 780) ? Math.min(448, W) : 0;
 }
 
-function writeCamera() {
-  const { cx, cy } = viewOrigin();
-  gRoot.setAttribute("transform", `translate(${cx.toFixed(1)},${cy.toFixed(1)}) scale(${cam.k.toFixed(4)})`);
-}
-
-// Called whenever the view may need to move (drawer, resize, highlight).
-function applyCamera() {
-  kick();
-}
-
-function fitGoal() {
+function fitGoal(yaw = cam.yaw, pitch = cam.pitch) {
   const vis = visibleNodes();
   if (!vis.length) return null;
+  // Prioritize active stratum when fitting so ghosted back-layer doesn't shrink the view
+  const activeVis = focusLayer === "strata"
+    ? vis
+    : vis.filter(n => layerDimFactor(n.kind) >= 0.5);
+  const targetSet = activeVis.length ? activeVis : vis;
+
   const W = svg.clientWidth || window.innerWidth || 960;
   const H = svg.clientHeight || window.innerHeight || 640;
   const dW = drawerTarget();
   const availW = Math.max(240, W - dW - 110);
-  const availH = Math.max(220, H - 190);
+  const availH = Math.max(220, H - 185);
+  const zeroOrigin = { W, H, cx: 0, cy: 0 };
 
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
-  for (const n of vis) {
-    const padX = (n.kind === "shape" || n.kind === "edge") ? 70 : 30;
-    const padY = (n.kind === "shape" || n.kind === "edge") ? 50 : 26;
-    minX = Math.min(minX, n.x - padX);
-    maxX = Math.max(maxX, n.x + padX);
-    minY = Math.min(minY, n.y - padY);
-    maxY = Math.max(maxY, n.y + padY);
+  for (const n of targetSet) {
+    const p = projectPoint(n.x, n.y, n.z, yaw, pitch, 1, zeroOrigin);
+    const padX = (n.kind === "shape" || n.kind === "framework" || n.kind === "edge") ? 72 : 30;
+    const padY = (n.kind === "shape" || n.kind === "framework" || n.kind === "edge") ? 50 : 26;
+    minX = Math.min(minX, p.sx - padX);
+    maxX = Math.max(maxX, p.sx + padX);
+    minY = Math.min(minY, p.sy - padY);
+    maxY = Math.max(maxY, p.sy + padY);
   }
   const spanX = Math.max(200, maxX - minX);
   const spanY = Math.max(200, maxY - minY);
-  const k = Math.min(1.6, Math.max(0.25, Math.min(availW / spanX, availH / spanY)));
+  const k = Math.min(1.5, Math.max(0.25, Math.min(availW / spanX, availH / spanY)));
   const midX = (minX + maxX) / 2;
   const midY = (minY + maxY) / 2;
-  return { x: -midX * k, y: -midY * k + 10, k };
+  return { x: -midX * k, y: -midY * k + 8, k, yaw, pitch };
 }
 
 function fitView(immediate = false) {
   const g = fitGoal();
   if (!g) return;
-  if (immediate) { cam = g; camGoal = null; writeCamera(); updatePositions(); return; }
+  if (immediate) { cam = g; camGoal = null; updatePositions(); return; }
   camGoal = g;
   kick();
 }
@@ -1540,61 +1852,49 @@ function reheat(a = 0.3) {
   kick();
 }
 
-// One animation loop drives the simulation, the camera glide and the drawer slide.
 let rafId = null;
-function kick() {
-  if (!rafId) rafId = requestAnimationFrame(frame);
-}
+function kick() { if (!rafId) rafId = requestAnimationFrame(frame); }
+
 function frame() {
   rafId = null;
   let busy = false;
-
-  if (simActive()) {
-    tickSim();
-    busy = true;
-  }
-  if (pendingFit && SIM.alpha < 0.12 && !dragNode) {
-    pendingFit = false;
-    fitView();
-  }
+  if (simActive()) { tickSim(); busy = true; }
+  if (pendingFit && SIM.alpha < 0.12 && !dragNode) { pendingFit = false; fitView(); }
 
   const dT = drawerTarget();
-  if (Math.abs(dT - drawerOff) > 0.5) {
-    drawerOff += (dT - drawerOff) * 0.18;
-    busy = true;
-  } else drawerOff = dT;
+  if (Math.abs(dT - drawerOff) > 0.5) { drawerOff += (dT - drawerOff) * 0.18; busy = true; }
+  else drawerOff = dT;
 
   if (camGoal) {
-    const f = 0.12;
+    const f = 0.14;
     cam.x += (camGoal.x - cam.x) * f;
     cam.y += (camGoal.y - cam.y) * f;
     cam.k *= Math.pow(camGoal.k / cam.k, f);
-    if (Math.abs(camGoal.x - cam.x) < 0.5 && Math.abs(camGoal.y - cam.y) < 0.5 && Math.abs(camGoal.k / cam.k - 1) < 0.002) {
+    cam.yaw += (camGoal.yaw - cam.yaw) * f;
+    cam.pitch += (camGoal.pitch - cam.pitch) * f;
+    if (
+      Math.abs(camGoal.x - cam.x) < 0.5 &&
+      Math.abs(camGoal.y - cam.y) < 0.5 &&
+      Math.abs(camGoal.k / cam.k - 1) < 0.002 &&
+      Math.abs(camGoal.yaw - cam.yaw) < 0.002 &&
+      Math.abs(camGoal.pitch - cam.pitch) < 0.002
+    ) {
       cam = { ...camGoal };
       camGoal = null;
     } else busy = true;
   }
 
-  writeCamera();
   updatePositions();
   if (busy) kick();
 }
 
-// Dragging vs clicking & panning
+// Interactions: drag node on its z-plane, pan or 3D orbit background, pinch zoom
 let dragNode = null;
 let dragMoved = false;
 let dragStart = null;
-let panning = false;
-let panStart = null;
-
-function screenToWorld(clientX, clientY) {
-  const rect = svg.getBoundingClientRect();
-  const { cx, cy } = viewOrigin();
-  return {
-    x: (clientX - rect.left - cx) / cam.k,
-    y: (clientY - rect.top - cy) / cam.k,
-  };
-}
+let pendingLinkId = null;
+let bgMode = null; // "pan" | "orbit"
+let bgStart = null;
 
 function startDragNode(ev, n) {
   if (ev.button !== 0) return;
@@ -1602,24 +1902,25 @@ function startDragNode(ev, n) {
   dragNode = n;
   dragMoved = false;
   dragStart = { x: ev.clientX, y: ev.clientY };
-  n.fx = n.x;
-  n.fy = n.y;
+  n.fx = n.x; n.fy = n.y;
   svg.setPointerCapture(ev.pointerId);
 }
 
-// Pinch zoom: track every pointer on the map. A second finger cancels any node
-// drag or pan and turns the gesture into zoom-around-the-midpoint plus pan.
 const pointers = new Map();
 let pinch = null;
 function pinchInfo() {
   const [p, q] = [...pointers.values()];
   return { d: Math.hypot(q.x - p.x, q.y - p.y) || 1, mx: (p.x + q.x) / 2, my: (p.y + q.y) / 2 };
 }
+
+svg.addEventListener("contextmenu", (ev) => ev.preventDefault());
+
 svg.addEventListener("pointerdown", (ev) => {
   pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
   if (pointers.size === 2) {
     if (dragNode) { dragNode.fx = null; dragNode.fy = null; dragNode = null; SIM.alphaTarget = 0; }
-    panning = false;
+    bgMode = null;
+    pendingLinkId = null;
     svg.classList.remove("panning");
     dragMoved = true;
     camGoal = null;
@@ -1631,11 +1932,17 @@ svg.addEventListener("pointerdown", (ev) => {
 }, { capture: true });
 
 svg.addEventListener("pointerdown", (ev) => {
-  if (ev.button !== 0 || dragNode || pinch) return;
-  panning = true;
+  if (dragNode || pinch) return;
+  if (ev.button !== 0 && ev.button !== 2) return;
+  const wantOrbit = (focusLayer === "strata") ? !(ev.shiftKey || ev.button === 2) : (ev.shiftKey || ev.button === 2);
+  bgMode = wantOrbit ? "orbit" : "pan";
   dragMoved = false;
   camGoal = null;
-  panStart = { x: ev.clientX - cam.x, y: ev.clientY - cam.y, sx: ev.clientX, sy: ev.clientY };
+  bgStart = {
+    x: ev.clientX - cam.x, y: ev.clientY - cam.y,
+    sx: ev.clientX, sy: ev.clientY,
+    yaw: cam.yaw, pitch: cam.pitch,
+  };
   svg.classList.add("panning");
   svg.setPointerCapture(ev.pointerId);
 });
@@ -1655,20 +1962,27 @@ svg.addEventListener("pointermove", (ev) => {
   if (dragNode) {
     if (!dragMoved && Math.hypot(ev.clientX - dragStart.x, ev.clientY - dragStart.y) > 4) {
       dragMoved = true;
-      SIM.alphaTarget = 0.25;   // keep the neighbourhood warm while held
+      SIM.alphaTarget = 0.25;
       pendingFit = false;
       camGoal = null;
     }
     if (dragMoved) {
-      const pt = screenToWorld(ev.clientX, ev.clientY);
+      const pt = screenToPlane(ev.clientX, ev.clientY, dragNode.z);
       dragNode.fx = pt.x;
       dragNode.fy = pt.y;
       kick();
     }
-  } else if (panning) {
-    if (Math.hypot(ev.clientX - panStart.sx, ev.clientY - panStart.sy) > 4) dragMoved = true;
-    cam.x = ev.clientX - panStart.x;
-    cam.y = ev.clientY - panStart.y;
+  } else if (bgMode === "pan") {
+    if (Math.hypot(ev.clientX - bgStart.sx, ev.clientY - bgStart.sy) > 4) dragMoved = true;
+    cam.x = ev.clientX - bgStart.x;
+    cam.y = ev.clientY - bgStart.y;
+    kick();
+  } else if (bgMode === "orbit") {
+    const dx = ev.clientX - bgStart.sx;
+    const dy = ev.clientY - bgStart.sy;
+    if (Math.hypot(dx, dy) > 4) dragMoved = true;
+    cam.yaw = bgStart.yaw + dx * 0.0075;
+    cam.pitch = Math.max(0.0, Math.min(1.36, bgStart.pitch + dy * 0.0065));
     kick();
   }
 });
@@ -1679,10 +1993,9 @@ function endPointer(ev) {
     if (pointers.size < 2) {
       pinch = null;
       if (pointers.size === 1) {
-        // carry on panning with the finger that is still down
         const [p] = pointers.values();
-        panning = true;
-        panStart = { x: p.x - cam.x, y: p.y - cam.y, sx: p.x, sy: p.y };
+        bgMode = "pan";
+        bgStart = { x: p.x - cam.x, y: p.y - cam.y, sx: p.x, sy: p.y, yaw: cam.yaw, pitch: cam.pitch };
       }
     }
     return;
@@ -1690,16 +2003,18 @@ function endPointer(ev) {
   if (pointers.size > 0) return;
   if (dragNode) {
     const clicked = dragNode;
-    dragNode.fx = null;
-    dragNode.fy = null;
-    dragNode = null;
-    SIM.alphaTarget = 0;        // let it cool and glide to rest
+    dragNode.fx = null; dragNode.fy = null; dragNode = null;
+    SIM.alphaTarget = 0;
     kick();
     if (!dragMoved) openNode(clicked.id);
-  } else if (panning) {
-    panning = false;
+  } else if (bgMode) {
+    bgMode = null;
     svg.classList.remove("panning");
-    if (!dragMoved) closeDrawer();
+    if (!dragMoved) {
+      if (pendingLinkId) openLink(pendingLinkId);
+      else closeDrawer();
+    }
+    pendingLinkId = null;
   }
 }
 svg.addEventListener("pointerup", endPointer);
@@ -1718,7 +2033,7 @@ function zoomBy(factor, clientX, clientY) {
   const cy0 = rect.height / 2;
   const mx = (clientX ?? (rect.left + cx0)) - rect.left - cx0;
   const my = (clientY ?? (rect.top + cy0)) - rect.top - cy0;
-  const nextK = Math.min(4.0, Math.max(0.2, cam.k * factor));
+  const nextK = Math.min(4.0, Math.max(0.22, cam.k * factor));
   const ratio = nextK / cam.k;
   cam.x = mx - (mx - cam.x) * ratio;
   cam.y = my - (my - cam.y) * ratio;
@@ -1730,8 +2045,7 @@ function boot() {
   renderToggles();
   for (const n of nodes) n.seen = showKind[n.kind];
   prepareSim();
-  // Settle most of the way off-screen, then let the last stretch play out live
-  for (let i = 0; i < 160; i++) tickSim();
+  for (let i = 0; i < 180; i++) tickSim();
   rebuildDom();
   drawerOff = drawerTarget();
   fitView(true);
@@ -1791,6 +2105,19 @@ function mdLite(text, srcPath) {
   return html;
 }
 
+function chipMarkup(other, rel, linkRec) {
+  const om = KIND_META[other.kind];
+  const dotCls = om.shape === "diamond" ? "diamond" : "";
+  const noteBtn = linkRec && linkRec.note
+    ? `<button type="button" class="chip-note-btn" data-link="${esc(linkRec.id)}" title="Inspect how these connect">link</button>`
+    : "";
+  return `<span class="chip-wrap"><button type="button" class="chip" data-jump="${esc(other.id)}">
+    <i class="${dotCls}" style="background:${om.css}"></i>
+    <span>${esc(other.title)}</span>
+    <span class="crel">${esc(rel)}</span>
+  </button>${noteBtn}</span>`;
+}
+
 function openNode(id) {
   const n = nodeById[id];
   if (!n) return;
@@ -1799,9 +2126,11 @@ function openNode(id) {
     visibilityChanged();
   }
   selectedId = id;
+  selectedLinkId = null;
   stage.classList.add("dopen");
   drawer.classList.add("open");
-  applyCamera();
+  updateHighlight();
+  kick();
 
   const m = KIND_META[n.kind];
   const connected = links
@@ -1809,6 +2138,7 @@ function openNode(id) {
     .map(e => ({
       other: e.source.id === id ? e.target : e.source,
       rel: e.rel,
+      linkRec: e,
     }));
 
   const subtitle = n.kind === "shape"
@@ -1817,17 +2147,10 @@ function openNode(id) {
 
   const chipsHtml = connected.length
     ? `<div class="conn-section"><div class="rel-label">Connected (${connected.length})</div><div class="chips">` +
-      connected.map(({ other, rel }) => {
-        const om = KIND_META[other.kind];
-        return `<button type="button" class="chip" data-jump="${esc(other.id)}">
-          <i style="background:${om.css}"></i>
-          <span>${esc(other.title)}</span>
-          <span class="crel">${esc(rel)}</span>
-        </button>`;
-      }).join("") + `</div></div>`
+      connected.map(({ other, rel, linkRec }) => chipMarkup(other, rel, linkRec)).join("") +
+      `</div></div>`
     : "";
 
-  // Body text comes FIRST, then a direct "Leave a thought" CTA, then connections below
   drawer.innerHTML = `
     <div class="dhead">
       <div>
@@ -1843,11 +2166,60 @@ function openNode(id) {
     ${n.meta ? `<div class="meta-foot">${esc(n.meta)}</div>` : ""}
   `;
   drawer.scrollTop = 0;
+  wireDrawerButtons(n);
+}
+
+// First-class Link Inspector: inspect overlap, additions, and lens bends on any annotated link
+function openLink(linkId) {
+  const e = linkById[linkId];
+  if (!e) return;
+  selectedLinkId = linkId;
+  selectedId = null;
+  stage.classList.add("dopen");
+  drawer.classList.add("open");
+  updateHighlight();
+  kick();
+
+  const a = e.source, b = e.target;
+  const ma = KIND_META[a.kind], mb = KIND_META[b.kind];
+  const tagColor = e.rel === "samples" ? "var(--framework)" : "var(--shape)";
+  const linkTitle = `${a.title} ↔ ${b.title}`;
+
+  drawer.innerHTML = `
+    <div class="dhead">
+      <div>
+        <span class="tag" style="background:${tagColor}">Link · ${esc(e.rel)}</span>
+        <h2>${esc(linkTitle)}</h2>
+      </div>
+      <button type="button" class="closebtn" id="close-drawer" aria-label="Close">&times;</button>
+    </div>
+    <div class="link-endpoints">
+      <span class="chip-wrap"><button type="button" class="chip" data-jump="${esc(a.id)}"><i class="${ma.shape==='diamond'?'diamond':''}" style="background:${ma.css}"></i><span>${esc(a.title)}</span></button></span>
+      <span class="arrow">&harr;</span>
+      <span class="chip-wrap"><button type="button" class="chip" data-jump="${esc(b.id)}"><i class="${mb.shape==='diamond'?'diamond':''}" style="background:${mb.css}"></i><span>${esc(b.title)}</span></button></span>
+    </div>
+    <div class="md">${mdLite(e.note || "Connected in the Albedo graph.", a.path)}</div>
+    <button type="button" class="node-note-btn" id="link-thought-btn">Leave a thought on this connection &rarr;</button>
+  `;
+  drawer.scrollTop = 0;
 
   drawer.querySelector("#close-drawer").onclick = closeDrawer;
-  drawer.querySelector("#node-thought-btn").onclick = () => openThoughtModal(n);
+  drawer.querySelector("#link-thought-btn").onclick = () =>
+    openThoughtModal({ title: linkTitle, path: `${a.path} <-> ${b.path}` });
   drawer.querySelectorAll("[data-jump]").forEach(el => {
     el.onclick = () => openNode(el.dataset.jump);
+  });
+}
+
+function wireDrawerButtons(n) {
+  drawer.querySelector("#close-drawer").onclick = closeDrawer;
+  const noteBtn = drawer.querySelector("#node-thought-btn");
+  if (noteBtn) noteBtn.onclick = () => openThoughtModal(n);
+  drawer.querySelectorAll("[data-jump]").forEach(el => {
+    el.onclick = () => openNode(el.dataset.jump);
+  });
+  drawer.querySelectorAll("[data-link]").forEach(el => {
+    el.onclick = () => openLink(el.dataset.link);
   });
 }
 
@@ -1870,17 +2242,15 @@ function renderModalTarget() {
   }
 }
 
-function openThoughtModal(node = null) {
-  thoughtTarget = node;
+function openThoughtModal(target = null) {
+  thoughtTarget = target;
   copyStatusEl.textContent = "";
   renderModalTarget();
   modalBg.classList.add("open");
   setTimeout(() => thoughtTextEl.focus(), 40);
 }
 
-function closeThoughtModal() {
-  modalBg.classList.remove("open");
-}
+function closeThoughtModal() { modalBg.classList.remove("open"); }
 
 function buildThoughtPayload() {
   const kindLabels = {
@@ -1899,7 +2269,7 @@ function buildThoughtPayload() {
     : `[${thoughtKind}] ${text.split("\n")[0].slice(0, 56) || "Visitor thought"}`;
   const body = [
     `**Kind:** ${kindLabels[thoughtKind] || thoughtKind}`,
-    `**Target node:** ${targetStr}`,
+    `**Target:** ${targetStr}`,
     `**Credit preference:** ${credit}`,
     "",
     "---",
@@ -1909,7 +2279,13 @@ function buildThoughtPayload() {
   return { title: titleBase, body, labels: `visitor-thought,${thoughtKind}` };
 }
 
-document.getElementById("leave-btn").onclick = () => openThoughtModal(selectedId ? nodeById[selectedId] : null);
+document.getElementById("leave-btn").onclick = () => {
+  if (selectedId) openThoughtModal(nodeById[selectedId]);
+  else if (selectedLinkId && linkById[selectedLinkId]) {
+    const e = linkById[selectedLinkId];
+    openThoughtModal({ title: `${e.source.title} <-> ${e.target.title}`, path: `${e.source.path} <-> ${e.target.path}` });
+  } else openThoughtModal(null);
+};
 document.getElementById("close-modal").onclick = closeThoughtModal;
 modalBg.addEventListener("click", (ev) => { if (ev.target === modalBg) closeThoughtModal(); });
 
@@ -1941,9 +2317,11 @@ document.getElementById("thought-copy").onclick = async () => {
 
 function closeDrawer() {
   selectedId = null;
+  selectedLinkId = null;
   stage.classList.remove("dopen");
   drawer.classList.remove("open");
-  applyCamera();
+  updateHighlight();
+  kick();
 }
 
 // Controls
@@ -1988,7 +2366,7 @@ window.addEventListener("keydown", (ev) => {
     searchEl.focus();
   }
 });
-window.addEventListener("resize", () => { writeCamera(); updatePositions(); });
+window.addEventListener("resize", () => updatePositions());
 
 boot();
 </script>
@@ -2004,11 +2382,12 @@ def main():
         encoding="utf-8",
     )
     c = graph["counts"]
+    annotated = sum(1 for e in graph["links"] if e.get("note"))
     print(
         f"Wrote {OUT} ({OUT.stat().st_size} bytes) — "
-        f"{c['shapes']} shapes, {c['branches']} branches, {c['tests']} tests/sparks, "
-        f"{c['edges']} open edges, {c['visits']} visits, {c['findings']} FLAT citations, "
-        f"{len(graph['links'])} links"
+        f"{c['shapes']} shapes, {c['frameworks']} frameworks, {c['branches']} branches, "
+        f"{c['tests']} tests/sparks, {c['edges']} open edges, {c['visits']} visits, "
+        f"{c['findings']} FLAT citations, {len(graph['links'])} links ({annotated} annotated)"
     )
 
 

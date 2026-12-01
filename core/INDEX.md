@@ -8,6 +8,15 @@
 2. **[How mental models update](shapes/open-seeing.md)** — How learned mental models feel like reality, how urgent reactions crowd them out, and how ordinary learning resumes when a felt belief stays live without reactions taking the wheel.
 3. **[How resistance adds suffering](shapes/problem-and-flow.md)** — How feelings and sensations normally pass through people on their own, and how treating an experience as an intolerable "Problem" (or parts pulling against each other) adds an amplifying layer of struggle on top of primary hurt, danger, or exhaustion.
 
+## Frameworks & worldviews (layer below the core)
+
+- **[Acceptance & Commitment Therapy (ACT)](frameworks/act.md)** — samples `open-seeing` & `problem-and-flow`; links outward to values & committed action.
+- **[Internal Family Systems & parts models](frameworks/ifs-parts.md)** — samples `open-seeing` & `problem-and-flow`; adds manager/firefighter split & disowned qualities.
+- **[Cognitive Behavioural Therapy (CBT)](frameworks/cbt.md)** — samples `open-seeing` & `problem-and-flow`; adds planned prediction tests & behavioral activation.
+- **[Buddhism: Dependent Arising](frameworks/buddhism-dependent-arising.md)** — samples `open-seeing` & `problem-and-flow`; adds neutral-feeling blindness & pleasant-feeling craving.
+- **[Gendlin's Focusing](frameworks/gendlin-focusing.md)** — samples `open-seeing` & `problem-and-flow`; adds bodily felt-sense handles & "carrying forward."
+- **[Market Liberalism & Capitalism](frameworks/market-liberalism-capitalism.md)** — samples `lens-is-a-question` via Hayek's price system; links outward to property & bargaining power.
+
 ## Neighboring branches
 
 **Beside `lens-is-a-question`:**
