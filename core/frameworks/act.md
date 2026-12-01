@@ -18,5 +18,10 @@ A behavioral therapy built around **psychological flexibility**: noticing though
 - **What it adds:** Acceptance makes room for valued action *while* discomfort continues, without waiting for relief first.
 - **Where it bends / clashes:** Focusing on avoidance can blur the line between fighting an emotion and taking protective action against a real threat; ACT also treats symptom relief as a possible by-product rather than promising sensations will pass cleanly.
 
+### [Why shaping the world feels alive](../shapes/shaping-the-world.md)
+- **Overlap:** ACT pairs acceptance directly with **committed action**—stepping into valued work, care, and participation rather than treating mere relief from discomfort as the finish line.
+- **What it adds:** Distinguishes a *value* (an ongoing direction you never finish, like being a caring friend) from a *goal* (a checkbox you tick off)—closely echoing a living *telos*.
+- **Where it bends / clashes:** ACT treats chosen values as mostly self-authored compass bearings, paying less attention to whether a person's material environment or institutional scale actually allows their effort to land.
+
 ## Open edges
-- Links to: Aliveness, play, and direction attachment point *(values and committed action—choosing direction and persisting while discomfort continues)*.
+- Links to: Play, exploration, and unhurried presence attachment point *(vitality from play and unhurried existence that does not require a chosen value-project)*.

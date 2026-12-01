@@ -7,16 +7,17 @@
 1. **[A lens is a question](shapes/lens-is-a-question.md)** *(foundational)* — Every measurement, theory, tradition, or viewpoint is a question put to material, synthesizing a new pattern while leaving out everything it did not ask about.
 2. **[How mental models update](shapes/open-seeing.md)** — How learned mental models feel like reality, how urgent reactions crowd them out, and how ordinary learning resumes when a felt belief stays live without reactions taking the wheel.
 3. **[How resistance adds suffering](shapes/problem-and-flow.md)** — How feelings and sensations normally pass through people on their own, and how treating an experience as an intolerable "Problem" (or parts pulling against each other) adds an amplifying layer of struggle on top of primary hurt, danger, or exhaustion.
+4. **[Why shaping the world feels alive](shapes/shaping-the-world.md)** — How calm alone still goes flat when nothing a person does alters or sustains what happens next, why actions that genuinely shape something real invigorate and ground people, and why empty hours, pointless busywork, and rounding-error scale drain vitality.
 
 ## Frameworks & worldviews (layer below the core)
 
-- **[Acceptance & Commitment Therapy (ACT)](frameworks/act.md)** — samples `open-seeing` & `problem-and-flow`; links outward to values & committed action.
+- **[Acceptance & Commitment Therapy (ACT)](frameworks/act.md)** — samples `open-seeing`, `problem-and-flow`, & `shaping-the-world` (values as ongoing direction & committed action).
 - **[Internal Family Systems & parts models](frameworks/ifs-parts.md)** — samples `open-seeing` & `problem-and-flow`; adds manager/firefighter split & disowned qualities.
 - **[Cognitive Behavioural Therapy (CBT)](frameworks/cbt.md)** — samples `open-seeing` & `problem-and-flow`; adds planned prediction tests & behavioral activation.
 - **[Buddhism: Dependent Arising](frameworks/buddhism-dependent-arising.md)** — samples `open-seeing` & `problem-and-flow`; adds neutral-feeling blindness & pleasant-feeling craving.
 - **[Gendlin's Focusing](frameworks/gendlin-focusing.md)** — samples `open-seeing` & `problem-and-flow`; adds bodily felt-sense handles & "carrying forward."
 - **[Memory Reconsolidation](frameworks/memory-reconsolidation.md)** — samples `open-seeing`; adds specific prediction-error reactivation vs. competing extinction learning.
-- **[Existentialism](frameworks/existentialism.md)** — samples `problem-and-flow`; adds unconscious & socially praised defenses against finitude, and links outward to commitment without certainty.
+- **[Existentialism](frameworks/existentialism.md)** — samples `problem-and-flow` & `shaping-the-world`; adds unconscious/praised defenses against finitude & commitment without certainty.
 - **[Market Liberalism & Capitalism](frameworks/market-liberalism-capitalism.md)** — samples `lens-is-a-question` via Hayek's price system; links outward to property & bargaining power.
 
 ## Neighboring branches
@@ -41,8 +42,16 @@
 - [Unifying vs. managing parts](branches/unifying-parts-vs-externalizing.md) — many parts thinking they're one, and critiquing ACT's bus / "inner child" management in favor of unification.
 - [Acting from curiosity, not lack](branches/craving-as-cheap-driver.md) — why resistance runs by default (getting the sandwich) vs. Panksepp's `SEEKING`/`PLAY`/`CARE` and *wu wei*.
 
+**Beside `shaping-the-world`:**
+- [Telos: drive meeting real shaping](branches/telos-drive-meets-shaping.md) — *telos* as a compound of internal drive and real-world shaping, alive without depending on finishing.
+- [Grind, surrogate work, and modern scale](branches/grind-and-disempowerment.md) — meaningless friction, Kaczynski's surrogate activities (and where the *power process* bends), rounding-error disempowerment, and symbolic gestures vs. real leverage.
+- [Anxious effort and acting under leverage](branches/anxious-effort-and-leverage.md) — why "internal vs. external" breaks on shame, anxious care, and *searching* for meaning vs. *seeing* meaning; bridges `problem-and-flow` and `shaping-the-world`.
+- [When being needed becomes a trap](branches/burden-of-mattering.md) — the burden of mattering: high-stakes care without rest, backup, or exit drains instead of invigorating.
+- [Destructive agency and power rushes](branches/destructive-agency.md) — trolling, vandalism, and domination as raw impact hijacked by anger and righteousness.
+
 ## Stress-tests & surviving collisions
 
+- [Stress-test: Why shaping the world feels alive](stress-tests/shaping-the-world-2026-12-01.md) — dropped "seeing" to cover preventive, slow, and tree-planting impact; added "over time" for unhurried rest; split trapped care and destructive agency into branches.
 - [Stress-test: A lens is a question](stress-tests/lens-is-a-question-2026-12-01.md) — dropped the overclaiming accuracy clause, separated reactive measurement (Goodhart/looping), and clarified single readings and mechanical reflexes.
 - [Stress-test: How models update](stress-tests/open-seeing-2026-11-30.md) — surfaced one unifying seam (*accurate updating requires accurate seeing*), pointing to a future accuracy shape.
 - [Stress-test: Resistance](stress-tests/problem-and-flow-2026-11-30.md) — v1 caught the unfalsifiable sponge trap; v2 held and mapped clean outer boundaries (bottom-up reflexes, chronic erosion / *tired* vs. *sleepy*, accepted primary agony, real material stakes).
@@ -53,5 +62,6 @@
 1. **Unforced contact & updating:** Moved out of `open-seeing` for rework—what unforced contact with present reality and between held models actually is, and how it naturally updates them.
 2. **Accuracy and blind spots:** How seeing gets accurate or gets fooled (loaded questions and false premises, rigged power rooms, checking/probing vs. reacting, distortions built into the lens itself, and affective forecasting).
 3. **Habits, skill, and practice:** Why some shifts stick overnight while primal patterns or missing social/motor skills need reps, and how clear seeing gets compiled into cheap default behavior.
-4. **Aliveness, play, and direction:** Attention vs. open awareness, *wu wei*, play, `SEEKING`/`CARE`, "Stockholm virtues" vs. unforced learning, and what moves a mind forward in an alive world once nothing blocks looking.
-5. **Body, environment, and society:** Sleep debt, primary agony, soothing containers vs. fear-confirming institutions, real material stakes, and interpersonal/group structure.
+4. **Play, exploration, and unhurried presence:** Aliveness through *meeting* reality without needing to shape it—play, curiosity, open exploration, attention vs. open awareness, and the quiet enjoyment of simply existing (unhurried vibing at a lake or beach).
+5. **Expanding the self-boundary:** Tight-loop reciprocity (something coming back to touch you) vs. wide-loop contribution (planting a tree whose shade someone else will sit under, Kastrup's apple blossom), Robert Kegan's subject–object development, Buddhist vehicle differences (quietism vs. Bodhisattva participation), and *open love* given freely without demanding a specific reciprocated configuration.
+6. **Body, environment, and society:** Sleep debt, primary agony, soothing containers vs. fear-confirming institutions, real material stakes, and interpersonal/group structure.
