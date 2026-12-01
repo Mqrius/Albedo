@@ -1617,7 +1617,27 @@ function convexHull(pts) {
   return lower.slice(0, -1).concat(upper.slice(0, -1));
 }
 
+let coreHullScreen = [];   // projected core outline, used to keep framework labels off it
+
+function pointInPoly(x, y, poly) {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const a = poly[i], b = poly[j];
+    if ((a.sy > y) !== (b.sy > y) && x < ((b.sx - a.sx) * (y - a.sy)) / (b.sy - a.sy) + a.sx) inside = !inside;
+  }
+  return inside;
+}
+
+function boxTouchesCore(box) {
+  const P = coreHullScreen;
+  if (P.length < 3) return false;
+  const xs = [box.x0, (box.x0 + box.x1) / 2, box.x1], ys = [box.y0, (box.y0 + box.y1) / 2, box.y1];
+  for (const x of xs) for (const y of ys) if (pointInPoly(x, y, P)) return true;
+  return P.some(q => q.sx > box.x0 && q.sx < box.x1 && q.sy > box.y0 && q.sy < box.y1);
+}
+
 function updateCoreBody(o) {
+  coreHullScreen = [];
   const cores = [...nodeEls.values()].map(r => r.data).filter(n => n.kind === "shape" && n.stratum === "core");
   if (!cores.length) { coreBody.setAttribute("d", ""); return; }
   const pts = [];
@@ -1629,6 +1649,7 @@ function updateCoreBody(o) {
     }
   }
   const hull = convexHull(pts).map(q => projectPoint(q.x, q.y, LAYER_Z.shape, cam.yaw, cam.pitch, cam.k, o));
+  coreHullScreen = hull;
   // The hull of padded circles is already round at the corners and straight between them,
   // so a plain polyline through dense points gives a smooth outline without spline kinks
   const d = "M" + hull.map(q => `${q.sx.toFixed(1)},${q.sy.toFixed(1)}`).join("L");
@@ -1918,6 +1939,8 @@ function placeLabels(o) {
       if (forced) { spot = s; break; }
       if (placed.some(b => overlaps(b, s.box))) continue;
       if (blockers.some(b => blocks(b) && overlaps(b, s.box))) continue;
+      // Keep the layers visually apart: no framework caption over the core outline
+      if (kind === "framework" && focusLayer !== "frameworks" && boxTouchesCore(s.box)) continue;
       spot = s; break;
     }
     if (!spot) continue;
