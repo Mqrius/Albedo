@@ -13,6 +13,7 @@ Fighting, bracing against, or clinging to what is already happening adds an ampl
 ---
 
 **Connects to:**
+- [lens-is-a-question.md](lens-is-a-question.md) *(reading a sensation or event through a threat/"Problem" lens changes what is felt)*
 - [open-seeing.md](open-seeing.md) *(the fighting, bracing, and clinging here are what crowd out a mental model in `open-seeing`, and repeated friction keeps models from updating)*
 
 **Beside this shape:**
@@ -20,3 +21,6 @@ Fighting, bracing against, or clinging to what is already happening adds an ampl
 
 **Checked against:**
 - [problem-and-flow-2026-11-30.md](../stress-tests/problem-and-flow-2026-11-30.md)
+
+**Grounded in library:**
+- `library/synthesis/FLAT.md`: {#R0191} (higher experiential avoidance goes with greater emotional distress and negative cognitions during biological challenges and emotional films), {#R0064} (mindfulness and relaxation lower cortisol more reliably than talking therapies), {#R0117} (grief does not follow five rigid stages; acceptance and yearning dominate early), {#R0134} (honest boundary: psychological therapies for chronic pain yield only small to very small reductions in pain and distress), {#R0552} (honest pushback: a mandatory universal school mindfulness course showed no benefit over usual teaching and slightly worse secondary outcomes).

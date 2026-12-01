@@ -13,10 +13,14 @@ When a felt belief stays live in experience without those reactions taking the w
 ---
 
 **Connects to:**
+- [lens-is-a-question.md](lens-is-a-question.md) *(a learned mental model is a lens whose question was forgotten, so its output feels like bare reality)*
 - [problem-and-flow.md](problem-and-flow.md) *(the Problem-engine is what fuels the reactions that crowd out a mental model)*
 
 **Beside this shape:**
-- [rl-and-speed.md](../branches/rl-and-speed.md) · [surprise-draws-attention.md](../branches/surprise-draws-attention.md) · [fighting-emotions-and-second-order.md](../branches/fighting-emotions-and-second-order.md) · [two-parts-fighting.md](../branches/two-parts-fighting.md) · [looking-while-frightened.md](../branches/looking-while-frightened.md) · [confusion-open-state.md](../branches/confusion-open-state.md)
+- [rl-and-speed.md](../branches/rl-and-speed.md) · [surprise-draws-attention.md](../branches/surprise-draws-attention.md) · [fighting-emotions-and-second-order.md](../branches/fighting-emotions-and-second-order.md) · [two-parts-fighting.md](../branches/two-parts-fighting.md) · [looking-while-frightened.md](../branches/looking-while-frightened.md) · [confusion-open-state.md](../branches/confusion-open-state.md) · [sensible-inside-its-own-frame.md](../branches/sensible-inside-its-own-frame.md)
 
 **Checked against:**
 - [open-seeing-2026-11-30.md](../stress-tests/open-seeing-2026-11-30.md)
+
+**Grounded in library:**
+- `library/synthesis/FLAT.md`: {#R0153} (flexibility—shifting strategies to fit the situation—predicted adjustment better than any single coping strategy), {#R0098} (head-to-head, named therapies differ little from each other, hinting at shared mechanisms underneath the lenses), {#R0121} (trauma-focused CBT and EMDR reduce PTSD symptoms substantially against waitlist/usual care), {#R0112} (Dunn, Wilson & Gilbert: students' forecasts of dorm happiness diverged sharply from actual lived happiness a year later), {#R0238} (honest gap check: IFS clinical usage is far ahead of its strikingly small trial base).
