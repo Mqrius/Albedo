@@ -268,9 +268,9 @@
     transition: stroke 0.16s, stroke-width 0.16s, opacity 0.2s;
   }
   .link-vis.spine { stroke: var(--shape); stroke-width: 2.1; }
-  .link-vis.samples { stroke: var(--framework); stroke-width: 1.45; }
+  .link-vis.samples { stroke: var(--framework); stroke-width: 1.05; }
   .link-vis.open-edge { stroke: var(--edge); stroke-width: 1.4; stroke-dasharray: 4 4; }
-  .link-vis.open-wedge { stroke: var(--edge); stroke-width: 1.15; stroke-dasharray: 2.5 4.5; }
+  .link-vis.open-wedge { stroke: var(--edge); stroke-width: 1.0; stroke-dasharray: 2.5 4.5; }
   .link-vis.branch-link { stroke: var(--branch); stroke-width: 0.95; }
   .link-vis.dashed { stroke-dasharray: 5 4; }
   .link-vis.dotted { stroke-dasharray: 2.5 4; }
@@ -635,8 +635,8 @@
 
   <div class="ov ctl">
     <div class="strata" id="strata" role="group" aria-label="Layer focus">
-      <button type="button" data-focus="core" aria-pressed="true" title="Focus on core shapes (frameworks ghosted below)">Core</button>
-      <button type="button" data-focus="strata" aria-pressed="false" title="Tilted 3D view showing both layers (drag to orbit)">3D</button>
+      <button type="button" data-focus="core" aria-pressed="false" title="Focus on core shapes (frameworks ghosted below)">Core</button>
+      <button type="button" data-focus="strata" aria-pressed="true" title="Tilted 3D view showing both layers (drag to orbit)">3D</button>
       <button type="button" data-focus="frameworks" aria-pressed="false" title="Focus on frameworks & worldviews (core shapes ghosted behind)">Frameworks</button>
     </div>
     <input type="search" id="search" placeholder="Search…" aria-label="Search nodes" autocomplete="off" />
@@ -651,7 +651,7 @@
   </div>
 
   <nav class="ov toggles" id="toggles" aria-label="Filter node types"></nav>
-  <div class="ov mode-hint" id="mode-hint">Drag to pan · Shift-drag to orbit 3D · Click a link to inspect</div>
+  <div class="ov mode-hint" id="mode-hint">Drag to orbit 3D · Shift-drag to pan · Hover a node or click a link to inspect</div>
 
   <aside class="drawer" id="drawer" aria-live="polite"></aside>
 
@@ -781,7 +781,7 @@ const showKind = {
   shape: true, framework: true, edge: true, branch: true,
   stress_test: false, collision: false, visit: false, finding: false,
 };
-let focusLayer = "core";     // "core" | "strata" | "frameworks"
+let focusLayer = "strata";   // "core" | "strata" | "frameworks"
 let selectedId = null;       // node id
 let selectedLinkId = null;   // link id
 let hoveredId = null;
@@ -795,7 +795,7 @@ const FOCUS_ANGLES = {
   frameworks: { yaw:  0.09, pitch: 0.22 },
 };
 
-let cam = { x: 0, y: 0, k: 1, yaw: FOCUS_ANGLES.core.yaw, pitch: FOCUS_ANGLES.core.pitch };
+let cam = { x: 0, y: 0, k: 1, yaw: FOCUS_ANGLES.strata.yaw, pitch: FOCUS_ANGLES.strata.pitch };
 let camGoal = null;
 let drawerOff = 0;
 let pendingFit = false;
@@ -1445,22 +1445,27 @@ function updateHighlight() {
 
     const lsA = layerDimFactor(e.source.kind);
     const lsB = layerDimFactor(e.target.kind);
-    let baseOp = e.rel === "core link" ? 0.72 : (e.rel === "samples" ? 0.56 : (e.rel === "beside" ? 0.28 : 0.48));
-    // Inter-layer threads stay gently visible as subtle filaments when one plane is dimmed
-    const layerMul = e.rel === "samples" ? Math.max(0.28, Math.min(lsA, lsB) * 1.4) : Math.min(lsA, lsB);
+    let baseOp = e.rel === "core link" ? 0.72
+      : (e.rel === "samples" ? 0.16
+      : (e.rel === "open wedge" ? 0.18
+      : (e.rel === "beside" ? 0.28 : 0.45)));
+    // Inter-layer threads stay whisper-quiet at rest and light up when a connected node or thread is active
+    const layerMul = (e.rel === "samples" || e.rel === "open wedge")
+      ? Math.max(0.5, Math.min(lsA, lsB))
+      : Math.min(lsA, lsB);
     let op = baseOp * layerMul;
 
-    if (activeLink) op = (isSelLink || isHovLink) ? 0.96 : 0.06;
-    else if (hits) op = bothHit ? 0.85 : 0.06;
-    else if (focusId) op = lit ? 0.92 : 0.07;
+    if (activeLink) op = (isSelLink || isHovLink) ? 0.96 : 0.05;
+    else if (hits) op = bothHit ? 0.85 : 0.05;
+    else if (focusId) op = lit ? 0.92 : 0.05;
 
     item.vis.style.opacity = op.toFixed(3);
     item.vis.classList.toggle("lit", Boolean(lit && !isSelLink));
     item.vis.classList.toggle("selected", Boolean(isSelLink));
     if (item.mid) {
-      const midOp = (isSelLink || isHovLink) ? 1 : (lit ? 0.9 : (focusLayer === "strata" && e.rel === "samples" ? 0.7 : 0.22));
+      const midOp = (isSelLink || isHovLink) ? 1 : (lit ? 0.92 : (e.rel === "core link" ? 0.35 : 0.14));
       item.mid.style.opacity = midOp.toFixed(3);
-      item.mid.setAttribute("r", (isSelLink || isHovLink) ? "5.2" : "3.2");
+      item.mid.setAttribute("r", (isSelLink || isHovLink) ? "5.2" : (lit ? "3.8" : "2.6"));
     }
   }
   placeLabels();
@@ -1653,8 +1658,8 @@ svg.addEventListener("pointermove", (ev) => {
     const dx = ev.clientX - bgStart.sx;
     const dy = ev.clientY - bgStart.sy;
     if (Math.hypot(dx, dy) > 4) dragMoved = true;
-    cam.yaw = bgStart.yaw + dx * 0.0075;
-    cam.pitch = Math.max(0.0, Math.min(1.36, bgStart.pitch + dy * 0.0065));
+    cam.yaw = bgStart.yaw - dx * 0.0075;
+    cam.pitch = Math.max(0.0, Math.min(1.36, bgStart.pitch - dy * 0.0065));
     kick();
   }
 });
