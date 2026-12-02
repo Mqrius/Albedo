@@ -13,11 +13,6 @@ Matching defaults make coordination and familiarity cheap inside the group; memb
 
 ---
 
-**Connects to:**
-- [lens-is-a-question.md](lens-is-a-question.md) *(a culture is a group-level shared lens—unspoken defaults that synthesize what feels normal, funny, or obvious inside the room)*
-- [open-seeing.md](open-seeing.md) *(like an individual mental model, shared cultural defaults feel like bare reality until someone steps outside them or makes them inspectable)*
-- [shaping-the-world.md](shaping-the-world.md) *(matching defaults lower coordination overhead so groups can act on and shape things together without writing rules for every move)*
-
 **Beside this shape:**
 - [norms-as-cage-or-coverup.md](../branches/norms-as-cage-or-coverup.md) · [checklists-beat-familiarity.md](../branches/checklists-beat-familiarity.md) · [code-switching-and-decoding-cost.md](../branches/code-switching-and-decoding-cost.md)
 

@@ -257,49 +257,56 @@ def build_graph() -> dict:
             node_shapes[e["source"]].add(e["target"])
 
     # 2. Match open attachment points from explicit pointer lines & promote to parent core shapes
+    STOP = {"from", "with", "that", "this", "what", "when", "into", "over", "about", "handle", "hold"}
     edge_tokens = []
     for e in open_edges:
-        head = re.sub(r"\*+", "", e["title"]).lower()
-        words = [w for w in re.findall(r"[a-z]+", head) if len(w) >= 4]
-        edge_tokens.append((e, words))
+        head = re.sub(r"\*+", "", e["title"]).lower().strip()
+        words = [w for w in re.findall(r"[a-z]+", head) if len(w) >= 4 and w not in STOP]
+        edge_tokens.append((e, head, words))
+
+    def matches_edge(chunk_low: str, head: str, words: list[str]) -> bool:
+        if head in chunk_low:
+            return True
+        if not words:
+            return False
+        hits = sum(1 for w in words if re.search(rf"\b{re.escape(w)}\b", chunk_low))
+        need = len(words) if len(words) <= 2 else 2
+        return hits >= need
 
     for n in primary_nodes:
-        if n["kind"] == "edge":
-            continue
         for ln in n["raw"].splitlines():
             low_ln = ln.lower()
             if any(k in low_ln for k in ("links to:", "second core shape", "future shape", "attachment point")):
                 paren_m = re.search(r"\*\((.+?)\)\*", ln)
                 note = paren_m.group(1).strip() if paren_m else ""
-                for e, words in edge_tokens:
-                    if any(w in low_ln for w in words[:2]):
-                        rel = "open wedge" if n["kind"] == "framework" else "points to"
-                        add_edge(n["id"], e["id"], rel, note)
-                        if n["kind"] != "framework":
-                            for sid in sorted(node_shapes.get(n["id"], ())):
-                                add_edge(sid, e["id"], "open edge")
+                # Match edge targets only in the pointer text before the parenthetical note
+                target_part = ln[:paren_m.start()] if paren_m else ln
+                for seg in target_part.split("·"):
+                    seg_low = seg.lower()
+                    for e, head, words in edge_tokens:
+                        if e["id"] == n["id"]:
+                            continue
+                        if matches_edge(seg_low, head, words):
+                            rel = "open wedge" if n["kind"] == "framework" else ("open edge" if n["kind"] == "edge" else "points to")
+                            add_edge(n["id"], e["id"], rel, note)
+                            if n["kind"] not in ("framework", "edge"):
+                                for sid in sorted(node_shapes.get(n["id"], ())):
+                                    add_edge(sid, e["id"], "open edge")
 
     for e in open_edges:
         desc_low = (e["title"] + " " + e["body"]).lower()
         for s in shapes:
-            stem_words = [w for w in re.findall(r"[a-z]+", s["stem"] + " " + s["title"].lower()) if len(w) >= 4]
-            if any(w in desc_low for w in stem_words):
+            if s["stem"].lower() in desc_low or s["title"].lower() in desc_low:
                 add_edge(s["id"], e["id"], "open edge")
 
-    # 3. Guarantee every open edge connects directly to at least one core shape
+    # 3. Guarantee every open edge connects to at least one node (core shape or another open edge)
     if shapes:
         default_shape = shapes[0]["id"]
-        edge_has_shape = set()
-        for e in edges:
-            if e["source"] in shape_ids and e["target"].startswith("edge:"):
-                edge_has_shape.add(e["target"])
-            elif e["target"] in shape_ids and e["source"].startswith("edge:"):
-                edge_has_shape.add(e["source"])
+        connected_ids = {e["source"] for e in edges} | {e["target"] for e in edges}
         for oe in open_edges:
-            if oe["id"] not in edge_has_shape:
+            if oe["id"] not in connected_ids:
                 add_edge(default_shape, oe["id"], "open edge")
 
-        connected_ids = {e["source"] for e in edges} | {e["target"] for e in edges}
         for n in branches + stress_tests:
             if n["id"] not in connected_ids:
                 add_edge(default_shape, n["id"], infer_rel("shape", n["kind"]))
