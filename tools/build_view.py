@@ -1498,6 +1498,7 @@ function tickSim() {
   }
 
   for (const p of simNodes) {
+    if (p.flying) continue;   // a thrown node ignores its anchor until it lands
     if (p.home) {
       const h = p.kind === "shape" ? 0.09 : 0.06;
       p.vx += (p.home.x - p.x) * h * a;
@@ -1511,13 +1512,22 @@ function tickSim() {
 
   const keep = 1 - SIM.velocityDecay;
   for (const p of simNodes) {
+    if (p.flying) {
+      // Thrown: glide on the throw's own speed, deaf to the other forces
+      // (the rest of the graph still reacts to it), then settle where it lands
+      p.flying.vx *= THROW_KEEP; p.flying.vy *= THROW_KEEP;
+      p.vx = p.flying.vx; p.vy = p.flying.vy;
+      p.x += p.vx; p.y += p.vy;
+      if (Math.hypot(p.vx, p.vy) < 0.3) { p.vx = p.vy = 0; land(p); }
+      continue;
+    }
     if (p.fx != null) { p.x = p.fx; p.vx = 0; } else { p.vx *= keep; p.x += p.vx; }
     if (p.fy != null) { p.y = p.fy; p.vy = 0; } else { p.vy *= keep; p.y += p.vy; }
   }
   SIM.alpha += (SIM.alphaTarget - SIM.alpha) * SIM.alphaDecay;
 }
 
-function simActive() { return SIM.alpha >= SIM.alphaMin || SIM.alphaTarget > 0; }
+function simActive() { return SIM.alpha >= SIM.alphaMin || SIM.alphaTarget > 0 || simNodes.some((p) => p.flying); }
 
 // ---------------------------------------------------------------------------
 // True 3D perspective projection (horizontal strata at z = +110, -110, -205)
@@ -2196,11 +2206,40 @@ function trackDragVelocity(dYaw, dPitch, dx, dy) {
 }
 let bgStart = null;
 
+// Throwing nodes: the dragged node keeps the speed of the last bit of the drag
+// (world units per ms), then glides on its plane and makes its landing spot home.
+let nodeVel = { x: 0, y: 0, t: 0, px: 0, py: 0 };
+const THROW_KEEP = 0.95;          // per tick; closer to 1 = longer glide
+const THROW_MAX = 60;             // world units per tick
+function trackNodeVelocity(x, y) {
+  const now = performance.now();
+  const dt = Math.max(1, now - (nodeVel.t || now - 16));
+  const a = Math.min(1, dt / 40);
+  nodeVel = {
+    x: nodeVel.x + ((x - nodeVel.px) / dt - nodeVel.x) * a,
+    y: nodeVel.y + ((y - nodeVel.py) / dt - nodeVel.y) * a,
+    t: now, px: x, py: y,
+  };
+}
+function setLandingHome(n) {
+  if (n.home || n.kind === "framework" || n.kind === "edge") {
+    n.home = { x: n.x, y: n.y };
+    n.userHome = true;
+    if (n.kind === "shape") computeHomes();   // the rings follow the core body
+  }
+}
+function land(n) {
+  n.flying = false;
+  setLandingHome(n);
+}
+
 function startDragNode(ev, n) {
   if (ev.button !== 0) return;
   ev.stopPropagation();
   dragNode = n;
+  n.flying = false;
   dragMoved = false;
+  nodeVel = { x: 0, y: 0, t: performance.now(), px: n.x, py: n.y };
   dragStart = { x: ev.clientX, y: ev.clientY };
   n.fx = n.x; n.fy = n.y;
   svg.setPointerCapture(ev.pointerId);
@@ -2272,6 +2311,7 @@ svg.addEventListener("pointermove", (ev) => {
       const pt = screenToPlane(ev.clientX, ev.clientY, dragNode.z);
       dragNode.fx = pt.x;
       dragNode.fy = pt.y;
+      trackNodeVelocity(pt.x, pt.y);
       kick();
     }
   } else if (bgMode === "pan") {
@@ -2310,13 +2350,20 @@ function endPointer(ev) {
   if (pointers.size > 0) return;
   if (dragNode) {
     const clicked = dragNode;
-    if (dragMoved && (clicked.home || clicked.kind === "framework" || clicked.kind === "edge")) {
-      clicked.home = { x: clicked.x, y: clicked.y };
-      clicked.userHome = true;
-      if (clicked.kind === "shape") computeHomes();   // the rings follow the core body
-    }
     dragNode.fx = null; dragNode.fy = null; dragNode = null;
     SIM.alphaTarget = 0;
+    let thrown = false;
+    if (dragMoved && performance.now() - nodeVel.t < 70) {
+      let vx = nodeVel.x * 16, vy = nodeVel.y * 16;   // per ms -> per tick
+      const sp = Math.hypot(vx, vy);
+      if (sp > 2) {
+        if (sp > THROW_MAX) { vx *= THROW_MAX / sp; vy *= THROW_MAX / sp; }
+        clicked.flying = { vx, vy };
+        SIM.alpha = Math.max(SIM.alpha, 0.2);
+        thrown = true;
+      }
+    }
+    if (dragMoved && !thrown) setLandingHome(clicked);
     kick();
     if (!dragMoved) openNode(clicked.id);
   } else if (bgMode) {
