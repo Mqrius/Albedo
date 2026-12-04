@@ -5,10 +5,11 @@
 ## Core shapes
 
 1. **[A lens is a question](shapes/lens-is-a-question.md)** *(foundational)* — Every measurement, theory, tradition, or viewpoint is a question put to material, synthesizing a new pattern while leaving out everything it did not ask about.
-2. **[How mental models update](shapes/open-seeing.md)** — How learned mental models feel like reality, how urgent reactions crowd them out, and how ordinary learning resumes when a felt belief stays live without reactions taking the wheel.
-3. **[How resistance adds suffering](shapes/problem-and-flow.md)** — How feelings and sensations normally pass through people on their own, and how treating an experience as an intolerable "Problem" (or parts pulling against each other) adds an amplifying layer of struggle on top of primary hurt, danger, or exhaustion.
-4. **[Why shaping the world feels alive](shapes/shaping-the-world.md)** — How calm alone still goes flat when nothing a person does alters or sustains what happens next, why actions that genuinely shape something real invigorate and ground people, and why empty hours, pointless busywork, and rounding-error scale drain vitality.
-5. **[Culture is a group's operating system](shapes/culture-operating-system.md)** *(group layer)* — How shared, mostly unspoken norms, cues, humor, and expectations make coordination and familiarity cheap inside a group without negotiating every move from scratch.
+2. **[Higher levels have their own laws](shapes/higher-levels.md)** *(foundational)* — Zooming out from smaller pieces reveals higher-level patterns that behave as real objects with their own dynamics even as individual pieces cycle in and out underneath.
+3. **[How mental models update](shapes/open-seeing.md)** — How learned mental models feel like reality, how urgent reactions crowd them out, and how ordinary learning resumes when a felt belief stays live without reactions taking the wheel.
+4. **[How resistance adds suffering](shapes/problem-and-flow.md)** — How feelings and sensations normally pass through people on their own, and how treating an experience as an intolerable "Problem" (or parts pulling against each other) adds an amplifying layer of struggle on top of primary hurt, danger, or exhaustion.
+5. **[Why shaping the world feels alive](shapes/shaping-the-world.md)** — How calm alone still goes flat when nothing a person does alters or sustains what happens next, why actions that genuinely shape something real invigorate and ground people, and why empty hours, pointless busywork, and rounding-error scale drain vitality.
+6. **[Culture is a group's operating system](shapes/culture-operating-system.md)** *(group layer — scale bridge)* — How the higher-level pattern "culture" interfaces with the personal level through shared, mostly unspoken norms, cues, humor, and expectations that make everyday coordination and familiarity cheap.
 
 ## Frameworks & worldviews (layer below the core)
 
@@ -27,6 +28,11 @@
 - [When measuring changes the thing](branches/when-the-lens-changes-the-material.md) — Goodhart / Campbell's law, legibility flattening, category vs. particularity, and power in choosing which question gets asked.
 - [Hidden contrasts in "why?"](branches/contrastive-why-questions.md) — Bas van Fraassen's unspoken *"rather than what?"* contrast classes explaining why people argue past each other over causes.
 - [Parts make sense in their frame](branches/sensible-inside-its-own-frame.md) — Friend 1's therapist insight shifting inner work from judging to practical curiosity; bridges `lens-is-a-question` and `open-seeing`.
+
+**Beside `higher-levels`:**
+- [When one detail overrides the pattern](branches/small-detail-overrides-pattern.md) — defective O-rings, irreplaceable jazz drummers, crashed-truck jams, and same-fever different-cause checks showing why higher levels do not float free of what sits below.
+- [Social patterns vs. physical patterns](branches/social-vs-physical-patterns.md) — observer-dependence in rooms and groups: misreading grief as hostility, and a boss's joke splitting a room.
+- [Self-maintaining wholes and internal conflict](branches/self-maintaining-wholes.md) — passing aggregates vs. bodies, minds, cultures, and firms whose persistence logic can diverge from their parts and hold competing internal responses.
 
 **Beside `open-seeing`:**
 - [Why early beliefs feel real](branches/rl-and-speed.md) — fast, cheap 1-bit early RL policies compiled straight into felt reality.
@@ -57,6 +63,7 @@
 
 ## Stress-tests & surviving collisions
 
+- [Stress-test: Higher levels have their own laws](stress-tests/higher-levels-2026-12-04.md) — tightened phantom wave, heat flow, and room-tension examples; acknowledged lower-level single-point overrides and observer-dependent social patterns as branches.
 - [Stress-test: Culture is a group's operating system](stress-tests/culture-operating-system-2026-12-02.md) — stripped smuggled "safety" claim (culture is amoral coordination), replaced reputation-conflated credit example, and split checklists, harmful norms, and code-switching into branches.
 - [Stress-test: Why shaping the world feels alive](stress-tests/shaping-the-world-2026-12-01.md) — dropped "seeing" to cover preventive, slow, and tree-planting impact; added "over time" for unhurried rest; split trapped care and destructive agency into branches.
 - [Stress-test: A lens is a question](stress-tests/lens-is-a-question-2026-12-01.md) — dropped the overclaiming accuracy clause, separated reactive measurement (Goodhart/looping), and clarified single readings and mechanical reflexes.

@@ -6,7 +6,8 @@
     "show_labels": false
   },
   "shapes": {
-    "lens-is-a-question":       { "layer": "foundation", "x": 0, "y": 0 },
+    "lens-is-a-question":       { "layer": "foundation", "x": -0.3, "y": 0 },
+    "higher-levels":            { "layer": "foundation", "x":  0.3, "y": 0 },
     "open-seeing":              { "x": -0.55, "y": -0.6 },
     "problem-and-flow":         { "x": -0.75, "y": 0.1 },
     "shaping-the-world":        { "x": -0.1,  "y": 0.65 },
@@ -18,6 +19,8 @@
     "lens-is-a-question|open-seeing": 2,
     "lens-is-a-question|problem-and-flow": 1,
     "lens-is-a-question|shaping-the-world": 1,
+    "higher-levels|lens-is-a-question": 2,
+    "higher-levels|culture-operating-system": 2,
 
     "act|problem-and-flow": 3,
     "act|open-seeing": 2,
