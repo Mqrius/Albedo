@@ -4,7 +4,7 @@ idea-source: Mars + Gemini 4 Neon (4 Dec 2026). Foundation-tier core shape on re
 
 Zooming out from smaller pieces does not just blur detail into a rough summary. At a larger scale, patterns emerge that behave as real objects with their own dynamics, even though nothing at the smaller level looks like them.
 
-Many higher-level patterns do not depend on one fixed set of pieces underneath: individual pieces can cycle in and out while the pattern keeps moving by its own rules—often giving a clearer handle on what will happen next than tracking every piece below, even though a key shift underneath can still break or redirect it.
+Many higher-level patterns do not depend on one fixed set of pieces underneath: individual pieces can cycle in and out while the pattern keeps moving by its own rules, often giving a clearer handle on what will happen next than tracking every piece below.
 
 **Everyday examples:**
 - **A stop-and-go traffic wave:** Even with no crash or bottleneck ahead, every individual car moves forward while the wave of brake lights travels backward down the highway at its own steady speed—with completely different cars entering the back and leaving the front.

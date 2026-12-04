@@ -5,7 +5,7 @@ idea-source: Blind fit-test via `tools/fit_test.py` on the v1 draft of `core/sha
 ## Disposition (how v1 was tightened)
 - **Removed duplicated examples from core lines:** Kept the 2-line core abstract and pure, leaving the three concrete examples cleanly in the Everyday examples block.
 - **Tightened example precision (GPT, Kimi, GLM):** Specified a *stop-and-go highway wave with no crash or bottleneck* (separating self-propagating waves from crashed-truck jams), dropped *"water boils at a fixed point"* (changes with altitude/salt; replaced with unconditional heat flow and melting ice), and replaced the ambiguous joke with naming what everyone is avoiding.
-- **No floating free of the lower level (4/4 models):** Tightened Line 2 to *"Many higher-level patterns..."* + *"even though a key shift underneath can still break or redirect it,"* and parked single-point failures (O-ring, irreplaceable jazz drummer, crashed truck, post-race vs. sepsis fever) in [small-detail-overrides-pattern.md](../branches/small-detail-overrides-pattern.md).
+- **No floating free of the lower level (4/4 models):** Tightened Line 2 to *"Many higher-level patterns..."* (dropping the defensive *"even though a key shift underneath..."* hedge) and parked single-point failures (O-ring, irreplaceable jazz drummer, crashed truck, post-race vs. sepsis fever) and the broader question of cross-scale influence cleanly in [small-detail-overrides-pattern.md](../branches/small-detail-overrides-pattern.md).
 - **Social vs. physical observer-dependence (GPT, Kimi, GLM):** Parked room-splitting jokes and misread grief cleanly in [social-vs-physical-patterns.md](../branches/social-vs-physical-patterns.md).
 
 ---
