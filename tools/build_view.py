@@ -2775,23 +2775,104 @@ window.ALBEDO = {
   setFocusLayer, fitView, updatePositions,
   onPositions: (fn) => { window._albedoOnPositions = fn; },
   applyGraphUpdate: (nextGraph) => {
-    const nextNodes = Object.fromEntries((nextGraph.nodes || []).map(n => [n.id, n]));
-    const nextLinks = Object.fromEntries((nextGraph.links || []).map(e => [e.id, e]));
-    if (Object.keys(nextNodes).length !== nodes.length || Object.keys(nextLinks).length !== links.length) {
-      return false; // structural change -> caller may reload
-    }
+    const prevById = new Map(nodes.map(n => [n.id, n]));
+    const nextNodesArr = (nextGraph.nodes || []).map((n) => {
+      const old = prevById.get(n.id);
+      const home = n.anchor ? { x: n.anchor[0] * AXIS_SCALE, y: n.anchor[1] * AXIS_SCALE } : null;
+      const stratum = n.layer === "foundation" ? "foundation" : (STRATUM[n.kind] || "core");
+      const z = (n.layer === "foundation" ? LAYER_Z.foundation : LAYER_Z[n.kind]) ?? 0;
+      if (old) {
+        return {
+          ...old,
+          ...n,
+          home: old.userHome ? old.home : home,
+          userHome: old.userHome,
+          stratum,
+          z,
+        };
+      }
+      const ang = rand() * Math.PI * 2;
+      const dist = 140 + rand() * 90;
+      return {
+        ...n,
+        home, userHome: false, stratum,
+        x: home ? home.x : Math.cos(ang) * dist,
+        y: home ? home.y : Math.sin(ang) * dist,
+        z,
+        vx: 0, vy: 0, fx: null, fy: null,
+        seen: false,
+        sx: 0, sy: 0, depth: 0, persp: 1,
+      };
+    });
+
+    const structural =
+      nextNodesArr.length !== nodes.length ||
+      nextNodesArr.some(n => !prevById.has(n.id)) ||
+      (nextGraph.links || []).length !== links.length ||
+      (nextGraph.links || []).some(e => !linkById[e.id]);
+
+    nodes.length = 0;
+    nodes.push(...nextNodesArr);
+
+    for (const k of Object.keys(nodeById)) delete nodeById[k];
+    for (const k of Object.keys(nodeByPath)) delete nodeByPath[k];
+    for (const k of Object.keys(kindCounts)) delete kindCounts[k];
     for (const n of nodes) {
-      const u = nextNodes[n.id];
-      if (!u) return false;
-      n.title = u.title; n.body = u.body; n.meta = u.meta; n.lineCount = u.lineCount;
+      nodeById[n.id] = n;
+      if (n.kind !== "edge") nodeByPath[n.path] = n;
+      kindCounts[n.kind] = (kindCounts[n.kind] || 0) + 1;
     }
-    for (const l of links) {
-      const u = nextLinks[l.id];
-      if (!u) return false;
-      l.note = u.note || "";
+
+    links.length = 0;
+    for (const k of Object.keys(linkById)) delete linkById[k];
+    for (const e of (nextGraph.links || [])) {
+      const s = nodeById[e.source], t = nodeById[e.target];
+      if (!s || !t) continue;
+      const rec = { id: e.id, source: s, target: t, rel: e.rel, note: e.note || "", w: e.w || 2 };
+      links.push(rec);
+      linkById[rec.id] = rec;
     }
-    if (selectedId && nodeById[selectedId]) openNode(selectedId);
-    else if (selectedLinkId && linkById[selectedLinkId]) openLink(selectedLinkId);
+
+    if (structural) {
+      renderToggles();
+      placeNewcomers();
+      prepareSim();
+      rebuildDom();
+      reheat(0.32);
+    } else {
+      updatePositions();
+      updateHighlight();
+    }
+
+    // Update open drawer cleanly without wiping any active Studio composer/input
+    const hasStudioDraft = Boolean(drawer.querySelector(".st-composer"));
+    if (selectedId) {
+      const n = nodeById[selectedId];
+      if (!n) {
+        closeDrawer();
+      } else if (hasStudioDraft) {
+        const h2 = drawer.querySelector(".dhead h2");
+        const md = drawer.querySelector(".md");
+        if (h2) h2.textContent = n.title;
+        if (md) md.innerHTML = mdLite(n.body, n.path);
+      } else {
+        const stTop = drawer.scrollTop;
+        openNode(selectedId);
+        drawer.scrollTop = stTop;
+      }
+    } else if (selectedLinkId) {
+      const l = linkById[selectedLinkId];
+      if (!l) {
+        closeDrawer();
+      } else if (hasStudioDraft) {
+        const md = drawer.querySelector(".md");
+        if (md) md.innerHTML = mdLite(l.note || "Connected in the Albedo graph.", l.source.path);
+      } else {
+        const stTop = drawer.scrollTop;
+        openLink(selectedLinkId);
+        drawer.scrollTop = stTop;
+      }
+    }
     return true;
   },
 };

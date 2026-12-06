@@ -762,7 +762,7 @@
     return card;
   }
 
-  function renderDrawerNotes() {
+  function renderDrawerNotes(opts = {}) {
     const st = A.getState();
     const targetId = st.selectedId || st.selectedLinkId;
     if (!targetId) return;
@@ -772,6 +772,8 @@
     if (md) applyInlineHighlights(md, items);
 
     let sec = A.drawer.querySelector("#st-drawer-sec");
+    // Preserve an active composer DOM node if Mars is mid-sentence or recording!
+    const existingComp = opts.preserveComposer ? A.drawer.querySelector("#st-drawer-comp .st-composer") : null;
     if (!sec) {
       sec = document.createElement("div");
       sec.className = "st-section";
@@ -809,7 +811,9 @@
       renderDrawerNotes();
     };
 
-    if (activeComposer && activeComposer.targetId === targetId) {
+    if (existingComp) {
+      compSlot.appendChild(existingComp);
+    } else if (activeComposer && activeComposer.targetId === targetId) {
       compSlot.appendChild(buildComposer(
         activeComposer,
         () => { activeComposer = null; renderDrawerNotes(); },
@@ -888,10 +892,10 @@
     positionStudioOverlay();
   }
 
-  function syncAll() {
+  function syncAll(opts = {}) {
     rebuildMapBadges();
     renderTray();
-    renderDrawerNotes();
+    renderDrawerNotes(opts);
     renderFocusBar();
   }
 
@@ -932,7 +936,7 @@
     es.addEventListener("annotations", (ev) => {
       const data = JSON.parse(ev.data);
       annotations = data.annotations || [];
-      syncAll();
+      syncAll({ preserveComposer: true });
     });
 
     es.addEventListener("focus", (ev) => {
@@ -942,14 +946,9 @@
 
     es.addEventListener("graph", (ev) => {
       const nextGraph = JSON.parse(ev.data);
-      const patched = A.applyGraphUpdate(nextGraph);
-      if (patched) {
-        syncAll();
-        showToast("Core updated live from disk");
-      } else {
-        showToast("Graph structure changed — reloading…");
-        setTimeout(() => window.location.reload(), 500);
-      }
+      A.applyGraphUpdate(nextGraph);
+      syncAll({ preserveComposer: true });
+      showToast("Map updated live");
     });
   }
 

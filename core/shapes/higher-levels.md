@@ -2,7 +2,7 @@ idea-source: Mars + Gemini 4 Neon (4 Dec 2026). Foundation-tier core shape on re
 
 # Higher levels have their own laws
 
-Zooming out from smaller pieces does not just blur detail into a rough summary. At a larger scale, patterns emerge that behave as real objects with their own dynamics, even though nothing at the smaller level looks like them.
+Zooming out from smaller pieces does not just blur detail into a rough summary. At a larger scale, patterns emerge that have their own dynamics, even though nothing at the smaller level looks like them.
 
 Many higher-level patterns do not depend on one fixed set of pieces underneath: individual pieces can cycle in and out while the pattern keeps moving by its own rules, often giving a clearer handle on what will happen next than tracking every piece below.
 
