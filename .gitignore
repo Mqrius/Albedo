@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
+/studio/
 
 # --- allow-list (vault.py ignore) ---
 # privacy holds from library/PUBLIC-EXCLUDE.txt (kept in the vault)

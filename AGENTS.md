@@ -21,7 +21,8 @@ Every framework, tradition, paper, and model is a lens—a question asked of mat
 - **`inbox/`** — Raw verbatim human drops (`mars/`, visitors). Hedges ("maybe", "perhaps") are data; never silently harden a tentative note into a rule.
 - **`views/`** — Low-text, visual-first pages for people (`views/index.html`, built by `tools/build_view.py`). Show, don't tell.
 - **`library/`** — The static, verified reference base ("the dead part on which we grow truths"): `FLAT.md` (permanent claim IDs `{#R…}`, `{#T…}`, `{#K…}`), `frames/`, `ideologies/`, `readings/`, `source-texts/`, `standins/`. Search it on demand via `tools/lookup.py`; don't read whole files unless needed.
-- **`tools/`** — Active scripts only (`fit_test.py`, `collide.py`, `project.py`, `lookup.py`, `build_view.py`, `vault.py` + its helper `export_public.py`). Don't accumulate one-off scripts or brief graveyards.
+- **`tools/`** — Active scripts only (`fit_test.py`, `collide.py`, `project.py`, `lookup.py`, `build_view.py`, `studio.py` + `studio_ui.{js,css}`, `vault.py` + its helper `export_public.py`). Don't accumulate one-off scripts or brief graveyards.
+- **`studio/`** *(local & gitignored)* — Triadic joint-attention layer (`python tools/studio.py` serves live on `127.0.0.1:8765`): shared phrase highlights, text/voice notes (`studio/annotations.json`, `studio/audio/`), and live Mars/agent focus (`studio/focus.json`). Use `python tools/studio.py list --open`, `where`, `note`, `reply`, `resolve`, and `focus` to work directly on the board alongside Mars (and read voice notes in `studio/audio/` directly).
 - **History:** The Nov 2026 prototype (24 dreaming nights, simmer loop, old seats/drafts) lives permanently in the private archive repository (`Mqrius/Existence`, git tag `archive-nov-2026`). Leave it there unless asked.
 
 ## How to work here

@@ -1896,6 +1896,7 @@ function updatePositions() {
     }
   }
   placeLabels(o);
+  if (window._albedoOnPositions) window._albedoOnPositions(o);
 }
 
 // Non-overlapping screen-space labels
@@ -2538,6 +2539,7 @@ function openNode(id) {
   `;
   drawer.scrollTop = 0;
   wireDrawerButtons(n);
+  window.dispatchEvent(new CustomEvent("albedo:drawer", { detail: { kind: "node", id, node: n } }));
 }
 
 // First-class Link Inspector: inspect overlap, additions, and lens bends on any annotated link
@@ -2580,6 +2582,7 @@ function openLink(linkId) {
   drawer.querySelectorAll("[data-jump]").forEach(el => {
     el.onclick = () => openNode(el.dataset.jump);
   });
+  window.dispatchEvent(new CustomEvent("albedo:drawer", { detail: { kind: "link", id: linkId, link: e } }));
 }
 
 function wireDrawerButtons(n) {
@@ -2716,6 +2719,7 @@ function closeDrawer() {
   drawer.classList.remove("open");
   updateHighlight();
   kick();
+  window.dispatchEvent(new CustomEvent("albedo:drawer", { detail: { kind: null, id: null } }));
 }
 
 // Controls
@@ -2761,6 +2765,36 @@ window.addEventListener("keydown", (ev) => {
   }
 });
 window.addEventListener("resize", () => updatePositions());
+
+window.ALBEDO = {
+  svg, drawer, stage,
+  nodes, nodeById, links, linkById,
+  getNodeEls: () => nodeEls,
+  getState: () => ({ selectedId, selectedLinkId, focusLayer }),
+  openNode, openLink, closeDrawer,
+  setFocusLayer, fitView, updatePositions,
+  onPositions: (fn) => { window._albedoOnPositions = fn; },
+  applyGraphUpdate: (nextGraph) => {
+    const nextNodes = Object.fromEntries((nextGraph.nodes || []).map(n => [n.id, n]));
+    const nextLinks = Object.fromEntries((nextGraph.links || []).map(e => [e.id, e]));
+    if (Object.keys(nextNodes).length !== nodes.length || Object.keys(nextLinks).length !== links.length) {
+      return false; // structural change -> caller may reload
+    }
+    for (const n of nodes) {
+      const u = nextNodes[n.id];
+      if (!u) return false;
+      n.title = u.title; n.body = u.body; n.meta = u.meta; n.lineCount = u.lineCount;
+    }
+    for (const l of links) {
+      const u = nextLinks[l.id];
+      if (!u) return false;
+      l.note = u.note || "";
+    }
+    if (selectedId && nodeById[selectedId]) openNode(selectedId);
+    else if (selectedLinkId && linkById[selectedLinkId]) openLink(selectedLinkId);
+    return true;
+  },
+};
 
 boot();
 </script>
