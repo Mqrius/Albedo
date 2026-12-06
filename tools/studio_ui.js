@@ -772,8 +772,25 @@
     if (md) applyInlineHighlights(md, items);
 
     let sec = A.drawer.querySelector("#st-drawer-sec");
-    // Preserve an active composer DOM node if Mars is mid-sentence or recording!
+    // Preserve any active composer DOM node AND any in-progress reply text/focus/cursor!
     const existingComp = opts.preserveComposer ? A.drawer.querySelector("#st-drawer-comp .st-composer") : null;
+    const savedReplies = new Map();
+    let focusedInfo = null;
+    if (opts.preserveComposer && sec) {
+      const active = document.activeElement;
+      if (existingComp && active && existingComp.contains(active)) {
+        focusedInfo = { kind: "composer", el: active, start: active.selectionStart, end: active.selectionEnd };
+      }
+      sec.querySelectorAll(".st-card[data-ann-card]").forEach(card => {
+        const aid = card.dataset.annCard;
+        const inp = card.querySelector(".st-reply-form input");
+        if (!inp) return;
+        if (inp.value) savedReplies.set(aid, inp.value);
+        if (active === inp) {
+          focusedInfo = { kind: "reply", annId: aid, start: inp.selectionStart, end: inp.selectionEnd };
+        }
+      });
+    }
     if (!sec) {
       sec = document.createElement("div");
       sec.className = "st-section";
@@ -825,21 +842,53 @@
       if (a.status !== b.status) return a.status === "open" ? -1 : 1;
       return Date.parse(b.updatedAt || b.createdAt) - Date.parse(a.updatedAt || a.createdAt);
     });
-    for (const ann of sorted) cardsSlot.appendChild(buildCard(ann));
+    for (const ann of sorted) {
+      const card = buildCard(ann);
+      if (savedReplies.has(ann.id)) {
+        const inp = card.querySelector(".st-reply-form input");
+        if (inp) inp.value = savedReplies.get(ann.id);
+      }
+      cardsSlot.appendChild(card);
+    }
+
+    if (focusedInfo) {
+      let targetEl = null;
+      if (focusedInfo.kind === "composer") targetEl = focusedInfo.el;
+      else if (focusedInfo.kind === "reply") {
+        targetEl = cardsSlot.querySelector(`.st-card[data-ann-card="${CSS.escape(focusedInfo.annId)}"] .st-reply-form input`);
+      }
+      if (targetEl && document.contains(targetEl)) {
+        targetEl.focus({ preventScroll: true });
+        if (typeof focusedInfo.start === "number" && targetEl.setSelectionRange) {
+          try { targetEl.setSelectionRange(focusedInfo.start, focusedInfo.end); } catch (_) {}
+        }
+      }
+    }
   }
 
   // ---------------------------------------------------------------------------
   // Render Left Shared Notes Tray & Header counters
   // ---------------------------------------------------------------------------
-  function renderTray() {
+  function renderTray(opts = {}) {
     const openCount = annotations.filter(a => a.status === "open").length;
     const cntEl = document.getElementById("st-open-cnt");
     if (cntEl) cntEl.textContent = openCount ? `· ${openCount}` : "";
 
     const listEl = tray.querySelector("#st-tray-list");
+    const existingTrayComp = opts.preserveComposer ? listEl.querySelector(".st-composer") : null;
+    const trayActive = existingTrayComp && existingTrayComp.contains(document.activeElement) ? document.activeElement : null;
+    const traySel = trayActive ? [trayActive.selectionStart, trayActive.selectionEnd] : null;
     listEl.innerHTML = "";
 
-    if (activeComposer && !activeComposer.targetId) {
+    if (existingTrayComp) {
+      listEl.appendChild(existingTrayComp);
+      if (trayActive) {
+        trayActive.focus({ preventScroll: true });
+        if (traySel && typeof traySel[0] === "number" && trayActive.setSelectionRange) {
+          try { trayActive.setSelectionRange(traySel[0], traySel[1]); } catch (_) {}
+        }
+      }
+    } else if (activeComposer && !activeComposer.targetId) {
       listEl.appendChild(buildComposer(
         activeComposer,
         () => { activeComposer = null; renderTray(); },
@@ -894,7 +943,7 @@
 
   function syncAll(opts = {}) {
     rebuildMapBadges();
-    renderTray();
+    renderTray(opts);
     renderDrawerNotes(opts);
     renderFocusBar();
   }
