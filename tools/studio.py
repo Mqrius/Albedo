@@ -642,6 +642,63 @@ def cmd_where() -> None:
             print(f"{who}: {v.get('id')} ({v.get('kind')}){q}{n} @ {v.get('updatedAt')}")
 
 
+def _mars_fingerprint(items: list[dict]) -> dict[str, tuple]:
+    fp: dict[str, tuple] = {}
+    for a in items:
+        mars_reps = tuple(r["id"] for r in a.get("replies", []) if r.get("author") == "mars")
+        fp[a["id"]] = (a.get("author"), a.get("status"), a.get("updatedAt"), mars_reps)
+    return fp
+
+
+def cmd_watch(timeout_sec: int) -> None:
+    ensure_studio_dirs()
+    baseline = _mars_fingerprint(read_annotations())
+    deadline = time.time() + timeout_sec
+    while time.time() < deadline:
+        time.sleep(0.5)
+        items = read_annotations()
+        cur = _mars_fingerprint(items)
+        if cur == baseline:
+            continue
+        changed = []
+        for a in items:
+            aid = a["id"]
+            prev = baseline.get(aid)
+            now_v = cur.get(aid)
+            if prev is None and a.get("author") == "mars":
+                changed.append(("NEW NOTE", a, None))
+            elif prev is not None and now_v != prev:
+                prev_reps = set(prev[3])
+                new_reps = [r for r in a.get("replies", []) if r.get("author") == "mars" and r["id"] not in prev_reps]
+                if new_reps:
+                    for r in new_reps:
+                        changed.append(("NEW REPLY", a, r))
+                elif prev[1] != now_v[1]:
+                    changed.append((f"STATUS -> {now_v[1].upper()}", a, None))
+        if changed:
+            for kind, a, r in changed:
+                print(f"=== {kind} | {a['id']} | target={a.get('targetId') or 'general'} ===")
+                if a.get("quote"):
+                    print(f'Quote: "{a["quote"]}"')
+                if r is None:
+                    if a.get("text"):
+                        print(f"Mars: {a['text']}")
+                    if a.get("audioPath"):
+                        print(f"Audio: {REPO / a['audioPath']}")
+                    if a.get("transcript"):
+                        print(f"Transcript: {a['transcript']}")
+                else:
+                    if r.get("text"):
+                        print(f"Mars reply: {r['text']}")
+                    if r.get("audioPath"):
+                        print(f"Audio: {REPO / r['audioPath']}")
+                    if r.get("transcript"):
+                        print(f"Transcript: {r['transcript']}")
+            return
+        baseline = cur
+    print("(watch timeout — no new notes from Mars)")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Albedo Triadic Studio server & CLI")
     sub = ap.add_subparsers(dest="cmd")
@@ -655,6 +712,9 @@ def main() -> None:
     p_ls.add_argument("--target", default="")
 
     sub.add_parser("where", help="Show Mars's and agent's current live focus")
+
+    p_w = sub.add_parser("watch", help="Block until Mars posts a new note/reply/status change, then print it and exit")
+    p_w.add_argument("--timeout", type=int, default=900)
 
     p_note = sub.add_parser("note", help="Pin a note on a node, link, or phrase")
     p_note.add_argument("--target", default="", help="Node id (e.g. shape:higher-levels) or link id")
@@ -687,6 +747,8 @@ def main() -> None:
         cmd_list(args.only_open, args.target)
     elif args.cmd == "where":
         cmd_where()
+    elif args.cmd == "watch":
+        cmd_watch(args.timeout)
     elif args.cmd == "note":
         ann = create_annotation(
             target_id=args.target,
