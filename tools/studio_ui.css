@@ -498,3 +498,15 @@ mark.st-hl.st-flash {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
+
+@media (max-width: 780px) {
+  .st-agent-chip {
+    left: 12px;
+    top: 52px;
+    max-width: calc(100% - 24px);
+    font-size: 0.68rem;
+  }
+  .st-tray {
+    width: 100%;
+  }
+}

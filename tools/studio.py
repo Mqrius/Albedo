@@ -327,11 +327,22 @@ AUDIO_EXT = {
     "audio/webm": ".webm",
     "audio/ogg": ".ogg",
     "audio/mp4": ".m4a",
+    "audio/x-m4a": ".m4a",
+    "audio/aac": ".aac",
     "audio/mpeg": ".mp3",
     "audio/wav": ".wav",
     "audio/x-wav": ".wav",
+    "audio/3gpp": ".3gp",
 }
-AUDIO_MIME = {v: k for k, v in AUDIO_EXT.items()}
+AUDIO_MIME = {
+    ".webm": "audio/webm",
+    ".ogg": "audio/ogg",
+    ".m4a": "audio/mp4",
+    ".aac": "audio/aac",
+    ".mp3": "audio/mpeg",
+    ".wav": "audio/wav",
+    ".3gp": "audio/3gpp",
+}
 
 
 class StudioHandler(BaseHTTPRequestHandler):

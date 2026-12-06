@@ -84,11 +84,28 @@
       if (speech) { try { speech.stop(); } catch (_) {} speech = null; }
     }
 
+    function pickAudioFile() {
+      const inp = document.createElement("input");
+      inp.type = "file";
+      inp.accept = "audio/*";
+      inp.setAttribute("capture", "microphone");
+      inp.onchange = () => {
+        const f = inp.files && inp.files[0];
+        if (!f) return;
+        state.blob = f;
+        if (state.previewUrl) URL.revokeObjectURL(state.previewUrl);
+        state.previewUrl = URL.createObjectURL(f);
+        state.error = "";
+        onChange(state);
+      };
+      inp.click();
+    }
+
     async function start() {
       state.error = "";
       if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-        state.error = "Mic API unavailable in this browser context";
-        onChange(state);
+        // Plain HTTP on mobile LAN blocks MediaRecorder; fall back to native mic capture/upload
+        pickAudioFile();
         return;
       }
       try {
@@ -403,6 +420,11 @@
 
   A.drawer.addEventListener("pointerup", () => setTimeout(checkSelection, 10));
   A.drawer.addEventListener("keyup", () => setTimeout(checkSelection, 10));
+  let selDebounce = null;
+  document.addEventListener("selectionchange", () => {
+    clearTimeout(selDebounce);
+    selDebounce = setTimeout(checkSelection, 220);
+  });
   document.addEventListener("pointerdown", (ev) => {
     if (!selPop.contains(ev.target)) hideSelPop();
   });
