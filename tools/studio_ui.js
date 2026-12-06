@@ -684,9 +684,11 @@
       ${ann.transcript ? `<div class="st-transcript-box">Transcript: ${esc(ann.transcript)}</div>` : ""}
       ${repliesHtml ? `<div class="st-replies">${repliesHtml}</div>` : ""}
       <form class="st-reply-form">
-        <input type="text" placeholder="Reply…" />
-        <button type="button" class="st-mini-btn rec" data-act="voice-rep" title="Record voice reply">&#127908;</button>
-        <button type="submit" class="st-mini-btn">Send</button>
+        <textarea rows="2" placeholder="Reply… (Ctrl+Enter to send)"></textarea>
+        <div class="st-reply-actions">
+          <button type="button" class="st-mini-btn rec" data-act="voice-rep" title="Record voice reply">&#127908; Voice</button>
+          <button type="submit" class="st-mini-btn primary">Send</button>
+        </div>
       </form>
       <div class="st-rep-aud"></div>
     `;
@@ -711,17 +713,29 @@
     }
 
     const repForm = card.querySelector(".st-reply-form");
-    const repIn = repForm.querySelector("input");
+    const repIn = repForm.querySelector("textarea");
     const repVoiceBtn = repForm.querySelector('[data-act="voice-rep"]');
     const repAudSlot = card.querySelector(".st-rep-aud");
+
+    const autoGrow = () => {
+      repIn.style.height = "auto";
+      repIn.style.height = Math.min(220, Math.max(60, repIn.scrollHeight)) + "px";
+    };
+    repIn.addEventListener("input", autoGrow);
+    repIn.addEventListener("keydown", (ev) => {
+      if ((ev.metaKey || ev.ctrlKey) && ev.key === "Enter") {
+        ev.preventDefault();
+        repForm.requestSubmit();
+      }
+    });
 
     const repVoice = makeVoiceController((vs) => {
       if (vs.recording) {
         repVoiceBtn.classList.add("active");
-        repVoiceBtn.textContent = "■";
+        repVoiceBtn.textContent = "■ Stop";
       } else {
         repVoiceBtn.classList.remove("active");
-        repVoiceBtn.innerHTML = "&#127908;";
+        repVoiceBtn.innerHTML = "&#127908; Voice";
       }
       if (vs.previewUrl || vs.transcript) {
         repAudSlot.innerHTML =
@@ -783,7 +797,7 @@
       }
       sec.querySelectorAll(".st-card[data-ann-card]").forEach(card => {
         const aid = card.dataset.annCard;
-        const inp = card.querySelector(".st-reply-form input");
+        const inp = card.querySelector(".st-reply-form textarea");
         if (!inp) return;
         if (inp.value) savedReplies.set(aid, inp.value);
         if (active === inp) {
@@ -845,8 +859,11 @@
     for (const ann of sorted) {
       const card = buildCard(ann);
       if (savedReplies.has(ann.id)) {
-        const inp = card.querySelector(".st-reply-form input");
-        if (inp) inp.value = savedReplies.get(ann.id);
+        const inp = card.querySelector(".st-reply-form textarea");
+        if (inp) {
+          inp.value = savedReplies.get(ann.id);
+          inp.style.height = Math.min(220, Math.max(60, inp.scrollHeight)) + "px";
+        }
       }
       cardsSlot.appendChild(card);
     }
@@ -855,7 +872,7 @@
       let targetEl = null;
       if (focusedInfo.kind === "composer") targetEl = focusedInfo.el;
       else if (focusedInfo.kind === "reply") {
-        targetEl = cardsSlot.querySelector(`.st-card[data-ann-card="${CSS.escape(focusedInfo.annId)}"] .st-reply-form input`);
+        targetEl = cardsSlot.querySelector(`.st-card[data-ann-card="${CSS.escape(focusedInfo.annId)}"] .st-reply-form textarea`);
       }
       if (targetEl && document.contains(targetEl)) {
         targetEl.focus({ preventScroll: true });

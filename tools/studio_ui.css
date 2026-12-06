@@ -243,14 +243,14 @@ mark.st-hl.st-flash {
 }
 .st-composer textarea {
   width: 100%;
-  min-height: 3.8rem;
+  min-height: 5.5rem;
   resize: vertical;
   background: transparent;
   color: var(--ink);
   border: 1px solid var(--line);
   border-radius: 8px;
-  padding: 0.48rem 0.6rem;
-  font: 400 0.88rem/1.48 var(--body);
+  padding: 0.52rem 0.65rem;
+  font: 400 0.9rem/1.5 var(--body);
 }
 .st-composer textarea:focus {
   outline: 2px solid var(--st-mars);
@@ -381,20 +381,29 @@ mark.st-hl.st-flash {
 .st-reply.mars { border-left-color: var(--st-mars); }
 .st-reply-form {
   display: flex;
-  gap: 0.32rem;
-  margin-top: 0.45rem;
+  flex-direction: column;
+  gap: 0.38rem;
+  margin-top: 0.52rem;
 }
-.st-reply-form input {
-  flex: 1;
-  min-width: 0;
+.st-reply-form textarea {
+  width: 100%;
+  min-height: 3.8rem;
+  max-height: 14rem;
+  resize: vertical;
   background: var(--bg);
   color: var(--ink);
   border: 1px solid var(--line);
-  border-radius: 99px;
-  padding: 0.28rem 0.65rem;
-  font: 400 0.8rem var(--body);
+  border-radius: 10px;
+  padding: 0.48rem 0.65rem;
+  font: 400 0.88rem/1.48 var(--body);
 }
-.st-reply-form input:focus { outline: 2px solid var(--st-mars); outline-offset: 1px; }
+.st-reply-form textarea:focus { outline: 2px solid var(--st-mars); outline-offset: 1px; }
+.st-reply-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.35rem;
+}
 
 /* Left slide-over Shared Notes Tray */
 .st-tray {
